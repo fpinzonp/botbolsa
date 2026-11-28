@@ -1615,64 +1615,13 @@
   {
    "t": "2026-11-28T20:52:15Z",
    "v": 100173.59
+  },
+  {
+   "t": "2026-11-28T21:06:48Z",
+   "v": 100173.59
   }
  ],
  "decisions": [
-  {
-   "t": "2026-11-27T14:03:11Z",
-   "news_id": 131910219,
-   "headline": "Weight Watchers Announces Results of Discounted Term Loan Prepayment Solicitation",
-   "url": "https://www.globenewswire.com/news-release/2026/11/27/3411169/0/en/weight-watchers-announces-results-of-discounted-term-loan-prepayment-solicitation-retiring-16-3-million-in-debt-for-10-million.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WW"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-27T14:03:11Z",
-   "news_id": 131910218,
-   "headline": "Nations Royalty Corp. Reports Q2 Fiscal 2027 Results and Appoints New Board Chair",
-   "url": "https://www.newsfilecorp.com/release/326068/Nations-Royalty-Reports-Second-Quarter-Fiscal-2027-Results-and-Announces-Alex-Morrison-as-Chair-of-the-Board-of-Directors",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NRC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-27T14:03:09Z",
-   "news_id": 131910217,
-   "headline": "Sierra Madre Gold and Silver Targets 1,200 to 1,500 Tonnes Per Day Production",
-   "url": "https://ucapital.com/en/news/breaking/17849063",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-27T14:02:54Z",
-   "news_id": 131910204,
-   "headline": "Eco (Atlantic) Oil & Gas Ltd. Announces Investor Presentation",
-   "url": "https://www.morningstar.com/news/accesswire/1362689msn/eco-atlantic-oil-and-gas-ltd-announces-investor-presentation-via-investor-meet-company",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EOG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-27T14:02:54Z",
-   "news_id": 131910203,
-   "headline": "Lucid Capital Adjusts Price Target for ASP Isotopes",
-   "url": "https://www.moomoo.com/ja/news/post/1005911686/lucid-capital-maintains-asp-isotopes-aspius-with-buy-rating-cuts",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ASPI"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-11-27T14:02:53Z",
    "news_id": 131910201,
@@ -4962,6 +4911,61 @@
     "OR"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-11-28T21:02:02Z",
+   "news_id": 132646663,
+   "headline": "Centrica relinquishes Rough gas storage licence",
+   "url": "https://ucapital.com/en/news/breaking/17854797",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CNA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-28T21:01:33Z",
+   "news_id": 132646325,
+   "headline": "Caledonia Mining Corporation Dividend Ex-Date",
+   "url": "https://stockanalysis.com/stocks/cmcl/dividend/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CMCL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-28T21:01:31Z",
+   "news_id": 132646324,
+   "headline": "Barclays Raises Price Target on Ascendis Pharma",
+   "url": "https://stockanalysis.com/quote/fra/A710/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BCS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-28T21:01:18Z",
+   "news_id": 132646321,
+   "headline": "RBC Capital Markets Revises HSBC Earnings Forecasts Following UK Banking Surcharge Increase",
+   "url": "https://www.moomoo.com/hans/news/post/1005709053/rbc-updates-estimates-for-hsbc-amid-higher-uk-bank-tax",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HSBC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-28T21:01:10Z",
+   "news_id": 132646320,
+   "headline": "Australia Passes Domestic Gas Reservation Legislation",
+   "url": "https://dailycallernewsfoundation.org/2026/11/28/opinion-australian-parliament-domestic-gas-reservation-david-blackmon/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHEL"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -5157,15 +5161,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-26T20:37:18Z",
-   "fetched": 1,
-   "news": 1,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 626
-  },
   {
    "t": "2026-11-26T20:52:15Z",
    "fetched": 0,
@@ -6956,10 +6951,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-11-28T21:06:48Z",
+   "fetched": 14,
+   "news": 5,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 927
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-11-28T20:52:15Z",
+ "updated_at": "2026-11-28T21:06:48Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
