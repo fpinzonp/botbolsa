@@ -1883,42 +1883,13 @@
   {
    "t": "2026-11-29T12:52:14Z",
    "v": 100173.59
+  },
+  {
+   "t": "2026-11-29T13:07:18Z",
+   "v": 100173.59
   }
  ],
  "decisions": [
-  {
-   "t": "2026-11-27T16:01:25Z",
-   "news_id": 132000891,
-   "headline": "Intercontinental Exchange Abandons Proposed UK Government Bond Futures Modification",
-   "url": "https://www.moomoo.com/hans/news/post/1006024792",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ICE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-27T16:01:17Z",
-   "news_id": 132000889,
-   "headline": "JPMorgan Chase Discloses Change in Voting Rights in Ashtead Technology",
-   "url": "https://www.investegate.co.uk/announcement/rns/ashtead-technology-holdings--at./holding-s-in-company/9897534",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JPM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-27T16:32:25Z",
-   "news_id": 132025515,
-   "headline": "HSBC, Barclays, and Standard Chartered Retain Status as UK-based Global Systemically Important Banks",
-   "url": "https://www.marketscreener.com/news/hsbc-barclays-stanchart-remain-as-uk-based-global-systemically-important-banks-ce7851d9df81f225",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BCS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-11-27T16:32:09Z",
    "news_id": 132025512,
@@ -5230,6 +5201,39 @@
     "WF"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-11-29T13:01:58Z",
+   "news_id": 132777579,
+   "headline": "Sohu CEO Charles Zhang Discusses 'Focus Stream' Strategy at 2026 Dance Gala",
+   "url": "https://www.moomoo.com/hans/news/post/1006068479",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SOHU"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-29T13:01:54Z",
+   "news_id": 132777578,
+   "headline": "Melco International Development Subsidiary Enters Service Agreement with Zhuozhi Imaging",
+   "url": "https://www.moomoo.com/stock/00200-HK?chain_id=Name1K9-3FXPhg.1lgntt0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2F00200-HK%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MLCO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-29T13:01:52Z",
+   "news_id": 132777577,
+   "headline": "NIO Expands Battery Swapping Network with New Milestone",
+   "url": "https://www.moomoo.com/community/feed/so-common-and-will-be-like-petrol-pump-stations-everywhere-117698904064006",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NIO"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -5425,15 +5429,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-27T12:52:16Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-27T13:07:24Z",
    "fetched": 71,
@@ -7224,10 +7219,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-11-29T13:07:18Z",
+   "fetched": 4,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 806
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-11-29T12:52:14Z",
+ "updated_at": "2026-11-29T13:07:18Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
