@@ -1683,31 +1683,13 @@
   {
    "t": "2026-11-29T00:52:16Z",
    "v": 100173.59
+  },
+  {
+   "t": "2026-11-29T01:07:24Z",
+   "v": 100173.59
   }
  ],
  "decisions": [
-  {
-   "t": "2026-11-27T14:02:53Z",
-   "news_id": 131910201,
-   "headline": "Bleichmar Fonti & Auld LLP Investigates Cardinal Infrastructure Group, Inc. for Potential Securities Violations",
-   "url": "https://www.globenewswire.com/news-release/2026/11/27/3411136/0/en/cdnl-legal-news-cardinal-infrastructure-faces-securities-investigation-after-project-issues-spark-62-stock-drop-investors-notified-to-contact-bfa-law.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CDNL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-27T14:02:44Z",
-   "news_id": 131909628,
-   "headline": "CION Investment Corporation Dividend Declaration",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70241968-dividendenbekanntmachungen-27-11-2026-035.htm",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CION"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-11-27T14:02:43Z",
    "news_id": 131909627,
@@ -5030,6 +5012,28 @@
     "SHEL"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-11-29T01:02:03Z",
+   "news_id": 132706227,
+   "headline": "Citizens and Citizens JMP Initiate Coverage on Evertec",
+   "url": "https://www.moomoo.com/stock/EVTC-US?chain_id=Name1K9-3FXPhg.1lfv3c0&global_content=%7B%22promote_id%22%3A13764,%22sub_promote_id%22%3A39,%22f%22%3A%22mm%2Fus%2Flearn%2Fhow-event-contract-pricing-works-2026-guide%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EVTC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-29T01:02:02Z",
+   "news_id": 132706226,
+   "headline": "Guoyuan International Holdings Maintains 'Buy' Rating on Kingsoft Cloud",
+   "url": "https://www.moomoo.com/stock/KC-US?chain_id=Name1K9-3FXPhg.1lgluk0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A107%2C%22f%22%3A%22www.moomoo.com%2Fetfs%2FCQQQ-US%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "KC"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -5225,15 +5229,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-27T00:37:18Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-27T00:52:17Z",
    "fetched": 0,
@@ -7024,10 +7019,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-11-29T01:07:24Z",
+   "fetched": 9,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 737
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-11-29T00:52:16Z",
+ "updated_at": "2026-11-29T01:07:24Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
