@@ -1815,20 +1815,13 @@
   {
    "t": "2026-11-29T08:52:16Z",
    "v": 100173.59
+  },
+  {
+   "t": "2026-11-29T09:07:18Z",
+   "v": 100173.59
   }
  ],
  "decisions": [
-  {
-   "t": "2026-11-27T16:01:59Z",
-   "news_id": 132000897,
-   "headline": "Scotiabank Comments on Alberta's Provincial Budget Surplus",
-   "url": "https://www.marketscreener.com/news/alberta-s-provincial-budget-surplus-reduces-net-debt-borrowing-needs-scotiabank-says-ce7851d9df81f427",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BNS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-11-27T16:01:53Z",
    "news_id": 132000896,
@@ -5162,6 +5155,17 @@
     "AIR"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-11-29T09:02:20Z",
+   "news_id": 132742395,
+   "headline": "Nostrum Oil & Gas PLC Announces 9M 2026 Results and Managed Wind-Down Progress",
+   "url": "https://www.investegate.co.uk/announcement/rns/nostrum-oil-gas--nog/financial-results-for-9m-ended-30-september-2026/9898304",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NOG"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -5357,15 +5361,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-27T08:37:15Z",
-   "fetched": 10,
-   "news": 5,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 893
-  },
   {
    "t": "2026-11-27T08:52:23Z",
    "fetched": 0,
@@ -7156,10 +7151,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-11-29T09:07:18Z",
+   "fetched": 13,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 657
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-11-29T08:52:16Z",
+ "updated_at": "2026-11-29T09:07:18Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
