@@ -1783,20 +1783,13 @@
   {
    "t": "2026-11-29T06:52:17Z",
    "v": 100173.59
+  },
+  {
+   "t": "2026-11-29T07:07:15Z",
+   "v": 100173.59
   }
  ],
  "decisions": [
-  {
-   "t": "2026-11-27T14:31:28Z",
-   "news_id": 131930975,
-   "headline": "Sanofi Completes $41 Billion Acquisition of Insmed",
-   "url": "https://www.moomoo.com/community/feed/today-s-pre-market-movers-and-top-ratings-spcx-ant-117688587386885",
-   "source": "fiscal.ai",
-   "symbols": [
-    "INSM"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-11-27T14:31:22Z",
    "news_id": 131930974,
@@ -5139,6 +5132,17 @@
     "WFC"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-11-29T07:01:36Z",
+   "news_id": 132729515,
+   "headline": "Bitveau.com and eToro Representatives Meet to Discuss Digital Asset Infrastructure",
+   "url": "https://markets.financialcontent.com/stocks/news",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ETOR"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -5334,15 +5338,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-27T06:37:22Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-27T06:52:17Z",
    "fetched": 0,
@@ -7133,10 +7128,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-11-29T07:07:15Z",
+   "fetched": 6,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 631
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-11-29T06:52:17Z",
+ "updated_at": "2026-11-29T07:07:15Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
