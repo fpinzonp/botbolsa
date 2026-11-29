@@ -1867,53 +1867,13 @@
   {
    "t": "2026-11-29T11:52:15Z",
    "v": 100173.59
+  },
+  {
+   "t": "2026-11-29T12:07:16Z",
+   "v": 100173.59
   }
  ],
  "decisions": [
-  {
-   "t": "2026-11-27T16:01:53Z",
-   "news_id": 132000896,
-   "headline": "McKesson Canada Opens New Distribution Centre in Québec",
-   "url": "https://www.newswire.ca/news-releases/mckesson-canada-opens-new-distribution-centre-to-strengthen-quebec-s-pharmaceutical-supply-chain-885332789.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MCK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-27T16:01:36Z",
-   "news_id": 132000894,
-   "headline": "Southwest Airlines Provides Free WiFi Powered by T-Mobile",
-   "url": "https://www.prnewswire.com/news-releases/fly-one-roundtrip-with-southwest-airlines-over-the-holidays-and-earn-a-promotional-companion-pass-302951330.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TMUS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-27T16:01:35Z",
-   "news_id": 132000893,
-   "headline": "Star Bulk Carriers Corp. Shares to Trade Ex-Dividend on Euronext Athens",
-   "url": "https://www.euro2day.gr/market_announcements/shares/article-market-announcement/2382274/alpha-trapeza-star-bulk-carriers-corp-hrhmatikes-d.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SBLK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-27T16:01:29Z",
-   "news_id": 132000892,
-   "headline": "SodaStream Updates Cylinder Exchange Process",
-   "url": "https://www.finanznachrichten.de/nachrichten-aktien/pepsico-inc.htm",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PEP"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-11-27T16:01:25Z",
    "news_id": 132000891,
@@ -5214,6 +5174,50 @@
     "NOG"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-11-29T12:02:24Z",
+   "news_id": 132768336,
+   "headline": "KT Launches Sanrio Characters Kids Phone",
+   "url": "https://biz.heraldcorp.com/article/10952663",
+   "source": "fiscal.ai",
+   "symbols": [
+    "KT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-29T12:01:41Z",
+   "news_id": 132768182,
+   "headline": "KB Financial Group Weighs Increased Commitment to Stock Market Stabilization Fund",
+   "url": "https://www.koreaherald.com/Business/Economy",
+   "source": "fiscal.ai",
+   "symbols": [
+    "KB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-29T12:01:30Z",
+   "news_id": 132768179,
+   "headline": "SK Group Expands K-AI Alliance to 100 Firms",
+   "url": "https://www.koreaherald.com/Business/Technology",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SKM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-29T12:01:24Z",
+   "news_id": 132768176,
+   "headline": "South Korea's Major Financial Groups Consider Increasing Stock Market Stabilization Fund Commitments",
+   "url": "https://www.koreaherald.com/Business/Economy",
+   "source": "fiscal.ai",
+   "symbols": [
+    "WF"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -5409,15 +5413,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-27T11:52:28Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-27T12:07:17Z",
    "fetched": 6,
@@ -7208,10 +7203,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-11-29T12:07:16Z",
+   "fetched": 10,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 855
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-11-29T11:52:15Z",
+ "updated_at": "2026-11-29T12:07:16Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
