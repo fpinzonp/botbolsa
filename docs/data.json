@@ -2015,20 +2015,13 @@
   {
    "t": "2026-11-29T20:52:14Z",
    "v": 100173.59
+  },
+  {
+   "t": "2026-11-29T21:07:23Z",
+   "v": 100173.59
   }
  ],
  "decisions": [
-  {
-   "t": "2026-11-27T19:02:41Z",
-   "news_id": 132158482,
-   "headline": "GigaCloud Technology Inc to Participate in Two Investor Conferences in December",
-   "url": "https://www.globenewswire.com/news-release/2026/11/27/3411461/0/en/gigacloud-technology-inc-to-participate-in-two-investor-conferences-in-december.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GCT"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-11-27T19:02:41Z",
    "news_id": 132158481,
@@ -5344,6 +5337,17 @@
     "EVN"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-11-29T21:01:19Z",
+   "news_id": 132892466,
+   "headline": "British American Tobacco Factory in Ukraine Struck by Drones",
+   "url": "https://www.finanzen.at/nachrichten/aktien/russische-drohnen-treffen-erneut-tabakfabrik-1036807030",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BTI"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -5539,15 +5543,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-27T20:52:17Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-27T21:07:14Z",
    "fetched": 6,
@@ -7338,10 +7333,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-11-29T21:07:23Z",
+   "fetched": 3,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 667
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-11-29T20:52:14Z",
+ "updated_at": "2026-11-29T21:07:23Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
