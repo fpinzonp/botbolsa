@@ -1,7 +1,6 @@
 {
- "news_cursor": "2026-11-29T14:04:39Z",
+ "news_cursor": "2026-11-29T18:01:24Z",
  "seen_ids": [
-  131321433,
   131321432,
   131321431,
   131321430,
@@ -2000,7 +1999,8 @@
   132786906,
   132786905,
   132786904,
-  132786903
+  132786903,
+  132846371
  ],
  "opened_at": {
   "BA": "2026-11-25T14:37:19Z",
@@ -2014,70 +2014,5 @@
   "REGN": "2026-11-27T16:07:16Z",
   "EQT": "2026-11-27T17:07:17Z"
  },
- "pending": [
-  {
-   "news_id": 132707007,
-   "symbol": "DE",
-   "action": "buy",
-   "confidence": 0.78,
-   "impact": "medium",
-   "rationale": "La adquisición de Orchard Robotics aporta tecnología agrícola avanzada, lo que podría impulsar los ingresos de Deere a medio plazo.",
-   "asset": {
-    "id": "c00df298-9fb1-49e6-b9d9-92e3749ec5be",
-    "class": "us_equity",
-    "exchange": "NYSE",
-    "symbol": "DE",
-    "name": "Deere & Company",
-    "status": "active",
-    "tradable": true,
-    "marginable": true,
-    "maintenance_margin_requirement": 30,
-    "margin_requirement_long": "30",
-    "margin_requirement_short": "30",
-    "shortable": true,
-    "easy_to_borrow": true,
-    "borrow_status": "easy_to_borrow",
-    "fractionable": true,
-    "attributes": [
-     "fractional_eh_enabled",
-     "has_options",
-     "overnight_tradable"
-    ]
-   },
-   "t": "2026-11-29T02:07:13Z",
-   "ref_price": 654.57
-  },
-  {
-   "news_id": 132707000,
-   "symbol": "COHR",
-   "action": "buy",
-   "confidence": 0.81,
-   "impact": "medium",
-   "rationale": "La compra de $35 M de acciones por parte de un director indica confianza interna y puede generar un impulso alcista inmediato.",
-   "asset": {
-    "id": "e3e977e6-a55b-4b5f-bc0a-e2b02183d254",
-    "class": "us_equity",
-    "exchange": "NYSE",
-    "symbol": "COHR",
-    "name": "Coherent Corp.",
-    "status": "active",
-    "tradable": true,
-    "marginable": true,
-    "maintenance_margin_requirement": 30,
-    "margin_requirement_long": "30",
-    "margin_requirement_short": "30",
-    "shortable": true,
-    "easy_to_borrow": true,
-    "borrow_status": "easy_to_borrow",
-    "fractionable": true,
-    "attributes": [
-     "fractional_eh_enabled",
-     "has_options",
-     "overnight_tradable"
-    ]
-   },
-   "t": "2026-11-29T02:07:13Z",
-   "ref_price": 222.96
-  }
- ]
+ "pending": []
 }
