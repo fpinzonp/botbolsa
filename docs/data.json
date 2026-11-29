@@ -1799,73 +1799,13 @@
   {
    "t": "2026-11-29T07:52:16Z",
    "v": 100173.59
+  },
+  {
+   "t": "2026-11-29T08:07:24Z",
+   "v": 100173.59
   }
  ],
  "decisions": [
-  {
-   "t": "2026-11-27T14:31:22Z",
-   "news_id": 131930974,
-   "headline": "Target Announces Cyber Monday Sale and New AI-Powered Shopping Tools",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261127cg06548/targets-cyber-monday-sale-helps-families-save-big-on-thousands-of-must-have-gifts",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TGT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-27T15:31:23Z",
-   "news_id": 131977486,
-   "headline": "UBS Group AG Discloses Change in Shareholding in Solar A/S",
-   "url": "https://www.globenewswire.com/news-release/2026/11/27/3411206/0/en/solar-a-s-no-16-2026-major-shareholder-announcement.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UBS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-27T16:02:50Z",
-   "news_id": 132001689,
-   "headline": "Regeneron Pharmaceuticals Receives UK Regulatory Approval for Linvoseltamab",
-   "url": "https://www.marketscreener.com/news/regeneron-pharmaceuticals-receives-uk-regulator-s-approval-for-linvoseltamab-in-multiple-myeloma-ce7851d9de88f525",
-   "source": "fiscal.ai",
-   "symbols": [
-    "REGN"
-   ],
-   "signals": [
-    {
-     "symbol": "REGN",
-     "action": "buy",
-     "confidence": 0.78,
-     "impact": "medium",
-     "rationale": "La aprobación regulatoria británica de Linvoseltamab abre un nuevo mercado para Regeneron y puede impulsar ingresos antes de los resultados de EE.UU.",
-     "outcome": "Compra $4,998 · enviada"
-    }
-   ]
-  },
-  {
-   "t": "2026-11-27T16:02:13Z",
-   "news_id": 132001688,
-   "headline": "Sibanye-Stillwater Receives Notification of JPMorgan Chase & Co. Beneficial Interest",
-   "url": "https://irw-press.com/de/mitteilung-ueber-den-erwerb-einer-wirtschaftlichen-beteiligung-an-wertpapieren-durch-jpmorgan-chase-co-2/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SBSW"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-27T16:02:09Z",
-   "news_id": 132001687,
-   "headline": "Palo Alto Networks Collaborates with Google Cloud and Fujitsu on AI-Driven Security",
-   "url": "https://technologymagazine.com/news/behind-fujitsu-and-google-clouds-high-security-ai-alliance",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PANW"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-11-27T16:01:59Z",
    "news_id": 132000897,
@@ -5155,6 +5095,61 @@
     "ETOR"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-11-29T08:03:48Z",
+   "news_id": 132734650,
+   "headline": "Insplorion AB Holds Extraordinary General Meeting and Approves Dividend of Shares in Altera Invest AB",
+   "url": "https://news.cision.com/se/insplorion-ab/r/kommunike-fran-extra-bolagsstamma-i-insplorion-ab--publ-,c4429130",
+   "source": "fiscal.ai",
+   "symbols": [
+    "INSP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-29T08:03:23Z",
+   "news_id": 132734637,
+   "headline": "Communiqué from the Extraordinary General Meeting in Miris Holding AB (publ)",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Fnyheter%2Fsaljtryck-vantar-i-skf-vertevo-baddar-for-koplage-2026-11-27",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MIR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-29T08:03:12Z",
+   "news_id": 132734626,
+   "headline": "Novavis Group S.A. Issues Correction to Q3 2026 Consolidated Quarterly Report",
+   "url": "https://pap-mediaroom.pl/biznes-i-finanse/novavis-group-sa-152026-korekta-formularza-espi-do-skonsolidowanego-raportu-za-iii",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-29T08:02:20Z",
+   "news_id": 132734521,
+   "headline": "Oculis Publishes Notification of Managerial Transaction",
+   "url": "https://uk.advfn.com/stock-market/share-news/Oculis-Publishes-Notifications-of-Transactions-by/99798394",
+   "source": "fiscal.ai",
+   "symbols": [
+    "OCS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-29T08:02:15Z",
+   "news_id": 132734520,
+   "headline": "Air New Zealand Restores Nonstop Christchurch–Tokyo Narita Flights",
+   "url": "https://eturbonews.com/global-aviation-news-november-22-28-2026/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AIR"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -5350,15 +5345,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-27T07:37:14Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-27T07:52:17Z",
    "fetched": 0,
@@ -7149,10 +7135,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-11-29T08:07:24Z",
+   "fetched": 49,
+   "news": 5,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 949
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-11-29T07:52:16Z",
+ "updated_at": "2026-11-29T08:07:24Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
