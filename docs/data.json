@@ -2083,31 +2083,13 @@
   {
    "t": "2026-11-30T00:54:24Z",
    "v": 100173.59
+  },
+  {
+   "t": "2026-11-30T01:07:15Z",
+   "v": 100474.5
   }
  ],
  "decisions": [
-  {
-   "t": "2026-11-27T19:02:41Z",
-   "news_id": 132158481,
-   "headline": "Verizon Wireless Responds to FCC Interrogatories in Proceeding 26-249",
-   "url": "https://newsfilter.io/articles/answer-to-interrogatory-by-cellco-partnership-d-b-a-verizon-wireless-in-26-249-adcaa6b506b855b3be50f0e529c4b16a",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VZ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-27T19:02:41Z",
-   "news_id": 132158480,
-   "headline": "Verizon in Talks to Acquire Fidium for Approximately $6 Billion",
-   "url": "https://www.marketscreener.com/news/verizon-communications-in-talks-to-buy-fidium-for-6-billion-ce7851d9d189f727",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VZ"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-11-27T19:02:33Z",
    "news_id": 132158479,
@@ -5412,6 +5394,28 @@
     "BTI"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-11-30T01:02:15Z",
+   "news_id": 132957694,
+   "headline": "ZKH Group Limited Enters Strategic Partnership with Tmall",
+   "url": "https://www.moomoo.com/stock/ZKH-US?chain_id=Name1K9-3FXPhg.1l5djc0&global_content=%7B%22promote_id%22%3A13764,%22sub_promote_id%22%3A57,%22f%22%3A%22www.moomoo.com%2Fstock%2FBPMMF-US%2Fearnings%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ZKH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T01:01:14Z",
+   "news_id": 132957689,
+   "headline": "Ascentage Pharma Completes Patient Enrollment in Global Phase III Study of Lisaftoclax for AML",
+   "url": "https://newsfilter.io/articles/ascentage-pharma-completes-enrollment-of-all-planned-patients-in-global-d3b764c1dacd5bce9638f8cd0e90c223",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AAPG"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -5607,15 +5611,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-28T00:52:26Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-28T01:07:18Z",
    "fetched": 24,
@@ -7406,10 +7401,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-11-30T01:07:15Z",
+   "fetched": 4,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 734
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-11-30T00:54:24Z",
+ "updated_at": "2026-11-30T01:07:15Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -7422,10 +7426,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100173.59,
+  "equity": 100474.5,
   "cash": 49680.21,
   "last_equity": 100173.58505819232,
-  "buying_power": 335998.8
+  "buying_power": 336794.16
  },
  "pending": 0,
  "positions": [
@@ -7445,10 +7449,10 @@
    "crypto": false,
    "qty": 30.932989049,
    "avg_entry_price": 160.72,
-   "current_price": 167.24,
-   "market_value": 5173.233089,
-   "unrealized_pl": 201.683089,
-   "unrealized_plpc": 0.04057,
+   "current_price": 167.41,
+   "market_value": 5178.491697,
+   "unrealized_pl": 206.941697,
+   "unrealized_plpc": 0.04163,
    "opened_at": "2026-11-25T14:37:19Z"
   },
   {
@@ -7467,10 +7471,10 @@
    "crypto": false,
    "qty": 97.859166011,
    "avg_entry_price": 50.84,
-   "current_price": 52.46,
-   "market_value": 5133.691849,
-   "unrealized_pl": 158.531849,
-   "unrealized_plpc": 0.03186,
+   "current_price": 52.21,
+   "market_value": 5109.227057,
+   "unrealized_pl": 134.067057,
+   "unrealized_plpc": 0.02695,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7489,10 +7493,10 @@
    "crypto": false,
    "qty": 29.926382953,
    "avg_entry_price": 166.24662,
-   "current_price": 172.17,
-   "market_value": 5152.425353,
-   "unrealized_pl": 177.265338,
-   "unrealized_plpc": 0.03563,
+   "current_price": 174.11,
+   "market_value": 5210.482536,
+   "unrealized_pl": 235.322521,
+   "unrealized_plpc": 0.0473,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7500,10 +7504,10 @@
    "crypto": false,
    "qty": 5.077693573,
    "avg_entry_price": 984.389847,
-   "current_price": 992.14,
-   "market_value": 5037.782902,
-   "unrealized_pl": 39.352903,
-   "unrealized_plpc": 0.00787,
+   "current_price": 994.04,
+   "market_value": 5047.430519,
+   "unrealized_pl": 49.00052,
+   "unrealized_plpc": 0.0098,
    "opened_at": "2026-11-27T16:07:16Z"
   },
   {
@@ -7511,10 +7515,10 @@
    "crypto": false,
    "qty": 12.823418732,
    "avg_entry_price": 387.974541,
-   "current_price": 400.0,
-   "market_value": 5129.367493,
-   "unrealized_pl": 154.207496,
-   "unrealized_plpc": 0.031,
+   "current_price": 404.6,
+   "market_value": 5188.355219,
+   "unrealized_pl": 213.195222,
+   "unrealized_plpc": 0.04285,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7522,10 +7526,10 @@
    "crypto": false,
    "qty": 74.230046247,
    "avg_entry_price": 67.023534,
-   "current_price": 66.63,
-   "market_value": 4945.947981,
-   "unrealized_pl": -29.212047,
-   "unrealized_plpc": -0.00587,
+   "current_price": 66.8004,
+   "market_value": 4958.596781,
+   "unrealized_pl": -16.563247,
+   "unrealized_plpc": -0.00333,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7533,10 +7537,10 @@
    "crypto": false,
    "qty": 376.620741862,
    "avg_entry_price": 13.21,
-   "current_price": 13.44,
-   "market_value": 5061.782771,
-   "unrealized_pl": 86.622771,
-   "unrealized_plpc": 0.01741,
+   "current_price": 13.92,
+   "market_value": 5242.560727,
+   "unrealized_pl": 267.400727,
+   "unrealized_plpc": 0.05375,
    "opened_at": "2026-11-27T14:37:21Z"
   }
  ]
