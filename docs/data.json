@@ -2247,64 +2247,13 @@
   {
    "t": "2026-11-30T10:52:20Z",
    "v": 100789.75
+  },
+  {
+   "t": "2026-11-30T11:07:13Z",
+   "v": 100815.71
   }
  ],
  "decisions": [
-  {
-   "t": "2026-11-27T23:01:37Z",
-   "news_id": 132387713,
-   "headline": "TELUS Foundation for a Better Future Announces $1 Million Scholarship Collaboration",
-   "url": "https://www.newswire.ca/fr/news-releases/l-uqar-sa-fondation-et-la-fondation-telus-pour-un-futur-meilleur-investissent-un-million-de-dollars-dans-la-reussite-des-jeunes-871203417.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "T"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-27T23:01:32Z",
-   "news_id": 132387711,
-   "headline": "Align Technology Announces $300 Million Share Repurchase Plan for Q4 2026",
-   "url": "https://www.barchart.com/story/news/9034747/is-wall-street-bullish-or-bearish-on-align-technology-stock",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ALGN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-27T23:01:32Z",
-   "news_id": 132387709,
-   "headline": "CCORF Maintains Natera Buy Rating, Adjusts Price Target to $450",
-   "url": "https://www.moomoo.com/hans/news/post/1006031558/ccorf-maintains-natera-ntraus-with-buy-rating-cuts-target-price",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NTRA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-27T23:01:31Z",
-   "news_id": 132387708,
-   "headline": "MSCI Requests Indonesia's OJK to Criminalize Stock Manipulation",
-   "url": "https://www.finanznachrichten.de/nachrichten-aktien/msci-inc.htm",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MSCI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-27T23:01:31Z",
-   "news_id": 132387707,
-   "headline": "vVARDIS and Henry Schein One Launch One-Click Auto Charting for Early-Stage Cavity Care",
-   "url": "https://newsfilter.io/articles/vvardis-and-henry-schein-one-launch-one-click-auto-charting-for-early-stage-8fcc1fecc4e1591489a82096ed699956",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HSIC"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-11-27T23:01:28Z",
    "news_id": 132387706,
@@ -5576,6 +5525,61 @@
     "SNY"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-11-30T11:03:11Z",
+   "news_id": 132997911,
+   "headline": "US FDA Accepts for Review GSK's Application for Expanded Jideytro Indication",
+   "url": "https://www.marketscreener.com/news/gsk-gets-fda-acceptance-of-jideytro-filing-for-broader-lung-cancer-use-ce7851dedd81f623",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GSK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T11:01:56Z",
+   "news_id": 132997610,
+   "headline": "SK Hynix Plans Ohio DRAM Plant Construction",
+   "url": "https://www.marketscreener.com/news/sk-hynix-considers-december-construction-start-for-us-dram-plant-ce7851dedd8ef526",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SKHY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T11:01:29Z",
+   "news_id": 132997606,
+   "headline": "RBC Maintains Neutral Rating on National Grid",
+   "url": "https://www.finanzen.ch/analyse/national-grid-sector-perform-1123561",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NGG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T11:01:26Z",
+   "news_id": 132997605,
+   "headline": "UBS Upgrades Rio Tinto to Buy",
+   "url": "https://www.finanzen.ch/analyse/rio-tinto-buy-1123568",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RIO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T11:01:20Z",
+   "news_id": 132997604,
+   "headline": "Shell plc Announces Share Buyback Transaction",
+   "url": "https://www.morningstar.com/news/globe-newswire/1001316059/transaction-in-own-shares",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHEL"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -5771,15 +5775,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-28T10:52:16Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-28T11:07:13Z",
    "fetched": 0,
@@ -7570,10 +7565,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-11-30T11:07:13Z",
+   "fetched": 8,
+   "news": 5,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 911
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-11-30T10:52:20Z",
+ "updated_at": "2026-11-30T11:07:13Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -7586,10 +7590,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100789.75,
+  "equity": 100815.71,
   "cash": 49680.21,
   "last_equity": 100173.58505819232,
-  "buying_power": 337632.05
+  "buying_power": 337695.6
  },
  "pending": 0,
  "positions": [
@@ -7609,10 +7613,10 @@
    "crypto": false,
    "qty": 30.932989049,
    "avg_entry_price": 160.72,
-   "current_price": 167.85,
-   "market_value": 5192.102212,
-   "unrealized_pl": 220.552212,
-   "unrealized_plpc": 0.04436,
+   "current_price": 167.64,
+   "market_value": 5185.606284,
+   "unrealized_pl": 214.056284,
+   "unrealized_plpc": 0.04306,
    "opened_at": "2026-11-25T14:37:19Z"
   },
   {
@@ -7631,10 +7635,10 @@
    "crypto": false,
    "qty": 97.859166011,
    "avg_entry_price": 50.84,
-   "current_price": 53.7,
-   "market_value": 5255.037215,
-   "unrealized_pl": 279.877215,
-   "unrealized_plpc": 0.05625,
+   "current_price": 53.99,
+   "market_value": 5283.416373,
+   "unrealized_pl": 308.256373,
+   "unrealized_plpc": 0.06196,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7653,10 +7657,10 @@
    "crypto": false,
    "qty": 29.926382953,
    "avg_entry_price": 166.24662,
-   "current_price": 174.46,
-   "market_value": 5220.95677,
-   "unrealized_pl": 245.796755,
-   "unrealized_plpc": 0.0494,
+   "current_price": 174.19,
+   "market_value": 5212.876647,
+   "unrealized_pl": 237.716632,
+   "unrealized_plpc": 0.04778,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7675,10 +7679,10 @@
    "crypto": false,
    "qty": 12.823418732,
    "avg_entry_price": 387.974541,
-   "current_price": 408.97,
-   "market_value": 5244.393559,
-   "unrealized_pl": 269.233562,
-   "unrealized_plpc": 0.05412,
+   "current_price": 409.86,
+   "market_value": 5255.806401,
+   "unrealized_pl": 280.646404,
+   "unrealized_plpc": 0.05641,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7686,10 +7690,10 @@
    "crypto": false,
    "qty": 74.230046247,
    "avg_entry_price": 67.023534,
-   "current_price": 66.82,
-   "market_value": 4960.05169,
-   "unrealized_pl": -15.108338,
-   "unrealized_plpc": -0.00304,
+   "current_price": 66.83,
+   "market_value": 4960.793991,
+   "unrealized_pl": -14.366037,
+   "unrealized_plpc": -0.00289,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
