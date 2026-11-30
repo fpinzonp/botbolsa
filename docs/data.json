@@ -2211,64 +2211,13 @@
   {
    "t": "2026-11-30T08:52:15Z",
    "v": 100735.47
+  },
+  {
+   "t": "2026-11-30T09:07:17Z",
+   "v": 100767.85
   }
  ],
  "decisions": [
-  {
-   "t": "2026-11-27T22:32:18Z",
-   "news_id": 132358988,
-   "headline": "PCB Bancorp Director Reports Insider Stock Sale",
-   "url": "https://www.streetinsider.com/SEC+Filings?before_id=27403630",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PCB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-27T22:32:02Z",
-   "news_id": 132358987,
-   "headline": "Gray Media Subsidiary Files Comments Supporting Channel Substitution for KOSA-TV",
-   "url": "https://newsfilter.io/articles/comment-by-gray-television-licensee-llc-in-26-302-2a8e85b9332b5400827204d0e057eeb8",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GTN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-27T22:31:59Z",
-   "news_id": 132358003,
-   "headline": "Jefferies Adjusts GoodRx Price Target to $3.00",
-   "url": "https://www.moomoo.com/ja/news/post/1006014866/jefferies-maintains-goodrx-gdrxus-with-hold-rating-raises-target-price",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GDRX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-27T22:31:58Z",
-   "news_id": 132358002,
-   "headline": "NAFFCO Group Selects Rapid7 to Strengthen Cyber Resilience",
-   "url": "https://synovatechnologies.com/security-insights/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RPD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-27T22:31:54Z",
-   "news_id": 132358001,
-   "headline": "Quantum Space Announces Financial Results Release Date and Investor Webcast",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261127da07574/quantum-space-to-hold-financial-update-call",
-   "source": "fiscal.ai",
-   "symbols": [
-    "QSPC"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-11-27T22:31:54Z",
    "news_id": 132358000,
@@ -5540,6 +5489,61 @@
     "NVS"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-11-30T09:01:56Z",
+   "news_id": 132981593,
+   "headline": "Guardian Metal Resources Announces Total Voting Rights",
+   "url": "https://www.morningstar.com/news/accesswire/1547051msn/guardian-metal-resources-plc-announces-total-voting-rights",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GMTL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T09:01:56Z",
+   "news_id": 132981592,
+   "headline": "Guardian Metal Resources Signs Collaboration Agreement with Gunnison Copper",
+   "url": "https://www.juniorminingnetwork.com/junior-miner-news/press-releases/3481-nysemkt/gmtl/215584-guardian-metal-resources-plc-announces-gunnison-copper-collaboration-framework-agreement.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GMTL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T09:01:54Z",
+   "news_id": 132981591,
+   "headline": "Ampeak Energy Announces Energisation of AW1 Battery Storage Project",
+   "url": "https://www.voxmarkets.com/articles/longspur-clean-energy-ampeak-aw1-energises-9f911e0",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AMP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T09:01:44Z",
+   "news_id": 132981587,
+   "headline": "Caledonia Mining Corporation Plc: Non-Executive Director Shareholding Notification",
+   "url": "https://www.morningstar.com/news/accesswire/1406741msn/caledonia-mining-corporation-plc-non-executive-director-shareholding-notification",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CMCL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T09:01:32Z",
+   "news_id": 132981582,
+   "headline": "Stelrad Group Issues FY2026 Adjusted Operating Profit Guidance",
+   "url": "https://www.finanznachrichten.de/nachrichten-medien/rttnews.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SRAD"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -5735,15 +5739,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-28T08:37:13Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-28T08:52:14Z",
    "fetched": 0,
@@ -7534,10 +7529,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-11-30T09:07:17Z",
+   "fetched": 21,
+   "news": 5,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 933
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-11-30T08:52:15Z",
+ "updated_at": "2026-11-30T09:07:17Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -7550,10 +7554,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100735.47,
+  "equity": 100767.85,
   "cash": 49680.21,
   "last_equity": 100173.58505819232,
-  "buying_power": 337482.31
+  "buying_power": 337580.68
  },
  "pending": 0,
  "positions": [
@@ -7573,10 +7577,10 @@
    "crypto": false,
    "qty": 30.932989049,
    "avg_entry_price": 160.72,
-   "current_price": 167.41,
-   "market_value": 5178.491697,
-   "unrealized_pl": 206.941697,
-   "unrealized_plpc": 0.04163,
+   "current_price": 168.25,
+   "market_value": 5204.475407,
+   "unrealized_pl": 232.925407,
+   "unrealized_plpc": 0.04685,
    "opened_at": "2026-11-25T14:37:19Z"
   },
   {
@@ -7595,10 +7599,10 @@
    "crypto": false,
    "qty": 97.859166011,
    "avg_entry_price": 50.84,
-   "current_price": 54.0,
-   "market_value": 5284.394965,
-   "unrealized_pl": 309.234965,
-   "unrealized_plpc": 0.06216,
+   "current_price": 54.01,
+   "market_value": 5285.373556,
+   "unrealized_pl": 310.213556,
+   "unrealized_plpc": 0.06235,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7617,10 +7621,10 @@
    "crypto": false,
    "qty": 29.926382953,
    "avg_entry_price": 166.24662,
-   "current_price": 174.02,
-   "market_value": 5207.789161,
-   "unrealized_pl": 232.629146,
-   "unrealized_plpc": 0.04676,
+   "current_price": 174.9,
+   "market_value": 5234.124378,
+   "unrealized_pl": 258.964363,
+   "unrealized_plpc": 0.05205,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7639,10 +7643,10 @@
    "crypto": false,
    "qty": 12.823418732,
    "avg_entry_price": 387.974541,
-   "current_price": 408.75,
-   "market_value": 5241.572407,
-   "unrealized_pl": 266.41241,
-   "unrealized_plpc": 0.05355,
+   "current_price": 408.0,
+   "market_value": 5231.954843,
+   "unrealized_pl": 256.794846,
+   "unrealized_plpc": 0.05162,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7661,10 +7665,10 @@
    "crypto": false,
    "qty": 376.620741862,
    "avg_entry_price": 13.21,
-   "current_price": 13.91,
-   "market_value": 5238.794519,
-   "unrealized_pl": 263.634519,
-   "unrealized_plpc": 0.05299,
+   "current_price": 13.88,
+   "market_value": 5227.495897,
+   "unrealized_pl": 252.335897,
+   "unrealized_plpc": 0.05072,
    "opened_at": "2026-11-27T14:37:21Z"
   }
  ]
