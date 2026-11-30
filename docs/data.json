@@ -2343,185 +2343,13 @@
   {
    "t": "2026-11-30T16:52:16Z",
    "v": 100519.95
+  },
+  {
+   "t": "2026-11-30T17:07:15Z",
+   "v": 100620.1
   }
  ],
  "decisions": [
-  {
-   "t": "2026-11-30T02:01:31Z",
-   "news_id": 132957938,
-   "headline": "Visa Opens New Office in Kampala, Uganda",
-   "url": "https://panafricanvisions.com/2026/11/visa-deepens-investment-in-uganda-with-new-kampala-office/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "V"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T02:01:31Z",
-   "news_id": 132957937,
-   "headline": "JPMorgan Chase Developing Private Club for Ultra-Wealthy Clients",
-   "url": "https://www.pymnts.com/news/banking/2026/jpmorgan-building-private-club-to-court-ultra-rich-clients/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JPM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T02:01:28Z",
-   "news_id": 132957936,
-   "headline": "SpaceX Denies Reports of Starlink Use by Iranian Military",
-   "url": "https://newsfilter.io/articles/spacex-denies-that-starlink-was-used-by-iranian-military-against-u-s-3f3abfe144cf51de984fadc28483afa4",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SPCX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T02:01:28Z",
-   "news_id": 132957935,
-   "headline": "Ford Evaluates Potential Introduction of Ranger MS-RT in Malaysia",
-   "url": "https://www.sarawaktribune.com/ford-to-assess-demand-for-ranger-ms-rt-in-malaysia/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "F"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T02:01:26Z",
-   "news_id": 132957934,
-   "headline": "Disney's 'Hexed' Opens to Disappointing Box Office Results",
-   "url": "https://www.barchart.com/story/news/9049500/the-hunger-games-dominates-thanksgiving-box-office-while-disney-s-hexed-starts-slow",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DIS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T02:01:25Z",
-   "news_id": 132957933,
-   "headline": "L3Harris Adopts Interos.ai's 'iflow' Platform for Supply Chain Risk Management",
-   "url": "https://natlawreview.com/press-releases/interosai-launches-iflowtm-end-end-contextual-ai-across-iq-platform",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LHX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T08:02:12Z",
-   "news_id": 132976441,
-   "headline": "Sonel S.A. Reports Quarterly Financial Results",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/sonel-gab-ergebnis-zum-abgelaufenen-quartal-bekannt-1036807445",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SON"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T08:02:05Z",
-   "news_id": 132976436,
-   "headline": "Directa SIM CEO Andrea Busi Discusses Algorithmic Trading and Market Volatility",
-   "url": "https://www.milanofinanza.it/news/l-automatic-trading-e-un-potente-amplificatore-della-volatilita-i-casi-anthropic-e-nividia-ecco-come-202611272012293996",
-   "source": "fiscal.ai",
-   "symbols": [
-    "D"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T08:01:50Z",
-   "news_id": 132976368,
-   "headline": "Irenic Capital Management Issues Statement on Landis+Gyr",
-   "url": "https://www.fidelity.com/news/article/default/202611300205ACCESSWRNAPR_____1546995",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LAND"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T08:01:44Z",
-   "news_id": 132976366,
-   "headline": "Hacksaw AB Reports Share Repurchases for November 23-27, 2026",
-   "url": "https://newsfilter.io/articles/acquisitions-of-own-shares-in-hacksaw-ab-664c4e91743450eeaf9206ee1944fa53",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HACK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T08:31:51Z",
-   "news_id": 132978728,
-   "headline": "ArcelorMittal Announces Recapitalization and Partial Divestiture of ArcelorMittal South Africa",
-   "url": "https://www.abcbourse.com/marches/arcelormittal-cede-le-controle-sa-filiale-sud-africaine-dans-le-cadre-d-une-nati_706827",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T08:31:45Z",
-   "news_id": 132978724,
-   "headline": "Gravity Announces Development of New AI-Powered Game 'Ragnarok Monster Marble'",
-   "url": "https://www.prnewswire.com/apac/news-releases/gravity-begins-development-of-new-ai-powered-ragnarok-ip-game-through-developer-rosewood-studio-302951060.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GRVY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T08:31:43Z",
-   "news_id": 132978723,
-   "headline": "Ericsson Mobility Report November 2026: GenAI Traffic Impact",
-   "url": "https://www.prnewswire.com/news-releases/telecommunications-latest-news/carriers-and-services-list/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ERIC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T08:31:43Z",
-   "news_id": 132978722,
-   "headline": "Ericsson Share Buybacks November 23–27, 2026",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261130hs07936/share-buybacks-in-ericsson-during-the-period-november-23-november-27-2026",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ERIC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T08:31:33Z",
-   "news_id": 132978716,
-   "headline": "Santander Participates in Financing for La Alegría Solar Project in Mexico",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261130hs07927/copenhagen-infrastructure-partners-reaches-financial-close-on-la-alegra-solar-mexicos-largest-solar-and-battery-cluster",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SAN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T08:31:23Z",
-   "news_id": 132978715,
-   "headline": "Roche Receives FDA Emergency Use Authorization for Syphilis Test",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/aktie-fester-roche-erhalt-in-den-usa-notfallzulassung-fuer-syphilis-test-1036807651",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ROP"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-11-30T08:31:23Z",
    "news_id": 132978714,
@@ -5690,6 +5518,182 @@
     "ASML"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-11-30T17:03:38Z",
+   "news_id": 133176880,
+   "headline": "Berenberg Research Boosts CMB.TECH Price Target and Affirms Buy Rating",
+   "url": "https://www.marketscreener.com/news/berenberg-research-boosts-cmb-tech-pt-affirms-buy-rating-ce7851dedf8ff32c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CMBT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T17:03:08Z",
+   "news_id": 133176878,
+   "headline": "Ericsson's Vonage Achieves AWS Financial Services Industry Certification",
+   "url": "https://www.marketscreener.com/news/ericsson-s-vonage-gets-amazon-web-services-financial-services-industry-certification-ce7851dede8bf626",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ERIC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T17:02:13Z",
+   "news_id": 133176024,
+   "headline": "Schouw & Co. Reports Share Buy-Back Transactions for Week 48 of 2026",
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411867/0/en/schouw-co-share-buy-back-programme-week-48-2026.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SCHO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T17:01:59Z",
+   "news_id": 133176018,
+   "headline": "Wiener Privatbank upgrades voestalpine AG to 'Buy'",
+   "url": "https://www.finanzen.at/nachrichten/aktien/voestalpine-aktie-legt-zu-wiener-privatbank-wird-optimistischer-1036809337",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VOE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T17:01:58Z",
+   "news_id": 133176016,
+   "headline": "BC Partners Holdings Limited Reduces Stake in Springer Nature",
+   "url": "https://www.placera.se/pressmeddelanden/springer-nature-springer-nature-ag-co-kgaa-release-according-to-article-40-section-1-of-the-wphg-the-german-securities-trading-act-with-the-objective-of-europe-wide-distribution-20261130",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SPG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T17:01:54Z",
+   "news_id": 133175184,
+   "headline": "Bradesco Vida e Previdência Launches 'Num piscar de olhos' Campaign",
+   "url": "https://vgnews.com.br/economia/bradesco-vida-e-previdencia-lanca-campanha-com-tadeu-schmidt/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BBD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T17:01:48Z",
+   "news_id": 133176007,
+   "headline": "Philippine Air Force to Double A-29B Super Tucano Fleet with Embraer Deliveries",
+   "url": "https://www.manilatimes.net/2026/12/01/news/national/air-force-to-double-super-tucano-fleet/2480197",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EMBJ"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T17:01:47Z",
+   "news_id": 133175182,
+   "headline": "YPF Announces Final Investment Decision for $50 Billion Argentina LNG Project",
+   "url": "https://www.marketscreener.com/news/argentina-s-ypf-greenlights-50-billion-lng-project-with-eni-xrg-ce7851dede8bf32d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "YPF"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T17:01:46Z",
+   "news_id": 133175180,
+   "headline": "ASM International N.V. Reports Share Buyback Transactions",
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3412287/0/en/asm-share-buyback-update-november-23-27-2026.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ASM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T17:01:45Z",
+   "news_id": 133175178,
+   "headline": "Nebius Group Announces Participation in Upcoming Investor Conferences",
+   "url": "https://www.businesswire.com/newsroom/industry/technology/software",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NBIS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T17:01:41Z",
+   "news_id": 133175175,
+   "headline": "flatexDEGIRO SE Reports Share Buyback Activity",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-cms-flatexdegiro-se-veroeffentlichung-einer-kapitalmarktinformation-1036808920",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FTK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T17:01:41Z",
+   "news_id": 133175174,
+   "headline": "Vienna Insurance Group Sets 2027 Outlook and Raises 2028 Ambitions",
+   "url": "https://www.placera.se/pressmeddelanden/vienna-insurance-group-ag-vienna-insurance-group-sets-outlook-for-2027-and-ambitions-until-the-end-of-2028-20261130",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VIG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T17:01:40Z",
+   "news_id": 133175172,
+   "headline": "Analysts Project Increased Defense Spending and Maintained State Stake in Indra Following Spanish Election",
+   "url": "https://www.moomoo.com/hans/news/post/1006147665/global-equities-roundup-market-talk",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IDR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T17:01:38Z",
+   "news_id": 133175169,
+   "headline": "Stellantis Plans Additional European Factory Production Halts",
+   "url": "https://www.euro2day.gr/amp/news/highlights/article-news/2382564/h-stellantis-tha-stamathsei-perissotera-ergostasia-sthn-eyroph-logo-ths-enishyshs-ton-kinezon-antagoniston.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "STLA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T17:01:36Z",
+   "news_id": 133175167,
+   "headline": "Rexel Belgium Hosts 'LightLab Backstage Pass' Event on Sustainable Lighting",
+   "url": "https://news.europawire.eu/circular-led-design-moves-into-the-spotlight-at-rexel-belgiums-brussels-lightlab/2026/11/30/17/14/10/190509/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RXL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T17:01:34Z",
+   "news_id": 133175163,
+   "headline": "Philips Unveils BlueSeal XE Ultra MRI and New Neurology Suite at RSNA 2026",
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411966/0/en/philips-introduces-blueseal-xe-ultra-the-industry-s-highest-gradient-performance-helium-free-1-5t-mri.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PHG"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -5935,15 +5939,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-28T16:37:18Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-28T16:52:15Z",
    "fetched": 0,
@@ -7736,10 +7731,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-11-30T17:07:15Z",
+   "fetched": 48,
+   "news": 16,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1816
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-11-30T16:52:16Z",
+ "updated_at": "2026-11-30T17:07:15Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -7752,10 +7756,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100519.95,
+  "equity": 100620.1,
   "cash": 65133.01,
   "last_equity": 100173.58505819232,
-  "buying_power": 351405.66
+  "buying_power": 351678.19
  },
  "pending": 0,
  "positions": [
@@ -7764,10 +7768,10 @@
    "crypto": false,
    "qty": 96.179141812,
    "avg_entry_price": 51.97,
-   "current_price": 52.21,
-   "market_value": 5021.512994,
-   "unrealized_pl": 23.082994,
-   "unrealized_plpc": 0.00462,
+   "current_price": 52.265,
+   "market_value": 5026.802847,
+   "unrealized_pl": 28.372847,
+   "unrealized_plpc": 0.00568,
    "opened_at": "2026-11-27T17:07:17Z"
   },
   {
@@ -7775,10 +7779,10 @@
    "crypto": false,
    "qty": 869.987910189,
    "avg_entry_price": 5.79,
-   "current_price": 5.804,
-   "market_value": 5049.409831,
-   "unrealized_pl": 12.179831,
-   "unrealized_plpc": 0.00242,
+   "current_price": 5.795,
+   "market_value": 5041.57994,
+   "unrealized_pl": 4.34994,
+   "unrealized_plpc": 0.00086,
    "opened_at": "2026-11-30T14:37:19Z"
   },
   {
@@ -7786,10 +7790,10 @@
    "crypto": false,
    "qty": 29.926382953,
    "avg_entry_price": 166.24662,
-   "current_price": 169.91,
-   "market_value": 5084.791728,
-   "unrealized_pl": 109.631713,
-   "unrealized_plpc": 0.02204,
+   "current_price": 171.15,
+   "market_value": 5121.900442,
+   "unrealized_pl": 146.740427,
+   "unrealized_plpc": 0.02949,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7797,10 +7801,10 @@
    "crypto": false,
    "qty": 5.077693573,
    "avg_entry_price": 984.389847,
-   "current_price": 967.24,
-   "market_value": 4911.348332,
-   "unrealized_pl": -87.081667,
-   "unrealized_plpc": -0.01742,
+   "current_price": 967.94,
+   "market_value": 4914.902717,
+   "unrealized_pl": -83.527282,
+   "unrealized_plpc": -0.01671,
    "opened_at": "2026-11-27T16:07:16Z"
   },
   {
@@ -7808,10 +7812,10 @@
    "crypto": false,
    "qty": 12.823418732,
    "avg_entry_price": 387.974541,
-   "current_price": 406.51,
-   "market_value": 5212.847949,
-   "unrealized_pl": 237.687952,
-   "unrealized_plpc": 0.04777,
+   "current_price": 407.89,
+   "market_value": 5230.544267,
+   "unrealized_pl": 255.38427,
+   "unrealized_plpc": 0.05133,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7819,10 +7823,10 @@
    "crypto": false,
    "qty": 74.230046247,
    "avg_entry_price": 67.023534,
-   "current_price": 65.785,
-   "market_value": 4883.223592,
-   "unrealized_pl": -91.936436,
-   "unrealized_plpc": -0.01848,
+   "current_price": 65.92,
+   "market_value": 4893.244649,
+   "unrealized_pl": -81.915379,
+   "unrealized_plpc": -0.01646,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7830,10 +7834,10 @@
    "crypto": false,
    "qty": 376.620741862,
    "avg_entry_price": 13.21,
-   "current_price": 13.8702,
-   "market_value": 5223.805014,
-   "unrealized_pl": 248.645014,
-   "unrealized_plpc": 0.04998,
+   "current_price": 13.9613,
+   "market_value": 5258.115163,
+   "unrealized_pl": 282.955163,
+   "unrealized_plpc": 0.05687,
    "opened_at": "2026-11-27T14:37:21Z"
   }
  ]
