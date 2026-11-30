@@ -2399,42 +2399,13 @@
   {
    "t": "2026-11-30T20:22:19Z",
    "v": 100592.49
+  },
+  {
+   "t": "2026-11-30T20:37:18Z",
+   "v": 100591.85
   }
  ],
  "decisions": [
-  {
-   "t": "2026-11-30T11:31:38Z",
-   "news_id": 133002153,
-   "headline": "Agnico Eagle Mines to Go Ex-Dividend on December 1st, 2026",
-   "url": "https://www.moomoo.com/hans/news/post/1006081199/agnico-eagle-mines-to-go-ex-dividend-on-december-1st",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AEM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T11:31:36Z",
-   "news_id": 133002152,
-   "headline": "Quectel Partners with Canonical to Certify Ubuntu on Qualcomm-Powered Platforms",
-   "url": "https://businessnewsthisweek.com/business/strategic-partnership-targets-iot-growth/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "QCOM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T11:31:36Z",
-   "news_id": 133002151,
-   "headline": "Citi Upgrades Sanofi Stock Recommendation",
-   "url": "https://www.abcbourse.com/marches/sanofi-releve-a-acheter-par-citi-l-objectif-porte-a-120-euros_706825",
-   "source": "fiscal.ai",
-   "symbols": [
-    "C"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-11-30T11:31:36Z",
    "news_id": 133002150,
@@ -5746,6 +5717,39 @@
     "JPM"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-11-30T20:32:17Z",
+   "news_id": 133370847,
+   "headline": "UBS Adjusts Price Target on StoneCo to $9 From $8, Maintains Neutral Rating",
+   "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-stoneco-to-9-from-8-maintains-neutral-rating-ce7851dede8bf125",
+   "source": "fiscal.ai",
+   "symbols": [
+    "STNE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T20:31:51Z",
+   "news_id": 133369852,
+   "headline": "UBS Issues Positive Outlook on Nexa Resources",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fmystiskt-rally-i-norsk-rederiaktie-2026-11-30",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NEXA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T20:31:43Z",
+   "news_id": 133369851,
+   "headline": "JPMorgan Upgrades Adecoagro to Neutral From Underweight",
+   "url": "https://www.marketscreener.com/news/jpmorgan-upgrades-adecoagro-to-neutral-from-underweight-price-target-is-8-50-ce7851dedc8ff521",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AGRO"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -5991,15 +5995,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-28T20:07:16Z",
-   "fetched": 35,
-   "news": 14,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 1666
-  },
   {
    "t": "2026-11-28T20:22:14Z",
    "fetched": 0,
@@ -7792,10 +7787,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-11-30T20:37:18Z",
+   "fetched": 3,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 773
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-11-30T20:22:19Z",
+ "updated_at": "2026-11-30T20:37:18Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -7808,10 +7812,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100592.49,
+  "equity": 100591.85,
   "cash": 65133.01,
   "last_equity": 100173.58505819232,
-  "buying_power": 351565.38
+  "buying_power": 351578.2
  },
  "pending": 0,
  "positions": [
@@ -7820,10 +7824,10 @@
    "crypto": false,
    "qty": 96.179141812,
    "avg_entry_price": 51.97,
-   "current_price": 52.095,
-   "market_value": 5010.452393,
-   "unrealized_pl": 12.022393,
-   "unrealized_plpc": 0.00241,
+   "current_price": 52.09,
+   "market_value": 5009.971497,
+   "unrealized_pl": 11.541497,
+   "unrealized_plpc": 0.00231,
    "opened_at": "2026-11-27T17:07:17Z"
   },
   {
@@ -7831,10 +7835,10 @@
    "crypto": false,
    "qty": 869.987910189,
    "avg_entry_price": 5.79,
-   "current_price": 5.765,
-   "market_value": 5015.480302,
-   "unrealized_pl": -21.749698,
-   "unrealized_plpc": -0.00432,
+   "current_price": 5.745,
+   "market_value": 4998.080544,
+   "unrealized_pl": -39.149456,
+   "unrealized_plpc": -0.00777,
    "opened_at": "2026-11-30T14:37:19Z"
   },
   {
@@ -7842,10 +7846,10 @@
    "crypto": false,
    "qty": 29.926382953,
    "avg_entry_price": 166.24662,
-   "current_price": 169.629,
-   "market_value": 5076.382414,
-   "unrealized_pl": 101.222399,
-   "unrealized_plpc": 0.02035,
+   "current_price": 169.7078,
+   "market_value": 5078.740613,
+   "unrealized_pl": 103.580598,
+   "unrealized_plpc": 0.02082,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7853,10 +7857,10 @@
    "crypto": false,
    "qty": 5.077693573,
    "avg_entry_price": 984.389847,
-   "current_price": 974.72,
-   "market_value": 4949.329479,
-   "unrealized_pl": -49.10052,
-   "unrealized_plpc": -0.00982,
+   "current_price": 976.1045,
+   "market_value": 4956.359546,
+   "unrealized_pl": -42.070453,
+   "unrealized_plpc": -0.00842,
    "opened_at": "2026-11-27T16:07:16Z"
   },
   {
@@ -7864,10 +7868,10 @@
    "crypto": false,
    "qty": 12.823418732,
    "avg_entry_price": 387.974541,
-   "current_price": 413.385,
-   "market_value": 5301.008953,
-   "unrealized_pl": 325.848956,
-   "unrealized_plpc": 0.0655,
+   "current_price": 413.32,
+   "market_value": 5300.17543,
+   "unrealized_pl": 325.015433,
+   "unrealized_plpc": 0.06533,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7875,10 +7879,10 @@
    "crypto": false,
    "qty": 74.230046247,
    "avg_entry_price": 67.023534,
-   "current_price": 65.8086,
-   "market_value": 4884.975421,
-   "unrealized_pl": -90.184607,
-   "unrealized_plpc": -0.01813,
+   "current_price": 65.875,
+   "market_value": 4889.904297,
+   "unrealized_pl": -85.255731,
+   "unrealized_plpc": -0.01714,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7886,10 +7890,10 @@
    "crypto": false,
    "qty": 376.620741862,
    "avg_entry_price": 13.21,
-   "current_price": 13.865,
-   "market_value": 5221.846586,
-   "unrealized_pl": 246.686586,
-   "unrealized_plpc": 0.04958,
+   "current_price": 13.875,
+   "market_value": 5225.612793,
+   "unrealized_pl": 250.452793,
+   "unrealized_plpc": 0.05034,
    "opened_at": "2026-11-27T14:37:21Z"
   }
  ]
