@@ -2195,53 +2195,13 @@
   {
    "t": "2026-11-30T07:52:23Z",
    "v": 100834.97
+  },
+  {
+   "t": "2026-11-30T08:07:15Z",
+   "v": 100792.25
   }
  ],
  "decisions": [
-  {
-   "t": "2026-11-27T21:31:33Z",
-   "news_id": 132299994,
-   "headline": "Shopify Enhances Chargeback Evidence Tools for Agentic Commerce",
-   "url": "https://www.pymnts.com/commerce/ecommerce/2026/shopify-gives-merchants-proof-to-fight-agentic-order-chargebacks/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SHOP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-27T21:31:30Z",
-   "news_id": 132299993,
-   "headline": "Lupin Launches Generic Sitagliptin in the U.S. Market",
-   "url": "https://www.prnewswire.com/news-releases/lupin-announces-us-fda-approval-and-launch-of-sitagliptin-tablets-usp-in-the-united-states-302951831.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MRK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-27T21:31:26Z",
-   "news_id": 132299992,
-   "headline": "Moody's Upgrades Vietnam's Sovereign Rating to Ba1",
-   "url": "https://www.morningstar.com/news/dow-jones/202611272026/moodys-upgrades-vietnams-sovereign-rating-to-ba1",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MCO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-27T21:31:20Z",
-   "news_id": 132299991,
-   "headline": "OpenAI Files Counterclaims Against Apple in Trade Secret Dispute",
-   "url": "https://newsfilter.io/articles/openai-countersues-apple-for-stealing-trade-secrets-0d87ce11b27055aa8258a54eec95e532",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AAPL"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-11-27T22:01:51Z",
    "news_id": 132328949,
@@ -5524,6 +5484,50 @@
     "LHX"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-11-30T08:02:12Z",
+   "news_id": 132976441,
+   "headline": "Sonel S.A. Reports Quarterly Financial Results",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/sonel-gab-ergebnis-zum-abgelaufenen-quartal-bekannt-1036807445",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SON"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T08:02:05Z",
+   "news_id": 132976436,
+   "headline": "Directa SIM CEO Andrea Busi Discusses Algorithmic Trading and Market Volatility",
+   "url": "https://www.milanofinanza.it/news/l-automatic-trading-e-un-potente-amplificatore-della-volatilita-i-casi-anthropic-e-nividia-ecco-come-202611272012293996",
+   "source": "fiscal.ai",
+   "symbols": [
+    "D"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T08:01:50Z",
+   "news_id": 132976368,
+   "headline": "Irenic Capital Management Issues Statement on Landis+Gyr",
+   "url": "https://www.fidelity.com/news/article/default/202611300205ACCESSWRNAPR_____1546995",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LAND"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T08:01:44Z",
+   "news_id": 132976366,
+   "headline": "Hacksaw AB Reports Share Repurchases for November 23-27, 2026",
+   "url": "https://newsfilter.io/articles/acquisitions-of-own-shares-in-hacksaw-ab-664c4e91743450eeaf9206ee1944fa53",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HACK"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -5719,15 +5723,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-28T07:37:16Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-28T07:52:14Z",
    "fetched": 0,
@@ -7518,10 +7513,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-11-30T08:07:15Z",
+   "fetched": 26,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 855
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-11-30T07:52:23Z",
+ "updated_at": "2026-11-30T08:07:15Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -7534,10 +7538,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100834.97,
+  "equity": 100792.25,
   "cash": 49680.21,
   "last_equity": 100173.58505819232,
-  "buying_power": 337760.41
+  "buying_power": 337644.89
  },
  "pending": 0,
  "positions": [
@@ -7568,10 +7572,10 @@
    "crypto": false,
    "qty": 96.179141812,
    "avg_entry_price": 51.97,
-   "current_price": 51.99,
-   "market_value": 5000.353583,
-   "unrealized_pl": 1.923583,
-   "unrealized_plpc": 0.00038,
+   "current_price": 52.19,
+   "market_value": 5019.589411,
+   "unrealized_pl": 21.159411,
+   "unrealized_plpc": 0.00423,
    "opened_at": "2026-11-27T17:07:17Z"
   },
   {
@@ -7601,10 +7605,10 @@
    "crypto": false,
    "qty": 29.926382953,
    "avg_entry_price": 166.24662,
-   "current_price": 174.6,
-   "market_value": 5225.146464,
-   "unrealized_pl": 249.986449,
-   "unrealized_plpc": 0.05025,
+   "current_price": 174.53,
+   "market_value": 5223.051617,
+   "unrealized_pl": 247.891602,
+   "unrealized_plpc": 0.04983,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7623,10 +7627,10 @@
    "crypto": false,
    "qty": 12.823418732,
    "avg_entry_price": 387.974541,
-   "current_price": 408.8,
-   "market_value": 5242.213578,
-   "unrealized_pl": 267.053581,
-   "unrealized_plpc": 0.05368,
+   "current_price": 408.4,
+   "market_value": 5237.08421,
+   "unrealized_pl": 261.924213,
+   "unrealized_plpc": 0.05265,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7634,10 +7638,10 @@
    "crypto": false,
    "qty": 74.230046247,
    "avg_entry_price": 67.023534,
-   "current_price": 67.33,
-   "market_value": 4997.909014,
-   "unrealized_pl": 22.748986,
-   "unrealized_plpc": 0.00457,
+   "current_price": 67.1,
+   "market_value": 4980.836103,
+   "unrealized_pl": 5.676075,
+   "unrealized_plpc": 0.00114,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7645,10 +7649,10 @@
    "crypto": false,
    "qty": 376.620741862,
    "avg_entry_price": 13.21,
-   "current_price": 14.0,
-   "market_value": 5272.690386,
-   "unrealized_pl": 297.530386,
-   "unrealized_plpc": 0.0598,
+   "current_price": 13.9,
+   "market_value": 5235.028312,
+   "unrealized_pl": 259.868312,
+   "unrealized_plpc": 0.05223,
    "opened_at": "2026-11-27T14:37:21Z"
   }
  ]
