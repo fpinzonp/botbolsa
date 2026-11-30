@@ -2407,42 +2407,13 @@
   {
    "t": "2026-11-30T20:52:22Z",
    "v": 100689.83
+  },
+  {
+   "t": "2026-11-30T21:07:14Z",
+   "v": 100529.34
   }
  ],
  "decisions": [
-  {
-   "t": "2026-11-30T11:31:36Z",
-   "news_id": 133002150,
-   "headline": "Citi Serves as Lead Financial Advisor for Targa Resources' Acquisition of Kinetik Holdings",
-   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411751/14074/en/targa-resources-corp-to-acquire-kinetik-holdings-inc-in-an-immediately-accretive-transaction.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "C"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T11:31:35Z",
-   "news_id": 133002149,
-   "headline": "PepsiCo Announces Agricultural Investment in Tamil Nadu, India",
-   "url": "https://www.agronews.gr/branding/etairika-nea/232258/h-pepsico-ependuei-94-ekat-dolaria-gia-nea-monada-snak-stin-india/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PEP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T12:01:44Z",
-   "news_id": 133008177,
-   "headline": "Teva Pharmaceutical Industries CEO Richard D. Francis Sells $9.9 Million in Shares",
-   "url": "https://www.marketscreener.com/news/teva-pharmaceutical-industries-insider-sold-shares-worth-9-942-000-according-to-a-recent-sec-filin-ce7851dedd89f021",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TEVA"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-11-30T12:01:31Z",
    "news_id": 133008176,
@@ -5754,6 +5725,39 @@
     "AGRO"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-11-30T21:02:02Z",
+   "news_id": 133400715,
+   "headline": "Amundi S.A. Discloses Change in Voting Rights in Deutsche Bank AG",
+   "url": "https://www.placera.se/pressmeddelanden/deutsche-bank-deutsche-bank-ag-release-according-to-article-40-section-1-of-the-wphg-the-german-securities-trading-act-with-the-objective-of-europe-wide-distribution-20261130",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T21:02:02Z",
+   "news_id": 133400714,
+   "headline": "Deutsche Bank Upgrades Akzo Nobel to Buy",
+   "url": "https://www.marketscreener.com/news/deutsche-bank-upgrades-akzo-nobel-to-buy-boosts-pt-ce7851dedf8ff320",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T21:01:46Z",
+   "news_id": 133399710,
+   "headline": "LATAM Airlines Receives Bullish Rating from Bank of America",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/bank-of-america-corporation.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LTM"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -5999,15 +6003,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-28T20:37:18Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-28T20:52:15Z",
    "fetched": 0,
@@ -7800,11 +7795,20 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-11-30T21:07:14Z",
+   "fetched": 11,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 791
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-11-30T20:52:22Z",
- "market_open": true,
+ "updated_at": "2026-11-30T21:07:14Z",
+ "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
  "rules": {
@@ -7816,10 +7820,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100689.83,
+  "equity": 100529.34,
   "cash": 65133.01,
   "last_equity": 100173.58505819232,
-  "buying_power": 351822.03
+  "buying_power": 351379.01
  },
  "pending": 0,
  "positions": [
@@ -7828,10 +7832,10 @@
    "crypto": false,
    "qty": 96.179141812,
    "avg_entry_price": 51.97,
-   "current_price": 52.16,
-   "market_value": 5016.704037,
-   "unrealized_pl": 18.274037,
-   "unrealized_plpc": 0.00366,
+   "current_price": 51.99,
+   "market_value": 5000.353583,
+   "unrealized_pl": 1.923583,
+   "unrealized_plpc": 0.00038,
    "opened_at": "2026-11-27T17:07:17Z"
   },
   {
@@ -7839,10 +7843,10 @@
    "crypto": false,
    "qty": 869.987910189,
    "avg_entry_price": 5.79,
-   "current_price": 5.795,
-   "market_value": 5041.57994,
-   "unrealized_pl": 4.34994,
-   "unrealized_plpc": 0.00086,
+   "current_price": 5.79,
+   "market_value": 5037.23,
+   "unrealized_pl": 0.0,
+   "unrealized_plpc": 0.0,
    "opened_at": "2026-11-30T14:37:19Z"
   },
   {
@@ -7850,10 +7854,10 @@
    "crypto": false,
    "qty": 29.926382953,
    "avg_entry_price": 166.24662,
-   "current_price": 170.24,
-   "market_value": 5094.667434,
-   "unrealized_pl": 119.507419,
-   "unrealized_plpc": 0.02402,
+   "current_price": 168.9,
+   "market_value": 5054.566081,
+   "unrealized_pl": 79.406066,
+   "unrealized_plpc": 0.01596,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7861,10 +7865,10 @@
    "crypto": false,
    "qty": 5.077693573,
    "avg_entry_price": 984.389847,
-   "current_price": 974.5,
-   "market_value": 4948.212387,
-   "unrealized_pl": -50.217612,
-   "unrealized_plpc": -0.01005,
+   "current_price": 969.6,
+   "market_value": 4923.331688,
+   "unrealized_pl": -75.098311,
+   "unrealized_plpc": -0.01502,
    "opened_at": "2026-11-27T16:07:16Z"
   },
   {
@@ -7872,10 +7876,10 @@
    "crypto": false,
    "qty": 12.823418732,
    "avg_entry_price": 387.974541,
-   "current_price": 412.9,
-   "market_value": 5294.789594,
-   "unrealized_pl": 319.629597,
-   "unrealized_plpc": 0.06425,
+   "current_price": 412.62,
+   "market_value": 5291.199037,
+   "unrealized_pl": 316.03904,
+   "unrealized_plpc": 0.06352,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7883,10 +7887,10 @@
    "crypto": false,
    "qty": 74.230046247,
    "avg_entry_price": 67.023534,
-   "current_price": 66.08,
-   "market_value": 4905.121456,
-   "unrealized_pl": -70.038572,
-   "unrealized_plpc": -0.01408,
+   "current_price": 65.907,
+   "market_value": 4892.279658,
+   "unrealized_pl": -82.88037,
+   "unrealized_plpc": -0.01666,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7894,10 +7898,10 @@
    "crypto": false,
    "qty": 376.620741862,
    "avg_entry_price": 13.21,
-   "current_price": 13.955,
-   "market_value": 5255.742453,
-   "unrealized_pl": 280.582453,
-   "unrealized_plpc": 0.0564,
+   "current_price": 13.8,
+   "market_value": 5197.366238,
+   "unrealized_pl": 222.206238,
+   "unrealized_plpc": 0.04466,
    "opened_at": "2026-11-27T14:37:21Z"
   }
  ]
