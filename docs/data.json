@@ -2303,458 +2303,13 @@
   {
    "t": "2026-11-30T14:22:14Z",
    "v": 100532.79
+  },
+  {
+   "t": "2026-11-30T14:37:19Z",
+   "v": 100687.82
   }
  ],
  "decisions": [
-  {
-   "t": "2026-11-29T02:02:01Z",
-   "news_id": 132707001,
-   "headline": "J.P. Morgan Initiates Coverage of Hudbay Minerals with Buy Rating",
-   "url": "https://www.moomoo.com/hans/news/post/1005480861/jp-morgan-initiates-hudbay-minerals-hbmus-with-buy-rating-announces",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HBM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T02:02:01Z",
-   "news_id": 132707000,
-   "headline": "Director Stephen Pagliuca Purchases $35 Million in Coherent Corp. Stock",
-   "url": "https://www.moomoo.com/news/post/1006063215/stephen-pagliuca-bought-169-more-shares-in-coherent",
-   "source": "fiscal.ai",
-   "symbols": [
-    "COHR"
-   ],
-   "signals": [
-    {
-     "symbol": "COHR",
-     "action": "buy",
-     "confidence": 0.81,
-     "impact": "medium",
-     "rationale": "La compra de $35 M de acciones por parte de un director indica confianza interna y puede generar un impulso alcista inmediato.",
-     "outcome": "En cola: mercado cerrado"
-    }
-   ]
-  },
-  {
-   "t": "2026-11-29T02:01:57Z",
-   "news_id": 132706962,
-   "headline": "TD Cowen Maintains Buy Rating on Vistra Corp. and Adjusts Price Target",
-   "url": "https://www.moomoo.com/hant/news/post/74931356/td-cowen-maintains-vistra-energy-vstus-with-buy-rating-cuts",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VST"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T02:01:56Z",
-   "news_id": 132706961,
-   "headline": "Caxton Associates LLP Reduces Stake in Lincoln National Corporation",
-   "url": "https://insurancenewsnet.com/oarticle/lincoln-national-corporation-lnc-stake-trimmed-by-caxton-associates-llp",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LNC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T02:01:54Z",
-   "news_id": 132706960,
-   "headline": "AMETEK Updates Third Quarter GAAP EPS Outlook",
-   "url": "https://www.moomoo.com/sectors/Construction-BK22974?chain_id=Name1K9-3FXPhg.1lf7c00&global_content=%7B%22promote_id%22%3A13764,%22sub_promote_id%22%3A57,%22f%22%3A%22www.moomoo.com%2Fstock%2FIEQ-AU%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AME"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T02:01:53Z",
-   "news_id": 132706959,
-   "headline": "UBS Maintains Buy Rating on J.M. Smucker Following Q2 Earnings Beat and Guidance Hike",
-   "url": "https://www.moomoo.com/hans/news/post/1006067841",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SJM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T02:01:51Z",
-   "news_id": 132706958,
-   "headline": "Asana Secures $150 Million Revolving Credit Facility Led by Wells Fargo",
-   "url": "https://ajaib.co.id/saham-amerika/aset/WFC/news?page=6",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WFC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T07:01:36Z",
-   "news_id": 132729515,
-   "headline": "Bitveau.com and eToro Representatives Meet to Discuss Digital Asset Infrastructure",
-   "url": "https://markets.financialcontent.com/stocks/news",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ETOR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T08:03:48Z",
-   "news_id": 132734650,
-   "headline": "Insplorion AB Holds Extraordinary General Meeting and Approves Dividend of Shares in Altera Invest AB",
-   "url": "https://news.cision.com/se/insplorion-ab/r/kommunike-fran-extra-bolagsstamma-i-insplorion-ab--publ-,c4429130",
-   "source": "fiscal.ai",
-   "symbols": [
-    "INSP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T08:03:23Z",
-   "news_id": 132734637,
-   "headline": "Communiqué from the Extraordinary General Meeting in Miris Holding AB (publ)",
-   "url": "https://www.avanza.se/nyheter.html?a=%2Fnyheter%2Fsaljtryck-vantar-i-skf-vertevo-baddar-for-koplage-2026-11-27",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MIR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T08:03:12Z",
-   "news_id": 132734626,
-   "headline": "Novavis Group S.A. Issues Correction to Q3 2026 Consolidated Quarterly Report",
-   "url": "https://pap-mediaroom.pl/biznes-i-finanse/novavis-group-sa-152026-korekta-formularza-espi-do-skonsolidowanego-raportu-za-iii",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NVG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T08:02:20Z",
-   "news_id": 132734521,
-   "headline": "Oculis Publishes Notification of Managerial Transaction",
-   "url": "https://uk.advfn.com/stock-market/share-news/Oculis-Publishes-Notifications-of-Transactions-by/99798394",
-   "source": "fiscal.ai",
-   "symbols": [
-    "OCS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T08:02:15Z",
-   "news_id": 132734520,
-   "headline": "Air New Zealand Restores Nonstop Christchurch–Tokyo Narita Flights",
-   "url": "https://eturbonews.com/global-aviation-news-november-22-28-2026/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AIR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T09:02:20Z",
-   "news_id": 132742395,
-   "headline": "Nostrum Oil & Gas PLC Announces 9M 2026 Results and Managed Wind-Down Progress",
-   "url": "https://www.investegate.co.uk/announcement/rns/nostrum-oil-gas--nog/financial-results-for-9m-ended-30-september-2026/9898304",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NOG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T12:02:24Z",
-   "news_id": 132768336,
-   "headline": "KT Launches Sanrio Characters Kids Phone",
-   "url": "https://biz.heraldcorp.com/article/10952663",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T12:01:41Z",
-   "news_id": 132768182,
-   "headline": "KB Financial Group Weighs Increased Commitment to Stock Market Stabilization Fund",
-   "url": "https://www.koreaherald.com/Business/Economy",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T12:01:30Z",
-   "news_id": 132768179,
-   "headline": "SK Group Expands K-AI Alliance to 100 Firms",
-   "url": "https://www.koreaherald.com/Business/Technology",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SKM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T12:01:24Z",
-   "news_id": 132768176,
-   "headline": "South Korea's Major Financial Groups Consider Increasing Stock Market Stabilization Fund Commitments",
-   "url": "https://www.koreaherald.com/Business/Economy",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WF"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T13:01:58Z",
-   "news_id": 132777579,
-   "headline": "Sohu CEO Charles Zhang Discusses 'Focus Stream' Strategy at 2026 Dance Gala",
-   "url": "https://www.moomoo.com/hans/news/post/1006068479",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SOHU"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T13:01:54Z",
-   "news_id": 132777578,
-   "headline": "Melco International Development Subsidiary Enters Service Agreement with Zhuozhi Imaging",
-   "url": "https://www.moomoo.com/stock/00200-HK?chain_id=Name1K9-3FXPhg.1lgntt0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2F00200-HK%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MLCO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T13:01:52Z",
-   "news_id": 132777577,
-   "headline": "NIO Expands Battery Swapping Network with New Milestone",
-   "url": "https://www.moomoo.com/community/feed/so-common-and-will-be-like-petrol-pump-stations-everywhere-117698904064006",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NIO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T14:03:46Z",
-   "news_id": 132787340,
-   "headline": "Faraday Future Highlights Expected $41 Million Equity Position in FF EAI Robotics Ecosystem",
-   "url": "https://newsfilter.io/articles/ff-eai-robotics-ecosystem-ffr-announces-parent-company-faraday-future-ffai-913fe2dd58f950afa667a61ada03763c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FFAI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T14:03:34Z",
-   "news_id": 132787326,
-   "headline": "Verdera Energy Corp. Enters Amendment Agreement with EnCore Energy Corp.",
-   "url": "https://www.moomoo.com/stock/EU-US?chain_id=Name1K9-3FXPhg.1lgnms0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FSTUD-CA%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "V"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T14:03:33Z",
-   "news_id": 132787325,
-   "headline": "Stardust Solar Energy Inc. Reports Q3 2026 Financial and Operational Results",
-   "url": "https://www.newsfilecorp.com/release/326303/Stardust-Reports-Q3-2026-Financial-Results",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SUN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T14:03:29Z",
-   "news_id": 132787318,
-   "headline": "infinitii ai Reports Q1 FY2027 Financial Results",
-   "url": "https://www.newswire.ca/news-releases/infinitii-ai-reports-q1-fy2027-revenue-increase-of-17-as-growth-strategy-takes-hold-898109346.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IAI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T14:03:16Z",
-   "news_id": 132787305,
-   "headline": "Tombill Mines Ltd. Appoints Ashley Nadon as Chief Financial Officer",
-   "url": "https://www.newsfilecorp.com/news/mining-metals",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TBLL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T14:03:06Z",
-   "news_id": 132787299,
-   "headline": "Ranger Energy Services Announces Industry's First Hybrid Double Electric Workover Rig",
-   "url": "https://www.moomoo.com/stock/RNGR-US?chain_id=Name1K9-3FXPhg.1lg4c40&global_content=%7B%22promote_id%22%3A13764,%22sub_promote_id%22%3A57,%22f%22%3A%22www.moomoo.com%2Fstock%2FTTI-US%2Fcommunity%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RNGR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T14:02:43Z",
-   "news_id": 132787099,
-   "headline": "Barrington Research Maintains Buy Rating and Raises Price Target for ACCO Brands",
-   "url": "https://www.moomoo.com/stock/ACCO-US?chain_id=Name1K9-3FXPhg.1le2eo0&global_content=%7B%22promote_id%22%3A13764,%22sub_promote_id%22%3A59,%22f%22%3A%22www.moomoo.com%2Foptions%2FA261120C175000-US%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ACCO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T14:02:38Z",
-   "news_id": 132787098,
-   "headline": "Tidewater Renewables Files Management Information Circular for Plan of Arrangement with Tidewater Midstream",
-   "url": "https://www.moomoo.com/stock/LCFS-CA?chain_id=Name1K9-3FXPhg.1l50dg0&global_content=%7B%22promote_id%22%3A13764,%22sub_promote_id%22%3A57,%22f%22%3A%22www.moomoo.com%2Fstock%2F8697-JP%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TWM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T14:02:34Z",
-   "news_id": 132787097,
-   "headline": "Forge Nano Announces Opening of Taiwan Office",
-   "url": "https://www.streetinsider.com/Press+Releases?before_id=26211968",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NANO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T14:02:33Z",
-   "news_id": 132787096,
-   "headline": "Stifel Maintains Docebo Buy Rating and Raises Price Target to $36",
-   "url": "https://www.moomoo.com/stock/DCBO-CA?chain_id=Name1K9-3FXPhg.1kvnlg0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fhans%2Fstock%2FSMCI-US%2Finstitutional-ratings%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DCBO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T14:02:33Z",
-   "news_id": 132787095,
-   "headline": "enCore Energy Reports Production Decline at Alta Mesa Facility Pending Regulatory Approval",
-   "url": "https://www.zerohedge.com/energy/us-uranium-output-craters-78-just-washington-and-korea-come-shopping",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EU"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T14:02:32Z",
-   "news_id": 132787094,
-   "headline": "Diversified Energy Company Declares Interim Dividend for 4Q25",
-   "url": "https://www.moomoo.com/stock/DEC-US?chain_id=Name1K9-3FXPhg.1lgncag&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2F603688-SH%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DEC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T14:02:31Z",
-   "news_id": 132787093,
-   "headline": "Cirque du Soleil Announces Leonard Cohen Tribute Series at Cogeco Amphitheatre",
-   "url": "https://pressreleasedatabase.com/topic/entertainment",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CGO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T14:02:19Z",
-   "news_id": 132787089,
-   "headline": "Inspire Medical Systems Wins Gold and Silver at the 6th Annual Anthem Awards",
-   "url": "https://www.streetinsider.com/Press+Releases?before_id=27391357",
-   "source": "fiscal.ai",
-   "symbols": [
-    "INSP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T14:02:15Z",
-   "news_id": 132787088,
-   "headline": "Apollo, Blackstone, and KKR Back NBA's $11.6 Billion European Arena Push",
-   "url": "https://www.moomoo.com/stock/ARES-US?chain_id=Name1K9-3FXPhg.1lgnqcg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FARES-US%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KKR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T14:02:12Z",
-   "news_id": 132787087,
-   "headline": "Evercore ISI Analyst Conducts Stress Test on Hardware-Related Tech Stocks",
-   "url": "https://www.moomoo.com/stock/CDW-US?chain_id=Name1K9-3FXPhg.1lgo1dg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A109%2C%22f%22%3A%22www.moomoo.com%2Fsectors%2FPower-semiconductor-BK24212%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EVR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T14:02:01Z",
-   "news_id": 132787085,
-   "headline": "Apollo Joins Consortium to Back NBA's $11.6 Billion European Arena Initiative",
-   "url": "https://www.moomoo.com/stock/ARES-US?chain_id=Name1K9-3FXPhg.1lgnqcg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FARES-US%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "APO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T14:01:59Z",
-   "news_id": 132786914,
-   "headline": "Erste Group Upgrades Johnson & Johnson to Buy Rating",
-   "url": "https://www.moomoo.com/stock/JNJ-US?chain_id=Name1K9-3FXPhg.1lgo1dg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FRHHBY-US%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JNJ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-29T14:01:59Z",
-   "news_id": 132786913,
-   "headline": "Johnson & Johnson Enters Partnership with Isomorphic Labs",
-   "url": "https://www.moomoo.com/news/post/1006071882/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-heard",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JNJ"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-11-29T14:01:57Z",
    "news_id": 132786912,
@@ -4377,7 +3932,7 @@
      "confidence": 0.92,
      "impact": "high",
      "rationale": "Anuncio de adquisición en efectivo de $2.7 bn es un catalizador fuerte que suele impulsar el precio de la acción objetivo.",
-     "outcome": "En cola: mercado cerrado"
+     "outcome": "Ignorada: el precio ya subió 24.1% desde la señal ($32.53 → $40.38)"
     }
    ]
   },
@@ -5528,7 +5083,7 @@
      "confidence": 0.78,
      "impact": "medium",
      "rationale": "Los datos interinos de la fase 2 muestran una alta tasa de respuesta completa (43% a 12 meses) en un cáncer de vejiga sin respuesta al BCG, lo que constituye un catalizador clínico significativo.",
-     "outcome": "En cola: mercado cerrado"
+     "outcome": "Ignorada: el precio ya subió 10.2% desde la señal ($2.75 → $3.03)"
     }
    ]
   },
@@ -5648,6 +5203,455 @@
    "source": "fiscal.ai",
    "symbols": [
     "TAL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:33:15Z",
+   "news_id": 133067098,
+   "headline": "Archer Aviation Begins Midnight Air Taxi Test Flights in Los Angeles",
+   "url": "https://www.marketscreener.com/news/archer-aviation-begins-midnight-air-taxi-test-flights-in-los-angeles-ce7851dede89f025",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ACHR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:33:10Z",
+   "news_id": 133067096,
+   "headline": "Liftoff Announces 7 Million Share Secondary Offering and $20 Million Share Repurchase",
+   "url": "https://www.fidelity.com/news/article/company-news/202611300824MIDNIGHTUSEQUITY_A3762065",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LFTO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:33:09Z",
+   "news_id": 133067095,
+   "headline": "Morgan Stanley Downgrades The Progressive Corporation",
+   "url": "https://ch.marketscreener.com/boerse-nachrichten/progressive-corporation-morgan-stanley-stuft-morgan-stanley-von-neutral-auf-verkaufen-zurueck-ce7851dedf8bf02d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PGR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:33:06Z",
+   "news_id": 133067094,
+   "headline": "BofA Securities Downgrades Dycom Industries to Underperform",
+   "url": "https://www.marketscreener.com/news/bofa-securities-downgrades-dycom-industries-to-underperform-from-buy-adjusts-price-target-to-180-f-ce7851dedf8cfe22",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:33:02Z",
+   "news_id": 133067093,
+   "headline": "William O'Neill Initiates Coverage on American Healthcare REIT With Buy Rating",
+   "url": "https://www.marketscreener.com/news/william-o-neill-initiates-coverage-on-american-healthcare-reit-with-buy-rating-ce7851dedf88f521",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AHR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:33:00Z",
+   "news_id": 133067092,
+   "headline": "Glass Lewis Recommends Shareholders Vote for Vail Resorts Director Nominees",
+   "url": "https://www.marketscreener.com/news/vail-resorts-says-glass-lewis-recommends-shareholders-vote-in-favor-of-all-its-director-nominees-ce7851dedf8efe20",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MTN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:33:00Z",
+   "news_id": 133066405,
+   "headline": "Addus HomeCare Expands Credit Facility to $800 Million, Extends Maturity to 2031",
+   "url": "https://www.marketscreener.com/news/addus-homecare-expands-credit-facility-to-800-million-extends-maturity-to-2031-ce7851dedf8ffe26",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ADUS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:59Z",
+   "news_id": 133066404,
+   "headline": "B. Riley Adjusts Price Target on Perpetua Resources to $25 From $30",
+   "url": "https://www.marketscreener.com/news/b-riley-adjusts-price-target-on-perpetua-resources-to-25-from-30-keeps-buy-rating-ce7851dedf88f726",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PPTA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:56Z",
+   "news_id": 133066403,
+   "headline": "Huntington Ingalls Industries Insiders Sell $9 Million in Shares",
+   "url": "https://www.moomoo.com/stock/HII-US?chain_id=Name1K9-3FXPhg.1lgqpa0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2F7013-JP%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HII"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:54Z",
+   "news_id": 133066402,
+   "headline": "Argus Adjusts Price Target on Autodesk to $325 From $355",
+   "url": "https://www.marketscreener.com/news/argus-adjusts-price-target-on-autodesk-to-325-from-355-ce7851dedf8df223",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ADSK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:54Z",
+   "news_id": 133066401,
+   "headline": "Scotiabank Initiates Laureate Education at Sector Outperform",
+   "url": "https://www.marketscreener.com/news/scotiabank-initiates-laureate-education-at-sector-outperform-ce7851dedf8df221",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LAUR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:54Z",
+   "news_id": 133066400,
+   "headline": "RBC Capital Markets Raises Dollarama Price Target to CA$245",
+   "url": "https://www.marketscreener.com/news/dollarama-price-target-raised-to-ca-245-at-rbc-ce7851dedf89f02d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DOL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:45Z",
+   "news_id": 133066399,
+   "headline": "BMO Capital Downgrades National Health Investors to Market Perform",
+   "url": "https://www.marketscreener.com/news/bmo-capital-downgrades-national-health-investors-to-market-perform-from-outperform-price-target-is-ce7851dedc80fe27",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NHI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:44Z",
+   "news_id": 133066398,
+   "headline": "Pega Announces Integration of Pega Surveyor and Pega Blueprint",
+   "url": "https://newsfilter.io/articles/pega-accelerates-the-path-to-legacy-transformation-from-end-to-end-with-aws-171834b64ae758e89e0361be235ffbf9",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PEGA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:44Z",
+   "news_id": 133066397,
+   "headline": "Cheniere Energy Partners Receives Final Approval for Phase 1 of Sabine Pass Liquefaction Expansion",
+   "url": "https://www.marketscreener.com/news/cheniere-energy-gives-final-approval-for-phase-1-of-spl-expansion-project-in-louisiana-ce7851dede88f222",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CQP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:44Z",
+   "news_id": 133066396,
+   "headline": "Pega Launches Launchpad.io on AWS Marketplace Express Checkout",
+   "url": "https://newsfilter.io/articles/launchpad-from-pega-now-available-through-aws-marketplace-express-checkout-0d8c6fa8fa8451cfbe9b80c9e619cf7b",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PEGA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:42Z",
+   "news_id": 133066395,
+   "headline": "Stifel Downgrades Kimco Realty to Hold",
+   "url": "https://www.marketscreener.com/news/stifel-downgrades-kimco-realty-to-hold-price-target-is-27-25-ce7851dedd80f524",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SF"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:40Z",
+   "news_id": 133066394,
+   "headline": "Neptune Insurance Holdings to Acquire Flow Insurance Services",
+   "url": "https://insurancenewsnet.com/oarticle/neptune-insurance-holdings-announces-acquisition-of-flow-flood",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:36Z",
+   "news_id": 133066393,
+   "headline": "Trinity Industries, Inc. Declares Dividend",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70255389-dividendenbekanntmachungen-30-11-2026-035.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TRN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:36Z",
+   "news_id": 133066392,
+   "headline": "Palvella Therapeutics to Ring the Nasdaq Opening Bell on December 7, 2026",
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411831/0/en/palvella-therapeutics-to-ring-the-nasdaq-opening-bell-on-december-7-2026.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PVLA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:32Z",
+   "news_id": 133066390,
+   "headline": "BofA Securities Downgrades Mid-America Apartment Communities to Neutral",
+   "url": "https://www.marketscreener.com/news/bofa-securities-downgrades-mid-america-apartment-to-neutral-from-buy-as-tough-headwinds-anticipate-ce7851dedf8dfe24",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MAA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:31Z",
+   "news_id": 133066389,
+   "headline": "Euronet Partners with Upgrade to Power OneCard Revolving Credit Program",
+   "url": "https://www.morningstar.com/news/globe-newswire/9884616/euronet-and-upgrade-partner-to-launch-revolving-credit-programs",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EEFT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:29Z",
+   "news_id": 133066388,
+   "headline": "Bitmine Immersion Technologies Reports Ethereum Holdings Reach 6.09 Million Tokens",
+   "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annonce-que-ses-avoirs-en-eth-atteignent-6-09-millions-de-jetons-et-que-ses-avoirs-totaux-en-cryptomonnaies-ainsi-quen-liquidites-et-titres-negociables-selevent-a-10-9-milliards-de-dollars-302952646.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BMNR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:28Z",
+   "news_id": 133066387,
+   "headline": "Citigroup Maintains Navan in Top Software Favorites List",
+   "url": "https://www.finanzen.at/nachrichten/aktien/citi-kuert-neue-software-favoriten-diese-drei-aktien-stehen-ganz-oben-1036804604",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NAVN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:27Z",
+   "news_id": 133066386,
+   "headline": "Legend Biotech Announces First Patient Dosed in Investigator-Initiated Trial of LB2505",
+   "url": "https://www.morningstar.com/news/globe-newswire/9886140/legend-biotech-announces-first-patient-dosed-in-investigator-initiated-trial-of-lb2505-an-investigational-bcma-targeted-in-vivo-car-t-therapy",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LEGN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:27Z",
+   "news_id": 133066385,
+   "headline": "Terreno Realty Corporation Announces Development Completion in Hialeah, FL",
+   "url": "https://newsfilter.io/articles/terreno-realty-corporation-announces-development-completion-in-hialeah-fl-593c2e39a88c5dd48ef89d18d0cf92e0",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TRNO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:24Z",
+   "news_id": 133066384,
+   "headline": "Argus Adjusts Price Target on HP to $38",
+   "url": "https://www.marketscreener.com/news/argus-adjusts-price-target-on-hp-to-38-from-34-ce7851dedf8df225",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HPQ"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:24Z",
+   "news_id": 133066383,
+   "headline": "MARA Holdings, Inc. Completes Acquisition of Long Ridge Energy & Power LLC",
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411902/0/en/mara-completes-acquisition-of-long-ridge-energy-power.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MARA"
+   ],
+   "signals": [
+    {
+     "symbol": "MARA",
+     "action": "buy",
+     "confidence": 0.84,
+     "impact": "medium",
+     "rationale": "La adquisición de Long Ridge Energy por $1.52 bn expande significativamente la exposición de MARA a activos de energía renovable, lo que puede impulsar el precio en el corto plazo.",
+     "outcome": "Compra $5,037 · enviada"
+    }
+   ]
+  },
+  {
+   "t": "2026-11-30T14:32:23Z",
+   "news_id": 133066382,
+   "headline": "Bel Fuse Announces Upcoming Investor Conference Schedule for December 2026",
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411931/0/en/bel-fuse-announces-upcoming-conference-schedule-for-december-2026.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BELFA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:22Z",
+   "news_id": 133066381,
+   "headline": "Scotiabank Initiates Coverage on Laureate Education",
+   "url": "https://www.marketscreener.com/news/scotiabank-initiates-laureate-education-at-sector-outperform-ce7851dedf8df221",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BNS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:22Z",
+   "news_id": 133066380,
+   "headline": "Blackbaud Institute Releases Survey Findings on Charitable Tax Deduction Awareness",
+   "url": "https://www.prnewswire.com/news-releases/this-givingtuesday-a-new-survey-from-the-blackbaud-institute-shows-theres-an-untapped-incentive-for-everyday-givers-302952275.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BLKB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:21Z",
+   "news_id": 133066379,
+   "headline": "Cohen & Steers, Inc. Files Form 8.3 Disclosure Regarding Prologis, Inc.",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70260915-cohen-steers-capital-management-inc-form-8-3-prologis-inc-008.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CNS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:21Z",
+   "news_id": 133066378,
+   "headline": "BofA Securities Adjusts Price Target on Albemarle to $104 From $120",
+   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-albemarle-to-104-from-120-maintains-buy-rating-ce7851dedf8dfe26",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ALB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:20Z",
+   "news_id": 133066377,
+   "headline": "HealthEquity Launches GLP-1 Health Reimbursement Arrangement (HRA) Solution",
+   "url": "https://newsfilter.io/articles/healthequity-introduces-glp-1-hra-with-one-card-payment-across-benefits-accounts-efe18954460e5584bed082c8a19a0943",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HQY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:20Z",
+   "news_id": 133066376,
+   "headline": "Guardant Health Price Target Raised to $215.00/Share From $210.00",
+   "url": "https://www.moomoo.com/hans/news/post/1006130939",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:20Z",
+   "news_id": 133066375,
+   "headline": "The Hanover Insurance Group, Inc. Increases Quarterly Dividend to $1.05 Per Common Share",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261130ny08079/the-hanover-insurance-group-inc-increases-quarterly-dividend-to-105-per-common-share",
+   "source": "fiscal.ai",
+   "symbols": [
+    "THG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:20Z",
+   "news_id": 133066374,
+   "headline": "The GEO Group, Inc. Enters Into $500 Million Accelerated Share Repurchase Agreement",
+   "url": "https://newsfilter.io/sources/entry-into-material-agreements",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GEO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:19Z",
+   "news_id": 133066373,
+   "headline": "Equiniti and Bullish Receive Innovation in Tokenized Equities Award",
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411964/0/en/equiniti-and-bullish-recognized-by-global-custodian-for-innovation-in-tokenized-equities.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BLSH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:18Z",
+   "news_id": 133066372,
+   "headline": "Celcuity Announces Four Poster Presentations at the 2026 San Antonio Breast Cancer Symposium",
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411918/0/en/celcuity-announces-multiple-presentations-at-the-2026-san-antonio-breast-cancer-symposium.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CELC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T14:32:16Z",
+   "news_id": 133066371,
+   "headline": "Lazard Serves as Financial Advisor in FTAI Infrastructure's Sale of Long Ridge Energy & Power",
+   "url": "https://www.quantisnow.com/insight/ftai-infrastructure-inc-filed-sec-form-8-k-completion-of-acquisition-6809113",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LAZ"
    ],
    "signals": []
   }
@@ -5842,18 +5846,49 @@
    "news_id": 132049638,
    "crypto": false,
    "status": "enviada"
+  },
+  {
+   "t": "2026-11-30T14:37:19Z",
+   "symbol": "AAT",
+   "side": "close",
+   "reason": "Tiempo máximo (5.0 días, -0.9%)",
+   "notional": 0.0,
+   "news_id": null,
+   "crypto": false,
+   "status": "enviada"
+  },
+  {
+   "t": "2026-11-30T14:37:19Z",
+   "symbol": "BA",
+   "side": "close",
+   "reason": "Tiempo máximo (5.0 días, +4.3%)",
+   "notional": 0.0,
+   "news_id": null,
+   "crypto": false,
+   "status": "enviada"
+  },
+  {
+   "t": "2026-11-30T14:37:19Z",
+   "symbol": "MG",
+   "side": "close",
+   "reason": "Tiempo máximo (5.0 días, -0.3%)",
+   "notional": 0.0,
+   "news_id": null,
+   "crypto": false,
+   "status": "enviada"
+  },
+  {
+   "t": "2026-11-30T14:37:19Z",
+   "symbol": "MARA",
+   "side": "buy",
+   "reason": "Noticia positiva",
+   "notional": 5037.24,
+   "news_id": 133066383,
+   "crypto": false,
+   "status": "enviada"
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-28T14:07:19Z",
-   "fetched": 97,
-   "news": 40,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 4195
-  },
   {
    "t": "2026-11-28T14:22:13Z",
    "fetched": 0,
@@ -7644,11 +7679,22 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-11-30T14:37:19Z",
+   "fetched": 92,
+   "news": 40,
+   "signals": 1,
+   "orders": 4,
+   "errors": [
+    "Órdenes aún pendientes al guardar el dashboard"
+   ],
+   "tokens": 4306
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-11-30T14:22:14Z",
- "market_open": false,
+ "updated_at": "2026-11-30T14:37:19Z",
+ "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
  "rules": {
@@ -7660,44 +7706,44 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100532.79,
-  "cash": 49680.21,
+  "equity": 100687.82,
+  "cash": 53834.81,
   "last_equity": 100173.58505819232,
-  "buying_power": 336861.67
+  "buying_power": 337225.06
  },
- "pending": 2,
+ "pending": 0,
  "positions": [
   {
    "symbol": "AAT",
    "crypto": false,
-   "qty": 229.632794457,
+   "qty": 112.632794457,
    "avg_entry_price": 21.65,
-   "current_price": 21.38,
-   "market_value": 4909.549145,
-   "unrealized_pl": -62.000855,
-   "unrealized_plpc": -0.01247,
-   "opened_at": "2026-11-25T14:37:19Z"
+   "current_price": 21.455,
+   "market_value": 2416.536605,
+   "unrealized_pl": -21.963395,
+   "unrealized_plpc": -0.00901,
+   "opened_at": null
   },
   {
    "symbol": "BA",
    "crypto": false,
-   "qty": 30.932989049,
+   "qty": 20.932989049,
    "avg_entry_price": 160.72,
-   "current_price": 166.94,
-   "market_value": 5163.953192,
-   "unrealized_pl": 192.403192,
-   "unrealized_plpc": 0.0387,
-   "opened_at": "2026-11-25T14:37:19Z"
+   "current_price": 167.51,
+   "market_value": 3506.484996,
+   "unrealized_pl": 142.134996,
+   "unrealized_plpc": 0.04225,
+   "opened_at": null
   },
   {
    "symbol": "EQT",
    "crypto": false,
    "qty": 96.179141812,
    "avg_entry_price": 51.97,
-   "current_price": 51.59,
-   "market_value": 4961.881926,
-   "unrealized_pl": -36.548074,
-   "unrealized_plpc": -0.00731,
+   "current_price": 51.93,
+   "market_value": 4994.582834,
+   "unrealized_pl": -3.847166,
+   "unrealized_plpc": -0.00077,
    "opened_at": "2026-11-27T17:07:17Z"
   },
   {
@@ -7705,10 +7751,10 @@
    "crypto": false,
    "qty": 97.859166011,
    "avg_entry_price": 50.84,
-   "current_price": 52.6429,
-   "market_value": 5151.59029,
-   "unrealized_pl": 176.43029,
-   "unrealized_plpc": 0.03546,
+   "current_price": 54.58,
+   "market_value": 5341.153281,
+   "unrealized_pl": 365.993281,
+   "unrealized_plpc": 0.07356,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7716,21 +7762,21 @@
    "crypto": false,
    "qty": 245.14546351,
    "avg_entry_price": 20.28,
-   "current_price": 20.24,
-   "market_value": 4961.744181,
-   "unrealized_pl": -9.805819,
-   "unrealized_plpc": -0.00197,
-   "opened_at": "2026-11-25T14:37:19Z"
+   "current_price": 20.21,
+   "market_value": 4954.389818,
+   "unrealized_pl": -17.160182,
+   "unrealized_plpc": -0.00345,
+   "opened_at": null
   },
   {
    "symbol": "PLTR",
    "crypto": false,
    "qty": 29.926382953,
    "avg_entry_price": 166.24662,
-   "current_price": 173.38,
-   "market_value": 5188.636276,
-   "unrealized_pl": 213.476261,
-   "unrealized_plpc": 0.04291,
+   "current_price": 173.25,
+   "market_value": 5184.745847,
+   "unrealized_pl": 209.585832,
+   "unrealized_plpc": 0.04213,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7738,10 +7784,10 @@
    "crypto": false,
    "qty": 5.077693573,
    "avg_entry_price": 984.389847,
-   "current_price": 996.02,
-   "market_value": 5057.484353,
-   "unrealized_pl": 59.054354,
-   "unrealized_plpc": 0.01181,
+   "current_price": 985.35,
+   "market_value": 5003.305362,
+   "unrealized_pl": 4.875363,
+   "unrealized_plpc": 0.00098,
    "opened_at": "2026-11-27T16:07:16Z"
   },
   {
@@ -7749,10 +7795,10 @@
    "crypto": false,
    "qty": 12.823418732,
    "avg_entry_price": 387.974541,
-   "current_price": 413.93,
-   "market_value": 5307.997716,
-   "unrealized_pl": 332.837719,
-   "unrealized_plpc": 0.0669,
+   "current_price": 415.78,
+   "market_value": 5331.72104,
+   "unrealized_pl": 356.561043,
+   "unrealized_plpc": 0.07167,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7760,10 +7806,10 @@
    "crypto": false,
    "qty": 74.230046247,
    "avg_entry_price": 67.023534,
-   "current_price": 66.26,
-   "market_value": 4918.482864,
-   "unrealized_pl": -56.677164,
-   "unrealized_plpc": -0.01139,
+   "current_price": 65.48,
+   "market_value": 4860.583428,
+   "unrealized_pl": -114.5766,
+   "unrealized_plpc": -0.02303,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7771,10 +7817,10 @@
    "crypto": false,
    "qty": 376.620741862,
    "avg_entry_price": 13.21,
-   "current_price": 13.89,
-   "market_value": 5231.262104,
-   "unrealized_pl": 256.102104,
-   "unrealized_plpc": 0.05148,
+   "current_price": 13.965,
+   "market_value": 5259.50866,
+   "unrealized_pl": 284.34866,
+   "unrealized_plpc": 0.05715,
    "opened_at": "2026-11-27T14:37:21Z"
   }
  ]
