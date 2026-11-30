@@ -2415,205 +2415,13 @@
   {
    "t": "2026-11-30T21:22:15Z",
    "v": 100606.66
+  },
+  {
+   "t": "2026-11-30T21:37:18Z",
+   "v": 100535.0
   }
  ],
  "decisions": [
-  {
-   "t": "2026-11-30T12:01:31Z",
-   "news_id": 133008176,
-   "headline": "Morgan Stanley Adds Seagate Technology to High-Conviction Buy List",
-   "url": "https://www.morningstar.com/news/marketwatch/2026113017/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson",
-   "source": "fiscal.ai",
-   "symbols": [
-    "STX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T12:01:30Z",
-   "news_id": 133008174,
-   "headline": "Nokia and Utility Connect Sign Multi-Year Agreement to Modernize Netherlands Critical Networks",
-   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411669/0/en/nokia-and-utility-connect-agree-multi-year-deal-to-modernize-the-netherlands-critical-networks-on-450-mhz-band.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NOK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T12:33:23Z",
-   "news_id": 133014969,
-   "headline": "Neptune Insurance Holdings Announces Quarterly Dividend",
-   "url": "https://www.marketscreener.com/news/neptune-insurance-sets-0-02-quarterly-dividend-starting-q1-2027-ce7851dedc81f022",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T12:33:23Z",
-   "news_id": 133014968,
-   "headline": "Stifel Downgrades Kimco Realty to Hold",
-   "url": "https://www.marketscreener.com/news/stifel-downgrades-kimco-realty-to-hold-price-target-is-27-25-ce7851dedd80f524",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KIM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T12:33:21Z",
-   "news_id": 133014967,
-   "headline": "Lindblad Expeditions Agrees to Be Acquired in All-Cash Deal",
-   "url": "https://www.marketscreener.com/news/lindblad-expeditions-agrees-to-be-acquired-by-advance-in-all-cash-deal-ce7851dedc80f72c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LIND"
-   ],
-   "signals": [
-    {
-     "symbol": "LIND",
-     "action": "buy",
-     "confidence": 0.92,
-     "impact": "high",
-     "rationale": "Anuncio de adquisición en efectivo de $2.7 bn es un catalizador fuerte que suele impulsar el precio de la acción objetivo.",
-     "outcome": "Ignorada: el precio ya subió 24.1% desde la señal ($32.53 → $40.38)"
-    }
-   ]
-  },
-  {
-   "t": "2026-11-30T12:33:15Z",
-   "news_id": 133014966,
-   "headline": "Jefferies Downgrades Insmed to Hold",
-   "url": "https://www.marketscreener.com/news/jefferies-downgrades-insmed-to-hold-from-buy-price-target-is-175-ce7851dedc81f32c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "INSM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T12:33:15Z",
-   "news_id": 133014965,
-   "headline": "Raymond James Adjusts Price Target on Expand Energy",
-   "url": "https://www.marketscreener.com/news/raymond-james-adjusts-price-target-on-expand-energy-to-138-from-141-ce7851dedc8bf527",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RJF"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T12:33:15Z",
-   "news_id": 133014964,
-   "headline": "Raymond James Adjusts Price Target on APA Corporation",
-   "url": "https://www.marketscreener.com/news/raymond-james-adjusts-price-target-on-apa-to-55-from-58-ce7851dedc8bf526",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RJF"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T12:33:04Z",
-   "news_id": 133014963,
-   "headline": "BMO Capital Adjusts Price Target on UDR to $40 From $38",
-   "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-price-target-on-udr-to-40-from-38-ce7851dedc89f32d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UDR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T12:33:03Z",
-   "news_id": 133014962,
-   "headline": "Baird Upgrades MSC Industrial Direct to Outperform",
-   "url": "https://www.marketscreener.com/news/baird-upgrades-msc-industrial-direct-to-outperform-from-neutral-price-target-is-137-ce7851dedc81f125",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MSM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T12:33:00Z",
-   "news_id": 133014961,
-   "headline": "Metis TechBio Enters Drug Discovery Collaboration With Biogen",
-   "url": "https://www.marketscreener.com/news/metis-techbio-enters-drug-discovery-collaboration-with-biogen-ce7851dedc8cff24",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BIIB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T12:32:58Z",
-   "news_id": 133014661,
-   "headline": "DBS Bank Downgrades AvePoint to Hold",
-   "url": "https://www.marketscreener.com/news/dbs-bank-downgrades-avepoint-to-hold-from-buy-price-target-is-18-60-ce7851dedc81f620",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AVPT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T12:32:55Z",
-   "news_id": 133014660,
-   "headline": "Deutsche Bank Lowers Price Target for FormFactor, Inc.",
-   "url": "https://www.streetinsider.com/news.php?id=27409962&classic=1",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FORM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T12:32:53Z",
-   "news_id": 133014659,
-   "headline": "Goldman Sachs Adjusts Price Target on Constellation Brands to $165 From $155",
-   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-constellation-brands-to-165-from-155-ce7851dedc88ff20",
-   "source": "fiscal.ai",
-   "symbols": [
-    "STZ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T12:32:47Z",
-   "news_id": 133014658,
-   "headline": "Barclays Upgrades Viasat to Overweight, Raises Price Target to $100",
-   "url": "https://www.streetinsider.com/news.php?id=27409938&classic=1",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VSAT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T12:32:45Z",
-   "news_id": 133014657,
-   "headline": "Morgan Stanley Initiates Casey's General Stores at Equalweight With $780 Price Target",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-initiates-casey-s-general-stores-at-equalweight-with-780-price-target-ce7851dedc89f424",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CASY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T12:32:43Z",
-   "news_id": 133014656,
-   "headline": "JPMorgan Adjusts Price Target on Kroger to $72 From $62",
-   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-kroger-to-72-from-62-ce7851dedd80f322",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KR"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-11-30T12:32:43Z",
    "news_id": 133014655,
@@ -5762,6 +5570,193 @@
     "LTM"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-11-30T21:33:12Z",
+   "news_id": 133431946,
+   "headline": "AppLovin to Participate in UBS Global Technology & AI Conference",
+   "url": "https://newsfilter.io/articles/applovin-to-participate-at-the-ubs-global-technology-and-ai-conference-c17421079b5555ec98d5fc2a6764bbd8",
+   "source": "fiscal.ai",
+   "symbols": [
+    "APP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T21:33:12Z",
+   "news_id": 133431945,
+   "headline": "Wedbush Names AppLovin a Top Media and Entertainment Stock for 2027",
+   "url": "https://www.marketscreener.com/news/applovin-take-two-imax-named-top-media-entertainment-stocks-for-2027-by-wedbush-ce7851ded088f327",
+   "source": "fiscal.ai",
+   "symbols": [
+    "APP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T21:32:24Z",
+   "news_id": 133430923,
+   "headline": "DoorDash Reports Surge in Late-Night Orders During 'GTA 6' Launch",
+   "url": "https://www.moomoo.com/hans/news/post/1006173770/launch-of-gta-6-was-so-big-it-kept-people",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DASH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T21:32:04Z",
+   "news_id": 133430922,
+   "headline": "Google DeepMind Attributes AI Advances to Recursive Self-Improvement",
+   "url": "https://www.moomoo.com/stock/GOOG-US?chain_id=Name1K9-3FXPhg.1lgr7c0&global_content=%7B%22promote_id%22%3A%22%22%2C%22sub_promote_id%22%3A64%2C%22subpromote_id%22%3A%22%22%2C%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Fnewbie-102471610-102471610%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GOOG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T21:31:55Z",
+   "news_id": 133429902,
+   "headline": "Welltower September 2027 Options Begin Trading",
+   "url": "https://www.stockoptionschannel.com/article/202611/welltower-well-september-2027-options-240-put-and-270-covered-call-well-WELL11302026optn.htm/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "WELL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T21:31:54Z",
+   "news_id": 133429901,
+   "headline": "Hetero Begins Shipping Generic Lenacapavir to Africa",
+   "url": "https://www.africatradenews.com/news/zambia-hetero-launches-generic-hiv-prevention-drug-also-targeting-uganda-and-zimbabwe",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GILD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T21:31:54Z",
+   "news_id": 133429900,
+   "headline": "Gilead Sciences CEO Participates in National AIDS Memorial Gala",
+   "url": "https://www.einpresswire.com/article/959714601/mayor-daniel-lurie-scott-wiener-and-gilead-ceo-daniel-o-day-to-join-national-aids-memorial-for-light-in-the-grove",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GILD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T21:31:49Z",
+   "news_id": 133429899,
+   "headline": "Northrop Grumman Elects Ben Davies as President of Aeronautics Systems",
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3412468/189/en/ben-davies-elected-corporate-vice-president-and-president-of-aeronautics-systems-sector-tom-jones-to-retire.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NOC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T21:31:49Z",
+   "news_id": 133429898,
+   "headline": "Adobe Announces Q4 and Fiscal Year 2026 Earnings Release Date",
+   "url": "https://www.businesswire.com/newsroom/subject/earnings",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ADBE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T21:31:46Z",
+   "news_id": 133429897,
+   "headline": "Dominion Energy CEO Testifies on Merger Conditions",
+   "url": "https://www.utilitydive.com/news/dominion-nextera-make-final-pitch-merger-virginia-scc/875885/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "D"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T21:31:44Z",
+   "news_id": 133429896,
+   "headline": "Kiteworks Announces Integration with ServiceNow AI Platform",
+   "url": "https://www.einpresswire.com/article/958567049/kiteworks-servicenow",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NOW"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T21:31:41Z",
+   "news_id": 133429895,
+   "headline": "Eli Lilly Updates Prescribing Information for GLP-1 Medications",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261130ny08389/parker-waichman-llp-comments-on-new-naion-vision-loss-warnings-added-to-mounjaro-zepbound-and-trulicity",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LLY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T21:31:40Z",
+   "news_id": 133429894,
+   "headline": "Apollo Funds Complete Acquisition of FORVIA's Interiors Business Group",
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3412291/0/en/forvia-completes-sale-of-interiors-to-apollo-funds-strengthening-strategic-focus-and-financial-structure-net-debt-reduction-of-1-1-billion.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "APO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T21:31:40Z",
+   "news_id": 133429893,
+   "headline": "Teamsters Organize Rallies at Amazon Facilities on Cyber Monday",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261130ph08575/amazon-teamsters-take-action-on-cyber-monday",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AMZN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T21:31:38Z",
+   "news_id": 133429892,
+   "headline": "AnywhereNow Launches Tendfor 3.21 for Microsoft Teams",
+   "url": "https://directorsclub.news/2026/11/30/anywherenow-advances-ai-to-human-customer-service-with-tendfor-3-21/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MSFT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T21:31:35Z",
+   "news_id": 133429891,
+   "headline": "SpaceX Disqualified from Pentagon's Golden Dome Missile Shield Competition",
+   "url": "https://www.moomoo.com/news/post/1006172192/market-chatter-spacex-booz-allen-firefly-eliminated-from-golden-dome",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SPCX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T21:31:35Z",
+   "news_id": 133429890,
+   "headline": "The Sherwin-Williams Company Enters Into New Credit Agreement",
+   "url": "https://newsfilter.io/articles/sherwin-williams-co-8-k-item-1-01-f7b4ae0497e250dcbc1fb4546d8e302a",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHW"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -6007,15 +6002,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-28T21:06:48Z",
-   "fetched": 14,
-   "news": 5,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 927
-  },
   {
    "t": "2026-11-28T21:07:17Z",
    "fetched": 0,
@@ -7808,10 +7794,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-11-30T21:37:18Z",
+   "fetched": 17,
+   "news": 17,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1839
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-11-30T21:22:15Z",
+ "updated_at": "2026-11-30T21:37:18Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -7824,10 +7819,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100606.66,
+  "equity": 100535.0,
   "cash": 65133.01,
   "last_equity": 100173.58505819232,
-  "buying_power": 351598.77
+  "buying_power": 351399.17
  },
  "pending": 0,
  "positions": [
@@ -7847,10 +7842,10 @@
    "crypto": false,
    "qty": 869.987910189,
    "avg_entry_price": 5.79,
-   "current_price": 5.789,
-   "market_value": 5036.360012,
-   "unrealized_pl": -0.869988,
-   "unrealized_plpc": -0.00017,
+   "current_price": 5.79,
+   "market_value": 5037.23,
+   "unrealized_pl": 0.0,
+   "unrealized_plpc": 0.0,
    "opened_at": "2026-11-30T14:37:19Z"
   },
   {
@@ -7858,10 +7853,10 @@
    "crypto": false,
    "qty": 29.926382953,
    "avg_entry_price": 166.24662,
-   "current_price": 171.29,
-   "market_value": 5126.090136,
-   "unrealized_pl": 150.930121,
-   "unrealized_plpc": 0.03034,
+   "current_price": 170.69,
+   "market_value": 5108.134306,
+   "unrealized_pl": 132.974291,
+   "unrealized_plpc": 0.02673,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7880,10 +7875,10 @@
    "crypto": false,
    "qty": 12.823418732,
    "avg_entry_price": 387.974541,
-   "current_price": 412.37,
-   "market_value": 5287.993183,
-   "unrealized_pl": 312.833186,
-   "unrealized_plpc": 0.06288,
+   "current_price": 412.2,
+   "market_value": 5285.813201,
+   "unrealized_pl": 310.653204,
+   "unrealized_plpc": 0.06244,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7891,10 +7886,10 @@
    "crypto": false,
    "qty": 74.230046247,
    "avg_entry_price": 67.023534,
-   "current_price": 66.04,
-   "market_value": 4902.152254,
-   "unrealized_pl": -73.007774,
-   "unrealized_plpc": -0.01467,
+   "current_price": 65.84,
+   "market_value": 4887.306245,
+   "unrealized_pl": -87.853783,
+   "unrealized_plpc": -0.01766,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7902,10 +7897,10 @@
    "crypto": false,
    "qty": 376.620741862,
    "avg_entry_price": 13.21,
-   "current_price": 13.8,
-   "market_value": 5197.366238,
-   "unrealized_pl": 222.206238,
-   "unrealized_plpc": 0.04466,
+   "current_price": 13.7003,
+   "market_value": 5159.81715,
+   "unrealized_pl": 184.65715,
+   "unrealized_plpc": 0.03712,
    "opened_at": "2026-11-27T14:37:21Z"
   }
  ]
