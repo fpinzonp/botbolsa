@@ -2423,42 +2423,13 @@
   {
    "t": "2026-11-30T21:52:15Z",
    "v": 100549.24
+  },
+  {
+   "t": "2026-11-30T22:07:16Z",
+   "v": 100582.21
   }
  ],
  "decisions": [
-  {
-   "t": "2026-11-30T12:32:43Z",
-   "news_id": 133014655,
-   "headline": "Guggenheim Adjusts Price Target on Kroger to $75 From $68",
-   "url": "https://www.marketscreener.com/news/guggenheim-adjusts-price-target-on-kroger-to-75-from-68-ce7851dedc8bf42c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T12:32:43Z",
-   "news_id": 133014654,
-   "headline": "DA Davidson Adjusts Price Target on Genuine Parts to $157 From $170",
-   "url": "https://www.marketscreener.com/news/da-davidson-adjusts-price-target-on-genuine-parts-to-157-from-170-ce7851dedc8bf427",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GPC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T12:32:43Z",
-   "news_id": 133014653,
-   "headline": "Scotiabank Downgrades SmartStop Self Storage REIT to Sector Underperform",
-   "url": "https://www.marketscreener.com/news/scotiabank-downgrades-smartstop-self-storage-reit-to-sector-underperform-from-sector-perform-38-pr-ce7851dedc81f62d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SMA"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-11-30T12:32:40Z",
    "news_id": 133014652,
@@ -5761,6 +5732,39 @@
     "SHW"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-11-30T22:02:17Z",
+   "news_id": 133461630,
+   "headline": "Barclays Downgrades Iridium Communications to Equalweight",
+   "url": "https://www.marketscreener.com/news/barclays-downgrades-iridium-communications-to-equalweight-from-overweight-price-target-is-46-ce7851dedc80ff25",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BCS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T22:01:48Z",
+   "news_id": 133460598,
+   "headline": "Novo Resources Corp. Publishes 2026 Sustainability Report",
+   "url": "https://www.morningstar.com/news/globe-newswire/9886978/novo-resources-releases-2026-sustainability-report-highlighting-commitment-to-integrity-people-and-the-environment",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-11-30T22:01:24Z",
+   "news_id": 133460591,
+   "headline": "HSBC Holdings plc Discloses Issued Share Capital and Voting Rights",
+   "url": "https://www.moomoo.com/news/post/1006157353/hsbc-holdings-hsbcus-disclosed-its-issued-share-capital-of-approximately",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HSBC"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -6006,15 +6010,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-28T21:22:14Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-28T21:37:15Z",
    "fetched": 0,
@@ -7807,10 +7802,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-11-30T22:07:16Z",
+   "fetched": 10,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 753
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-11-30T21:52:15Z",
+ "updated_at": "2026-11-30T22:07:16Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -7823,10 +7827,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100549.24,
+  "equity": 100582.21,
   "cash": 65133.01,
   "last_equity": 100173.58505819232,
-  "buying_power": 351441.49
+  "buying_power": 351512.01
  },
  "pending": 0,
  "positions": [
@@ -7846,10 +7850,10 @@
    "crypto": false,
    "qty": 869.987910189,
    "avg_entry_price": 5.79,
-   "current_price": 5.79,
-   "market_value": 5037.23,
-   "unrealized_pl": 0.0,
-   "unrealized_plpc": 0.0,
+   "current_price": 5.82,
+   "market_value": 5063.329637,
+   "unrealized_pl": 26.099637,
+   "unrealized_plpc": 0.00518,
    "opened_at": "2026-11-30T14:37:19Z"
   },
   {
@@ -7857,10 +7861,10 @@
    "crypto": false,
    "qty": 29.926382953,
    "avg_entry_price": 166.24662,
-   "current_price": 170.8357,
-   "market_value": 5112.49458,
-   "unrealized_pl": 137.334565,
-   "unrealized_plpc": 0.0276,
+   "current_price": 170.7,
+   "market_value": 5108.43357,
+   "unrealized_pl": 133.273555,
+   "unrealized_plpc": 0.02679,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7879,10 +7883,10 @@
    "crypto": false,
    "qty": 12.823418732,
    "avg_entry_price": 387.974541,
-   "current_price": 411.961,
-   "market_value": 5282.748404,
-   "unrealized_pl": 307.588407,
-   "unrealized_plpc": 0.06182,
+   "current_price": 412.05,
+   "market_value": 5283.889689,
+   "unrealized_pl": 308.729692,
+   "unrealized_plpc": 0.06205,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7890,10 +7894,10 @@
    "crypto": false,
    "qty": 74.230046247,
    "avg_entry_price": 67.023534,
-   "current_price": 65.61,
-   "market_value": 4870.233334,
-   "unrealized_pl": -104.926694,
-   "unrealized_plpc": -0.02109,
+   "current_price": 65.7419,
+   "market_value": 4880.024277,
+   "unrealized_pl": -95.135751,
+   "unrealized_plpc": -0.01912,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
