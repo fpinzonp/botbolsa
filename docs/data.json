@@ -2751,117 +2751,13 @@
   {
    "t": "2026-12-01T17:52:25Z",
    "v": 101869.13
+  },
+  {
+   "t": "2026-12-01T18:07:16Z",
+   "v": 101811.16
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-01T10:01:58Z",
-   "news_id": 133659944,
-   "headline": "JD.com to Delist CECONOMY from Frankfurt Stock Exchange",
-   "url": "https://www.marketscreener.com/news/jd-com-to-delist-ceconomy-on-germany-s-frankfurt-stock-exchange-ce7851dfdb80f622",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T10:01:31Z",
-   "news_id": 133659939,
-   "headline": "Schneider Electric and Veolia Announce Strategic Partnership for Data Center Liquid Cooling",
-   "url": "https://www.morningstar.com/news/globe-newswire/9887257/schneider-electric-and-veolia-announce-partnership-to-advance-lifecycle-services-for-data-center-liquid-cooling",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SU"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T10:01:27Z",
-   "news_id": 133659936,
-   "headline": "Air Liquide Completes Acquisition of Lumiar Healthcare in Brazil",
-   "url": "https://www.abcbourse.com/marches/air-liquide-renforce-sa-division-sante-en-amerique-latine-avec-le-rachat-de-lumi_706902",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T10:01:25Z",
-   "news_id": 133659935,
-   "headline": "Deutsche Bank Acts as Joint Bookrunner for Heimstaden Bostad's EUR 350 Million Hybrid Note Issuance",
-   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412632/0/en/heimstaden-bostad-ab-publ-issues-eur-350-million-perpetual-hybrid-notes.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T10:01:24Z",
-   "news_id": 133659934,
-   "headline": "TotalEnergies and RWE Complete Share Swap for 5 GW German Offshore Wind Hub",
-   "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TTE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T11:02:47Z",
-   "news_id": 133682164,
-   "headline": "JPMorgan and Citigroup Adjust Price Targets on Accenture",
-   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-accenture-to-265-from-242-ce7851dfda81ff27",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ACN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T11:02:31Z",
-   "news_id": 133682163,
-   "headline": "SK Hynix Denies Finalized Decision on US DRAM Plant Project",
-   "url": "https://www.marketscreener.com/news/sk-hynix-says-no-decision-finalized-on-us-dram-plant-project-ce7851dfda80f32c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SKHY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T11:01:59Z",
-   "news_id": 133681791,
-   "headline": "VinFast Auto to Acquire Manufacturing Facility in Mexico for $370 Million",
-   "url": "https://www.marketscreener.com/news/vinfast-auto-to-buy-nissan-mercedes-mexico-plant-for-370-million-ce7851dfda8bf326",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VFS"
-   ],
-   "signals": [
-    {
-     "symbol": "VFS",
-     "action": "buy",
-     "confidence": 0.72,
-     "impact": "medium",
-     "rationale": "La adquisición de una planta en México por $370 M amplía la capacidad productiva de VinFast, lo que puede impulsar su crecimiento de ventas y mejorar la percepción del mercado en el corto plazo.",
-     "outcome": "Ignorada: confianza 72% < 75%"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-01T11:01:33Z",
-   "news_id": 133681789,
-   "headline": "Seagate Releases Inaugural State of Data Value Report",
-   "url": "https://newsfilter.io/articles/seagates-inaugural-2026-state-of-data-valuetm-report-reveals-a-costly-gap-9819fd3fac0d5ed79244044135188d6c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "STX"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-01T11:01:29Z",
    "news_id": 133681788,
@@ -6080,6 +5976,105 @@
     "BORR"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-01T18:03:32Z",
+   "news_id": 134120563,
+   "headline": "Jazz Pharmaceuticals to Present Data at 68th ASH Annual Meeting",
+   "url": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-to-present-ziihera-zanidatamab-hrii-research-alongside-real-world-evidence-highlighting-unmet-needs-in-metastatic-breast-cancer-at-sabcs-2026-302953756.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JAZZ"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T18:03:16Z",
+   "news_id": 134120561,
+   "headline": "JPMorgan Lowers Computacenter Price Target, Maintains Overweight Rating",
+   "url": "https://www.marketscreener.com/news/jpmorgan-lowers-computacenter-pt-affirms-overweight-rating-ce7851dfdf89f022",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CCC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T18:03:06Z",
+   "news_id": 134120559,
+   "headline": "Sanofi Considers Bond Sale to Refinance $35 Billion Bridge Loan",
+   "url": "https://www.marketscreener.com/news/sanofi-weighs-bond-sale-to-refinance-35-billion-bridge-loan-for-insmed-deal-ce7851dfd18af425",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SNY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T18:03:02Z",
+   "news_id": 134120558,
+   "headline": "JPMorgan Boosts IAG Price Target and Maintains Overweight Rating",
+   "url": "https://www.marketscreener.com/news/jpmorgan-boosts-iag-pt-maintains-overweight-rating-ce7851dfdf88f425",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IAG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T18:02:31Z",
+   "news_id": 134118973,
+   "headline": "Bernstein Maintains 'Market-Perform' Rating on easyJet",
+   "url": "https://www.comdirect.de/inf/news/detail.html?ID_NEWS=1170332430",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EZJ"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T18:02:23Z",
+   "news_id": 134118967,
+   "headline": "Siemens Energy Rebrands as Omterra",
+   "url": "https://energydigital.com/news/omterra-siemens-energy-gamesa-officially-rebrand-today",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ENR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T18:02:22Z",
+   "news_id": 134118966,
+   "headline": "TotalEnergies to Assume Operatorship of Lang Lebah and B14 Gas Fields in Malaysia",
+   "url": "https://energy.asia/petronas-partners-sign-farm-out-agreements-for-sarawak-offshore-fields/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TTE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T18:02:22Z",
+   "news_id": 134118964,
+   "headline": "Birkenstock to Open New Store at Desert Hills Premium Outlets Expansion",
+   "url": "https://www.prnewswire.com/news-releases/simon-announces-expansion-of-desert-hills-premium-outlets-unifying-californias-iconic-collection-of-luxury-outlet-stores-302954178.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BIRK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T18:02:22Z",
+   "news_id": 134118963,
+   "headline": "Ryanair Marks 20-Year Milestone at Perugia Airport",
+   "url": "https://www.milanofinanza.it/mfnewswires/ryanair-4-mln-di-passeggeri-trasportati-in-20-anni-di-operativita-a-perugia-202612011212019170",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RYAAY"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -6335,15 +6330,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-29T17:22:14Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-29T17:37:15Z",
    "fetched": 0,
@@ -8136,10 +8122,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-01T18:07:16Z",
+   "fetched": 21,
+   "news": 9,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1218
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-01T17:52:25Z",
+ "updated_at": "2026-12-01T18:07:16Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -8152,10 +8147,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101869.13,
+  "equity": 101811.16,
   "cash": 70683.09,
   "last_equity": 100505.49465302132,
-  "buying_power": 365710.9
+  "buying_power": 365557.56
  },
  "pending": 0,
  "positions": [
@@ -8164,10 +8159,10 @@
    "crypto": false,
    "qty": 96.179141812,
    "avg_entry_price": 51.97,
-   "current_price": 52.89,
-   "market_value": 5086.91481,
-   "unrealized_pl": 88.48481,
-   "unrealized_plpc": 0.0177,
+   "current_price": 52.68,
+   "market_value": 5066.717191,
+   "unrealized_pl": 68.287191,
+   "unrealized_plpc": 0.01366,
    "opened_at": "2026-11-27T17:07:17Z"
   },
   {
@@ -8175,10 +8170,10 @@
    "crypto": false,
    "qty": 29.926382953,
    "avg_entry_price": 166.24662,
-   "current_price": 179.09,
-   "market_value": 5359.515923,
-   "unrealized_pl": 384.355908,
-   "unrealized_plpc": 0.07725,
+   "current_price": 178.84,
+   "market_value": 5352.034327,
+   "unrealized_pl": 376.874312,
+   "unrealized_plpc": 0.07575,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8186,10 +8181,10 @@
    "crypto": false,
    "qty": 5.077693573,
    "avg_entry_price": 984.389847,
-   "current_price": 978.665,
-   "market_value": 4969.360981,
-   "unrealized_pl": -29.069018,
-   "unrealized_plpc": -0.00582,
+   "current_price": 976.36,
+   "market_value": 4957.656897,
+   "unrealized_pl": -40.773102,
+   "unrealized_plpc": -0.00816,
    "opened_at": "2026-11-27T16:07:16Z"
   },
   {
@@ -8197,10 +8192,10 @@
    "crypto": false,
    "qty": 12.823418732,
    "avg_entry_price": 387.974541,
-   "current_price": 423.285,
-   "market_value": 5427.960798,
-   "unrealized_pl": 452.800801,
-   "unrealized_plpc": 0.09101,
+   "current_price": 422.41,
+   "market_value": 5416.740307,
+   "unrealized_pl": 441.58031,
+   "unrealized_plpc": 0.08876,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8208,10 +8203,10 @@
    "crypto": false,
    "qty": 74.230046247,
    "avg_entry_price": 67.023534,
-   "current_price": 65.6574,
-   "market_value": 4873.751838,
-   "unrealized_pl": -101.40819,
-   "unrealized_plpc": -0.02038,
+   "current_price": 65.685,
+   "market_value": 4875.800588,
+   "unrealized_pl": -99.35944,
+   "unrealized_plpc": -0.01997,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8219,10 +8214,10 @@
    "crypto": false,
    "qty": 376.620741862,
    "avg_entry_price": 13.21,
-   "current_price": 14.52,
-   "market_value": 5468.533172,
-   "unrealized_pl": 493.373172,
-   "unrealized_plpc": 0.09917,
+   "current_price": 14.495,
+   "market_value": 5459.117653,
+   "unrealized_pl": 483.957653,
+   "unrealized_plpc": 0.09727,
    "opened_at": "2026-11-27T14:37:21Z"
   }
  ]
