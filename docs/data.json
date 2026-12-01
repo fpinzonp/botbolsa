@@ -2635,75 +2635,13 @@
   {
    "t": "2026-12-01T10:52:17Z",
    "v": 101194.86
+  },
+  {
+   "t": "2026-12-01T11:07:17Z",
+   "v": 101208.1
   }
  ],
  "decisions": [
-  {
-   "t": "2026-11-30T16:01:32Z",
-   "news_id": 133128727,
-   "headline": "eGain integrates AI Knowledge Hub with Amazon Bedrock and Amazon Quick",
-   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411800/0/en/egain-brings-trusted-knowledge-to-amazon-quick-and-amazon-bedrock.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AMZN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T16:01:31Z",
-   "news_id": 133128726,
-   "headline": "Serve Robotics Expands Collaboration with NVIDIA",
-   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411879/0/en/serve-robotics-advances-physical-ai-services-with-nvidia.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NVDA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T16:32:04Z",
-   "news_id": 133151924,
-   "headline": "Barclays Upgrades ViaSat to Overweight",
-   "url": "https://www.streetinsider.com/news.php?id=27409938&classic=1",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BCS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T16:32:04Z",
-   "news_id": 133151923,
-   "headline": "Barclays Maintains Buy Rating on Synopsys",
-   "url": "https://www.moomoo.com/news/post/1006123992/barclays-maintains-synopsys-snpsus-with-buy-rating-maintains-target-price",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BCS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T16:32:01Z",
-   "news_id": 133151918,
-   "headline": "Evotec SE Announces Total Voting Rights",
-   "url": "https://www.placera.se/pressmeddelanden/evotec-evotec-se-release-according-to-article-41-of-the-wphg-the-german-securities-trading-act-with-the-objective-of-europe-wide-distribution-20261130",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EVO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T16:31:56Z",
-   "news_id": 133151129,
-   "headline": "SOPHiA GENETICS and MGI Tech Launch Streamlined Genomic Workflow at Haemalab",
-   "url": "https://www.prnewswire.com/news-releases/sophia-genetics-and-mgi-tech-bring-a-streamlined-sequencing-workflow-to-haemalab-for-patients-with-blood-cancers-302952578.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SOPH"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-11-30T16:31:54Z",
    "news_id": 133151127,
@@ -5937,6 +5875,81 @@
     "TTE"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-01T11:02:47Z",
+   "news_id": 133682164,
+   "headline": "JPMorgan and Citigroup Adjust Price Targets on Accenture",
+   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-accenture-to-265-from-242-ce7851dfda81ff27",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ACN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T11:02:31Z",
+   "news_id": 133682163,
+   "headline": "SK Hynix Denies Finalized Decision on US DRAM Plant Project",
+   "url": "https://www.marketscreener.com/news/sk-hynix-says-no-decision-finalized-on-us-dram-plant-project-ce7851dfda80f32c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SKHY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T11:01:59Z",
+   "news_id": 133681791,
+   "headline": "VinFast Auto to Acquire Manufacturing Facility in Mexico for $370 Million",
+   "url": "https://www.marketscreener.com/news/vinfast-auto-to-buy-nissan-mercedes-mexico-plant-for-370-million-ce7851dfda8bf326",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VFS"
+   ],
+   "signals": [
+    {
+     "symbol": "VFS",
+     "action": "buy",
+     "confidence": 0.72,
+     "impact": "medium",
+     "rationale": "La adquisición de una planta en México por $370 M amplía la capacidad productiva de VinFast, lo que puede impulsar su crecimiento de ventas y mejorar la percepción del mercado en el corto plazo.",
+     "outcome": "Ignorada: confianza 72% < 75%"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-01T11:01:33Z",
+   "news_id": 133681789,
+   "headline": "Seagate Releases Inaugural State of Data Value Report",
+   "url": "https://newsfilter.io/articles/seagates-inaugural-2026-state-of-data-valuetm-report-reveals-a-costly-gap-9819fd3fac0d5ed79244044135188d6c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "STX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T11:01:29Z",
+   "news_id": 133681788,
+   "headline": "Bunnings to Implement Facial Recognition Technology for Security",
+   "url": "https://michaelwest.com.au/bunnings-to-scan-shoppers-with-facial-recognition-tech/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "WES"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T11:01:24Z",
+   "news_id": 133681787,
+   "headline": "Shell plc Reports Total Voting Rights and Capital",
+   "url": "https://www.manilatimes.net/2026/12/01/tmt-newswire/globenewswire/voting-rights-and-capital/2480820",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHEL"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -6182,15 +6195,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-29T10:12:39Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-29T10:22:15Z",
    "fetched": 0,
@@ -7983,10 +7987,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-01T11:07:17Z",
+   "fetched": 9,
+   "news": 6,
+   "signals": 1,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1162
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-01T10:52:17Z",
+ "updated_at": "2026-12-01T11:07:17Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -7999,10 +8012,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101194.86,
+  "equity": 101208.1,
   "cash": 65132.57,
   "last_equity": 100505.49465302132,
-  "buying_power": 357248.86
+  "buying_power": 357284.08
  },
  "pending": 0,
  "positions": [
@@ -8022,10 +8035,10 @@
    "crypto": false,
    "qty": 869.987910189,
    "avg_entry_price": 5.79,
-   "current_price": 6.07,
-   "market_value": 5280.826615,
-   "unrealized_pl": 243.596615,
-   "unrealized_plpc": 0.04836,
+   "current_price": 6.0792,
+   "market_value": 5288.830504,
+   "unrealized_pl": 251.600504,
+   "unrealized_plpc": 0.04995,
    "opened_at": "2026-11-30T14:37:19Z"
   },
   {
@@ -8033,10 +8046,10 @@
    "crypto": false,
    "qty": 29.926382953,
    "avg_entry_price": 166.24662,
-   "current_price": 171.4,
-   "market_value": 5129.382038,
-   "unrealized_pl": 154.222023,
-   "unrealized_plpc": 0.031,
+   "current_price": 171.2,
+   "market_value": 5123.396762,
+   "unrealized_pl": 148.236747,
+   "unrealized_plpc": 0.0298,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8055,10 +8068,10 @@
    "crypto": false,
    "qty": 12.823418732,
    "avg_entry_price": 387.974541,
-   "current_price": 414.85,
-   "market_value": 5319.795261,
-   "unrealized_pl": 344.635264,
-   "unrealized_plpc": 0.06927,
+   "current_price": 415.0304,
+   "market_value": 5322.108606,
+   "unrealized_pl": 346.948609,
+   "unrealized_plpc": 0.06974,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8066,10 +8079,10 @@
    "crypto": false,
    "qty": 74.230046247,
    "avg_entry_price": 67.023534,
-   "current_price": 66.06,
-   "market_value": 4903.636855,
-   "unrealized_pl": -71.523173,
-   "unrealized_plpc": -0.01438,
+   "current_price": 66.18,
+   "market_value": 4912.544461,
+   "unrealized_pl": -62.615567,
+   "unrealized_plpc": -0.01259,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
