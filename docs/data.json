@@ -2703,53 +2703,13 @@
   {
    "t": "2026-12-01T14:52:19Z",
    "v": 101619.35
+  },
+  {
+   "t": "2026-12-01T15:07:20Z",
+   "v": 101553.57
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-01T00:01:39Z",
-   "news_id": 133598128,
-   "headline": "Wells Fargo Initiates Coverage of FedEx Freight",
-   "url": "https://www.barchart.com/story/news/9064044/why-wells-fargo-is-betting-on-32-upside-in-fedex-freight-stock",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WFC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T00:01:28Z",
-   "news_id": 133598127,
-   "headline": "Bank of America Downgrades Coca-Cola FEMSA to Neutral",
-   "url": "https://www.finanznachrichten.de/nachrichten-aktien/bank-of-america-corporation.htm",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KOF"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T01:02:39Z",
-   "news_id": 133598988,
-   "headline": "TD Cowen Initiates Coverage of Prenetics Global with Buy Rating",
-   "url": "https://www.marketscreener.com/news/td-cowen-initiates-prenetics-global-at-buy-with-15-price-target-ce7851dedf8df22c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PRE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T01:02:30Z",
-   "news_id": 133598987,
-   "headline": "BNP Paribas Downgrades WeRide to Neutral",
-   "url": "https://www.marketscreener.com/news/bnp-paribas-downgrades-weride-to-neutral-from-outperform-price-target-is-3-50-ce7851dede8afe22",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WRD"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-01T01:02:08Z",
    "news_id": 133598984,
@@ -6023,6 +5983,50 @@
     "MD"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-01T15:02:04Z",
+   "news_id": 133857026,
+   "headline": "Shell Unit Begins Water Injection Operations at Vito Field",
+   "url": "https://www.marketscreener.com/news/shell-unit-begins-water-injection-operations-to-boost-oil-recovery-at-vito-field-in-gulf-of-mexico-ce7851dfdf81ff21",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHEL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T15:02:04Z",
+   "news_id": 133857025,
+   "headline": "Shell plc Executes Share Buy-Back Transactions",
+   "url": "https://newsfilter.io/articles/transaction-in-own-shares-815e4610a9ab562bb6defafe44ceb4c1",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHEL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T15:01:26Z",
+   "news_id": 133855669,
+   "headline": "BBB National Programs NAD Issues Decision on Based Bodyworks Claims Following Unilever Challenge",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3413068/0/en/national-advertising-division-finds-certain-based-bodyworks-claims-supported-recommends-disclosure-of-material-connections-and-incentivized-reviews.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T15:01:21Z",
+   "news_id": 133855668,
+   "headline": "Accenture Schedules First-Quarter Fiscal 2027 Earnings Conference Call",
+   "url": "https://www.businesswire.com/newsroom/subject/earnings",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ACN"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -6268,15 +6272,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-29T14:22:21Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-29T14:37:15Z",
    "fetched": 0,
@@ -8069,10 +8064,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-01T15:07:20Z",
+   "fetched": 6,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 851
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-01T14:52:19Z",
+ "updated_at": "2026-12-01T15:07:20Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -8085,10 +8089,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101619.35,
+  "equity": 101553.57,
   "cash": 65132.57,
   "last_equity": 100505.49465302132,
-  "buying_power": 358409.34
+  "buying_power": 358216.41
  },
  "pending": 0,
  "positions": [
@@ -8097,10 +8101,10 @@
    "crypto": false,
    "qty": 96.179141812,
    "avg_entry_price": 51.97,
-   "current_price": 53.05,
-   "market_value": 5102.303473,
-   "unrealized_pl": 103.873473,
-   "unrealized_plpc": 0.02078,
+   "current_price": 52.81,
+   "market_value": 5079.220479,
+   "unrealized_pl": 80.790479,
+   "unrealized_plpc": 0.01616,
    "opened_at": "2026-11-27T17:07:17Z"
   },
   {
@@ -8108,10 +8112,10 @@
    "crypto": false,
    "qty": 869.987910189,
    "avg_entry_price": 5.79,
-   "current_price": 6.29,
-   "market_value": 5472.223955,
-   "unrealized_pl": 434.993955,
-   "unrealized_plpc": 0.08636,
+   "current_price": 6.22,
+   "market_value": 5411.324801,
+   "unrealized_pl": 374.094801,
+   "unrealized_plpc": 0.07427,
    "opened_at": "2026-11-30T14:37:19Z"
   },
   {
@@ -8119,10 +8123,10 @@
    "crypto": false,
    "qty": 29.926382953,
    "avg_entry_price": 166.24662,
-   "current_price": 175.8,
-   "market_value": 5261.058123,
-   "unrealized_pl": 285.898108,
-   "unrealized_plpc": 0.05747,
+   "current_price": 177.085,
+   "market_value": 5299.513525,
+   "unrealized_pl": 324.35351,
+   "unrealized_plpc": 0.06519,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8130,10 +8134,10 @@
    "crypto": false,
    "qty": 5.077693573,
    "avg_entry_price": 984.389847,
-   "current_price": 979.92,
-   "market_value": 4975.733486,
-   "unrealized_pl": -22.696513,
-   "unrealized_plpc": -0.00454,
+   "current_price": 981.18,
+   "market_value": 4982.13138,
+   "unrealized_pl": -16.298619,
+   "unrealized_plpc": -0.00326,
    "opened_at": "2026-11-27T16:07:16Z"
   },
   {
@@ -8141,10 +8145,10 @@
    "crypto": false,
    "qty": 12.823418732,
    "avg_entry_price": 387.974541,
-   "current_price": 417.5882,
-   "market_value": 5354.908346,
-   "unrealized_pl": 379.748349,
-   "unrealized_plpc": 0.07633,
+   "current_price": 418.44,
+   "market_value": 5365.831334,
+   "unrealized_pl": 390.671337,
+   "unrealized_plpc": 0.07852,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8152,10 +8156,10 @@
    "crypto": false,
    "qty": 74.230046247,
    "avg_entry_price": 67.023534,
-   "current_price": 65.39,
-   "market_value": 4853.902724,
-   "unrealized_pl": -121.257304,
-   "unrealized_plpc": -0.02437,
+   "current_price": 65.518,
+   "market_value": 4863.40417,
+   "unrealized_pl": -111.755858,
+   "unrealized_plpc": -0.02246,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8163,10 +8167,10 @@
    "crypto": false,
    "qty": 376.620741862,
    "avg_entry_price": 13.21,
-   "current_price": 14.515,
-   "market_value": 5466.650068,
-   "unrealized_pl": 491.490068,
-   "unrealized_plpc": 0.09879,
+   "current_price": 14.39,
+   "market_value": 5419.572475,
+   "unrealized_pl": 444.412475,
+   "unrealized_plpc": 0.08933,
    "opened_at": "2026-11-27T14:37:21Z"
   }
  ]
