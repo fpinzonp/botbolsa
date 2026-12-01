@@ -2475,172 +2475,13 @@
   {
    "t": "2026-12-01T00:52:14Z",
    "v": 100586.25
+  },
+  {
+   "t": "2026-12-01T01:07:18Z",
+   "v": 100594.71
   }
  ],
  "decisions": [
-  {
-   "t": "2026-11-30T14:02:30Z",
-   "news_id": 133048167,
-   "headline": "Eco (Atlantic) Oil & Gas Ltd. Welcomes ITLOS Decision Rejecting Argentina's Falklands Challenge",
-   "url": "https://newsfilter.io/articles/eco-atlantic-oil-and-gas-ltd-announces-itlos-rejects-argentinas-falklands-7b33a4e1105e5851a3d0c2c480e54af4",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EOG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:02:29Z",
-   "news_id": 133048166,
-   "headline": "Phathom Pharmaceuticals' Potential Eosinophilic Esophagitis Treatment Meets Primary, Secondary Endpoints",
-   "url": "https://www.marketscreener.com/news/phathom-pharmaceuticals-potential-eosinophilic-esophagitis-treatment-meets-primary-secondary-endpo-ce7851dedf8aff24",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PHAT"
-   ],
-   "signals": [
-    {
-     "symbol": "PHAT",
-     "action": "buy",
-     "confidence": 0.74,
-     "impact": "medium",
-     "rationale": "El tratamiento en fase 2 cumplió los criterios primarios y secundarios para la eosinofilia esofágica, ofreciendo una evidencia clínica clara que podría impulsar el precio.",
-     "outcome": "Ignorada: confianza 74% < 75%"
-    }
-   ]
-  },
-  {
-   "t": "2026-11-30T14:02:29Z",
-   "news_id": 133048165,
-   "headline": "Lantronix CEO to Participate in 15th Annual NYC Summit",
-   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411824/0/en/lantronix-ceo-to-participate-in-15th-annual-nyc-summit.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LTRX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:02:28Z",
-   "news_id": 133048164,
-   "headline": "Falco Resources Ltd. Extends Maturity of Loan with Orogen Royalties Inc.",
-   "url": "https://www.juniorminingnetwork.com/junior-miner-news/press-releases/324-tsx-venture/fpc/215647-falco-announces-extension-of-its-senior-debt-with-or-royalties-inc.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "OGN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:02:27Z",
-   "news_id": 133048162,
-   "headline": "NAVER WEBTOON Announces 'WEBTOON Pop-up Rewind' Event in Seoul",
-   "url": "https://biz.heraldcorp.com/article/10953736",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WBTN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:02:26Z",
-   "news_id": 133048161,
-   "headline": "Electrovaya Announces First Operational U.S. Deployment with Ability Tri-Modal",
-   "url": "https://www.newswire.com/news/electrovaya-batteries-power-first-janus-electric-heavy-duty-electric-22911251",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ELVA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:02:24Z",
-   "news_id": 133048158,
-   "headline": "PetroTal Provides Operational Update on Bretaña Development Drilling and Production",
-   "url": "https://www.newsfilecorp.com/release/326308/PetroTal-Updates-on-Bretaa-Development-Drilling-and-Production",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TAL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:33:15Z",
-   "news_id": 133067098,
-   "headline": "Archer Aviation Begins Midnight Air Taxi Test Flights in Los Angeles",
-   "url": "https://www.marketscreener.com/news/archer-aviation-begins-midnight-air-taxi-test-flights-in-los-angeles-ce7851dede89f025",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ACHR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:33:10Z",
-   "news_id": 133067096,
-   "headline": "Liftoff Announces 7 Million Share Secondary Offering and $20 Million Share Repurchase",
-   "url": "https://www.fidelity.com/news/article/company-news/202611300824MIDNIGHTUSEQUITY_A3762065",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LFTO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:33:09Z",
-   "news_id": 133067095,
-   "headline": "Morgan Stanley Downgrades The Progressive Corporation",
-   "url": "https://ch.marketscreener.com/boerse-nachrichten/progressive-corporation-morgan-stanley-stuft-morgan-stanley-von-neutral-auf-verkaufen-zurueck-ce7851dedf8bf02d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PGR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:33:06Z",
-   "news_id": 133067094,
-   "headline": "BofA Securities Downgrades Dycom Industries to Underperform",
-   "url": "https://www.marketscreener.com/news/bofa-securities-downgrades-dycom-industries-to-underperform-from-buy-adjusts-price-target-to-180-f-ce7851dedf8cfe22",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:33:02Z",
-   "news_id": 133067093,
-   "headline": "William O'Neill Initiates Coverage on American Healthcare REIT With Buy Rating",
-   "url": "https://www.marketscreener.com/news/william-o-neill-initiates-coverage-on-american-healthcare-reit-with-buy-rating-ce7851dedf88f521",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AHR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:33:00Z",
-   "news_id": 133067092,
-   "headline": "Glass Lewis Recommends Shareholders Vote for Vail Resorts Director Nominees",
-   "url": "https://www.marketscreener.com/news/vail-resorts-says-glass-lewis-recommends-shareholders-vote-in-favor-of-all-its-director-nominees-ce7851dedf8efe20",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MTN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:33:00Z",
-   "news_id": 133066405,
-   "headline": "Addus HomeCare Expands Credit Facility to $800 Million, Extends Maturity to 2031",
-   "url": "https://www.marketscreener.com/news/addus-homecare-expands-credit-facility-to-800-million-extends-maturity-to-2031-ce7851dedf8ffe26",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ADUS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-11-30T14:32:59Z",
    "news_id": 133066404,
@@ -5795,6 +5636,160 @@
     "KOF"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-01T01:02:39Z",
+   "news_id": 133598988,
+   "headline": "TD Cowen Initiates Coverage of Prenetics Global with Buy Rating",
+   "url": "https://www.marketscreener.com/news/td-cowen-initiates-prenetics-global-at-buy-with-15-price-target-ce7851dedf8df22c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PRE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T01:02:30Z",
+   "news_id": 133598987,
+   "headline": "BNP Paribas Downgrades WeRide to Neutral",
+   "url": "https://www.marketscreener.com/news/bnp-paribas-downgrades-weride-to-neutral-from-outperform-price-target-is-3-50-ce7851dede8afe22",
+   "source": "fiscal.ai",
+   "symbols": [
+    "WRD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T01:02:08Z",
+   "news_id": 133598984,
+   "headline": "HSBC Downgrades VNET Group, Inc. to Hold from Buy",
+   "url": "https://www.marketscreener.com/news/hsbc-downgrades-vnet-to-hold-from-buy-ce7851dede80fe25",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VNET"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T01:02:03Z",
+   "news_id": 133598980,
+   "headline": "Ascentage Pharma Receives Orphan Drug Designations for Lisaftoclax in MDS Treatment",
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3412521/0/en/ascentage-pharma-granted-orphan-drug-designations-from-u-s-fda-and-european-commission-for-lisaftoclax-in-myelodysplastic-syndrome.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AAPG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T01:01:55Z",
+   "news_id": 133598938,
+   "headline": "SpaceX Partners with Bloom Energy for $24 Billion Texas Data Center",
+   "url": "https://www.moomoo.com/stock/SPCX-US?chain_id=Name1K9-3FXPhg.1lgrsf0&global_content=%7B%22promote_id%22%3A%22%22%2C%22sub_promote_id%22%3A64%2C%22subpromote_id%22%3A%22%22%2C%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Ftrytosaveabit-73291763%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SPCX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T01:01:47Z",
+   "news_id": 133598934,
+   "headline": "Cartrack Surpasses Three Million Global Subscribers",
+   "url": "https://www.businesswire.com/newsroom/industry/automotive",
+   "source": "fiscal.ai",
+   "symbols": [
+    "KARO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T01:01:46Z",
+   "news_id": 133598933,
+   "headline": "Cheche Group Inc. Trading Halt",
+   "url": "https://newsfilter.io/articles/trading-halt-cheche-group-inc-class-a-os-ccg-volatility-trading-pause-d3c7718a837b5fe3aa30bba12883ce4b",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CCG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T01:01:45Z",
+   "news_id": 133598931,
+   "headline": "Lockheed Martin Secures $1.8 Billion Navy Contract and $47 Million Modification",
+   "url": "https://www.morningstar.com/news/dow-jones/202611308954/lockheed-martin-unit-wins-18-billion-navy-contract",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LMT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T01:01:42Z",
+   "news_id": 133598929,
+   "headline": "Patria Investimentos Acquires Majority Stake in Nubank's Headquarters",
+   "url": "https://novo2026.portaldoholanda.com.br/economia/patria-confirma-compra-do-predio-sede-do-nubank-alem-de-edificio-butique-no-rio",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NU"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T01:01:40Z",
+   "news_id": 133598926,
+   "headline": "Melco Resorts Subsidiary Enters Service Agreement with iRad and Proposes Revised Annual Caps",
+   "url": "https://www.moomoo.com/news/post/1006143369/melco-international-development-00200-hk-proposes-to-amend-the-annual",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MLCO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T01:01:34Z",
+   "news_id": 133598920,
+   "headline": "UnitedHealth Group Announces New Women's Health Strategy",
+   "url": "https://newsfilter.io/interviews/accelerating-whats-possible-the-intersection-of-science-innovation-and-f9a2250650ef5b7e96ef3557238964ce",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UNH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T01:01:33Z",
+   "news_id": 133598919,
+   "headline": "Securities Class Action Lawsuit Alert: UP Fintech Holding Limited (TIGR)",
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3412112/3080/en/tigr-upcoming-deadline-levi-korsinsky-alerts-up-fintech-holding-limited-stockholders-of-securities-class-action-contact-the-firm.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TIGR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T01:01:29Z",
+   "news_id": 133598917,
+   "headline": "Lotus Technology Announces US$5 Million Share Repurchase Program",
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411814/0/en/lotus-tech-announces-us-5-million-share-repurchase-program.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LOT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T01:01:16Z",
+   "news_id": 133598916,
+   "headline": "Allergan Aesthetics Announces 'Collagen Conversations' Research Findings",
+   "url": "https://www.prnewswire.com/br/comunicados-para-a-imprensa/allergan-aesthetics---percepcoes-sobre-o-colageno-na-pesquisa-collagen-conversations-302953068.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ABBV"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -6040,15 +6035,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-29T00:37:16Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-29T00:52:16Z",
    "fetched": 0,
@@ -7841,10 +7827,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-01T01:07:18Z",
+   "fetched": 36,
+   "news": 14,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1656
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-01T00:52:14Z",
+ "updated_at": "2026-12-01T01:07:18Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -7857,10 +7852,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100586.25,
+  "equity": 100594.71,
   "cash": 65133.01,
   "last_equity": 100173.58505819232,
-  "buying_power": 351532.05
+  "buying_power": 351523.27
  },
  "pending": 0,
  "positions": [
@@ -7869,10 +7864,10 @@
    "crypto": false,
    "qty": 96.179141812,
    "avg_entry_price": 51.97,
-   "current_price": 51.99,
-   "market_value": 5000.353583,
-   "unrealized_pl": 1.923583,
-   "unrealized_plpc": 0.00038,
+   "current_price": 51.3,
+   "market_value": 4933.989975,
+   "unrealized_pl": -64.440025,
+   "unrealized_plpc": -0.01289,
    "opened_at": "2026-11-27T17:07:17Z"
   },
   {
@@ -7880,10 +7875,10 @@
    "crypto": false,
    "qty": 869.987910189,
    "avg_entry_price": 5.79,
-   "current_price": 5.81,
-   "market_value": 5054.629758,
-   "unrealized_pl": 17.399758,
-   "unrealized_plpc": 0.00345,
+   "current_price": 5.8475,
+   "market_value": 5087.254305,
+   "unrealized_pl": 50.024305,
+   "unrealized_plpc": 0.00993,
    "opened_at": "2026-11-30T14:37:19Z"
   },
   {
@@ -7891,10 +7886,10 @@
    "crypto": false,
    "qty": 29.926382953,
    "avg_entry_price": 166.24662,
-   "current_price": 171.0,
-   "market_value": 5117.411485,
-   "unrealized_pl": 142.25147,
-   "unrealized_plpc": 0.02859,
+   "current_price": 170.76,
+   "market_value": 5110.229153,
+   "unrealized_pl": 135.069138,
+   "unrealized_plpc": 0.02715,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7913,10 +7908,10 @@
    "crypto": false,
    "qty": 12.823418732,
    "avg_entry_price": 387.974541,
-   "current_price": 411.88,
-   "market_value": 5281.709707,
-   "unrealized_pl": 306.54971,
-   "unrealized_plpc": 0.06162,
+   "current_price": 412.5,
+   "market_value": 5289.660227,
+   "unrealized_pl": 314.50023,
+   "unrealized_plpc": 0.06321,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7935,10 +7930,10 @@
    "crypto": false,
    "qty": 376.620741862,
    "avg_entry_price": 13.21,
-   "current_price": 13.8,
-   "market_value": 5197.366238,
-   "unrealized_pl": 222.206238,
-   "unrealized_plpc": 0.04466,
+   "current_price": 13.91,
+   "market_value": 5238.794519,
+   "unrealized_pl": 263.634519,
+   "unrealized_plpc": 0.05299,
    "opened_at": "2026-11-27T14:37:21Z"
   }
  ]
