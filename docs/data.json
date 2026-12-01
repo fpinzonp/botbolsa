@@ -2791,31 +2791,13 @@
   {
    "t": "2026-12-01T20:22:19Z",
    "v": 101962.74
+  },
+  {
+   "t": "2026-12-01T20:37:22Z",
+   "v": 101961.73
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-01T12:33:48Z",
-   "news_id": 133720388,
-   "headline": "Guggenheim Upgrades NeoGenomics to Buy From Neutral",
-   "url": "https://www.marketscreener.com/news/guggenheim-upgrades-neogenomics-to-buy-from-neutral-ce7851dfdd8cf222",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NEO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T12:33:41Z",
-   "news_id": 133720387,
-   "headline": "Knife River Acquires CalPortland Construction",
-   "url": "https://www.marketscreener.com/news/knife-river-acquires-calportland-construction-ce7851dfdc8bff20",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KNF"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-01T12:33:33Z",
    "news_id": 133720385,
@@ -6111,6 +6093,28 @@
     "SPCX"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-01T20:31:45Z",
+   "news_id": 134368829,
+   "headline": "Companhia Siderúrgica Nacional Reports Fiscal 2025 Financial Results",
+   "url": "https://www.quantisnow.com/financials/SID",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SID"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T20:31:36Z",
+   "news_id": 134368828,
+   "headline": "Sigma Lithium Repays US$100 Million Senior Secured Debt",
+   "url": "https://www.newsfilecorp.com/release/326651/Sigma-Lithium-Repays-US100-Million-Senior-Debt-Releasing-Security-and-Guarantees-ANM-and-Labor-Court-Rulings-Safeguard-Mining-Rights",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SGML"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -6376,15 +6380,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-29T19:37:16Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-29T19:52:17Z",
    "fetched": 0,
@@ -8177,10 +8172,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-01T20:37:22Z",
+   "fetched": 2,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 713
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-01T20:22:19Z",
+ "updated_at": "2026-12-01T20:37:22Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -8193,10 +8197,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101962.74,
+  "equity": 101961.73,
   "cash": 76155.39,
   "last_equity": 100505.49465302132,
-  "buying_power": 372556.86
+  "buying_power": 372545.91
  },
  "pending": 0,
  "positions": [
@@ -8205,10 +8209,10 @@
    "crypto": false,
    "qty": 96.179141812,
    "avg_entry_price": 51.97,
-   "current_price": 52.69,
-   "market_value": 5067.678982,
-   "unrealized_pl": 69.248982,
-   "unrealized_plpc": 0.01385,
+   "current_price": 52.665,
+   "market_value": 5065.274504,
+   "unrealized_pl": 66.844504,
+   "unrealized_plpc": 0.01337,
    "opened_at": "2026-11-27T17:07:17Z"
   },
   {
@@ -8216,10 +8220,10 @@
    "crypto": false,
    "qty": 29.926382953,
    "avg_entry_price": 166.24662,
-   "current_price": 182.085,
-   "market_value": 5449.14544,
-   "unrealized_pl": 473.985425,
-   "unrealized_plpc": 0.09527,
+   "current_price": 181.42,
+   "market_value": 5429.244395,
+   "unrealized_pl": 454.08438,
+   "unrealized_plpc": 0.09127,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8227,10 +8231,10 @@
    "crypto": false,
    "qty": 5.077693573,
    "avg_entry_price": 984.389847,
-   "current_price": 979.5,
-   "market_value": 4973.600855,
-   "unrealized_pl": -24.829144,
-   "unrealized_plpc": -0.00497,
+   "current_price": 981.04,
+   "market_value": 4981.420503,
+   "unrealized_pl": -17.009496,
+   "unrealized_plpc": -0.0034,
    "opened_at": "2026-11-27T16:07:16Z"
   },
   {
@@ -8238,10 +8242,10 @@
    "crypto": false,
    "qty": 12.823418732,
    "avg_entry_price": 387.974541,
-   "current_price": 421.62,
-   "market_value": 5406.609806,
-   "unrealized_pl": 431.449809,
-   "unrealized_plpc": 0.08672,
+   "current_price": 422.41,
+   "market_value": 5416.740307,
+   "unrealized_pl": 441.58031,
+   "unrealized_plpc": 0.08876,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8249,10 +8253,10 @@
    "crypto": false,
    "qty": 74.230046247,
    "avg_entry_price": 67.023534,
-   "current_price": 66.15,
-   "market_value": 4910.317559,
-   "unrealized_pl": -64.842469,
-   "unrealized_plpc": -0.01303,
+   "current_price": 66.195,
+   "market_value": 4913.657911,
+   "unrealized_pl": -61.502117,
+   "unrealized_plpc": -0.01236,
    "opened_at": "2026-11-27T14:37:21Z"
   }
  ]
