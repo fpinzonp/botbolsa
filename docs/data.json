@@ -2587,249 +2587,13 @@
   {
    "t": "2026-12-01T07:52:23Z",
    "v": 100746.74
+  },
+  {
+   "t": "2026-12-01T08:07:16Z",
+   "v": 100816.0
   }
  ],
  "decisions": [
-  {
-   "t": "2026-11-30T14:32:36Z",
-   "news_id": 133066392,
-   "headline": "Palvella Therapeutics to Ring the Nasdaq Opening Bell on December 7, 2026",
-   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411831/0/en/palvella-therapeutics-to-ring-the-nasdaq-opening-bell-on-december-7-2026.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PVLA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:32:32Z",
-   "news_id": 133066390,
-   "headline": "BofA Securities Downgrades Mid-America Apartment Communities to Neutral",
-   "url": "https://www.marketscreener.com/news/bofa-securities-downgrades-mid-america-apartment-to-neutral-from-buy-as-tough-headwinds-anticipate-ce7851dedf8dfe24",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MAA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:32:31Z",
-   "news_id": 133066389,
-   "headline": "Euronet Partners with Upgrade to Power OneCard Revolving Credit Program",
-   "url": "https://www.morningstar.com/news/globe-newswire/9884616/euronet-and-upgrade-partner-to-launch-revolving-credit-programs",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EEFT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:32:29Z",
-   "news_id": 133066388,
-   "headline": "Bitmine Immersion Technologies Reports Ethereum Holdings Reach 6.09 Million Tokens",
-   "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annonce-que-ses-avoirs-en-eth-atteignent-6-09-millions-de-jetons-et-que-ses-avoirs-totaux-en-cryptomonnaies-ainsi-quen-liquidites-et-titres-negociables-selevent-a-10-9-milliards-de-dollars-302952646.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BMNR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:32:28Z",
-   "news_id": 133066387,
-   "headline": "Citigroup Maintains Navan in Top Software Favorites List",
-   "url": "https://www.finanzen.at/nachrichten/aktien/citi-kuert-neue-software-favoriten-diese-drei-aktien-stehen-ganz-oben-1036804604",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NAVN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:32:27Z",
-   "news_id": 133066386,
-   "headline": "Legend Biotech Announces First Patient Dosed in Investigator-Initiated Trial of LB2505",
-   "url": "https://www.morningstar.com/news/globe-newswire/9886140/legend-biotech-announces-first-patient-dosed-in-investigator-initiated-trial-of-lb2505-an-investigational-bcma-targeted-in-vivo-car-t-therapy",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LEGN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:32:27Z",
-   "news_id": 133066385,
-   "headline": "Terreno Realty Corporation Announces Development Completion in Hialeah, FL",
-   "url": "https://newsfilter.io/articles/terreno-realty-corporation-announces-development-completion-in-hialeah-fl-593c2e39a88c5dd48ef89d18d0cf92e0",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TRNO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:32:24Z",
-   "news_id": 133066384,
-   "headline": "Argus Adjusts Price Target on HP to $38",
-   "url": "https://www.marketscreener.com/news/argus-adjusts-price-target-on-hp-to-38-from-34-ce7851dedf8df225",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HPQ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:32:24Z",
-   "news_id": 133066383,
-   "headline": "MARA Holdings, Inc. Completes Acquisition of Long Ridge Energy & Power LLC",
-   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411902/0/en/mara-completes-acquisition-of-long-ridge-energy-power.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MARA"
-   ],
-   "signals": [
-    {
-     "symbol": "MARA",
-     "action": "buy",
-     "confidence": 0.84,
-     "impact": "medium",
-     "rationale": "La adquisición de Long Ridge Energy por $1.52 bn expande significativamente la exposición de MARA a activos de energía renovable, lo que puede impulsar el precio en el corto plazo.",
-     "outcome": "Compra $5,037 · enviada"
-    }
-   ]
-  },
-  {
-   "t": "2026-11-30T14:32:23Z",
-   "news_id": 133066382,
-   "headline": "Bel Fuse Announces Upcoming Investor Conference Schedule for December 2026",
-   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411931/0/en/bel-fuse-announces-upcoming-conference-schedule-for-december-2026.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BELFA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:32:22Z",
-   "news_id": 133066381,
-   "headline": "Scotiabank Initiates Coverage on Laureate Education",
-   "url": "https://www.marketscreener.com/news/scotiabank-initiates-laureate-education-at-sector-outperform-ce7851dedf8df221",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BNS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:32:22Z",
-   "news_id": 133066380,
-   "headline": "Blackbaud Institute Releases Survey Findings on Charitable Tax Deduction Awareness",
-   "url": "https://www.prnewswire.com/news-releases/this-givingtuesday-a-new-survey-from-the-blackbaud-institute-shows-theres-an-untapped-incentive-for-everyday-givers-302952275.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BLKB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:32:21Z",
-   "news_id": 133066379,
-   "headline": "Cohen & Steers, Inc. Files Form 8.3 Disclosure Regarding Prologis, Inc.",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70260915-cohen-steers-capital-management-inc-form-8-3-prologis-inc-008.htm",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CNS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:32:21Z",
-   "news_id": 133066378,
-   "headline": "BofA Securities Adjusts Price Target on Albemarle to $104 From $120",
-   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-albemarle-to-104-from-120-maintains-buy-rating-ce7851dedf8dfe26",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ALB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:32:20Z",
-   "news_id": 133066377,
-   "headline": "HealthEquity Launches GLP-1 Health Reimbursement Arrangement (HRA) Solution",
-   "url": "https://newsfilter.io/articles/healthequity-introduces-glp-1-hra-with-one-card-payment-across-benefits-accounts-efe18954460e5584bed082c8a19a0943",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HQY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:32:20Z",
-   "news_id": 133066376,
-   "headline": "Guardant Health Price Target Raised to $215.00/Share From $210.00",
-   "url": "https://www.moomoo.com/hans/news/post/1006130939",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:32:20Z",
-   "news_id": 133066375,
-   "headline": "The Hanover Insurance Group, Inc. Increases Quarterly Dividend to $1.05 Per Common Share",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261130ny08079/the-hanover-insurance-group-inc-increases-quarterly-dividend-to-105-per-common-share",
-   "source": "fiscal.ai",
-   "symbols": [
-    "THG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:32:20Z",
-   "news_id": 133066374,
-   "headline": "The GEO Group, Inc. Enters Into $500 Million Accelerated Share Repurchase Agreement",
-   "url": "https://newsfilter.io/sources/entry-into-material-agreements",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GEO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:32:19Z",
-   "news_id": 133066373,
-   "headline": "Equiniti and Bullish Receive Innovation in Tokenized Equities Award",
-   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411964/0/en/equiniti-and-bullish-recognized-by-global-custodian-for-innovation-in-tokenized-equities.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BLSH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:32:18Z",
-   "news_id": 133066372,
-   "headline": "Celcuity Announces Four Poster Presentations at the 2026 San Antonio Breast Cancer Symposium",
-   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411918/0/en/celcuity-announces-multiple-presentations-at-the-2026-san-antonio-breast-cancer-symposium.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CELC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:32:16Z",
-   "news_id": 133066371,
-   "headline": "Lazard Serves as Financial Advisor in FTAI Infrastructure's Sale of Long Ridge Energy & Power",
-   "url": "https://www.quantisnow.com/insight/ftai-infrastructure-inc-filed-sec-form-8-k-completion-of-acquisition-6809113",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LAZ"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-11-30T15:01:22Z",
    "news_id": 133086503,
@@ -5898,6 +5662,237 @@
     "MDWD"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-01T08:03:40Z",
+   "news_id": 133624890,
+   "headline": "Black Sea Property Extends NOK 7.5 Million Shareholder Loan",
+   "url": "https://www.marketscreener.com/news/black-sea-property-extends-nok7-5-million-shareholder-loan-ce7851dedc8dfe21",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BSP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T08:03:40Z",
+   "news_id": 133624889,
+   "headline": "CEO Increases Holding in Tempest Security AB (publ)",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fmystiskt-rally-i-norsk-rederiaktie-2026-11-30",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TSEC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T08:03:33Z",
+   "news_id": 133624884,
+   "headline": "FX International Reports Q3 2026 Results and New Pawn Shop Partnership",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F1_e97ed934-f152-4963-a318-1c1eacf46241",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FXI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T08:03:31Z",
+   "news_id": 133624881,
+   "headline": "Ennogie Solar Group Announces Major Shareholder Notification",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_9d5bebcb-fe52-4db8-9d7b-9518ae2c3105",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ESG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T08:03:30Z",
+   "news_id": 133624878,
+   "headline": "Annexin Pharmaceuticals Confirms Positive Clinical Proof-of-Concept Data in NEXUS Study",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fhar-ar-tunnelbanans-dyraste-station-nio-ganger-dyrare-an-tensta-2026-11-30",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ANNX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T08:03:26Z",
+   "news_id": 133624873,
+   "headline": "Svenska Aerogel Participates in Redeye Technology Day 2026",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Fnyheter%2Fhostens-borsdebuter-fran-kursrusning-till-halvering-2026-11-30",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AERO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T08:03:15Z",
+   "news_id": 133624865,
+   "headline": "Moberg Pharma Board Member Fredrik Blom Purchases Shares",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_9d5bebcb-fe52-4db8-9d7b-9518ae2c3105",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MOB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T08:03:08Z",
+   "news_id": 133624860,
+   "headline": "MoonLake Immunotherapeutics Says Sonelokimab's BLA to Proceed to 'Substantive Review' in US",
+   "url": "https://www.marketscreener.com/news/moonlake-immunotherapeutics-says-sonelokimab-s-bla-to-proceed-substantive-review-in-us-ce7851dfd988f424",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MLTX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T08:03:01Z",
+   "news_id": 133624851,
+   "headline": "Erlebnis Akademie AG Reports Q3 2026 Financial Results",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-erlebnis-akademie-ag-veroeffentlicht-bericht-zum-dritten-quartal-2026-1036809517",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EAD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T08:02:48Z",
+   "news_id": 133624649,
+   "headline": "Photon Energy N.V. Updates Timeline for Independent Business Review",
+   "url": "https://www.eqs-news.com/news/corporate/photon-energy-n-v-informs-of-updated-timeline-for-completion-of-the-ibr/c6e9aa1e-b81a-4ff7-b086-2d0c69486f45_en",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PEN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T08:02:23Z",
+   "news_id": 133624616,
+   "headline": "Fasadgruppen Board Member Mikael Matts Purchases Shares",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fmystiskt-rally-i-norsk-rederiaktie-2026-11-30",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T08:02:21Z",
+   "news_id": 133624612,
+   "headline": "Paradox Interactive Initiates Voluntary Severance Program for Swedish Employees",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/paradox-interactive-startet-freiwilliges-abfindungsprogramm-fuer-schwedische-beschaeftigte-ce7851dfdb8cf721",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PDX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T08:02:20Z",
+   "news_id": 133624610,
+   "headline": "HC Wainwright & Co. Reiterates Buy Rating on Solaris Resources",
+   "url": "https://www.moomoo.com/stock/SLSR-US?chain_id=Name1K9-3FXPhg.1lgetk0&global_content=%7B%22promote_id%22%3A13764,%22sub_promote_id%22%3A39,%22f%22%3A%22www.moomoo.com%2Fus%2Fhans%2Flearn%2Fdetail-long-diagonal-bull-call-spread-102907-230865027%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SLS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T08:02:14Z",
+   "news_id": 133624606,
+   "headline": "Cavotec's Head of Strategy and M&A Increases Shareholding",
+   "url": "https://www.placera.se/telegram/cavotec-cavotecs-strategichef-erik-lyrvall-okar-sitt-aktieinnehav-20261130",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CCC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T08:02:12Z",
+   "news_id": 133624600,
+   "headline": "BankM AG Issues Research Update on electrovac AG",
+   "url": "https://app.boersengefluester.de/de/newswire/DE000A420ZL4/electrovac-ag/kaufen-27780",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EVAC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T08:02:10Z",
+   "news_id": 133624597,
+   "headline": "JPMorgan Chase & Co. Reports Change in Voting Rights in Evotec SE",
+   "url": "https://www.placera.se/pressmeddelanden/evotec-evotec-se-release-according-to-article-40-section-1-of-the-wphg-the-german-securities-trading-act-with-the-objective-of-europe-wide-distribution-20261130",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EVO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T08:02:06Z",
+   "news_id": 133624588,
+   "headline": "Intermonte Raises Target Price for Gefran",
+   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-gefran-intermonte-alza-target-price-202611301620024833",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T08:01:55Z",
+   "news_id": 133624461,
+   "headline": "Alantra Confirms Buy Rating on Mare Group",
+   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-mare-group-alantra-conferma-il-buy-202611301420014576",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ALNT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T08:01:50Z",
+   "news_id": 133624456,
+   "headline": "Ascencio SA Acquires Entre Nasas Retail Park in Spain",
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3412389/0/en/ascencio-reaches-a-new-milestone-acquisition-of-a-first-retail-park-in-spain.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ASCE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T08:01:47Z",
+   "news_id": 133624454,
+   "headline": "Landis+Gyr Responds to Activist Investor Irenic Capital Management",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/landis+gyr-aktie-steigt-konzern-reagiert-auf-forderungen-von-grossaktionar-irenic-1036809510",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LAND"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T08:01:33Z",
+   "news_id": 133624448,
+   "headline": "Pharming Announces Positive Phase II Topline Results for Leniolisib in CVID",
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3412435/0/en/pharming-reports-positive-phase-ii-topline-data-for-leniolisib-in-common-variable-immunodeficiency-cvid-with-immune-dysregulation.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PHAR"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -6143,15 +6138,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-29T07:22:18Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-29T07:37:15Z",
    "fetched": 0,
@@ -7944,10 +7930,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-01T08:07:16Z",
+   "fetched": 149,
+   "news": 21,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 2135
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-01T07:52:23Z",
+ "updated_at": "2026-12-01T08:07:16Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -7960,10 +7955,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100746.74,
+  "equity": 100816.0,
   "cash": 65133.01,
   "last_equity": 100173.58505819232,
-  "buying_power": 351903.81
+  "buying_power": 352057.39
  },
  "pending": 0,
  "positions": [
@@ -7983,10 +7978,10 @@
    "crypto": false,
    "qty": 869.987910189,
    "avg_entry_price": 5.79,
-   "current_price": 5.91,
-   "market_value": 5141.628549,
-   "unrealized_pl": 104.398549,
-   "unrealized_plpc": 0.02073,
+   "current_price": 5.96,
+   "market_value": 5185.127945,
+   "unrealized_pl": 147.897945,
+   "unrealized_plpc": 0.02936,
    "opened_at": "2026-11-30T14:37:19Z"
   },
   {
@@ -8016,10 +8011,10 @@
    "crypto": false,
    "qty": 12.823418732,
    "avg_entry_price": 387.974541,
-   "current_price": 412.66,
-   "market_value": 5291.711974,
-   "unrealized_pl": 316.551977,
-   "unrealized_plpc": 0.06363,
+   "current_price": 413.2,
+   "market_value": 5298.63662,
+   "unrealized_pl": 323.476623,
+   "unrealized_plpc": 0.06502,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8038,10 +8033,10 @@
    "crypto": false,
    "qty": 376.620741862,
    "avg_entry_price": 13.21,
-   "current_price": 14.24,
-   "market_value": 5363.079364,
-   "unrealized_pl": 387.919364,
-   "unrealized_plpc": 0.07797,
+   "current_price": 14.29,
+   "market_value": 5381.910401,
+   "unrealized_pl": 406.750401,
+   "unrealized_plpc": 0.08176,
    "opened_at": "2026-11-27T14:37:21Z"
   }
  ]
