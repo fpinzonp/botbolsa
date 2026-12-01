@@ -2459,139 +2459,13 @@
   {
    "t": "2026-11-30T23:52:28Z",
    "v": 100633.77
+  },
+  {
+   "t": "2026-12-01T00:07:17Z",
+   "v": 100657.05
   }
  ],
  "decisions": [
-  {
-   "t": "2026-11-30T14:02:58Z",
-   "news_id": 133048201,
-   "headline": "HireQuest, Inc. Files SEC Form 8-K",
-   "url": "https://www.quantisnow.com/sec-api/full-text-search",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HQI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:02:52Z",
-   "news_id": 133048197,
-   "headline": "B. Riley Adjusts Price Target on Hycroft Mining to $23 From $25, Keeps Buy Rating",
-   "url": "https://www.marketscreener.com/news/b-riley-adjusts-price-target-on-hycroft-mining-to-23-from-25-keeps-buy-rating-ce7851dedf88f324",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HYMC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:02:48Z",
-   "news_id": 133048191,
-   "headline": "Citi Trends Names Kamau Witherspoon as President",
-   "url": "https://www.marketscreener.com/news/citi-trends-names-kamau-witherspoon-as-president-ce7851dedc8efe27",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CTRN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:02:46Z",
-   "news_id": 133048186,
-   "headline": "Cantor Equity Partners I, Inc. Discloses Extension Amendment Agreement",
-   "url": "https://newsfilter.io/sources/entry-into-material-agreements",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CEPO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:02:42Z",
-   "news_id": 133048180,
-   "headline": "Wells Fargo Downgrades GoodRx to Equalweight",
-   "url": "https://www.marketscreener.com/news/wells-fargo-downgrades-goodrx-to-equalweight-from-overweight-price-target-is-2-50-ce7851dedc80f023",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GDRX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:02:40Z",
-   "news_id": 133048178,
-   "headline": "B. Riley Adjusts Adamas Trust Price Target to $5.50 From $7.50, Maintains Neutral Rating",
-   "url": "https://www.marketscreener.com/news/b-riley-adjusts-adamas-trust-price-target-to-5-50-from-7-50-maintains-neutral-rating-ce7851dedf89f422",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ADAM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:02:39Z",
-   "news_id": 133048173,
-   "headline": "Cannara Biotech Reports Record Fiscal 2026 Financial Results",
-   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411872/0/en/cannara-reports-fiscal-2026-results-with-record-revenue-and-operating-cash-flow.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LOVE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:02:37Z",
-   "news_id": 133048172,
-   "headline": "Protara Therapeutics Reports Updated Interim Results for TARA-002 in NMIBC",
-   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411870/0/en/protara-reports-updated-interim-advanced-2-results-tara-002-demonstrates-a-landmark-43-complete-response-rate-at-12-months-in-bcg-unresponsive-nmibc.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TARA"
-   ],
-   "signals": [
-    {
-     "symbol": "TARA",
-     "action": "buy",
-     "confidence": 0.78,
-     "impact": "medium",
-     "rationale": "Los datos interinos de la fase 2 muestran una alta tasa de respuesta completa (43% a 12 meses) en un cáncer de vejiga sin respuesta al BCG, lo que constituye un catalizador clínico significativo.",
-     "outcome": "Ignorada: el precio ya subió 10.2% desde la señal ($2.75 → $3.03)"
-    }
-   ]
-  },
-  {
-   "t": "2026-11-30T14:02:37Z",
-   "news_id": 133048171,
-   "headline": "Protara Therapeutics Appoints Barry Flannelly as CEO",
-   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411868/0/en/protara-therapeutics-appoints-biopharma-industry-veteran-barry-flannelly-pharm-d-as-ceo-to-advance-the-company-s-transition-to-commercialization.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TARA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:02:33Z",
-   "news_id": 133048170,
-   "headline": "First Mining Gold Reports New Drill Results from Duparquet Gold Project",
-   "url": "https://www.newswire.ca/news-releases/first-mining-etend-la-decouverte-aurifere-miroir-sur-250-m-lateralement-au-projet-aurifere-duparquet-recoupant-2-21-g-t-au-sur-29-25-m-et-2-72-g-t-au-sur-19-50-m-811887204.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FF"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T14:02:31Z",
-   "news_id": 133048169,
-   "headline": "eGain Announces New AWS Integrations at re:Invent 2026",
-   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411800/0/en/egain-brings-trusted-knowledge-to-amazon-quick-and-amazon-bedrock.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EGAN"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-11-30T14:02:30Z",
    "news_id": 133048167,
@@ -5788,6 +5662,127 @@
     "ADPT"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-01T00:02:39Z",
+   "news_id": 133598148,
+   "headline": "Lockheed Martin Awarded $46.9 Million US Navy Contract Modification",
+   "url": "https://www.marketscreener.com/news/lockheed-martin-receives-46-9-million-us-navy-contract-modification-ce7851dfd988f521",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LMT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T00:02:02Z",
+   "news_id": 133598147,
+   "headline": "S&P Dow Jones Indices and MSCI Announce Revisions to GICS Structure for 2028",
+   "url": "https://www.prnewswire.com/news-releases/sp-dow-jones-indices-and-msci-announce-revisions-to-the-global-industry-classification-standard-gics-structure-in-2028-302953097.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SPGI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T00:02:02Z",
+   "news_id": 133598146,
+   "headline": "Update on Cloudflare Recapitalization Legal Proceedings",
+   "url": "https://natlawreview.com/article/growth-equity-docket-vol-1-no-11-whats-moving-market-now",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NET"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T00:02:01Z",
+   "news_id": 133598145,
+   "headline": "Scotiabank Initiates Coverage of Novo Nordisk",
+   "url": "https://www.moomoo.com/news/post/1006155097/novo-nordisk-initiated-at-sector-outperform-by-scotiabank",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BNS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T00:01:53Z",
+   "news_id": 133598134,
+   "headline": "Duke Energy Files for 13% Residential Rate Increase in Indiana",
+   "url": "https://cleantechnica.com/2026/11/30/duke-doubles-down-on-coal-and-wants-hoosiers-to-cover-the-costs/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DUK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T00:01:51Z",
+   "news_id": 133598133,
+   "headline": "Dominion Energy and NextEra Energy Present Final Merger Arguments to Virginia Regulators",
+   "url": "https://www.utilitydive.com/news/dominion-nextera-make-final-pitch-merger-virginia-scc/875885/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NEE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T00:01:49Z",
+   "news_id": 133598131,
+   "headline": "Morgan Stanley Issues Updated Market Outlook and S&P 500 Forecast",
+   "url": "https://www.moomoo.com/news/post/1006139199/global-research-highlights-morgan-stanley-us-equity-correction-has-ended",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T00:01:48Z",
+   "news_id": 133598130,
+   "headline": "ASUR Completes Internalization of Technical Assistance Services",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261130ny08746/asur-completes-internalization-of-technical-assistance-services",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ASR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T00:01:44Z",
+   "news_id": 133598129,
+   "headline": "Netflix Announces Strategic Restructuring and New Film Leadership",
+   "url": "https://newsfilter.io/articles/netflix-taps-seasoned-wbd-execs-for-new-film-label-d7966ebe6ae55149851683ae49d13875",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NFLX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T00:01:39Z",
+   "news_id": 133598128,
+   "headline": "Wells Fargo Initiates Coverage of FedEx Freight",
+   "url": "https://www.barchart.com/story/news/9064044/why-wells-fargo-is-betting-on-32-upside-in-fedex-freight-stock",
+   "source": "fiscal.ai",
+   "symbols": [
+    "WFC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T00:01:28Z",
+   "news_id": 133598127,
+   "headline": "Bank of America Downgrades Coca-Cola FEMSA to Neutral",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/bank-of-america-corporation.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "KOF"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -6033,15 +6028,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-28T23:37:16Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-28T23:52:19Z",
    "fetched": 0,
@@ -7834,10 +7820,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-01T00:07:17Z",
+   "fetched": 13,
+   "news": 11,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1395
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-11-30T23:52:28Z",
+ "updated_at": "2026-12-01T00:07:17Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -7850,10 +7845,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100633.77,
+  "equity": 100657.05,
   "cash": 65133.01,
   "last_equity": 100173.58505819232,
-  "buying_power": 351638.76
+  "buying_power": 351702.53
  },
  "pending": 0,
  "positions": [
@@ -7873,10 +7868,10 @@
    "crypto": false,
    "qty": 869.987910189,
    "avg_entry_price": 5.79,
-   "current_price": 5.8331,
-   "market_value": 5074.726479,
-   "unrealized_pl": 37.496479,
-   "unrealized_plpc": 0.00744,
+   "current_price": 5.84,
+   "market_value": 5080.729396,
+   "unrealized_pl": 43.499396,
+   "unrealized_plpc": 0.00864,
    "opened_at": "2026-11-30T14:37:19Z"
   },
   {
@@ -7884,10 +7879,10 @@
    "crypto": false,
    "qty": 29.926382953,
    "avg_entry_price": 166.24662,
-   "current_price": 170.9856,
-   "market_value": 5116.980545,
-   "unrealized_pl": 141.82053,
-   "unrealized_plpc": 0.02851,
+   "current_price": 170.7,
+   "market_value": 5108.43357,
+   "unrealized_pl": 133.273555,
+   "unrealized_plpc": 0.02679,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7906,10 +7901,10 @@
    "crypto": false,
    "qty": 12.823418732,
    "avg_entry_price": 387.974541,
-   "current_price": 412.88,
-   "market_value": 5294.533126,
-   "unrealized_pl": 319.373129,
-   "unrealized_plpc": 0.06419,
+   "current_price": 412.55,
+   "market_value": 5290.301398,
+   "unrealized_pl": 315.141401,
+   "unrealized_plpc": 0.06334,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7917,10 +7912,10 @@
    "crypto": false,
    "qty": 74.230046247,
    "avg_entry_price": 67.023534,
-   "current_price": 65.931,
-   "market_value": 4894.061179,
-   "unrealized_pl": -81.098849,
-   "unrealized_plpc": -0.0163,
+   "current_price": 65.93,
+   "market_value": 4893.986949,
+   "unrealized_pl": -81.173079,
+   "unrealized_plpc": -0.01632,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -7928,10 +7923,10 @@
    "crypto": false,
    "qty": 376.620741862,
    "avg_entry_price": 13.21,
-   "current_price": 13.82,
-   "market_value": 5204.898653,
-   "unrealized_pl": 229.738653,
-   "unrealized_plpc": 0.04618,
+   "current_price": 13.9,
+   "market_value": 5235.028312,
+   "unrealized_pl": 259.868312,
+   "unrealized_plpc": 0.05223,
    "opened_at": "2026-11-27T14:37:21Z"
   }
  ]
