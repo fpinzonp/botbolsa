@@ -2715,6 +2715,10 @@
   {
    "t": "2026-12-01T15:37:15Z",
    "v": 101693.85
+  },
+  {
+   "t": "2026-12-01T15:52:19Z",
+   "v": 101746.38
   }
  ],
  "decisions": [
@@ -6277,18 +6281,19 @@
    "news_id": null,
    "crypto": false,
    "status": "enviada"
+  },
+  {
+   "t": "2026-12-01T15:52:19Z",
+   "symbol": "MARA",
+   "side": "close",
+   "reason": "Toma de ganancia (+10.3%)",
+   "notional": 0.0,
+   "news_id": null,
+   "crypto": false,
+   "status": "enviada"
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-29T15:07:13Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-29T15:22:21Z",
    "fetched": 0,
@@ -8081,10 +8086,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 966
+  },
+  {
+   "t": "2026-12-01T15:52:19Z",
+   "fetched": 0,
+   "news": 0,
+   "signals": 0,
+   "orders": 1,
+   "errors": [],
+   "tokens": 0
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-01T15:37:15Z",
+ "updated_at": "2026-12-01T15:52:19Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -8097,10 +8111,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101693.85,
-  "cash": 65132.57,
+  "equity": 101746.38,
+  "cash": 70683.09,
   "last_equity": 100505.49465302132,
-  "buying_power": 358600.59
+  "buying_power": 365410.09
  },
  "pending": 0,
  "positions": [
@@ -8109,32 +8123,21 @@
    "crypto": false,
    "qty": 96.179141812,
    "avg_entry_price": 51.97,
-   "current_price": 52.89,
-   "market_value": 5086.91481,
-   "unrealized_pl": 88.48481,
-   "unrealized_plpc": 0.0177,
+   "current_price": 52.685,
+   "market_value": 5067.198086,
+   "unrealized_pl": 68.768086,
+   "unrealized_plpc": 0.01376,
    "opened_at": "2026-11-27T17:07:17Z"
-  },
-  {
-   "symbol": "MARA",
-   "crypto": false,
-   "qty": 869.987910189,
-   "avg_entry_price": 5.79,
-   "current_price": 6.3499,
-   "market_value": 5524.336231,
-   "unrealized_pl": 487.106231,
-   "unrealized_plpc": 0.0967,
-   "opened_at": "2026-11-30T14:37:19Z"
   },
   {
    "symbol": "PLTR",
    "crypto": false,
    "qty": 29.926382953,
    "avg_entry_price": 166.24662,
-   "current_price": 178.02,
-   "market_value": 5327.494693,
-   "unrealized_pl": 352.334678,
-   "unrealized_plpc": 0.07082,
+   "current_price": 179.04,
+   "market_value": 5358.019604,
+   "unrealized_pl": 382.859589,
+   "unrealized_plpc": 0.07695,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8142,10 +8145,10 @@
    "crypto": false,
    "qty": 5.077693573,
    "avg_entry_price": 984.389847,
-   "current_price": 979.96,
-   "market_value": 4975.936594,
-   "unrealized_pl": -22.493405,
-   "unrealized_plpc": -0.0045,
+   "current_price": 980.235,
+   "market_value": 4977.33296,
+   "unrealized_pl": -21.097039,
+   "unrealized_plpc": -0.00422,
    "opened_at": "2026-11-27T16:07:16Z"
   },
   {
@@ -8153,10 +8156,10 @@
    "crypto": false,
    "qty": 12.823418732,
    "avg_entry_price": 387.974541,
-   "current_price": 419.28,
-   "market_value": 5376.603006,
-   "unrealized_pl": 401.443009,
-   "unrealized_plpc": 0.08069,
+   "current_price": 419.105,
+   "market_value": 5374.358908,
+   "unrealized_pl": 399.198911,
+   "unrealized_plpc": 0.08024,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8164,10 +8167,10 @@
    "crypto": false,
    "qty": 74.230046247,
    "avg_entry_price": 67.023534,
-   "current_price": 65.47,
-   "market_value": 4859.841128,
-   "unrealized_pl": -115.3189,
-   "unrealized_plpc": -0.02318,
+   "current_price": 65.64,
+   "market_value": 4872.460236,
+   "unrealized_pl": -102.699792,
+   "unrealized_plpc": -0.02064,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8175,10 +8178,10 @@
    "crypto": false,
    "qty": 376.620741862,
    "avg_entry_price": 13.21,
-   "current_price": 14.365,
-   "market_value": 5410.156957,
-   "unrealized_pl": 434.996957,
-   "unrealized_plpc": 0.08743,
+   "current_price": 14.375,
+   "market_value": 5413.923164,
+   "unrealized_pl": 438.763164,
+   "unrealized_plpc": 0.08819,
    "opened_at": "2026-11-27T14:37:21Z"
   }
  ]
