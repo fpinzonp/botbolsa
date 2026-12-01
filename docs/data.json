@@ -2815,31 +2815,13 @@
   {
    "t": "2026-12-01T21:52:22Z",
    "v": 101900.42
+  },
+  {
+   "t": "2026-12-01T22:07:18Z",
+   "v": 101952.21
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-01T12:32:50Z",
-   "news_id": 133719791,
-   "headline": "Elastic and NVIDIA Collaborate on Agentic Security for Isolated Networks",
-   "url": "https://www.marketscreener.com/news/elastic-nvidia-collaborate-to-provide-agentic-security-in-isolated-networks-ce7851dfdd8af520",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ESTC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T12:32:49Z",
-   "news_id": 133719790,
-   "headline": "BNP Paribas Adjusts Price Target on Southwest Airlines to $40 From $36",
-   "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-southwest-airlines-to-40-from-36-ce7851dfda80f224",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LUV"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-01T12:32:49Z",
    "news_id": 133719789,
@@ -6135,6 +6117,28 @@
     "META"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-01T22:01:59Z",
+   "news_id": 134526957,
+   "headline": "AstraZeneca Partners with Zahra Association for Breast Cancer Awareness in Saudi Arabia",
+   "url": "https://www.moomoo.com/stock/AZN-US?chain_id=Name1K9-3FXPhg.1lgu2p0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FAZN-US%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AZN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T22:01:25Z",
+   "news_id": 134526955,
+   "headline": "Diageo Chief Digital Information Officer Named to 2026 CAIO 100 List",
+   "url": "https://www.einpresswire.com/article/960078049/100-global-ai-leaders-one-list-caio-connect-announces-the-2026-caio-100",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DEO"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -6400,15 +6404,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-29T21:07:23Z",
-   "fetched": 3,
-   "news": 1,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 667
-  },
   {
    "t": "2026-11-29T21:22:14Z",
    "fetched": 0,
@@ -8201,10 +8196,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-01T22:07:18Z",
+   "fetched": 4,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 689
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-01T21:52:22Z",
+ "updated_at": "2026-12-01T22:07:18Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -8217,10 +8221,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101900.42,
+  "equity": 101952.21,
   "cash": 76155.39,
   "last_equity": 100505.49465302132,
-  "buying_power": 372368.2
+  "buying_power": 372511.78
  },
  "pending": 0,
  "positions": [
@@ -8229,10 +8233,10 @@
    "crypto": false,
    "qty": 96.179141812,
    "avg_entry_price": 51.97,
-   "current_price": 52.48,
-   "market_value": 5047.481362,
-   "unrealized_pl": 49.051362,
-   "unrealized_plpc": 0.00981,
+   "current_price": 52.51,
+   "market_value": 5050.366737,
+   "unrealized_pl": 51.936737,
+   "unrealized_plpc": 0.01039,
    "opened_at": "2026-11-27T17:07:17Z"
   },
   {
@@ -8240,10 +8244,10 @@
    "crypto": false,
    "qty": 29.926382953,
    "avg_entry_price": 166.24662,
-   "current_price": 180.8407,
-   "market_value": 5411.908042,
-   "unrealized_pl": 436.748027,
-   "unrealized_plpc": 0.08779,
+   "current_price": 181.0247,
+   "market_value": 5417.414496,
+   "unrealized_pl": 442.254481,
+   "unrealized_plpc": 0.08889,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8251,10 +8255,10 @@
    "crypto": false,
    "qty": 5.077693573,
    "avg_entry_price": 984.389847,
-   "current_price": 977.83,
-   "market_value": 4965.121106,
-   "unrealized_pl": -33.308893,
-   "unrealized_plpc": -0.00666,
+   "current_price": 985.0,
+   "market_value": 5001.528169,
+   "unrealized_pl": 3.09817,
+   "unrealized_plpc": 0.00062,
    "opened_at": "2026-11-27T16:07:16Z"
   },
   {
@@ -8262,10 +8266,10 @@
    "crypto": false,
    "qty": 12.823418732,
    "avg_entry_price": 387.974541,
-   "current_price": 423.0,
-   "market_value": 5424.306124,
-   "unrealized_pl": 449.146127,
-   "unrealized_plpc": 0.09028,
+   "current_price": 423.14,
+   "market_value": 5426.101402,
+   "unrealized_pl": 450.941405,
+   "unrealized_plpc": 0.09064,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8273,10 +8277,10 @@
    "crypto": false,
    "qty": 74.230046247,
    "avg_entry_price": 67.023534,
-   "current_price": 65.96,
-   "market_value": 4896.21385,
-   "unrealized_pl": -78.946178,
-   "unrealized_plpc": -0.01587,
+   "current_price": 66.03,
+   "market_value": 4901.409954,
+   "unrealized_pl": -73.750074,
+   "unrealized_plpc": -0.01482,
    "opened_at": "2026-11-27T14:37:21Z"
   }
  ]
