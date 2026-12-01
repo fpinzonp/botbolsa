@@ -2711,64 +2711,13 @@
   {
    "t": "2026-12-01T15:22:17Z",
    "v": 101551.73
+  },
+  {
+   "t": "2026-12-01T15:37:15Z",
+   "v": 101693.85
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-01T01:02:08Z",
-   "news_id": 133598984,
-   "headline": "HSBC Downgrades VNET Group, Inc. to Hold from Buy",
-   "url": "https://www.marketscreener.com/news/hsbc-downgrades-vnet-to-hold-from-buy-ce7851dede80fe25",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VNET"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T01:02:03Z",
-   "news_id": 133598980,
-   "headline": "Ascentage Pharma Receives Orphan Drug Designations for Lisaftoclax in MDS Treatment",
-   "url": "https://www.globenewswire.com/news-release/2026/11/30/3412521/0/en/ascentage-pharma-granted-orphan-drug-designations-from-u-s-fda-and-european-commission-for-lisaftoclax-in-myelodysplastic-syndrome.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AAPG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T01:01:55Z",
-   "news_id": 133598938,
-   "headline": "SpaceX Partners with Bloom Energy for $24 Billion Texas Data Center",
-   "url": "https://www.moomoo.com/stock/SPCX-US?chain_id=Name1K9-3FXPhg.1lgrsf0&global_content=%7B%22promote_id%22%3A%22%22%2C%22sub_promote_id%22%3A64%2C%22subpromote_id%22%3A%22%22%2C%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Ftrytosaveabit-73291763%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SPCX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T01:01:47Z",
-   "news_id": 133598934,
-   "headline": "Cartrack Surpasses Three Million Global Subscribers",
-   "url": "https://www.businesswire.com/newsroom/industry/automotive",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KARO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T01:01:46Z",
-   "news_id": 133598933,
-   "headline": "Cheche Group Inc. Trading Halt",
-   "url": "https://newsfilter.io/articles/trading-halt-cheche-group-inc-class-a-os-ccg-volatility-trading-pause-d3c7718a837b5fe3aa30bba12883ce4b",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CCG"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-01T01:01:45Z",
    "news_id": 133598931,
@@ -6031,6 +5980,61 @@
     "ACN"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-01T15:32:11Z",
+   "news_id": 133897790,
+   "headline": "Equinor Ventures Leads $20 Million Series B Funding Round for Captura",
+   "url": "https://www.marketscreener.com/news/equinor-unit-leads-20-million-series-b-funding-round-for-us-startup-captura-ce7851dfdc81f221",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EQNR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T15:32:11Z",
+   "news_id": 133897789,
+   "headline": "Equinor ASA Reports Share Buy-back Transactions for Fourth Tranche of 2026",
+   "url": "https://www.globenewswire.com/news/energy/oil-gas-coal",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EQNR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T15:31:28Z",
+   "news_id": 133896414,
+   "headline": "Deutsche Bank Maintains Sell Rating on Novartis",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/novartis-analyse-deutsche-bank-ag-stuft-aktie-mit-sell-ein-1036811985",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T15:31:28Z",
+   "news_id": 133896413,
+   "headline": "ING Expands Analytics and Risk Workloads to SAS Viya",
+   "url": "https://www.prnewswire.com/news-releases/ing-extends-existing-analytics-and-risk-workloads-to-sas-viya-302953511.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ING"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T15:31:28Z",
+   "news_id": 133896412,
+   "headline": "L'Oréal Launches AI-Ready Global Careers Website",
+   "url": "https://www.prnewswire.com/news-releases/radancy-launches-ai-ready-global-careers-experience-302944576.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "OR"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -6276,15 +6280,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-29T14:52:18Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-29T15:07:13Z",
    "fetched": 0,
@@ -8077,10 +8072,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-01T15:37:15Z",
+   "fetched": 15,
+   "news": 5,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 966
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-01T15:22:17Z",
+ "updated_at": "2026-12-01T15:37:15Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -8093,10 +8097,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101551.73,
+  "equity": 101693.85,
   "cash": 65132.57,
   "last_equity": 100505.49465302132,
-  "buying_power": 358193.41
+  "buying_power": 358600.59
  },
  "pending": 0,
  "positions": [
@@ -8105,10 +8109,10 @@
    "crypto": false,
    "qty": 96.179141812,
    "avg_entry_price": 51.97,
-   "current_price": 52.815,
-   "market_value": 5079.701375,
-   "unrealized_pl": 81.271375,
-   "unrealized_plpc": 0.01626,
+   "current_price": 52.89,
+   "market_value": 5086.91481,
+   "unrealized_pl": 88.48481,
+   "unrealized_plpc": 0.0177,
    "opened_at": "2026-11-27T17:07:17Z"
   },
   {
@@ -8116,10 +8120,10 @@
    "crypto": false,
    "qty": 869.987910189,
    "avg_entry_price": 5.79,
-   "current_price": 6.275,
-   "market_value": 5459.174136,
-   "unrealized_pl": 421.944136,
-   "unrealized_plpc": 0.08377,
+   "current_price": 6.3499,
+   "market_value": 5524.336231,
+   "unrealized_pl": 487.106231,
+   "unrealized_plpc": 0.0967,
    "opened_at": "2026-11-30T14:37:19Z"
   },
   {
@@ -8127,10 +8131,10 @@
    "crypto": false,
    "qty": 29.926382953,
    "avg_entry_price": 166.24662,
-   "current_price": 177.29,
-   "market_value": 5305.648434,
-   "unrealized_pl": 330.488419,
-   "unrealized_plpc": 0.06643,
+   "current_price": 178.02,
+   "market_value": 5327.494693,
+   "unrealized_pl": 352.334678,
+   "unrealized_plpc": 0.07082,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8138,10 +8142,10 @@
    "crypto": false,
    "qty": 5.077693573,
    "avg_entry_price": 984.389847,
-   "current_price": 977.79,
-   "market_value": 4964.917999,
-   "unrealized_pl": -33.512,
-   "unrealized_plpc": -0.0067,
+   "current_price": 979.96,
+   "market_value": 4975.936594,
+   "unrealized_pl": -22.493405,
+   "unrealized_plpc": -0.0045,
    "opened_at": "2026-11-27T16:07:16Z"
   },
   {
@@ -8149,10 +8153,10 @@
    "crypto": false,
    "qty": 12.823418732,
    "avg_entry_price": 387.974541,
-   "current_price": 420.18,
-   "market_value": 5388.144083,
-   "unrealized_pl": 412.984086,
-   "unrealized_plpc": 0.08301,
+   "current_price": 419.28,
+   "market_value": 5376.603006,
+   "unrealized_pl": 401.443009,
+   "unrealized_plpc": 0.08069,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8160,10 +8164,10 @@
    "crypto": false,
    "qty": 74.230046247,
    "avg_entry_price": 67.023534,
-   "current_price": 65.325,
-   "market_value": 4849.077771,
-   "unrealized_pl": -126.082257,
-   "unrealized_plpc": -0.02534,
+   "current_price": 65.47,
+   "market_value": 4859.841128,
+   "unrealized_pl": -115.3189,
+   "unrealized_plpc": -0.02318,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8171,10 +8175,10 @@
    "crypto": false,
    "qty": 376.620741862,
    "avg_entry_price": 13.21,
-   "current_price": 14.265,
-   "market_value": 5372.494883,
-   "unrealized_pl": 397.334883,
-   "unrealized_plpc": 0.07986,
+   "current_price": 14.365,
+   "market_value": 5410.156957,
+   "unrealized_pl": 434.996957,
+   "unrealized_plpc": 0.08743,
    "opened_at": "2026-11-27T14:37:21Z"
   }
  ]
