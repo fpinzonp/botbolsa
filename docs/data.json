@@ -2655,64 +2655,13 @@
   {
    "t": "2026-12-01T11:52:17Z",
    "v": 101240.73
+  },
+  {
+   "t": "2026-12-01T12:07:25Z",
+   "v": 101257.3
   }
  ],
  "decisions": [
-  {
-   "t": "2026-11-30T18:01:58Z",
-   "news_id": 133227003,
-   "headline": "Jefferies Boosts Convatec Group Price Target, Affirms Buy Rating",
-   "url": "https://www.marketscreener.com/news/jefferies-boosts-convatec-group-pt-affirms-buy-rating-ce7851dedf8fff20",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CTEC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T18:01:44Z",
-   "news_id": 133227001,
-   "headline": "AELF Acquires Boeing 737-800 Aircraft from AerCap-Managed Entity",
-   "url": "https://www.newswire.com/news/aelf-acquires-737-800-aircraft-on-lease-to-smartwings-22911170",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AER"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T18:01:38Z",
-   "news_id": 133226996,
-   "headline": "Airbus Reports Share Buyback Transactions for November 23-27, 2026",
-   "url": "https://www.placera.se/pressmeddelanden/airbus-airbus-reports-share-buyback-transactions-23-27-november-2026-20261130",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AIR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T18:01:35Z",
-   "news_id": 133226994,
-   "headline": "Manchester United Faces Crisis Following Heavy Defeat to Brentford",
-   "url": "https://www.finanzen.at/nachrichten/aktien/manchester-united-aktie-gewinnt-abstiegsangst-nach-sechster-saisonniederlage-wachst-1036806948",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MANU"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-11-30T19:03:28Z",
-   "news_id": 133282954,
-   "headline": "Piper Sandler Adjusts Price Target on Ulta Beauty",
-   "url": "https://www.marketscreener.com/news/piper-sandler-adjusts-price-target-on-ulta-beauty-to-710-from-600-ce7851dedc8bf324",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ULTA"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-11-30T19:03:15Z",
    "news_id": 133282953,
@@ -5966,6 +5915,61 @@
     "TMUS"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-01T12:02:46Z",
+   "news_id": 133706259,
+   "headline": "Nokia, NVIDIA, and T-Mobile Deploy Physical AI Applications on 5G AI-RAN",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412670/0/en/nokia-and-nvidia-validate-ai-ran-for-real-world-physical-ai-applications-with-t-mobile.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NOK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T12:02:46Z",
+   "news_id": 133706258,
+   "headline": "Nokia Selected by Neysa Networks for Data Center Networking Infrastructure",
+   "url": "https://www.marketscreener.com/news/nokia-selected-by-neysa-networks-for-data-center-networking-infrastructure-ce7851dfdb81f024",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NOK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T12:01:44Z",
+   "news_id": 133705811,
+   "headline": "Tower Semiconductor to Participate in December 2026 and January 2027 Investor Conferences",
+   "url": "https://www.morningstar.com/news/globe-newswire/9887525/tower-semiconductor-to-participate-in-december-2026-and-january-2027-investor-conferences",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TSEM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T12:01:39Z",
+   "news_id": 133705808,
+   "headline": "Internal Records Reveal $3.6 Billion in Nvidia Hardware Deals Involving Alibaba Subsidiary",
+   "url": "https://europeanbusinessmagazine.com/megaspeed-nvidia-13bn/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BABA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T12:01:18Z",
+   "news_id": 133705801,
+   "headline": "TSMC Joins NVIDIA in $500 Billion U.S. AI Infrastructure Expansion",
+   "url": "https://www.moomoo.com/news/flash/1006263225/nvidia-partners-plan-to-produce-up-to-500-billion-in",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TSM"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -6211,15 +6215,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-29T11:22:25Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-29T11:37:15Z",
    "fetched": 0,
@@ -8012,10 +8007,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-01T12:07:25Z",
+   "fetched": 20,
+   "news": 5,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1067
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-01T11:52:17Z",
+ "updated_at": "2026-12-01T12:07:25Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -8028,10 +8032,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101240.73,
+  "equity": 101257.3,
   "cash": 65132.57,
   "last_equity": 100505.49465302132,
-  "buying_power": 357367.55
+  "buying_power": 357403.69
  },
  "pending": 0,
  "positions": [
@@ -8040,10 +8044,10 @@
    "crypto": false,
    "qty": 96.179141812,
    "avg_entry_price": 51.97,
-   "current_price": 52.14,
-   "market_value": 5014.780454,
-   "unrealized_pl": 16.350454,
-   "unrealized_plpc": 0.00327,
+   "current_price": 52.16,
+   "market_value": 5016.704037,
+   "unrealized_pl": 18.274037,
+   "unrealized_plpc": 0.00366,
    "opened_at": "2026-11-27T17:07:17Z"
   },
   {
@@ -8062,10 +8066,10 @@
    "crypto": false,
    "qty": 29.926382953,
    "avg_entry_price": 166.24662,
-   "current_price": 171.5846,
-   "market_value": 5134.906448,
-   "unrealized_pl": 159.746433,
-   "unrealized_plpc": 0.03211,
+   "current_price": 170.74,
+   "market_value": 5109.630625,
+   "unrealized_pl": 134.47061,
+   "unrealized_plpc": 0.02703,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8084,10 +8088,10 @@
    "crypto": false,
    "qty": 12.823418732,
    "avg_entry_price": 387.974541,
-   "current_price": 415.8,
-   "market_value": 5331.977509,
-   "unrealized_pl": 356.817512,
-   "unrealized_plpc": 0.07172,
+   "current_price": 416.8,
+   "market_value": 5344.800927,
+   "unrealized_pl": 369.64093,
+   "unrealized_plpc": 0.0743,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8095,10 +8099,10 @@
    "crypto": false,
    "qty": 74.230046247,
    "avg_entry_price": 67.023534,
-   "current_price": 66.24,
-   "market_value": 4916.998263,
-   "unrealized_pl": -58.161765,
-   "unrealized_plpc": -0.01169,
+   "current_price": 66.15,
+   "market_value": 4910.317559,
+   "unrealized_pl": -64.842469,
+   "unrealized_plpc": -0.01303,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8106,10 +8110,10 @@
    "crypto": false,
    "qty": 376.620741862,
    "avg_entry_price": 13.21,
-   "current_price": 14.57,
-   "market_value": 5487.364209,
-   "unrealized_pl": 512.204209,
-   "unrealized_plpc": 0.10295,
+   "current_price": 14.6597,
+   "market_value": 5521.147089,
+   "unrealized_pl": 545.987089,
+   "unrealized_plpc": 0.10974,
    "opened_at": "2026-11-27T14:37:21Z"
   }
  ]
