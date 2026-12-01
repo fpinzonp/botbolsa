@@ -2831,458 +2831,13 @@
   {
    "t": "2026-12-01T22:52:19Z",
    "v": 101908.5
+  },
+  {
+   "t": "2026-12-01T23:07:19Z",
+   "v": 101913.96
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-01T13:01:35Z",
-   "news_id": 133736922,
-   "headline": "KeyBanc Maintains Buy Rating on Synopsys",
-   "url": "https://www.moomoo.com/news/post/1006256839/keybanc-maintains-synopsys-snpsus-with-buy-rating-maintains-target-price",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SNPS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T13:01:32Z",
-   "news_id": 133736919,
-   "headline": "Stifel Initiates Coverage of Palantir Technologies with Buy Rating",
-   "url": "https://www.moomoo.com/hans/news/post/1006265110/stifel-initiates-palantir-technologies-at-buy-with-205-price-target",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PLTR"
-   ],
-   "signals": [
-    {
-     "symbol": "PLTR",
-     "action": "buy",
-     "confidence": 0.7,
-     "impact": "medium",
-     "rationale": "Stifel inicia cobertura con rating de compra y objetivo $205, lo que representa un catalizador positivo y reciente para Palantir.",
-     "outcome": "Ignorada: confianza 70% < 75%"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-01T13:01:31Z",
-   "news_id": 133736916,
-   "headline": "MPCM Raises Price Target for Daimler Truck to 55 Euros",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/daimler-truck-aktie-erhaelt-von-mpcm-bewertung-buy-1036812116",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DTG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T13:01:30Z",
-   "news_id": 133736915,
-   "headline": "Johnson Controls Executive Christyn Mueller Named President of Women in HVACR for 2027",
-   "url": "https://www.prnewswire.com/news-releases/women-in-hvacr-elects-christyn-mueller-as-its-2027-president-302953258.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JCI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T13:01:30Z",
-   "news_id": 133736914,
-   "headline": "Takeda, MindMaze, and Sakai Medical Announce the Initial Launch of MindMotion GO in Japan",
-   "url": "https://www.prnewswire.com/news-releases/health-latest-news/clinical-trials-medical-discoveries-list/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TAK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T13:01:28Z",
-   "news_id": 133736913,
-   "headline": "HPE Upgrades Nvidia-powered AI Factory",
-   "url": "https://www.moomoo.com/news/post/1006273868/hpe-upgrades-nvidia-powered-ai-factory",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HPE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T13:31:37Z",
-   "news_id": 133758048,
-   "headline": "HSBC Upgrades Cemex to Buy",
-   "url": "https://www.marketscreener.com/news/hsbc-upgrades-cemex-to-buy-from-hold-price-target-is-13-30-ce7851dfdc8bf726",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T13:31:28Z",
-   "news_id": 133758047,
-   "headline": "HDFC Bank to Discontinue SMS Alerts for UPI Transactions Under ₹500",
-   "url": "https://www.varindia.com/news/HDFC-bank-to-stop-SMS-alerts-for-UPI-payments-up-to-%E2%82%B9500-from-Jan-1st,-2027",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HDB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:05:46Z",
-   "news_id": 133783359,
-   "headline": "America's Car-Mart Secures $60 Million in New Capital and Committed Buyer",
-   "url": "https://www.streetinsider.com/Globe+Newswire?before_id=27391643",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CRMT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:05:19Z",
-   "news_id": 133783345,
-   "headline": "David Berger Announces Disposition of Common Shares of Pool Safe Inc.",
-   "url": "https://www.newswire.ca/news-releases/david-berger-announces-disposition-of-common-shares-of-pool-safe-inc--899440151.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "POOL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:05:19Z",
-   "news_id": 133783344,
-   "headline": "Global Value Investment Corporation Files 13D Disclosing 22.86% Stake in Loop Industries",
-   "url": "https://www.moomoo.com/stock/LOOP-US?chain_id=Name1K9-3FXPhg.1lgsoj0&global_content=%7B%22promote_id%22%3A%22%22%2C%22sub_promote_id%22%3A64%2C%22subpromote_id%22%3A%22%22%2C%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Ftrytosaveabit-73291763%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LOOP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:05:14Z",
-   "news_id": 133783335,
-   "headline": "Graphano Energy Ltd. Announces Closing of Second and Final Tranche of Private Placement",
-   "url": "https://www.newsfilecorp.com/release/326319/Graphano-Energy-Ltd.-Announces-Closing-of-Second-and-Final-Tranche-of-Private-Placement",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GEL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:05:13Z",
-   "news_id": 133783333,
-   "headline": "Kodiak Copper Announces Drill Results from West Deposit at MPD Project",
-   "url": "https://www.newsfilecorp.com/release/326544/Kodiak-Drilling-Expands-GoldRich-West-Deposit-Supporting-Mineral-Resource-Growth",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KDK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:05:13Z",
-   "news_id": 133783332,
-   "headline": "Atomic Minerals Announces Increase to Equity Financing",
-   "url": "https://www.newsfilecorp.com/release/326573/Atomic-Minerals-Announces-Increase-to-Equity-Financing",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ATOM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:05:12Z",
-   "news_id": 133783331,
-   "headline": "Advantex Marketing International Inc. Announces Q1 Fiscal 2027 Financial Results",
-   "url": "https://www.newswire.ca/news-releases/advantex-announces-q1-fiscal-2027-financial-results-846128040.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ADX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:05:12Z",
-   "news_id": 133783329,
-   "headline": "Mineral Road Discovery Inc. Closes First Tranche of Private Placement and Increases Offering",
-   "url": "https://www.newsfilecorp.com/release/326353/Mineral-Road-Completes-First-Tranche-Closing-and-Increases-Its-NonBrokered-Private-Placement?lang=fr",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ROAD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:05:09Z",
-   "news_id": 133783318,
-   "headline": "Delota Corp. Reports Financial Results for the Three and Six Months Ended September 30, 2026",
-   "url": "https://www.newsfilecorp.com/release/326515/Delota-Reports-Financial-Results-for-the-Three-and-Six-Months-Ended-September-30-2026",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NIC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:05:09Z",
-   "news_id": 133783317,
-   "headline": "Sabio Holdings Inc. Announces Third Quarter 2026 Financial Results",
-   "url": "https://www.prnewswire.com/news-releases/sabio-announces-third-quarter-2026-results-302953084.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SBIO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:05:08Z",
-   "news_id": 133783316,
-   "headline": "Lantern Pharma Settles Consultant Claims for $2 Million",
-   "url": "https://newsfilter.io/sources/entry-into-material-agreements",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LTRN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:05:08Z",
-   "news_id": 133783315,
-   "headline": "Abound Energy Inc. Secures First Commercial Project for Novare™ Resource Recovery Platform",
-   "url": "https://www.thenewswire.com/press-releases/1Av7F4rX2-abound-energy-secures-first-commercial-project-for-novare-tm-resource-recovery-platform.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ABND"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:05:00Z",
-   "news_id": 133782143,
-   "headline": "Ostrom Climate Solutions Inc. Reports Fiscal Q3 2026 Financial Results",
-   "url": "https://www.newswire.ca/news-releases/ostrom-climate-reports-fiscal-q3-2026-financial-statements-806382874.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "COO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:05:00Z",
-   "news_id": 133782142,
-   "headline": "Emergent Metals Corp. Trading Halt and Resumption",
-   "url": "https://www.globenewswire.com/news-release/2026/11/30/3412176/0/en/canadian-investment-regulatory-organization-trade-resumption-emr.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EMR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:05:00Z",
-   "news_id": 133782141,
-   "headline": "Auranova Resources Inc. Completes Phase 4 Drill Program at South Uchi Project",
-   "url": "https://www.newsfilecorp.com/release/326477/Auranova-and-Kenorland-Announce-Completion-of-Phase-4-Drill-Program-at-the-South-Uchi-Project-Ontario-Auranova-Earnin-Update",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AURA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:04:59Z",
-   "news_id": 133782140,
-   "headline": "GRI Bio CEO to Participate in 10th Antifibrotic Drug Development Summit",
-   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411945/0/en/gri-bio-to-highlight-predictive-biomarker-strategies-and-advances-in-antifibrotic-drug-development-at-the-10th-antifibrotic-drug-development-summit.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GRI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:04:59Z",
-   "news_id": 133782138,
-   "headline": "Genprex Receives Patent Grant from Hong Kong for REQORSA Combination Therapy",
-   "url": "https://www.prnewswire.com/news-releases/genprex-receives-patent-grant-from-hong-kong-intellectual-property-department-for-the-combination-of-reqorsa-gene-therapy-and-pd-1-antibodies-to-treat-cancer-302950654.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GNPX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:04:55Z",
-   "news_id": 133782130,
-   "headline": "Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at La Union Project",
-   "url": "https://juniorminingstocks.org/drilling-updates/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "QQQ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:04:54Z",
-   "news_id": 133782126,
-   "headline": "Rottenstone Gold Inc. Provides Supplemental Disclosure Regarding Proposed Great Bear Royalty Acquisition",
-   "url": "https://juniorminingstocks.org/royalties-streams/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:04:53Z",
-   "news_id": 133782123,
-   "headline": "Rathdowney Resources Announces Board and Management Appointments",
-   "url": "https://www.newswire.ca/news-releases/heavy-industry-manufacturing-latest-news/mining-list/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RTH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:04:43Z",
-   "news_id": 133782098,
-   "headline": "Aurora Spine Corporation Announces Amendment to Loan from Insider",
-   "url": "https://www.newsfilecorp.com/release/326566/Aurora-Spine-Corporation-Announces-Amendment-to-Loan-from-Insider",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ASG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:04:42Z",
-   "news_id": 133782093,
-   "headline": "Predictiv AI Announces Collaboration with Biotronics3D and Avreo",
-   "url": "https://www.prnewswire.com/news-releases/from-imaging-to-insight-pridictiv-leads-the-evolution-from-traditional-imaging-and-diagnostic-testing-to-predictive-precision-based-healthcare-302952139.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PAI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:04:40Z",
-   "news_id": 133782089,
-   "headline": "NUE Power Corp. Enters into Non-Binding Term Sheet to Acquire Remaining 50% Interest in Three Alberta Projects",
-   "url": "https://www.newsfilecorp.com/release/326060/NUE-Power-Corp.-Enters-into-NonBinding-Term-Sheet-to-Acquire-Remaining-50-Interest-in-Three-Alberta-Projects",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NUE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:04:39Z",
-   "news_id": 133782084,
-   "headline": "Canadian Premium Sand Inc. Announces Participation in Resourcing Tomorrow 2026",
-   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411818/0/en/canadian-premium-sand-inc-announces-participation-in-resourcing-tomorrow-2026.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CPS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:04:38Z",
-   "news_id": 133782080,
-   "headline": "Eric Sprott Announces Expiry of Warrants in Euro Manganese Inc.",
-   "url": "https://www.newsfilecorp.com/release/326146/Eric-Sprott-Announces-Changes-to-His-Holdings-in-Euro-Manganese-Inc.",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EMN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:04:38Z",
-   "news_id": 133782078,
-   "headline": "GT Biopharma Provides Update on Phase 1 Clinical Programs",
-   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412760/0/en/gt-biopharma-provides-update-for-its-two-ongoing-phase-1-clinical-programs.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GTBP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:04:36Z",
-   "news_id": 133782069,
-   "headline": "NeuroOne Announces Second Amendment to Distribution Agreement with Zimmer Biomet",
-   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411926/0/en/neuroone-and-zimmer-biomet-continue-strategic-partnership-in-growing-neurosurgery-market.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NMTC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:04:34Z",
-   "news_id": 133782062,
-   "headline": "Enveric Biosciences Shortens Planned EB-003 Phase 1 Timeline",
-   "url": "https://www.businesswire.com/newsroom/industry/health/biotechnology",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ENVB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:04:31Z",
-   "news_id": 133782054,
-   "headline": "Total Metals Corp. Reports Visible Gold and Mineralization Results at High Lake Gold Property",
-   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411702/0/en/total-metals-reports-visible-gold-in-purdex-surface-channel-sampling-reveals-high-grade-mineralization-across-high-lake-gold-project-northwestern-ontario.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:04:28Z",
-   "news_id": 133782050,
-   "headline": "C-COM Receives $1.8 Million in Antenna Orders",
-   "url": "https://www.newsfilecorp.com/release/326404/CCOM-Receives-1.8-Million-in-Antenna-Orders",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CMI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:04:26Z",
-   "news_id": 133782041,
-   "headline": "Power Leaves Holdings Corp. Reports Third Quarter 2026 Financial Results",
-   "url": "https://www.newsfilecorp.com/release/326534/Power-Leaves-Reports-Third-Quarter-2026-Financial-Results-Following-Milestone-Public-Listing",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NASA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:04:25Z",
-   "news_id": 133782040,
-   "headline": "Granite Point Mortgage Trust Inc. Issues Letter to Stockholders",
-   "url": "https://www.businesswire.com/newsroom/industry/construction-property/reit",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GPMT"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-01T14:04:22Z",
    "news_id": 133782028,
@@ -6151,6 +5706,464 @@
     "CAES"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-01T23:03:13Z",
+   "news_id": 134641214,
+   "headline": "Arcutis Biotherapeutics Insider Sells Shares",
+   "url": "https://www.moomoo.com/ja/news/post/1006329083",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ARQT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:58Z",
+   "news_id": 134639208,
+   "headline": "Grindr to Participate in the Raymond James 2026 TMT and Consumer Conference",
+   "url": "https://ceo.ca/newsroom?id=a77efc579423",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GRND"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:51Z",
+   "news_id": 134639207,
+   "headline": "Asana Reports Fiscal Q3 Results and Provides Financial Outlook",
+   "url": "https://www.marketscreener.com/news/asan-asana-expects-fiscal-2027-revenue-range-862m-864m-vs-factset-est-of-861-6m-ce7851dfd08dfe2d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ASAN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:43Z",
+   "news_id": 134639205,
+   "headline": "Okta Reports Fiscal Q3 Earnings and Revenue Growth, Sets Q4 Guidance",
+   "url": "https://www.marketscreener.com/news/okta-fiscal-q3-adjusted-earnings-revenue-rise-q4-guidance-set-ce7851dfd08bfe23",
+   "source": "fiscal.ai",
+   "symbols": [
+    "OKTA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:41Z",
+   "news_id": 134639204,
+   "headline": "Fortune Brands Innovations Closes Sale of Composite Decking Business",
+   "url": "https://www.marketscreener.com/news/fortune-brands-innovations-closes-sale-of-composite-decking-business-ce7851dfd081f724",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FBIN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:40Z",
+   "news_id": 134639203,
+   "headline": "Vouched Launches Know Your Agent Detection on FICO Marketplace",
+   "url": "https://www.barchart.com/press-releases/9076827/vouched-joins-fico-marketplace-to-help-enterprises-verify-the-humans-behind-ai-agents",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FICO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:40Z",
+   "news_id": 134639202,
+   "headline": "FICO Integrates Enterprise Fraud Solution and Focused Sequence Model on FICO Platform",
+   "url": "https://www.barchart.com/press-releases/9075339/fico-redefines-enterprise-fraud-defense-with-real-time-customer-context",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FICO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:35Z",
+   "news_id": 134639201,
+   "headline": "Credo Technology Group Holding Ltd Reports Fiscal Q2 2027 Financial Results and Provides Q3 Revenue Guidance",
+   "url": "https://www.marketscreener.com/news/crdo-credo-technology-group-holding-ltd-expects-q3-revenue-range-645-0m-655-0m-ce7851dfd08bff20",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CRDO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:30Z",
+   "news_id": 134639200,
+   "headline": "Matson Insider Executes Stock Sale",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/matson-insider-verkaufte-aktien-im-wert-von-1-632-990-usd-wie-aus-einer-aktuellen-sec-meldung-hervo-ce7851dfdb8ef02d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MATX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:28Z",
+   "news_id": 134639198,
+   "headline": "Box, Inc. Reports Fiscal Q3 2026 Financial Results",
+   "url": "https://www.marketscreener.com/news/earnings-flash-box-box-posts-fiscal-q3-adjusted-eps-0-44-vs-factset-est-of-0-39-ce7851dfd08af127",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BOX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:28Z",
+   "news_id": 134639197,
+   "headline": "Biohaven's SK Deal Close Extends Cash Runway, UBS Says",
+   "url": "https://www.marketscreener.com/news/biohaven-s-sk-deal-close-extends-cash-runway-ubs-says-ce7851dfd180f322",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BHVN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:26Z",
+   "news_id": 134639196,
+   "headline": "Cantor Fitzgerald Raises Samsara Price Target to $50",
+   "url": "https://www.moomoo.com/stock/IOT-US?chain_id=Name1K9-3FXPhg.1lgu2p0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FSU-CA%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IOT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:22Z",
+   "news_id": 134639195,
+   "headline": "GitLab Inc. Reports Q3 2026 Financial Results and Raises Full-Year Outlook",
+   "url": "https://www.marketscreener.com/news/gtlb-gitlab-inc-expects-q4-revenue-range-312-0m-314-0m-ce7851dfd08bff22",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GTLB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:21Z",
+   "news_id": 134639194,
+   "headline": "nCino Reports Third Quarter Fiscal Year 2027 Financial Results",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3413426/0/en/ncino-reports-third-quarter-fiscal-year-2027-financial-results.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NCNO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:20Z",
+   "news_id": 134639193,
+   "headline": "MARA Holdings, Inc. Completes Acquisition of Long Ridge Energy and Financing",
+   "url": "https://newsfilter.io/sources/completion-of-acquisitions-or-dispositions",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MARA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:16Z",
+   "news_id": 134639192,
+   "headline": "Qualys Insider Sells Shares Worth $256,250",
+   "url": "https://www.marketscreener.com/news/qualys-insider-sold-shares-worth-256-250-according-to-a-recent-sec-filing-ce7851dfd081f323",
+   "source": "fiscal.ai",
+   "symbols": [
+    "QLYS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:12Z",
+   "news_id": 134639190,
+   "headline": "AtriCure Discusses Growth Momentum and Catalysts at Piper Sandler Conference",
+   "url": "https://www.finanznachrichten.de/nachrichten-medien/investing-com-deutsch.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ATRC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:12Z",
+   "news_id": 134639189,
+   "headline": "Blackbaud Launches New Connector for OpenAI's ChatGPT",
+   "url": "https://www.prnewswire.com/news-releases/blackbaud-expands-ai-choice-with-new-chatgpt-connector-as-givingtuesday-kicks-off-year-end-giving-season-302953551.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BLKB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:11Z",
+   "news_id": 134639188,
+   "headline": "NETSTREIT Corp. Ex-Dividend Date Set for December 1, 2026",
+   "url": "https://www.moomoo.com/hant/news/post/1006081257/netstreit-to-go-ex-dividend-on-december-1st-2026-with",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NTST"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:11Z",
+   "news_id": 134639187,
+   "headline": "MPD Community Credit Union Partners with Dolphin Debit",
+   "url": "https://www.prlog.org/13186855-mpd-community-credit-union-finds-way-out-of-its-atm-woes-with-dolphin-debit.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EEFT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:11Z",
+   "news_id": 134639186,
+   "headline": "WisdomTree Receives UK Regulatory Approval as Registered Crypto Provider",
+   "url": "https://www.moomoo.com/news/post/1006260532/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered",
+   "source": "fiscal.ai",
+   "symbols": [
+    "WT"
+   ],
+   "signals": [
+    {
+     "symbol": "WT",
+     "action": "buy",
+     "confidence": 0.78,
+     "impact": "medium",
+     "rationale": "Aprobación regulatoria del FCA permite a WisdomTree ofrecer productos cripto a inversores retail en Reino Unido, lo que podría impulsar la demanda y el precio en el corto plazo.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-01T23:02:11Z",
+   "news_id": 134639185,
+   "headline": "LTC Properties Receives $180 Million Mortgage Loan Prepayment from Prestige Healthcare",
+   "url": "https://www.businesswire.com/newsroom/subject/funding",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LTC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:11Z",
+   "news_id": 134639184,
+   "headline": "Baird Names Knowles a Top Pick",
+   "url": "https://www.finanznachrichten.de/nachrichten-branche/elektrotechnologie.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "KN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:09Z",
+   "news_id": 134639183,
+   "headline": "Charles River Laboratories International Insider Sells $1.96 Million in Shares",
+   "url": "https://www.marketscreener.com/news/charles-river-laboratories-international-insider-sold-shares-worth-1-964-301-according-to-a-recent-ce7851dfd08cf62d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CRL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:07Z",
+   "news_id": 134639182,
+   "headline": "Watermark Utilities Completes Acquisition of Nexus Water Group Systems in Nevada and Oregon",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3413443/0/en/watermark-utilities-acquires-nexus-water-group-s-nevada-and-oregon-systems.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CWT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:06Z",
+   "news_id": 134639181,
+   "headline": "Toll Brothers City Living Completes Construction at Vista Pointe at Port Imperial",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3413388/0/en/toll-brothers-city-living-announces-construction-is-complete-at-vista-pointe-at-port-imperial-as-closings-commence-and-first-residents-move-in.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TOL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:06Z",
+   "news_id": 134639180,
+   "headline": "Xenon Pharmaceuticals Announces FDA Acceptance of New Drug Application for Azetukalner",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3413416/33485/en/xenon-announces-fda-acceptance-of-new-drug-application-for-azetukalner-as-a-treatment-for-focal-seizures.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "XENE"
+   ],
+   "signals": [
+    {
+     "symbol": "XENE",
+     "action": "buy",
+     "confidence": 0.82,
+     "impact": "medium",
+     "rationale": "La FDA aceptó la NDA de Xenon para azetukalner, un paso clave hacia la posible aprobación del fármaco, lo que suele generar movimientos alcistas significativos.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-01T23:02:05Z",
+   "news_id": 134639179,
+   "headline": "Cushman & Wakefield Arranges Sale of Scottsdale Data Center",
+   "url": "https://www.businesswire.com/newsroom/industry/construction-property/commercial-real-estate",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CWK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:04Z",
+   "news_id": 134639178,
+   "headline": "Cosmos Tokenization Suite Available via Fiserv AppMarket",
+   "url": "https://www.pymnts.com/blockchain/2026/tokenized-deposits-give-fintechs-a-new-opening-in-core-banking/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FISV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:03Z",
+   "news_id": 134639177,
+   "headline": "Tyler Technologies Reports Growing Adoption of Tyler AI Across Public Sector",
+   "url": "https://ceo.ca/newsroom?id=c54c7ec96fca",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TYL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:03Z",
+   "news_id": 134639176,
+   "headline": "Applied Digital Director Douglas S. Miller Purchases $275,800 in Company Stock",
+   "url": "https://www.moomoo.com/hans/news/post/1006327753/applied-digital-insider-bought-shares-worth-275800-according-to-a",
+   "source": "fiscal.ai",
+   "symbols": [
+    "APLD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:03Z",
+   "news_id": 134639175,
+   "headline": "Moelis & Company CEO Navid Mahmoodzadegan to Speak at Goldman Sachs 2026 US Financial Services Conference",
+   "url": "https://newsfilter.io/articles/moelis-ceo-navid-mahmoodzadegan-to-speak-at-the-goldman-sachs-2026-us-financial-4041979cf42551159c05cc8239bb0b4c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:02Z",
+   "news_id": 134639174,
+   "headline": "Independent Board Candidate Gregory S. Meyer Announces Support from Pete Seibert Jr.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3413397/0/en/pete-seibert-jr-son-of-vail-founder-supports-gregory-s-meyer-s-board-candidacy.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MTN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:02Z",
+   "news_id": 134639173,
+   "headline": "Appian Announces CFO Participation in Upcoming Investor Conferences",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3413430/0/en/appian-to-present-in-upcoming-investor-conferences.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "APPN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:02Z",
+   "news_id": 134639172,
+   "headline": "UFP Industries Goes Ex-Dividend on December 1, 2026",
+   "url": "https://www.moomoo.com/hant/news/post/1006081258/ufp-industries-to-go-ex-dividend-on-december-1st-2026",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UFPI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:02Z",
+   "news_id": 134637205,
+   "headline": "GRAIL, Inc. Announces Inducement Equity Grants for New Employees",
+   "url": "https://www.prnewswire.com/news-releases/grail-announces-inducement-grants-under-nasdaq-listing-rule-5635c4-302954451.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GRAL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:01Z",
+   "news_id": 134639170,
+   "headline": "Delaware Court Approves $147.5 Million Settlement in WWE Merger Litigation",
+   "url": "https://legalworldhub.com/wwe-merger-settlement-approved-info/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TKO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:00Z",
+   "news_id": 134639169,
+   "headline": "Jefferies Maintains Buy Rating on Axos Financial and Raises Price Target to $110",
+   "url": "https://www.moomoo.com/hans/news/post/1006299767/jefferies-maintains-axos-financial-axus-with-buy-rating-raises-target",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:00Z",
+   "news_id": 134639168,
+   "headline": "StoneX Acquires Australian Research-Driven Financial Services Firm MST Financial",
+   "url": "https://newsfilter.io/articles/stonex-acquires-mst-financial-establishing-a-full-service-capital-markets-72e5464cb3fb50629600320695fd3bde",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SNEX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-01T23:02:00Z",
+   "news_id": 134637204,
+   "headline": "Paycom Earns Multiple No. 1 Rankings in G2's Winter 2027 Reports",
+   "url": "https://ceo.ca/newsroom?id=669d07ddea54",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PAYC"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -6416,15 +6429,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-29T22:07:24Z",
-   "fetched": 1,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-29T22:22:23Z",
    "fetched": 0,
@@ -8217,10 +8221,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-01T23:07:19Z",
+   "fetched": 112,
+   "news": 40,
+   "signals": 2,
+   "orders": 0,
+   "errors": [],
+   "tokens": 4392
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-01T22:52:19Z",
+ "updated_at": "2026-12-01T23:07:19Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -8233,12 +8246,12 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101908.5,
+  "equity": 101913.96,
   "cash": 76155.39,
   "last_equity": 100505.49465302132,
-  "buying_power": 372408.06
+  "buying_power": 372420.46
  },
- "pending": 0,
+ "pending": 2,
  "positions": [
   {
    "symbol": "EQT",
@@ -8256,10 +8269,10 @@
    "crypto": false,
    "qty": 29.926382953,
    "avg_entry_price": 166.24662,
-   "current_price": 180.4641,
-   "market_value": 5400.637766,
-   "unrealized_pl": 425.477751,
-   "unrealized_plpc": 0.08552,
+   "current_price": 180.7,
+   "market_value": 5407.6974,
+   "unrealized_pl": 432.537385,
+   "unrealized_plpc": 0.08694,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8278,10 +8291,10 @@
    "crypto": false,
    "qty": 12.823418732,
    "avg_entry_price": 387.974541,
-   "current_price": 421.32,
-   "market_value": 5402.76278,
-   "unrealized_pl": 427.602783,
-   "unrealized_plpc": 0.08595,
+   "current_price": 421.6,
+   "market_value": 5406.353337,
+   "unrealized_pl": 431.19334,
+   "unrealized_plpc": 0.08667,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8289,10 +8302,10 @@
    "crypto": false,
    "qty": 74.230046247,
    "avg_entry_price": 67.023534,
-   "current_price": 66.05,
-   "market_value": 4902.894555,
-   "unrealized_pl": -72.265473,
-   "unrealized_plpc": -0.01453,
+   "current_price": 65.98,
+   "market_value": 4897.698451,
+   "unrealized_pl": -77.461577,
+   "unrealized_plpc": -0.01557,
    "opened_at": "2026-11-27T14:37:21Z"
   }
  ]
