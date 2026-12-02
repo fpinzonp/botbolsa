@@ -3179,6 +3179,10 @@
   {
    "t": "2026-12-02T20:22:18Z",
    "v": 102097.07
+  },
+  {
+   "t": "2026-12-02T20:37:17Z",
+   "v": 102049.59
   }
  ],
  "decisions": [
@@ -6874,15 +6878,6 @@
  ],
  "runs": [
   {
-   "t": "2026-11-30T19:22:16Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
-  {
    "t": "2026-11-30T19:37:18Z",
    "fetched": 0,
    "news": 0,
@@ -8672,10 +8667,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-02T20:37:17Z",
+   "fetched": 0,
+   "news": 0,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 0
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-02T20:22:18Z",
+ "updated_at": "2026-12-02T20:37:17Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -8688,10 +8692,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102097.07,
+  "equity": 102049.59,
   "cash": 76477.73,
   "last_equity": 101910.20307638134,
-  "buying_power": 377645.08
+  "buying_power": 377512.13
  },
  "pending": 0,
  "positions": [
@@ -8700,10 +8704,10 @@
    "crypto": false,
    "qty": 98.422676436,
    "avg_entry_price": 51.86,
-   "current_price": 51.97,
-   "market_value": 5115.026494,
-   "unrealized_pl": 10.826494,
-   "unrealized_plpc": 0.00212,
+   "current_price": 51.96,
+   "market_value": 5114.042268,
+   "unrealized_pl": 9.842268,
+   "unrealized_plpc": 0.00193,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -8711,10 +8715,10 @@
    "crypto": false,
    "qty": 177.413972888,
    "avg_entry_price": 28.77,
-   "current_price": 28.61,
-   "market_value": 5075.813764,
-   "unrealized_pl": -28.386236,
-   "unrealized_plpc": -0.00556,
+   "current_price": 28.5482,
+   "market_value": 5064.849581,
+   "unrealized_pl": -39.350419,
+   "unrealized_plpc": -0.00771,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -8722,10 +8726,10 @@
    "crypto": false,
    "qty": 25.194728268,
    "avg_entry_price": 202.59,
-   "current_price": 203.765,
-   "market_value": 5133.803806,
-   "unrealized_pl": 29.603806,
-   "unrealized_plpc": 0.0058,
+   "current_price": 203.68,
+   "market_value": 5131.662254,
+   "unrealized_pl": 27.462254,
+   "unrealized_plpc": 0.00538,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -8733,10 +8737,10 @@
    "crypto": false,
    "qty": 238.514018691,
    "avg_entry_price": 21.4,
-   "current_price": 21.4,
-   "market_value": 5104.2,
-   "unrealized_pl": 0.0,
-   "unrealized_plpc": 0.0,
+   "current_price": 21.26,
+   "market_value": 5070.808037,
+   "unrealized_pl": -33.391963,
+   "unrealized_plpc": -0.00654,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
