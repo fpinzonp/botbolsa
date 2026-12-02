@@ -3203,42 +3203,13 @@
   {
    "t": "2026-12-02T21:52:16Z",
    "v": 102037.71
+  },
+  {
+   "t": "2026-12-02T22:07:16Z",
+   "v": 102043.48
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-02T12:32:35Z",
-   "news_id": 134862359,
-   "headline": "JPMorgan Downgrades Powell Industries to Neutral From Overweight",
-   "url": "https://www.marketscreener.com/news/jpmorgan-downgrades-powell-industries-to-neutral-from-overweight-210-price-target-ce7851dcdd8ef225",
-   "source": "fiscal.ai",
-   "symbols": [
-    "POWL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T12:32:34Z",
-   "news_id": 134862358,
-   "headline": "Genesco Brands Group Names Lainey Wilson as Wrangler Footwear Brand Ambassador",
-   "url": "https://newsfilter.io/ticker/GCO",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KTB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T12:32:33Z",
-   "news_id": 134862357,
-   "headline": "Liftoff Mobile Prices Secondary Offering and Announces Share Buyback",
-   "url": "https://www.moomoo.com/hans/news/post/1006401928/liftoff-mobile-prices-secondary-offering-share-buyback",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LFTO"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-02T12:32:32Z",
    "news_id": 134862356,
@@ -6532,6 +6503,57 @@
     "MA"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-02T22:01:55Z",
+   "news_id": 135460596,
+   "headline": "GSK Expands Arexvy Indication in Canada to Adults Aged 18 to 49 at Increased RSV Risk",
+   "url": "https://www.marketscreener.com/news/gsk-says-arexvy-canadian-indication-expanded-to-adults-aged-18-to-49-at-increased-rsv-risk-ce7851dcd188f523",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GSK"
+   ],
+   "signals": [
+    {
+     "symbol": "GSK",
+     "action": "buy",
+     "confidence": 0.7,
+     "impact": "medium",
+     "rationale": "Aprobación de ampliación de indicación para la vacuna Arexvy en Canadá aumenta el potencial de ventas y refuerza la pipeline de GSK.",
+     "outcome": "Ignorada: confianza 70% < 75%"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-02T22:01:54Z",
+   "news_id": 135460595,
+   "headline": "Morgan Stanley Adjusts Trane Technologies Price Target",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-trane-technologies-price-target-to-520-from-565-ce7851dcdf8af623",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TT"
+   ],
+   "signals": [
+    {
+     "symbol": "TT",
+     "action": "sell",
+     "confidence": 0.6,
+     "impact": "medium",
+     "rationale": "Reducción del precio objetivo de Morgan Stanley sugiere una visión menos favorable del crecimiento futuro de Trane Technologies.",
+     "outcome": "Ignorada: confianza 60% < 75%"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-02T22:01:45Z",
+   "news_id": 135460593,
+   "headline": "Litigation Capital Management Announces Directorate Change",
+   "url": "https://www.investegate.co.uk/announcement/rns/litigation-capital-management-limited-di---lit/directorate-change/9905330",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LIT"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -6897,15 +6919,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-30T20:52:22Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-30T21:07:14Z",
    "fetched": 11,
@@ -8696,10 +8709,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-02T22:07:16Z",
+   "fetched": 5,
+   "news": 3,
+   "signals": 2,
+   "orders": 0,
+   "errors": [],
+   "tokens": 980
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-02T21:52:16Z",
+ "updated_at": "2026-12-02T22:07:16Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -8712,10 +8734,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102037.71,
+  "equity": 102043.48,
   "cash": 76477.73,
   "last_equity": 101910.20307638134,
-  "buying_power": 377478.87
+  "buying_power": 377495.01
  },
  "pending": 0,
  "positions": [
@@ -8735,10 +8757,10 @@
    "crypto": false,
    "qty": 177.413972888,
    "avg_entry_price": 28.77,
-   "current_price": 28.66,
-   "market_value": 5084.684463,
-   "unrealized_pl": -19.515537,
-   "unrealized_plpc": -0.00382,
+   "current_price": 28.6925,
+   "market_value": 5090.450417,
+   "unrealized_pl": -13.749583,
+   "unrealized_plpc": -0.00269,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
