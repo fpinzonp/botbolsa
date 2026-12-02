@@ -3091,42 +3091,13 @@
   {
    "t": "2026-12-02T14:52:19Z",
    "v": 102096.82
+  },
+  {
+   "t": "2026-12-02T15:07:20Z",
+   "v": 102123.61
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-01T23:02:02Z",
-   "news_id": 134637205,
-   "headline": "GRAIL, Inc. Announces Inducement Equity Grants for New Employees",
-   "url": "https://www.prnewswire.com/news-releases/grail-announces-inducement-grants-under-nasdaq-listing-rule-5635c4-302954451.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GRAL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T23:02:01Z",
-   "news_id": 134639170,
-   "headline": "Delaware Court Approves $147.5 Million Settlement in WWE Merger Litigation",
-   "url": "https://legalworldhub.com/wwe-merger-settlement-approved-info/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TKO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T23:02:00Z",
-   "news_id": 134639169,
-   "headline": "Jefferies Maintains Buy Rating on Axos Financial and Raises Price Target to $110",
-   "url": "https://www.moomoo.com/hans/news/post/1006299767/jefferies-maintains-axos-financial-axus-with-buy-rating-raises-target",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AX"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-01T23:02:00Z",
    "news_id": 134639168,
@@ -6456,6 +6427,39 @@
     "CNR"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-02T15:01:41Z",
+   "news_id": 134964341,
+   "headline": "GSK Receives Positive Reimbursement Recommendation for Exdensur in Canada",
+   "url": "https://www.newswire.ca/news-releases/health-latest-news/health-care-hospitals-list/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GSK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T15:01:38Z",
+   "news_id": 134964340,
+   "headline": "Unilever Successfully Challenges Carpe Deodorant Claims at NAD",
+   "url": "https://www.globenewswire.com/news-release/2026/12/02/3413974/0/en/national-advertising-division-recommends-carpe-modify-or-discontinue-certain-underarm-stick-first-ever-comparative-and-dermatologist-claims.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T15:01:35Z",
+   "news_id": 134964339,
+   "headline": "Accenture and EcoVadis Launch Sustainability Risk Framework",
+   "url": "https://www.prnewswire.com/news-releases/ecovadis-helps-procurement-put-a-financial-value-on-supply-chain-sustainability-302954721.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ACN"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -6801,15 +6805,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-30T13:52:15Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-30T14:07:18Z",
    "fetched": 201,
@@ -8602,10 +8597,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-02T15:07:20Z",
+   "fetched": 5,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 786
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-02T14:52:19Z",
+ "updated_at": "2026-12-02T15:07:20Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -8618,10 +8622,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102096.82,
+  "equity": 102123.61,
   "cash": 66324.35,
   "last_equity": 101910.20307638134,
-  "buying_power": 365460.33
+  "buying_power": 365535.32
  },
  "pending": 0,
  "positions": [
@@ -8641,10 +8645,10 @@
    "crypto": false,
    "qty": 96.179141812,
    "avg_entry_price": 51.97,
-   "current_price": 52.87,
-   "market_value": 5084.991228,
-   "unrealized_pl": 86.561228,
-   "unrealized_plpc": 0.01732,
+   "current_price": 53.08,
+   "market_value": 5105.188847,
+   "unrealized_pl": 106.758847,
+   "unrealized_plpc": 0.02136,
    "opened_at": "2026-11-27T17:07:17Z"
   },
   {
@@ -8652,10 +8656,10 @@
    "crypto": false,
    "qty": 177.413972888,
    "avg_entry_price": 28.77,
-   "current_price": 28.79,
-   "market_value": 5107.748279,
-   "unrealized_pl": 3.548279,
-   "unrealized_plpc": 0.0007,
+   "current_price": 28.885,
+   "market_value": 5124.602607,
+   "unrealized_pl": 20.402607,
+   "unrealized_plpc": 0.004,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -8663,10 +8667,10 @@
    "crypto": false,
    "qty": 5.077693573,
    "avg_entry_price": 984.389847,
-   "current_price": 1008.63,
-   "market_value": 5121.514069,
-   "unrealized_pl": 123.08407,
-   "unrealized_plpc": 0.02462,
+   "current_price": 1002.315,
+   "market_value": 5089.448434,
+   "unrealized_pl": 91.018435,
+   "unrealized_plpc": 0.01821,
    "opened_at": "2026-11-27T16:07:16Z"
   },
   {
@@ -8674,10 +8678,10 @@
    "crypto": false,
    "qty": 25.194728268,
    "avg_entry_price": 202.59,
-   "current_price": 202.79,
-   "market_value": 5109.238945,
-   "unrealized_pl": 5.038945,
-   "unrealized_plpc": 0.00099,
+   "current_price": 204.465,
+   "market_value": 5151.440115,
+   "unrealized_pl": 47.240115,
+   "unrealized_plpc": 0.00926,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -8685,10 +8689,10 @@
    "crypto": false,
    "qty": 238.514018691,
    "avg_entry_price": 21.4,
-   "current_price": 21.4,
-   "market_value": 5104.2,
-   "unrealized_pl": 0.0,
-   "unrealized_plpc": 0.0,
+   "current_price": 21.38,
+   "market_value": 5099.42972,
+   "unrealized_pl": -4.77028,
+   "unrealized_plpc": -0.00093,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -8696,10 +8700,10 @@
    "crypto": false,
    "qty": 125.072286204,
    "avg_entry_price": 40.81,
-   "current_price": 41.01,
-   "market_value": 5129.214457,
-   "unrealized_pl": 25.014457,
-   "unrealized_plpc": 0.0049,
+   "current_price": 40.885,
+   "market_value": 5113.580421,
+   "unrealized_pl": 9.380421,
+   "unrealized_plpc": 0.00184,
    "opened_at": "2026-12-02T14:37:26Z"
   }
  ]
