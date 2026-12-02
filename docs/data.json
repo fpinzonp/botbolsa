@@ -2959,42 +2959,13 @@
   {
    "t": "2026-12-02T06:52:18Z",
    "v": 101831.38
+  },
+  {
+   "t": "2026-12-02T07:07:20Z",
+   "v": 101826.89
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-01T14:32:31Z",
-   "news_id": 133816436,
-   "headline": "Webull Announces Plans for Weekend Equities Trading",
-   "url": "https://www.prnewswire.com/news-releases/webull-to-introduce-247-equities-trading-302954011.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BULL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:32:30Z",
-   "news_id": 133816435,
-   "headline": "Raymond James Maintains Buy Rating and $300 Price Target for Take-Two Interactive",
-   "url": "https://www.moomoo.com/stock/TTWO-US?chain_id=Name1K9-3FXPhg.1lgt6l0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FABX-CA%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TTWO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T14:32:30Z",
-   "news_id": 133816434,
-   "headline": "BofA Securities Adjusts Biogen Price Target to $265 From $257",
-   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-biogen-price-target-to-265-from-257-ce7851dfdf8cff22",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BIIB"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-01T14:32:27Z",
    "news_id": 133816433,
@@ -6288,6 +6259,39 @@
     "AIR"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-02T07:02:15Z",
+   "news_id": 134775147,
+   "headline": "Radware Insider Executes Significant Share Sale",
+   "url": "https://www.marketscreener.com/news/radware-insider-sold-shares-worth-1-136-744-according-to-a-recent-sec-filing-ce7851dfde8cf22c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RDWR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T07:01:55Z",
+   "news_id": 134775077,
+   "headline": "Tsakos Energy Navigation Announces 17th DP2 Shuttle Tanker Order and New LNG Charter",
+   "url": "https://www.morningstar.com/news/globe-newswire/9887947/ten-ltd-announces-its-17th-dp2-new-building-order-in-south-korea-with-attached-charter",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TEN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T07:01:42Z",
+   "news_id": 134775071,
+   "headline": "Similarweb Launches Agentic AI Platform 'Similarweb Cue'",
+   "url": "https://martechseries.com/mts-insights/introducing-similarweb-cue-an-agentic-ai-platform-to-drive-continuous-digital-growth/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SMWB"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -6553,15 +6557,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-30T05:52:15Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-30T06:07:17Z",
    "fetched": 0,
@@ -8354,10 +8349,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-02T07:07:20Z",
+   "fetched": 24,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 790
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-02T06:52:18Z",
+ "updated_at": "2026-12-02T07:07:20Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -8370,10 +8374,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101831.38,
+  "equity": 101826.89,
   "cash": 76155.39,
   "last_equity": 100505.49465302132,
-  "buying_power": 372225.66
+  "buying_power": 372213.09
  },
  "pending": 2,
  "positions": [
@@ -8393,10 +8397,10 @@
    "crypto": false,
    "qty": 29.926382953,
    "avg_entry_price": 166.24662,
-   "current_price": 179.0,
-   "market_value": 5356.822549,
-   "unrealized_pl": 381.662534,
-   "unrealized_plpc": 0.07671,
+   "current_price": 178.85,
+   "market_value": 5352.333591,
+   "unrealized_pl": 377.173576,
+   "unrealized_plpc": 0.07581,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
