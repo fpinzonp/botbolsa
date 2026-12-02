@@ -2983,75 +2983,13 @@
   {
    "t": "2026-12-02T08:22:17Z",
    "v": 101868.54
+  },
+  {
+   "t": "2026-12-02T08:37:16Z",
+   "v": 101864.52
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-01T15:31:28Z",
-   "news_id": 133896414,
-   "headline": "Deutsche Bank Maintains Sell Rating on Novartis",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/novartis-analyse-deutsche-bank-ag-stuft-aktie-mit-sell-ein-1036811985",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NVS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T15:31:28Z",
-   "news_id": 133896413,
-   "headline": "ING Expands Analytics and Risk Workloads to SAS Viya",
-   "url": "https://www.prnewswire.com/news-releases/ing-extends-existing-analytics-and-risk-workloads-to-sas-viya-302953511.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ING"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T15:31:28Z",
-   "news_id": 133896412,
-   "headline": "L'Oréal Launches AI-Ready Global Careers Website",
-   "url": "https://www.prnewswire.com/news-releases/radancy-launches-ai-ready-global-careers-experience-302944576.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "OR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T16:02:11Z",
-   "news_id": 133939041,
-   "headline": "FedEx Agrees to Acquire 16 Boeing 777 Freighters",
-   "url": "https://www.marketscreener.com/news/fedex-agrees-to-acquire-16-boeing-777-freighters-ce7851dfde8cf626",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FDX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T16:02:10Z",
-   "news_id": 133939040,
-   "headline": "Morgan Stanley Downgrades Zillow Group to Underweight",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-downgrades-zillow-to-underweight-from-equalweight-adjusts-price-target-to-26-from--ce7851dfdf8ef72d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T16:02:06Z",
-   "news_id": 133939039,
-   "headline": "Analyst Price Target Adjustments for Dell Technologies",
-   "url": "https://www.moomoo.com/stock/DELL-US?chain_id=Name1K9-3FXPhg.1lgta5g&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FLI-US%2Fcommunity%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DELL"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-01T16:02:02Z",
    "news_id": 133939038,
@@ -6339,6 +6277,72 @@
      "outcome": "Ignorada: confianza 70% < 75%"
     }
    ]
+  },
+  {
+   "t": "2026-12-02T08:31:50Z",
+   "news_id": 134785968,
+   "headline": "ALSO Partners with Siemens for Industrial Technology Distribution",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/also-aktie-im-plus-it-distributor-schliesst-partnerschaft-mit-siemens-1036815800",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ALSN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T08:31:49Z",
+   "news_id": 134785967,
+   "headline": "Equinor Discovers Gas at Rav Beta Exploration Well",
+   "url": "https://www.marketscreener.com/news/equinor-discovers-gas-at-rav-beta-exploration-well-in-north-sea-ce7851dcdb8df027",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EQNR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T08:31:37Z",
+   "news_id": 134785963,
+   "headline": "Sanofi Appoints Khadija Ben Hammada as Chief People Officer",
+   "url": "https://www.manilatimes.net/author/xinhua-news-agency",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SNY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T08:31:35Z",
+   "news_id": 134785962,
+   "headline": "Gravity Launches Global Closed Beta Test for New Mobile Merge Puzzle RPG 'Mergeball Hero'",
+   "url": "https://www.prnewswire.com/news-releases/gravity-launches-global-cbt-for-its-new-mobile-merge-puzzle-rpg-mergeball-hero-302953338.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GRVY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T08:31:31Z",
+   "news_id": 134785960,
+   "headline": "Aegon Appoints Doug Caldwell as Chief Risk Officer",
+   "url": "https://www.globenewswire.com/news/banks-financial-services",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AEG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T08:31:25Z",
+   "news_id": 134785959,
+   "headline": "TotalEnergies to Acquire Solar Assets from Enerparc AG",
+   "url": "https://www.abcbourse.com/marches/totalenergies-met-la-main-sur-les-actifs-d-enerparc-leader-allemand-du-solaire_706982",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TTE"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -6604,15 +6608,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-30T07:22:16Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-30T07:37:15Z",
    "fetched": 0,
@@ -8405,10 +8400,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-02T08:37:16Z",
+   "fetched": 20,
+   "news": 6,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 969
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-02T08:22:17Z",
+ "updated_at": "2026-12-02T08:37:16Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -8421,10 +8425,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101868.54,
+  "equity": 101864.52,
   "cash": 76155.15,
   "last_equity": 101910.20307638134,
-  "buying_power": 372311.48
+  "buying_power": 372298.18
  },
  "pending": 4,
  "positions": [
@@ -8444,10 +8448,10 @@
    "crypto": false,
    "qty": 29.926382953,
    "avg_entry_price": 166.24662,
-   "current_price": 179.5,
-   "market_value": 5371.78574,
-   "unrealized_pl": 396.625725,
-   "unrealized_plpc": 0.07972,
+   "current_price": 179.28,
+   "market_value": 5365.201936,
+   "unrealized_pl": 390.041921,
+   "unrealized_plpc": 0.0784,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8466,10 +8470,10 @@
    "crypto": false,
    "qty": 12.823418732,
    "avg_entry_price": 387.974541,
-   "current_price": 419.8,
-   "market_value": 5383.271184,
-   "unrealized_pl": 408.111187,
-   "unrealized_plpc": 0.08203,
+   "current_price": 420.0,
+   "market_value": 5385.835867,
+   "unrealized_pl": 410.67587,
+   "unrealized_plpc": 0.08255,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
