@@ -3131,64 +3131,13 @@
   {
    "t": "2026-12-02T17:22:16Z",
    "v": 101966.62
+  },
+  {
+   "t": "2026-12-02T17:37:20Z",
+   "v": 101954.84
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-02T09:35:17Z",
-   "news_id": 134802665,
-   "headline": "Linde Malaysia Announces Investment in New Nitrogen Production Facility",
-   "url": "https://themalaysianreserve.com/2026/12/02/linde-malaysia-to-invest-over-rm120m-in-new-batu-kawan-nitrogen-plant/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LIN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T09:32:02Z",
-   "news_id": 134801761,
-   "headline": "Alibaba Plans to Shift 2027 Nvidia Chip Budget to Domestic Alternatives",
-   "url": "https://www.marketscreener.com/news/alibaba-tencent-bytedance-plan-to-shift-2027-nvidia-budgets-to-domestic-chip-options-ce7851dcdb80f626",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BABA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T09:32:02Z",
-   "news_id": 134801760,
-   "headline": "Bank of America Raises AstraZeneca Price Target",
-   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F17_f1b22b57-2431-4ad9-bea8-5fae31f36ca8",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AZN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T09:31:59Z",
-   "news_id": 134801460,
-   "headline": "IHG Hotels & Resorts Releases 2027 Trend Edit",
-   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F8_4f5e2d02-6d3f-4e18-9baa-110259d05ead",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IHG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T09:31:59Z",
-   "news_id": 134801459,
-   "headline": "InterContinental Hotels Group PLC Announces Transaction in Own Shares",
-   "url": "https://www.newswire.com/newsroom",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IHG"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-02T09:31:57Z",
    "news_id": 134801457,
@@ -6469,6 +6418,61 @@
     "ASND"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-02T17:31:57Z",
+   "news_id": 135120892,
+   "headline": "Hays Travel Acquires Stewart Travel",
+   "url": "https://www.ttgmedia.com/travel-industry-news/hays-travel-acquires-stewart-travel-expand-further-scotland",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HAS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T17:31:54Z",
+   "news_id": 135120891,
+   "headline": "Costain Group PLC CEO Exercises and Retains Share Options",
+   "url": "https://www.investegate.co.uk/announcement/rns/costain-group--cost/director-pdmr-shareholding/9905207",
+   "source": "fiscal.ai",
+   "symbols": [
+    "COST"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T17:31:46Z",
+   "news_id": 135120889,
+   "headline": "Director Share Acquisition at Kier Group plc",
+   "url": "https://www.investegate.co.uk/announcement/rns/kier-group--kie/director-pdmr-shareholding/9903618",
+   "source": "fiscal.ai",
+   "symbols": [
+    "KIE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T17:31:38Z",
+   "news_id": 135120875,
+   "headline": "Volution Group plc: Total Voting Rights Announcement",
+   "url": "https://www.investegate.co.uk/announcement/rns/volution-group--fan/total-voting-rights-/9903637",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FAN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T17:31:37Z",
+   "news_id": 135120873,
+   "headline": "BlackRock, Inc. Increases Voting Rights in Paragon Banking Group PLC",
+   "url": "https://www.investegate.co.uk/announcement/rns/paragon-banking-group--pag/holding-s-in-company/9903664",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PAG"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -6834,15 +6838,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-30T16:22:17Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-30T16:37:26Z",
    "fetched": 56,
@@ -8633,10 +8628,19 @@
    "orders": 1,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-02T17:37:20Z",
+   "fetched": 30,
+   "news": 5,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 898
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-02T17:22:16Z",
+ "updated_at": "2026-12-02T17:37:20Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -8649,10 +8653,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101966.62,
+  "equity": 101954.84,
   "cash": 76477.73,
   "last_equity": 101910.20307638134,
-  "buying_power": 377279.81
+  "buying_power": 377246.83
  },
  "pending": 0,
  "positions": [
@@ -8661,10 +8665,10 @@
    "crypto": false,
    "qty": 98.422676436,
    "avg_entry_price": 51.86,
-   "current_price": 51.93,
-   "market_value": 5111.089587,
-   "unrealized_pl": 6.889587,
-   "unrealized_plpc": 0.00135,
+   "current_price": 51.964,
+   "market_value": 5114.435958,
+   "unrealized_pl": 10.235958,
+   "unrealized_plpc": 0.00201,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -8672,10 +8676,10 @@
    "crypto": false,
    "qty": 177.413972888,
    "avg_entry_price": 28.77,
-   "current_price": 28.685,
-   "market_value": 5089.119812,
-   "unrealized_pl": -15.080188,
-   "unrealized_plpc": -0.00295,
+   "current_price": 28.575,
+   "market_value": 5069.604275,
+   "unrealized_pl": -34.595725,
+   "unrealized_plpc": -0.00678,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -8683,10 +8687,10 @@
    "crypto": false,
    "qty": 25.194728268,
    "avg_entry_price": 202.59,
-   "current_price": 202.6,
-   "market_value": 5104.451947,
-   "unrealized_pl": 0.251947,
-   "unrealized_plpc": 5e-05,
+   "current_price": 202.75,
+   "market_value": 5108.231156,
+   "unrealized_pl": 4.031156,
+   "unrealized_plpc": 0.00079,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -8694,10 +8698,10 @@
    "crypto": false,
    "qty": 238.514018691,
    "avg_entry_price": 21.4,
-   "current_price": 21.22,
-   "market_value": 5061.267477,
-   "unrealized_pl": -42.932523,
-   "unrealized_plpc": -0.00841,
+   "current_price": 21.275,
+   "market_value": 5074.385748,
+   "unrealized_pl": -29.814252,
+   "unrealized_plpc": -0.00584,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -8705,10 +8709,10 @@
    "crypto": false,
    "qty": 125.072286204,
    "avg_entry_price": 40.81,
-   "current_price": 40.96,
-   "market_value": 5122.960843,
-   "unrealized_pl": 18.760843,
-   "unrealized_plpc": 0.00368,
+   "current_price": 40.86,
+   "market_value": 5110.453614,
+   "unrealized_pl": 6.253614,
+   "unrealized_plpc": 0.00123,
    "opened_at": "2026-12-02T14:37:26Z"
   }
  ]
