@@ -3171,170 +3171,13 @@
   {
    "t": "2026-12-02T19:52:20Z",
    "v": 102058.32
+  },
+  {
+   "t": "2026-12-02T20:07:18Z",
+   "v": 102065.82
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-02T11:31:35Z",
-   "news_id": 134839560,
-   "headline": "Hewlett Packard Enterprise Expands Cloud and IT Operations Offerings",
-   "url": "https://news.futunn.com/post/1006236093/hewlett-packard-enterprise-expands-cloud-offerings-through-new-rollouts",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HPE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T11:31:35Z",
-   "news_id": 134839559,
-   "headline": "HPE and AMD Expand Collaboration on AI Infrastructure and Rack-Scale Solutions",
-   "url": "https://www.moomoo.com/news/post/1006402331/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HPE"
-   ],
-   "signals": [
-    {
-     "symbol": "HPE",
-     "action": "buy",
-     "confidence": 0.68,
-     "impact": "medium",
-     "rationale": "La ampliación de la colaboración con AMD para infraestructuras de IA y racks de escala implica nuevos productos de alto valor, lo que suele impulsar el precio de HPE en el corto plazo.",
-     "outcome": "Ignorada: confianza 68% < 75%"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-02T11:31:33Z",
-   "news_id": 134839558,
-   "headline": "Centrum Holding in negotiations to acquire Boeing 777 freighters",
-   "url": "https://www.uzdaily.uz/en/centrum-holding-in-talks-to-buy-up-to-15-boeing-777-freighters/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T11:31:32Z",
-   "news_id": 134839557,
-   "headline": "Kommunitas Migrates to Robinhood Chain",
-   "url": "https://www.globenewswire.com/news-release/2026/12/02/3413695/0/en/kommunitas-moves-to-robinhood-chain-to-power-its-next-generation.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HOOD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T11:31:31Z",
-   "news_id": 134839556,
-   "headline": "SLB Engaged for Early Production Facility in Kenya",
-   "url": "https://www.einpresswire.com/article/960230816/history-made-as-president-ruto-turns-on-kenya-s-us-6-billion-commercial-oil-production-tap-in-turkana-county",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SLB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T11:31:31Z",
-   "news_id": 134839555,
-   "headline": "Qualcomm Ranks Second in 2026 S&P 100 Patent Portfolio Rankings",
-   "url": "https://news.futunn.com/post/1006243471/ifi-ranks-s-p-100-companies-by-global-patent-holdings",
-   "source": "fiscal.ai",
-   "symbols": [
-    "QCOM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T11:31:31Z",
-   "news_id": 134839554,
-   "headline": "Moderna's Combination Vaccine for COVID-19 and Influenza Administered for the First Time",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/gegen-grippe-und-covid-moderna-kombi-impfstoff-erstmals-verabreicht-1036816346",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MRNA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T11:31:30Z",
-   "news_id": 134839553,
-   "headline": "AMD and HPE Expand AI Infrastructure Collaboration",
-   "url": "https://www.globenewswire.com/news-release/2026/12/02/3413693/0/en/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AMD"
-   ],
-   "signals": [
-    {
-     "symbol": "AMD",
-     "action": "buy",
-     "confidence": 0.62,
-     "impact": "medium",
-     "rationale": "El anuncio de una asociación reforzada con HPE para soluciones de IA sugiere una demanda creciente de chips EPYC, generando un catalizador positivo para AMD.",
-     "outcome": "Ignorada: confianza 62% < 75%"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-02T12:01:25Z",
-   "news_id": 134850648,
-   "headline": "Gold Fields Increases Cash Component in Bid for Northern Star Resources",
-   "url": "https://www.morningstar.com/news/dow-jones/202612021538/gold-fields-raises-cash-component-in-bid-for-northern-star-resources-2nd-update",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GFI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T12:33:58Z",
-   "news_id": 134862846,
-   "headline": "Hercules Capital Receives BBB- Investment Grade Corporate Rating from S&P Global Ratings",
-   "url": "https://www.fidelity.com/news/article/default/202612020600PRIMZONEFULLFEED9888265",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HTGC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T12:33:39Z",
-   "news_id": 134862845,
-   "headline": "Macy's Reports Third Quarter Fiscal 2026 Financial Results",
-   "url": "https://www.marketscreener.com/news/m-macy-s-expects-fiscal-2026-net-sales-range-21-73b-to-21-83b-vs-factset-est-of-21-79b-ce7851dcdd8cf727",
-   "source": "fiscal.ai",
-   "symbols": [
-    "M"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T12:33:21Z",
-   "news_id": 134862844,
-   "headline": "Baird Raises Vestis Price Target to $21.00",
-   "url": "https://www.moomoo.com/hans/news/post/1006423386",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VSTS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T12:33:15Z",
-   "news_id": 134862842,
-   "headline": "Neptune Insurance Launches Public Offering of Shares",
-   "url": "https://www.marketscreener.com/news/neptune-insurance-launches-public-offering-of-6-4-million-shares-ce7851dcdd8fff24",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NP"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-02T12:33:09Z",
    "news_id": 134862841,
@@ -6509,6 +6352,158 @@
     "SSRM"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-02T20:02:07Z",
+   "news_id": 135304846,
+   "headline": "Amazon Implements Workforce Reductions",
+   "url": "https://www.manilatimes.net/2026/12/03/business/foreign-business/amazon-cuts-more-jobs-as-it-hosts-weeklong-show/2482325",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AMZN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T20:02:07Z",
+   "news_id": 135304845,
+   "headline": "Amazon Web Services and OpenAI Expand Strategic Partnership",
+   "url": "https://www.moomoo.com/stock/AMZN-US/news?chain_id=Name1K9-3FXPhg.1lfsf00&global_content=%7B%22promote_id%22%3A13764,%22sub_promote_id%22%3A57,%22f%22%3A%22www.moomoo.com%2Fhant%2Fstock%2F01081-HK%2Fcompany%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AMZN"
+   ],
+   "signals": [
+    {
+     "symbol": "AMZN",
+     "action": "buy",
+     "confidence": 0.7,
+     "impact": "medium",
+     "rationale": "La expansión de la asociación AWS-OpenAI aporta un nuevo flujo de ingresos y refuerza la posición de Amazon en IA, lo que actúa como catalizador positivo a corto plazo.",
+     "outcome": "Ignorada: confianza 70% < 75%"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-02T20:01:50Z",
+   "news_id": 135303546,
+   "headline": "Meta Nearing Deal to Rent AI Chips from Google-Blackstone Venture",
+   "url": "https://www.marketscreener.com/news/meta-nearing-deal-to-rent-ai-chips-from-google-blackstone-venture-ce7851dcd189f52d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "META"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T20:01:47Z",
+   "news_id": 135303545,
+   "headline": "Piedmont Natural Gas Announces Rate Decreases in South Carolina",
+   "url": "https://www.prnewswire.com/news-releases/piedmont-natural-gas-lowers-rates-in-south-carolina-saving-residential-customers-42-per-year-302955634.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DUK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T20:01:47Z",
+   "news_id": 135303544,
+   "headline": "Duke Energy Submits License Renewal Application for Brunswick Nuclear Plant",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261202cl10828/duke-energy-seeks-to-add-20-more-years-to-operating-license-for-brunswick-nuclear-plant",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DUK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T20:01:35Z",
+   "news_id": 135303543,
+   "headline": "SanDisk Shares Decline Amid First Monthly Drop in NAND Flash Contract Prices in Nearly Two Years",
+   "url": "https://www.moomoo.com/news/post/1006426112/unusual-options-activity-sandisk-down-5-9-premarket-the-most",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SNDK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T20:01:30Z",
+   "news_id": 135303542,
+   "headline": "UnitedHealth Group Announces $3.5 Million Investment in Georgia Healthcare Workforce",
+   "url": "https://savannahceo.com/news/2026/12/unitedhealth-group-expands-commitment-continue-build-georgias-healthcare-workforce/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UNH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T20:01:29Z",
+   "news_id": 135303541,
+   "headline": "Union Pacific CEO Comments on Truckload Pricing Impact",
+   "url": "https://www.moomoo.com/hans/news/flash/1006446543/union-pacific-ceo-says-10-truckload-contract-rate-increase-would",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UNP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T20:01:26Z",
+   "news_id": 135303540,
+   "headline": "BofA Securities Lowers Price Target on Marvell Technology Following Q3 Results",
+   "url": "https://www.moomoo.com/news/post/1006454847/marvell-s-lumentum-acquisition-adds-dilution-integration-risks-bofa-says",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MRVL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T20:01:26Z",
+   "news_id": 135303539,
+   "headline": "Tradr ETFs Launches 2X Short Marvell Daily ETF",
+   "url": "https://www.prnewswire.com/news-releases/tradr-launches-new-triple-threat-and-single-stock-leveraged-etfs-302954139.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MRVL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T20:01:24Z",
+   "news_id": 135303538,
+   "headline": "Lunit FMS Now Available on Microsoft Marketplace",
+   "url": "https://en.prnasia.com/releases/global/lunit-fms-now-available-in-the-microsoft-marketplace-558987.shtml",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MSFT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T20:01:21Z",
+   "news_id": 135303537,
+   "headline": "ALICE Collaborates With NVIDIA to Release Seven Open Evaluation Datasets for Frontier Safety",
+   "url": "https://www.globenewswire.com/news-release/2026/12/02/3413857/0/en/alice-collaborates-with-nvidia-to-release-seven-open-evaluation-datasets-for-frontier-safety.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVDA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T20:01:14Z",
+   "news_id": 135303536,
+   "headline": "Ontario Auditor General to Probe SpaceX Settlement",
+   "url": "https://unpublished.ca/news-feed-item/2026-12-02/ontario-auditor-general-to-probe-secret-spacex-settlement-as-part-of",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SPCX"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -6874,15 +6869,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-30T18:52:19Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-30T19:07:40Z",
    "fetched": 88,
@@ -8673,10 +8659,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-02T20:07:18Z",
+   "fetched": 13,
+   "news": 13,
+   "signals": 1,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1753
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-02T19:52:20Z",
+ "updated_at": "2026-12-02T20:07:18Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -8689,10 +8684,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102058.32,
+  "equity": 102065.82,
   "cash": 76477.73,
   "last_equity": 101910.20307638134,
-  "buying_power": 377536.58
+  "buying_power": 377557.57
  },
  "pending": 0,
  "positions": [
@@ -8701,10 +8696,10 @@
    "crypto": false,
    "qty": 98.422676436,
    "avg_entry_price": 51.86,
-   "current_price": 51.95,
-   "market_value": 5113.058041,
-   "unrealized_pl": 8.858041,
-   "unrealized_plpc": 0.00174,
+   "current_price": 51.96,
+   "market_value": 5114.042268,
+   "unrealized_pl": 9.842268,
+   "unrealized_plpc": 0.00193,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -8723,10 +8718,10 @@
    "crypto": false,
    "qty": 25.194728268,
    "avg_entry_price": 202.59,
-   "current_price": 203.16,
-   "market_value": 5118.560995,
-   "unrealized_pl": 14.360995,
-   "unrealized_plpc": 0.00281,
+   "current_price": 203.195,
+   "market_value": 5119.44281,
+   "unrealized_pl": 15.24281,
+   "unrealized_plpc": 0.00299,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -8745,10 +8740,10 @@
    "crypto": false,
    "qty": 125.072286204,
    "avg_entry_price": 40.81,
-   "current_price": 41.33,
-   "market_value": 5169.237589,
-   "unrealized_pl": 65.037589,
-   "unrealized_plpc": 0.01274,
+   "current_price": 41.375,
+   "market_value": 5174.865842,
+   "unrealized_pl": 70.665842,
+   "unrealized_plpc": 0.01384,
    "opened_at": "2026-12-02T14:37:26Z"
   }
  ]
