@@ -3011,106 +3011,13 @@
   {
    "t": "2026-12-02T09:52:18Z",
    "v": 101818.65
+  },
+  {
+   "t": "2026-12-02T10:07:24Z",
+   "v": 101808.86
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-01T16:01:25Z",
-   "news_id": 133937617,
-   "headline": "Citi Structures Senior Secured Warehouse Facility for Stratos Aircraft Leasing Joint Venture",
-   "url": "https://www.newswire.ca/news-releases/whitehorse-capital-and-stratos-announce-aircraft-leasing-venture-846051229.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "C"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T16:01:25Z",
-   "news_id": 133937616,
-   "headline": "Palantir Signs Five-Year Enterprise Partnership with Italy's FIS",
-   "url": "https://www.marketscreener.com/news/palantir-expands-european-footprint-with-five-year-deal-at-italy-s-fis-ce7851dfde8cf420",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PLTR"
-   ],
-   "signals": [
-    {
-     "symbol": "PLTR",
-     "action": "buy",
-     "confidence": 0.78,
-     "impact": "medium",
-     "rationale": "El contrato de cinco años con FIS representa un nuevo ingreso de ingresos recurrentes y exposición al sector farmacéutico, lo que constituye un catalizador positivo para Palantir.",
-     "outcome": "Sin acción: ya hay posición abierta"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-01T16:01:24Z",
-   "news_id": 133937615,
-   "headline": "Bank of America Announces $15 Million Commitment to (RED)",
-   "url": "https://investingnews.com/bank-of-america-announces-15-million-commitment-to-bringing-total-partnership-to-50-million/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BAC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T16:01:24Z",
-   "news_id": 133937614,
-   "headline": "American Express Reaches $12 Million Settlement in TCPA Class Action Lawsuit",
-   "url": "https://www.classaction.org/news/american-express-settlement-12m-deal-ends-class-action-lawsuit-over-alleged-prerecorded-phone-calls",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AXP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T16:01:24Z",
-   "news_id": 133937613,
-   "headline": "Old Spice Launches 'Smell Like a Legend' Campaign in Canada",
-   "url": "https://www.newswire.ca/news-releases/old-spice-brings-the-best-smell-in-the-nhl-to-hockey-fans-across-canada-860872695.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T16:01:23Z",
-   "news_id": 133937612,
-   "headline": "Walmart Canada Launches Holiday Fundraising Campaign for Children's Miracle Network",
-   "url": "https://www.globenewswire.com/news-release/2026/12/01/3413114/0/en/walmart-canada-launches-annual-spark-a-miracle-campaign-for-children-s-miracle-network.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WMT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T16:01:22Z",
-   "news_id": 133937611,
-   "headline": "Lilly's Foundayo® Approved in Canada for Weight Loss",
-   "url": "https://www.newswire.ca/news-releases/lilly-s-foundayo-r-orforglipron-approved-as-canada-s-first-and-only-once-daily-glp-1-pill-for-weight-loss-819355194.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LLY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-01T16:01:21Z",
-   "news_id": 133937610,
-   "headline": "AbbVie Announces Positive Phase 2 Results for Bretisilocin in Major Depressive Disorder",
-   "url": "https://www.prnewswire.com/news-releases/abbvie-plans-to-advance-bretisilocin-to-phase-3-development-in-major-depressive-disorder-following-results-from-phase-2-study-302953408.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ABBV"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-01T16:01:20Z",
    "news_id": 133937609,
@@ -6367,6 +6274,94 @@
     "HSBC"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-02T10:02:55Z",
+   "news_id": 134810854,
+   "headline": "Argenx's Multifocal Motor Neuropathy Therapy Meets Primary Endpoint in Late-Stage Trial",
+   "url": "https://www.marketscreener.com/news/argenx-s-multifocal-motor-neuropathy-therapy-meets-primary-endpoint-in-late-stage-trial-shares-rise-ce7851dcdb81ff23",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ARGX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T10:02:27Z",
+   "news_id": 134810852,
+   "headline": "Sentia Awarded NOK 4.6 Billion Contract for Equinor Headquarters Redevelopment",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/sentia-erhaelt-auftrag-ueber-4-6-mrd-nok-fuer-die-neugestaltung-des-equinor-hauptsitzes-ce7851dcdb8cf521",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EQNR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T10:01:50Z",
+   "news_id": 134810532,
+   "headline": "Banco Santander Plans Job Cuts in Spanish Technology Unit",
+   "url": "https://www.marketscreener.com/news/banco-santander-eyes-job-cuts-in-spain-amid-ai-push-ce7851dcda89f120",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SAN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T10:01:43Z",
+   "news_id": 134810531,
+   "headline": "Novo Nordisk Enters Partnership with Noom for Obesity Treatment in the US",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F17_058323e6-6e7c-4bc2-b2d8-0ba3af0e9825",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T10:01:26Z",
+   "news_id": 134810525,
+   "headline": "Deutsche Bank Research maintains 'Buy' rating for MTU Aero Engines",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/buy-von-deutsche-bank-ag-fuer-mtu-aero-engines-aktie-1036816312",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T10:01:21Z",
+   "news_id": 134810522,
+   "headline": "Allianz SE Reports AI Training and Deployment Progress",
+   "url": "https://www.moomoo.com/hans/news/post/1006402077",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ALV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T10:01:20Z",
+   "news_id": 134810521,
+   "headline": "Airbus Signs Framework Agreement for Three H215 Helicopters with Slovakia",
+   "url": "https://www.abcbourse.com/marches/airbus-signe-un-contrat-cadre-avec-la-slovaquie-pour-trois-helicopteres-h215_706991",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AIR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-02T10:01:19Z",
+   "news_id": 134810519,
+   "headline": "Schneider Electric and Delta Electronics Announce Strategic R&D Partnership",
+   "url": "https://www.globenewswire.com/news-release/2026/12/02/3413674/0/en/schneider-electric-and-delta-electronics-partner-to-accelerate-next-generation-motion-technology.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SU"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -6632,15 +6627,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-30T09:07:17Z",
-   "fetched": 21,
-   "news": 5,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 933
-  },
   {
    "t": "2026-11-30T09:22:15Z",
    "fetched": 0,
@@ -8433,10 +8419,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-02T10:07:24Z",
+   "fetched": 19,
+   "news": 8,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1151
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-02T09:52:18Z",
+ "updated_at": "2026-12-02T10:07:24Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -8449,10 +8444,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101818.65,
+  "equity": 101808.86,
   "cash": 76155.15,
   "last_equity": 101910.20307638134,
-  "buying_power": 372191.07
+  "buying_power": 372160.79
  },
  "pending": 4,
  "positions": [
@@ -8472,10 +8467,10 @@
    "crypto": false,
    "qty": 29.926382953,
    "avg_entry_price": 166.24662,
-   "current_price": 178.44,
-   "market_value": 5340.063774,
-   "unrealized_pl": 364.903759,
-   "unrealized_plpc": 0.07335,
+   "current_price": 178.365,
+   "market_value": 5337.819295,
+   "unrealized_pl": 362.65928,
+   "unrealized_plpc": 0.07289,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8494,10 +8489,10 @@
    "crypto": false,
    "qty": 12.823418732,
    "avg_entry_price": 387.974541,
-   "current_price": 417.92,
-   "market_value": 5359.163156,
-   "unrealized_pl": 384.003159,
-   "unrealized_plpc": 0.07718,
+   "current_price": 418.2,
+   "market_value": 5362.753714,
+   "unrealized_pl": 387.593717,
+   "unrealized_plpc": 0.07791,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8505,10 +8500,10 @@
    "crypto": false,
    "qty": 74.230046247,
    "avg_entry_price": 67.023534,
-   "current_price": 66.0,
-   "market_value": 4899.183052,
-   "unrealized_pl": -75.976976,
-   "unrealized_plpc": -0.01527,
+   "current_price": 65.85,
+   "market_value": 4888.048545,
+   "unrealized_pl": -87.111483,
+   "unrealized_plpc": -0.01751,
    "opened_at": "2026-11-27T14:37:21Z"
   }
  ]
