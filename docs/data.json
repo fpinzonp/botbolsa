@@ -2919,20 +2919,13 @@
   {
    "t": "2026-12-02T04:22:16Z",
    "v": 101875.86
+  },
+  {
+   "t": "2026-12-02T04:37:26Z",
+   "v": 101875.22
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-01T14:32:32Z",
-   "news_id": 133816437,
-   "headline": "Terex Announces Equity Investment in Apptronik",
-   "url": "https://stockanalysis.com/private/apptronik/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TEX"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-01T14:32:31Z",
    "news_id": 133816436,
@@ -6248,6 +6241,17 @@
     "SPGI"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-02T04:31:42Z",
+   "news_id": 134767325,
+   "headline": "Forsyth Barr Upgrades Air New Zealand to Neutral",
+   "url": "https://www.marketscreener.com/news/forsyth-barr-upgrades-air-new-zealand-to-neutral-adjusts-price-target-to-nz-0-43-ce7851dcd98afe27",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AIR"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -6513,15 +6517,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-30T03:22:26Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-30T03:37:15Z",
    "fetched": 0,
@@ -8314,10 +8309,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-02T04:37:26Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 619
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-02T04:22:16Z",
+ "updated_at": "2026-12-02T04:37:26Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -8330,10 +8334,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101875.86,
+  "equity": 101875.22,
   "cash": 76155.39,
   "last_equity": 100505.49465302132,
-  "buying_power": 372337.38
+  "buying_power": 372336.1
  },
  "pending": 2,
  "positions": [
@@ -8375,10 +8379,10 @@
    "crypto": false,
    "qty": 12.823418732,
    "avg_entry_price": 387.974541,
-   "current_price": 419.3,
-   "market_value": 5376.859474,
-   "unrealized_pl": 401.699477,
-   "unrealized_plpc": 0.08074,
+   "current_price": 419.25,
+   "market_value": 5376.218303,
+   "unrealized_pl": 401.058306,
+   "unrealized_plpc": 0.08061,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
