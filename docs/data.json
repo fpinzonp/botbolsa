@@ -3043,20 +3043,13 @@
   {
    "t": "2026-12-02T11:52:20Z",
    "v": 101916.34
+  },
+  {
+   "t": "2026-12-02T12:07:20Z",
+   "v": 101900.69
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-01T18:03:06Z",
-   "news_id": 134120559,
-   "headline": "Sanofi Considers Bond Sale to Refinance $35 Billion Bridge Loan",
-   "url": "https://www.marketscreener.com/news/sanofi-weighs-bond-sale-to-refinance-35-billion-bridge-loan-for-insmed-deal-ce7851dfd18af425",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SNY"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-01T18:03:02Z",
    "news_id": 134120558,
@@ -6408,6 +6401,17 @@
      "outcome": "Ignorada: confianza 62% < 75%"
     }
    ]
+  },
+  {
+   "t": "2026-12-02T12:01:25Z",
+   "news_id": 134850648,
+   "headline": "Gold Fields Increases Cash Component in Bid for Northern Star Resources",
+   "url": "https://www.morningstar.com/news/dow-jones/202612021538/gold-fields-raises-cash-component-in-bid-for-northern-star-resources-2nd-update",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GFI"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -6673,15 +6677,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-30T10:52:20Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-30T11:07:13Z",
    "fetched": 8,
@@ -8474,10 +8469,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-02T12:07:20Z",
+   "fetched": 7,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 670
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-02T11:52:20Z",
+ "updated_at": "2026-12-02T12:07:20Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -8490,10 +8494,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101916.34,
+  "equity": 101900.69,
   "cash": 76155.15,
   "last_equity": 101910.20307638134,
-  "buying_power": 372439.56
+  "buying_power": 372391.74
  },
  "pending": 4,
  "positions": [
@@ -8502,10 +8506,10 @@
    "crypto": false,
    "qty": 96.179141812,
    "avg_entry_price": 51.97,
-   "current_price": 52.89,
-   "market_value": 5086.91481,
-   "unrealized_pl": 88.48481,
-   "unrealized_plpc": 0.0177,
+   "current_price": 52.8,
+   "market_value": 5078.258688,
+   "unrealized_pl": 79.828688,
+   "unrealized_plpc": 0.01597,
    "opened_at": "2026-11-27T17:07:17Z"
   },
   {
@@ -8513,10 +8517,10 @@
    "crypto": false,
    "qty": 29.926382953,
    "avg_entry_price": 166.24662,
-   "current_price": 179.8,
-   "market_value": 5380.763655,
-   "unrealized_pl": 405.60364,
-   "unrealized_plpc": 0.08153,
+   "current_price": 179.3,
+   "market_value": 5365.800463,
+   "unrealized_pl": 390.640448,
+   "unrealized_plpc": 0.07852,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8535,10 +8539,10 @@
    "crypto": false,
    "qty": 12.823418732,
    "avg_entry_price": 387.974541,
-   "current_price": 420.36,
-   "market_value": 5390.452298,
-   "unrealized_pl": 415.292301,
-   "unrealized_plpc": 0.08347,
+   "current_price": 420.75,
+   "market_value": 5395.453431,
+   "unrealized_pl": 420.293434,
+   "unrealized_plpc": 0.08448,
    "opened_at": "2026-11-27T14:37:21Z"
   },
   {
@@ -8546,10 +8550,10 @@
    "crypto": false,
    "qty": 74.230046247,
    "avg_entry_price": 67.023534,
-   "current_price": 66.1,
-   "market_value": 4906.606057,
-   "unrealized_pl": -68.553971,
-   "unrealized_plpc": -0.01378,
+   "current_price": 66.14,
+   "market_value": 4909.575259,
+   "unrealized_pl": -65.584769,
+   "unrealized_plpc": -0.01318,
    "opened_at": "2026-11-27T14:37:21Z"
   }
  ]
