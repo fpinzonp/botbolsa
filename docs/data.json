@@ -3251,161 +3251,13 @@
   {
    "t": "2026-12-03T00:52:18Z",
    "v": 102020.66
+  },
+  {
+   "t": "2026-12-03T01:07:15Z",
+   "v": 102031.18
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-02T14:32:35Z",
-   "news_id": 134936059,
-   "headline": "Argus Research Adjusts Vulcan Materials Price Target to $315",
-   "url": "https://www.marketscreener.com/news/argus-research-adjusts-vulcan-materials-price-target-to-315-from-300-ce7851dcdc8df526",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VMC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T14:32:30Z",
-   "news_id": 134936058,
-   "headline": "Jefferies Adjusts Ameren Price Target to $133 From $122",
-   "url": "https://www.marketscreener.com/news/jefferies-adjusts-ameren-price-target-to-133-from-122-ce7851dcdd80ff20",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AEE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T14:32:29Z",
-   "news_id": 134936056,
-   "headline": "Illumina Secures Expanded FDA Approval for TruSight™ Oncology Comprehensive",
-   "url": "https://www.fidelity.com/news/article/default/202612020915PRIMZONEFULLFEED9887944",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ILMN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T14:32:25Z",
-   "news_id": 134936053,
-   "headline": "Barclays Maintains Buy Rating on The Progressive Corporation",
-   "url": "https://ch.marketscreener.com/boerse-nachrichten/progressive-corporation-barclays-bleibt-bei-seiner-kaufempfehlung-ce7851dcdc8af22d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PGR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T14:32:23Z",
-   "news_id": 134936052,
-   "headline": "RBC Raises Price Target on GitLab to $67 From $60",
-   "url": "https://www.marketscreener.com/news/rbc-raises-price-target-on-gitlab-to-67-from-60-keeps-sector-perform-rating-ce7851dcdd8af527",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GTLB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T14:32:23Z",
-   "news_id": 134936051,
-   "headline": "Tesla Reports Decline in China-Made EV Sales for November",
-   "url": "https://www.marketscreener.com/news/tesla-s-china-made-ev-sales-decline-in-november-ce7851dcdc8cf523",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TSLA"
-   ],
-   "signals": [
-    {
-     "symbol": "TSLA",
-     "action": "sell",
-     "confidence": 0.75,
-     "impact": "medium",
-     "rationale": "La caída de ventas de vehículos fabricados en China sugiere presión a corto plazo sobre el precio de TSLA, justifica cerrar la posición.",
-     "outcome": "Sin acción: no hay posición abierta"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-02T14:32:21Z",
-   "news_id": 134936050,
-   "headline": "Bread Financial to Participate in the Goldman Sachs 2026 Financial Services Conference",
-   "url": "https://www.globenewswire.com/news-release/2026/12/02/3413816/0/en/bread-financial-to-participate-in-the-goldman-sachs-2026-financial-services-conference.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BFH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T14:32:21Z",
-   "news_id": 134936049,
-   "headline": "TD Cowen Maintains Buy Rating on CAVA Group, Adjusts Price Target",
-   "url": "https://www.moomoo.com/stock/CAVA-US?chain_id=Name1K9-3FXPhg.1lgvuhg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FTFII-CA%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CAVA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T14:32:19Z",
-   "news_id": 134936048,
-   "headline": "RBC Co-Lends on $121 Million Infrastructure Project for Housing Development",
-   "url": "https://www.newswire.ca/news-releases/cib-commits-121-million-towards-housing-enabling-infrastructure-861033097.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T14:32:18Z",
-   "news_id": 134936047,
-   "headline": "Zurn Elkay Water Solutions Completes Acquisition of Oasis' Pressurized Drinking Water Business",
-   "url": "https://www.marketscreener.com/news/zurn-elkay-water-solutions-completes-acquisition-of-oasis-pressurized-drinking-water-business-ce7851dcdc8ef020",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ZWS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T14:32:12Z",
-   "news_id": 134936046,
-   "headline": "PayPal and Venmo Commit Over $3.5 Million in Giving Tuesday Donation Matches",
-   "url": "https://www.moomoo.com/stock/PYPL-US?chain_id=Name1K9-3FXPhg.1lgvuhg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2F09901-HK%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PYPL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T14:32:12Z",
-   "news_id": 134936045,
-   "headline": "Magnetar Financial Urges Visteon Board to Revamp Governance and Leadership",
-   "url": "https://www.prnewswire.com/news-releases/magnetar-sends-letter-and-presentation-to-visteon-board-of-directors-detailing-steps-required-to-address-prolonged-share-price-underperformance-302954820.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T14:32:12Z",
-   "news_id": 134936044,
-   "headline": "Christian Ulrich Departs Harmony Biosciences for Latigo Biotherapeutics",
-   "url": "https://easternherald.com/press-release/latigo-biotherapeutics-appoints-christian-ulrich-as-executive-vice-president-and-general-counsel/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HRMY"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-02T14:32:12Z",
    "news_id": 134936043,
@@ -6616,6 +6468,149 @@
     "AAPL"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-03T01:01:49Z",
+   "news_id": 135633339,
+   "headline": "WeRide Grants 9.67 Million Restricted Share Units",
+   "url": "https://www.moomoo.com/ja/news/post/1006430514/weride-w-00800-grants-9-6735-million-restricted-share-units",
+   "source": "fiscal.ai",
+   "symbols": [
+    "WRD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T01:01:44Z",
+   "news_id": 135633333,
+   "headline": "Weibo Restricts Access to Taiwan Election Topic Page",
+   "url": "https://world.storm.mg/articles/1186767",
+   "source": "fiscal.ai",
+   "symbols": [
+    "WB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T01:01:42Z",
+   "news_id": 135633330,
+   "headline": "Keynova Group Releases 2026 Mobile Credit Card Scorecard",
+   "url": "https://www.prnewswire.com/news-releases/credit-card-issuers-enhance-mobile-acquisition-experience-and-virtual-assistant-capabilities-for-cardholders-302954834.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "COF"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T01:01:41Z",
+   "news_id": 135633327,
+   "headline": "Apple Retail Stores Facing Shortages of iPhone Duo Repair Parts",
+   "url": "https://www.marketscreener.com/news/apple-stores-run-short-of-iphone-duo-screens-repair-parts-ce7851dcd08bfe23",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AAPL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T01:01:40Z",
+   "news_id": 135633323,
+   "headline": "Lotus Technology Launches Eletre X in the United Arab Emirates",
+   "url": "https://www.globenewswire.com/news-release/2026/12/02/3413803/0/en/the-lotus-eletre-x-arrives-in-the-uae.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LOT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T01:01:39Z",
+   "news_id": 135633320,
+   "headline": "Bitdeer Announces Participation in December 2026 Investor Conferences",
+   "url": "https://www.globenewswire.com/news-release/2026/12/02/3413828/0/en/bitdeer-to-participate-in-upcoming-investor-conferences.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BTDR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T01:01:39Z",
+   "news_id": 135633319,
+   "headline": "Snowflake Expands Strategic Partnership with Microsoft Azure",
+   "url": "https://www.moomoo.com/news/post/1006476546/demand-for-ai-cloud-computing-is-accelerating-snowflake-raises-annual",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SNOW"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T01:01:37Z",
+   "news_id": 135633316,
+   "headline": "iQIYI Announces 2026 'Scream Night' Gala in Macau",
+   "url": "https://www.media-outreach.com/news/macau/2026/12/02/505801/%E3%80%8C%E6%BE%B3%E9%96%80%E9%8A%80%E6%B2%B3%E3%80%8D%E8%88%87%E6%84%9B%E5%A5%87%E8%97%9D%E5%86%8D%E5%BA%A6%E8%81%AF%E6%89%8B-%E5%B9%B4%E5%BA%A6%E7%9B%9B%E5%85%B8%E6%B4%BB%E5%8B%95%E9%87%8D%E7%A3%85/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IQ"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T01:01:37Z",
+   "news_id": 135633315,
+   "headline": "Zhihu Inc. Reports Share Repurchase on December 1, 2026",
+   "url": "https://www.moomoo.com/ja/news/post/1006420378/zhihu-02390-hk-repurchased-128274-class-a-ordinary-shares-for",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ZH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T01:01:37Z",
+   "news_id": 135633314,
+   "headline": "PepsiCo and GENYOUth Celebrate School Meal Initiative in Inglewood",
+   "url": "https://www.prnewswire.com/news-releases/super-bowl-lxis-super-schools-huddles-up-to-tackle-student-hunger-and-promote-physical-activity-across-la-county-302955979.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PEP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T01:01:33Z",
+   "news_id": 135633309,
+   "headline": "Cisco Announces Additional Workforce Reductions",
+   "url": "https://www.barchart.com/story/news/9108709/cisco-layoffs-what-to-know-about-csco-stock-amid-a-fresh-wave-of-job-cuts",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CSCO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T01:01:31Z",
+   "news_id": 135633308,
+   "headline": "Intel in Preliminary Talks with Tesla for Custom AI Chip Manufacturing",
+   "url": "https://www.barchart.com/story/news/9109362/intc-stock-could-win-as-tesla-reportedly-looks-to-intel-for-ai-chip-help",
+   "source": "fiscal.ai",
+   "symbols": [
+    "INTC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T01:01:25Z",
+   "news_id": 135633306,
+   "headline": "NVIDIA Joins Agentic SOC Alliance to Advance AI-Driven Security Operations",
+   "url": "https://aimagazine.com/news/nvidia-extrahop-agentic-soc-alliance-boost-ai-security",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CRWD"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -6981,15 +6976,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-11-30T23:37:21Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-11-30T23:52:28Z",
    "fetched": 0,
@@ -8780,10 +8766,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-03T01:07:15Z",
+   "fetched": 41,
+   "news": 13,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1504
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-03T00:52:18Z",
+ "updated_at": "2026-12-03T01:07:15Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -8796,10 +8791,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102020.66,
+  "equity": 102031.18,
   "cash": 76477.73,
   "last_equity": 101910.20307638134,
-  "buying_power": 377431.13
+  "buying_power": 377460.59
  },
  "pending": 3,
  "positions": [
@@ -8819,10 +8814,10 @@
    "crypto": false,
    "qty": 177.413972888,
    "avg_entry_price": 28.77,
-   "current_price": 28.6307,
-   "market_value": 5079.486234,
-   "unrealized_pl": -24.713766,
-   "unrealized_plpc": -0.00484,
+   "current_price": 28.69,
+   "market_value": 5090.006882,
+   "unrealized_pl": -14.193118,
+   "unrealized_plpc": -0.00278,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
