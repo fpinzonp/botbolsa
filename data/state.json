@@ -1,23 +1,6 @@
 {
- "news_cursor": "2026-12-02T23:03:10Z",
+ "news_cursor": "2026-12-03T00:02:14Z",
  "seen_ids": [
-  134024139,
-  134024138,
-  134024137,
-  134024136,
-  134024135,
-  134024134,
-  134024133,
-  134024132,
-  134024131,
-  134024130,
-  134024129,
-  134024128,
-  134024127,
-  134024126,
-  134024125,
-  134024124,
-  134024123,
   134024122,
   134024121,
   134024120,
@@ -2000,7 +1983,24 @@
   135542942,
   135542941,
   135542940,
-  135542939
+  135542939,
+  135632302,
+  135632285,
+  135632284,
+  135632283,
+  135632282,
+  135632281,
+  135632280,
+  135632279,
+  135632278,
+  135632277,
+  135632276,
+  135632275,
+  135632274,
+  135632273,
+  135632272,
+  135632271,
+  135632270
  ],
  "opened_at": {
   "RTX": "2026-12-02T14:37:26Z",
@@ -2073,6 +2073,38 @@
    },
    "t": "2026-12-02T23:07:18Z",
    "ref_price": 57.72
+  },
+  {
+   "news_id": 135632283,
+   "symbol": "LMT",
+   "action": "buy",
+   "confidence": 0.92,
+   "impact": "high",
+   "rationale": "Contrato de $827.2 M con la Marina EE.UU. es un catalizador concreto y significativo que probablemente impulse el precio de Lockheed Martin en el corto plazo.",
+   "asset": {
+    "id": "6ae1929e-adcd-4de1-9647-25763c8a4548",
+    "class": "us_equity",
+    "exchange": "NYSE",
+    "symbol": "LMT",
+    "name": "Lockheed Martin Corp.",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-03T00:07:14Z",
+   "ref_price": 606.71
   }
  ]
 }
