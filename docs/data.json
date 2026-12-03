@@ -3387,75 +3387,13 @@
   {
    "t": "2026-12-03T09:22:22Z",
    "v": 101963.39
+  },
+  {
+   "t": "2026-12-03T09:37:29Z",
+   "v": 101963.39
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-02T16:01:57Z",
-   "news_id": 135023645,
-   "headline": "Piedmont Natural Gas Announces Sixth Rate Reduction in 2026",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261202cl10622/piedmont-natural-gas-lowers-north-carolina-rates-for-sixth-time-in-2026",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DUK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T16:01:56Z",
-   "news_id": 135023644,
-   "headline": "Check Point Announces Integration with Amazon Bedrock AgentCore",
-   "url": "https://cioinfluence.com/security/check-point-announces-integration-with-amazon-bedrock-agentcore/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CHKP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T16:01:55Z",
-   "news_id": 135023643,
-   "headline": "Royal Caribbean Group and Sandals Resorts Appoint Gebhard Rainer as CEO of New Joint Venture",
-   "url": "https://www.prnewswire.com/news-releases/gebhard-rainer-named-ceo-of-sandals-and-beaches-resorts-302954770.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RCL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T16:01:55Z",
-   "news_id": 135023642,
-   "headline": "Qualcomm CDR (CAD Hedged) Declares Ex-Dividend Date",
-   "url": "https://www.moomoo.com/news/post/1006342336/qualcomm-cdr-cad-hedged-to-go-ex-dividend-on-december",
-   "source": "fiscal.ai",
-   "symbols": [
-    "QCOM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T16:01:54Z",
-   "news_id": 135023641,
-   "headline": "XA Investments Launches Atlas Edge™ Evergreen Fund Platform, Serviced by U.S. Bank",
-   "url": "https://www.globenewswire.com/news-release/2026/12/02/3414100/0/en/xa-investments-launches-atlas-edge-evergreen-fund-platform-serviced-by-u-s-bank-for-interval-and-tender-offer-funds.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "USB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T16:01:54Z",
-   "news_id": 135023640,
-   "headline": "Enbridge Announces Retirement of Liquids Pipelines President Colin Gruending",
-   "url": "https://www.newswire.ca/news-releases/enbridge-announces-retirement-of-colin-gruending-president-liquids-pipelines-879424235.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ENB"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-02T16:01:53Z",
    "news_id": 135023639,
@@ -6788,6 +6726,72 @@
     "STEM"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-03T09:32:00Z",
+   "news_id": 135685418,
+   "headline": "British American Tobacco Launches 'Circle of Friends' Campaign for glo™ Brand",
+   "url": "https://www.newswire.ca/news-releases/new-glo-tm-research-reveals-the-barriers-keeping-old-friends-apart-874388227.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BTI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T09:31:48Z",
+   "news_id": 135685106,
+   "headline": "3i Group plc Debt Securities Admitted to Official List",
+   "url": "https://www.placera.se/pressmeddelanden/official-list-notice-20261203",
+   "source": "fiscal.ai",
+   "symbols": [
+    "III"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T09:31:42Z",
+   "news_id": 135685104,
+   "headline": "Shell to Develop Malaysian Offshore Gas Fields",
+   "url": "https://www.marketscreener.com/news/shell-to-develop-malaysian-offshore-gas-fields-ce7851dddb8af725",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHEL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T09:31:42Z",
+   "news_id": 135685103,
+   "headline": "Marathon Asset Management Ltd Files Form 8.3 Disclosure for easyJet plc",
+   "url": "https://www.businesswire.com/newsroom",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EZJ"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T09:31:39Z",
+   "news_id": 135685102,
+   "headline": "Vodafone Announces Major Leadership Reshuffle",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/european-shares-flat-to-slightly-higher-in-lackluster-trade-1036820349",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VOD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T09:31:35Z",
+   "news_id": 135685101,
+   "headline": "iQIYI Drama \"River of No Return\" Achieves Global Popularity",
+   "url": "https://www.manilatimes.net/2026/12/03/tmt-newswire/plentisoft/chinese-drama-river-of-no-return-tops-charts-in-14-countries-and-regions-racing-into-the-hearts-of-global-audiences-with-a-time-limited-waterway-adventure/2482346",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IQ"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -7153,15 +7157,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-01T08:07:16Z",
-   "fetched": 149,
-   "news": 21,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 2135
-  },
   {
    "t": "2026-12-01T08:22:20Z",
    "fetched": 0,
@@ -8952,10 +8947,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-03T09:37:29Z",
+   "fetched": 13,
+   "news": 6,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 955
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-03T09:22:22Z",
+ "updated_at": "2026-12-03T09:37:29Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
