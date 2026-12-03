@@ -3431,53 +3431,13 @@
   {
    "t": "2026-12-03T12:00:27Z",
    "v": 101905.34
+  },
+  {
+   "t": "2026-12-03T12:07:22Z",
+   "v": 101809.32
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-02T18:01:32Z",
-   "news_id": 135155548,
-   "headline": "Tesco Partners with OpenAI for AI Assistant Integration",
-   "url": "https://aimagazine.com/news/openai-rolling-out-dots-in-the-uk-with-tesco-checkatrade",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TSCO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T19:03:34Z",
-   "news_id": 135228889,
-   "headline": "General Motors Announces Plans for Over 30 Vehicle Launches in South America by 2030",
-   "url": "https://www.marketscreener.com/news/general-motors-plans-more-than-30-south-america-launches-by-2030-ce7851dcde88fe2c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T19:02:58Z",
-   "news_id": 135227602,
-   "headline": "AtriCure Insider Sells Shares Worth $329,928",
-   "url": "https://www.marketscreener.com/news/atricure-insider-sold-shares-worth-329-928-according-to-a-recent-sec-filing-ce7851dcdf8bf723",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ATRC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T19:02:53Z",
-   "news_id": 135227601,
-   "headline": "Wells Fargo Maintains Overweight Rating on EastGroup Properties",
-   "url": "https://www.moomoo.com/hant/news/post/1006433296",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EGP"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-02T19:02:51Z",
    "news_id": 135227600,
@@ -6832,6 +6792,50 @@
     "PM"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-03T12:01:59Z",
+   "news_id": 135735875,
+   "headline": "Morgan Stanley Initiates Coverage of Teva Pharmaceutical Industries with Buy Rating",
+   "url": "https://www.moomoo.com/stock/TEVA-US?chain_id=Name1K9-3FXPhg.1lh2bsg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FTEVA-US%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TEVA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T12:01:57Z",
+   "news_id": 135735874,
+   "headline": "Reports indicate Northern Star Resources considering rejecting increased bid from Gold Fields",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Fnyheter%2Fblackrock-gor-borsdebut-i-stockholm-mitt-i-bitcoinraset-2026-12-03",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GFI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T12:01:39Z",
+   "news_id": 135735871,
+   "headline": "Atlas Lithium Corporation Joins Terminal1 Investor Relations Platform",
+   "url": "https://www.globenewswire.com/news-release/2026/12/02/3414284/0/en/terminal1-the-operating-system-built-for-public-companies-announced-today-that-atlas-lithium-corporation-nasdaq-atlx-has-joined-the-terminal1-platform.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ATLX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T12:01:38Z",
+   "news_id": 135735870,
+   "headline": "Sasol Partners with Tencent for CarbonX 3.0 AI Climate Initiative",
+   "url": "https://www.prnewswire.com/apac/news-releases/tencent-launches-carbonx-3-0-to-bring-ai-into-the-physical-world-for-climate-action-302955586.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SSL"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -7197,15 +7201,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-01T10:52:17Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-01T11:07:17Z",
    "fetched": 9,
@@ -8996,10 +8991,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-03T12:07:22Z",
+   "fetched": 8,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 872
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-03T12:00:27Z",
+ "updated_at": "2026-12-03T12:07:22Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -9012,10 +9016,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101905.34,
+  "equity": 101809.32,
   "cash": 76477.18,
   "last_equity": 102022.24458284584,
-  "buying_power": 377107.56
+  "buying_power": 376838.71
  },
  "pending": 8,
  "positions": [
@@ -9024,10 +9028,10 @@
    "crypto": false,
    "qty": 98.422676436,
    "avg_entry_price": 51.86,
-   "current_price": 51.87,
-   "market_value": 5105.184227,
-   "unrealized_pl": 0.984227,
-   "unrealized_plpc": 0.00019,
+   "current_price": 50.91,
+   "market_value": 5010.698457,
+   "unrealized_pl": -93.501543,
+   "unrealized_plpc": -0.01832,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -9035,10 +9039,10 @@
    "crypto": false,
    "qty": 177.413972888,
    "avg_entry_price": 28.77,
-   "current_price": 28.59,
-   "market_value": 5072.265485,
-   "unrealized_pl": -31.934515,
-   "unrealized_plpc": -0.00626,
+   "current_price": 28.57,
+   "market_value": 5068.717205,
+   "unrealized_pl": -35.482795,
+   "unrealized_plpc": -0.00695,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -9046,10 +9050,10 @@
    "crypto": false,
    "qty": 25.194728268,
    "avg_entry_price": 202.59,
-   "current_price": 203.0,
-   "market_value": 5114.529838,
-   "unrealized_pl": 10.329838,
-   "unrealized_plpc": 0.00202,
+   "current_price": 203.08,
+   "market_value": 5116.545417,
+   "unrealized_pl": 12.345417,
+   "unrealized_plpc": 0.00242,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
