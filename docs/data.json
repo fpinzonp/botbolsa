@@ -3455,40 +3455,13 @@
   {
    "t": "2026-12-03T13:22:17Z",
    "v": 101805.19
+  },
+  {
+   "t": "2026-12-03T13:37:18Z",
+   "v": 101808.59
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-02T22:33:08Z",
-   "news_id": 135503372,
-   "headline": "ArriVent BioPharma Receives FDA Fast Track Designation for ARR-217",
-   "url": "https://www.marketscreener.com/news/arrivent-gets-fda-fast-track-label-for-arr-217-ce7851dcd18ff02d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AVBP"
-   ],
-   "signals": [
-    {
-     "symbol": "AVBP",
-     "action": "buy",
-     "confidence": 0.78,
-     "impact": "medium",
-     "rationale": "La designación Fast Track de la FDA para ARR-217 es un catalizador concreto que puede acelerar la aprobación y generar entusiasmo del mercado en el corto plazo.",
-     "outcome": "En cola: mercado cerrado"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-02T22:32:48Z",
-   "news_id": 135501961,
-   "headline": "Berto Acquisition Corp. II and Ampera File Registration Statement for Proposed Business Combination",
-   "url": "https://www.marketscreener.com/news/berto-ampera-file-registration-statement-for-proposed-business-combination-ce7851dcd08bf424",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GUAC"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-02T22:32:47Z",
    "news_id": 135501960,
@@ -6847,6 +6820,28 @@
     "RCL"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-03T13:32:06Z",
+   "news_id": 135780730,
+   "headline": "Jefferies & Co. Reaffirms Neutral Rating on Coca-Cola FEMSA",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/coca-cola-femsa-s-a-b-de-c-v-jefferies-co-bekraeftigt-seine-neutrale-bewertung-ce7851dddd8ef424",
+   "source": "fiscal.ai",
+   "symbols": [
+    "KOF"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T13:31:36Z",
+   "news_id": 135780134,
+   "headline": "Aeroméxico Reports November 2026 Operational Results",
+   "url": "https://www.globenewswire.com/news-release/2026/12/03/3414685/0/en/aerom%C3%A9xico-november-2026-traffic-results.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AERO"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -7212,15 +7207,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-01T12:07:25Z",
-   "fetched": 20,
-   "news": 5,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 1067
-  },
   {
    "t": "2026-12-01T12:22:18Z",
    "fetched": 0,
@@ -9011,10 +8997,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-03T13:37:18Z",
+   "fetched": 3,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 675
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-03T13:22:17Z",
+ "updated_at": "2026-12-03T13:37:18Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -9027,10 +9022,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101805.19,
+  "equity": 101808.59,
   "cash": 76477.18,
   "last_equity": 102022.24458284584,
-  "buying_power": 376827.14
+  "buying_power": 376836.68
  },
  "pending": 9,
  "positions": [
@@ -9050,10 +9045,10 @@
    "crypto": false,
    "qty": 177.413972888,
    "avg_entry_price": 28.77,
-   "current_price": 28.5808,
-   "market_value": 5070.633276,
-   "unrealized_pl": -33.566724,
-   "unrealized_plpc": -0.00658,
+   "current_price": 28.6,
+   "market_value": 5074.039625,
+   "unrealized_pl": -30.160375,
+   "unrealized_plpc": -0.00591,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
