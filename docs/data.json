@@ -3567,20 +3567,13 @@
   {
    "t": "2026-12-03T20:22:17Z",
    "v": 101962.57
+  },
+  {
+   "t": "2026-12-03T20:37:16Z",
+   "v": 101985.32
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-03T12:33:00Z",
-   "news_id": 135748585,
-   "headline": "TD Bank Group Declares Quarterly Dividend",
-   "url": "https://www.newswire.ca/news-releases/td-bank-group-declares-dividends-825679463.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TD"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-03T12:32:58Z",
    "news_id": 135748116,
@@ -6941,6 +6934,17 @@
     "META"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-03T20:31:45Z",
+   "news_id": 136323624,
+   "headline": "Brazil Approves Five-Year Anti-Dumping Duties on Steel Imports",
+   "url": "https://mundolatas.com/en/brazil-approves-five-year-anti-dumping-duties-on-steel-for-metal-packaging-from-europe-and-japan/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SID"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -7356,15 +7360,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-01T19:07:18Z",
-   "fetched": 141,
-   "news": 40,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 4046
-  },
   {
    "t": "2026-12-01T19:22:20Z",
    "fetched": 0,
@@ -9155,10 +9150,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-03T20:37:16Z",
+   "fetched": 2,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 647
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-03T20:22:17Z",
+ "updated_at": "2026-12-03T20:37:16Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -9171,10 +9175,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101962.57,
+  "equity": 101985.32,
   "cash": 51014.83,
   "last_equity": 102022.24458284584,
-  "buying_power": 346713.0
+  "buying_power": 346776.69
  },
  "pending": 0,
  "positions": [
@@ -9183,10 +9187,10 @@
    "crypto": false,
    "qty": 117.095194297,
    "avg_entry_price": 43.49,
-   "current_price": 44.015,
-   "market_value": 5153.944977,
-   "unrealized_pl": 61.474977,
-   "unrealized_plpc": 0.01207,
+   "current_price": 44.11,
+   "market_value": 5165.06902,
+   "unrealized_pl": 72.59902,
+   "unrealized_plpc": 0.01426,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9194,10 +9198,10 @@
    "crypto": false,
    "qty": 98.422676436,
    "avg_entry_price": 51.86,
-   "current_price": 51.855,
-   "market_value": 5103.707887,
-   "unrealized_pl": -0.492113,
-   "unrealized_plpc": -0.0001,
+   "current_price": 51.86,
+   "market_value": 5104.2,
+   "unrealized_pl": 0.0,
+   "unrealized_plpc": 0.0,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -9205,10 +9209,10 @@
    "crypto": false,
    "qty": 8.356805277,
    "avg_entry_price": 609.38,
-   "current_price": 619.145,
-   "market_value": 5174.074203,
-   "unrealized_pl": 81.604203,
-   "unrealized_plpc": 0.01602,
+   "current_price": 619.48,
+   "market_value": 5176.873733,
+   "unrealized_pl": 84.403733,
+   "unrealized_plpc": 0.01657,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9216,10 +9220,10 @@
    "crypto": false,
    "qty": 191.879050489,
    "avg_entry_price": 26.54,
-   "current_price": 26.225,
-   "market_value": 5032.028099,
-   "unrealized_pl": -60.441901,
-   "unrealized_plpc": -0.01187,
+   "current_price": 26.245,
+   "market_value": 5035.86568,
+   "unrealized_pl": -56.60432,
+   "unrealized_plpc": -0.01112,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9238,10 +9242,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 41.58,
-   "market_value": 5063.612798,
-   "unrealized_pl": -28.857234,
-   "unrealized_plpc": -0.00567,
+   "current_price": 41.595,
+   "market_value": 5065.439498,
+   "unrealized_pl": -27.030534,
+   "unrealized_plpc": -0.00531,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9249,10 +9253,10 @@
    "crypto": false,
    "qty": 177.413972888,
    "avg_entry_price": 28.77,
-   "current_price": 28.26,
-   "market_value": 5013.718874,
-   "unrealized_pl": -90.481126,
-   "unrealized_plpc": -0.01773,
+   "current_price": 28.27,
+   "market_value": 5015.493014,
+   "unrealized_pl": -88.706986,
+   "unrealized_plpc": -0.01738,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -9260,10 +9264,10 @@
    "crypto": false,
    "qty": 25.194728268,
    "avg_entry_price": 202.59,
-   "current_price": 205.54,
-   "market_value": 5178.524448,
-   "unrealized_pl": 74.324448,
-   "unrealized_plpc": 0.01456,
+   "current_price": 204.9,
+   "market_value": 5162.399822,
+   "unrealized_pl": 58.199822,
+   "unrealized_plpc": 0.0114,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -9271,10 +9275,10 @@
    "crypto": false,
    "qty": 238.514018691,
    "avg_entry_price": 21.4,
-   "current_price": 21.14,
-   "market_value": 5042.186355,
-   "unrealized_pl": -62.013645,
-   "unrealized_plpc": -0.01215,
+   "current_price": 21.16,
+   "market_value": 5046.956636,
+   "unrealized_pl": -57.243364,
+   "unrealized_plpc": -0.01121,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -9282,10 +9286,10 @@
    "crypto": false,
    "qty": 125.072286204,
    "avg_entry_price": 40.81,
-   "current_price": 41.21,
-   "market_value": 5154.228914,
-   "unrealized_pl": 50.028914,
-   "unrealized_plpc": 0.0098,
+   "current_price": 41.315,
+   "market_value": 5167.361505,
+   "unrealized_pl": 63.161505,
+   "unrealized_plpc": 0.01237,
    "opened_at": "2026-12-02T14:37:26Z"
   }
  ]
