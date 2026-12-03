@@ -1,14 +1,6 @@
 {
- "news_cursor": "2026-12-03T01:03:29Z",
+ "news_cursor": "2026-12-03T03:01:53Z",
  "seen_ids": [
-  134120563,
-  134120562,
-  134120561,
-  134120560,
-  134120559,
-  134120558,
-  134118974,
-  134118973,
   134118972,
   134118971,
   134118970,
@@ -2000,7 +1992,15 @@
   135633309,
   135633308,
   135633307,
-  135633306
+  135633306,
+  135640310,
+  135640309,
+  135640308,
+  135640307,
+  135640306,
+  135640305,
+  135640304,
+  135640303
  ],
  "opened_at": {
   "RTX": "2026-12-02T14:37:26Z",
@@ -2105,6 +2105,38 @@
    },
    "t": "2026-12-03T00:07:14Z",
    "ref_price": 606.71
+  },
+  {
+   "news_id": 135640309,
+   "symbol": "BSX",
+   "action": "buy",
+   "confidence": 0.92,
+   "impact": "medium",
+   "rationale": "La aprobación FDA del catéter SEISMIQ™ 4CE es un catalizador concreto que suele impulsar el precio de Boston Scientific en el corto plazo.",
+   "asset": {
+    "id": "2652a688-e44c-469e-92f8-8ece2594d4c0",
+    "class": "us_equity",
+    "exchange": "NYSE",
+    "symbol": "BSX",
+    "name": "Boston Scientific Corp.",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-03T03:07:25Z",
+   "ref_price": 44.1
   }
  ]
 }

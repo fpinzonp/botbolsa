@@ -3283,97 +3283,13 @@
   {
    "t": "2026-12-03T02:52:17Z",
    "v": 102016.99
+  },
+  {
+   "t": "2026-12-03T03:07:25Z",
+   "v": 102016.99
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-02T14:32:12Z",
-   "news_id": 134936043,
-   "headline": "Baird Maintains Outperform Rating and Raises Price Target for HealthEquity",
-   "url": "https://www.moomoo.com/hans/news/post/1006428004/global-equities-roundup-market-talk",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HQY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T14:32:11Z",
-   "news_id": 134936042,
-   "headline": "Exyn Technologies Integrates Ouster's REV8 Lidar into Nexys Platform",
-   "url": "https://www.globenewswire.com/news-release/2026/12/02/3413901/0/en/exyn-technologies-expands-commercial-and-government-market-opportunities-with-integration-of-ouster-s-rev8-native-color-lidar-into-nexys-platform.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "OUST"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T14:32:10Z",
-   "news_id": 134936041,
-   "headline": "Booz Allen Hamilton Releases Cyber Threat Report on AI-Speed Attacks",
-   "url": "https://businessinthenews.co.uk/2026/12/02/beyond-ransomware-defending-enterprise-data-at-the-speed-of-ai-powered-cyberattacks/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BAH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T14:32:10Z",
-   "news_id": 134936040,
-   "headline": "Immunome Announces First Patient Dosed in Phase 1 Trial of IM-1340",
-   "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IMNM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T14:32:09Z",
-   "news_id": 134936039,
-   "headline": "Ethos Named Title Sponsor of the Citrus Bowl",
-   "url": "https://quantisnow.com/insight/ethos-named-title-sponsor-of-the-citrus-bowl-6812759",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LIFE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T14:32:08Z",
-   "news_id": 134936038,
-   "headline": "Centuri Appoints Industry Veteran Joe O'Donnell as President of Linetec Services",
-   "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CTRI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T14:32:08Z",
-   "news_id": 134936037,
-   "headline": "Trevi Therapeutics Announces 50% Enrollment in Phase 2b LAKE Trial",
-   "url": "https://www.globenewswire.com/news-release/2026/12/02/3413820/0/en/trevi-therapeutics-announces-50-enrollment-achieved-in-the-phase-2b-lake-trial-for-the-treatment-of-patients-with-refractory-chronic-cough.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TRVI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T14:32:07Z",
-   "news_id": 134936036,
-   "headline": "Bath & Body Works Celebrates 15th Anniversary of Candle Day",
-   "url": "https://www.morningstar.com/news/globe-newswire/9888482/bath-body-works-celebrates-15-years-of-candle-day-with-50-new-and-returning-fragrances",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BBWI"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-02T14:32:07Z",
    "news_id": 134936035,
@@ -6639,6 +6555,103 @@
     "CRWD"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-03T03:01:53Z",
+   "news_id": 135640310,
+   "headline": "Roth Capital Downgrades Target to Sell",
+   "url": "https://www.barchart.com/story/news/9109677/why-this-analyst-is-calling-for-target-stock-to-fall-nearly-20-from-here",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TGT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T03:01:50Z",
+   "news_id": 135640309,
+   "headline": "Boston Scientific Receives FDA Approval for SEISMIQ™ 4CE Coronary Intravascular Lithotripsy Catheter",
+   "url": "https://www.prnewswire.com/news-releases/boston-scientific-receives-fda-approval-for-the-seismiq-4ce-coronary-intravascular-lithotripsy-catheter-302956022.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BSX"
+   ],
+   "signals": [
+    {
+     "symbol": "BSX",
+     "action": "buy",
+     "confidence": 0.92,
+     "impact": "medium",
+     "rationale": "La aprobación FDA del catéter SEISMIQ™ 4CE es un catalizador concreto que suele impulsar el precio de Boston Scientific en el corto plazo.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-03T03:01:49Z",
+   "news_id": 135640308,
+   "headline": "UPS CEO Provides Update on Holiday Volume and Strategic Diversification",
+   "url": "https://www.marketscreener.com/news/industrials-up-after-mixed-economic-data-industrials-roundup-ce7851dcd08bf225",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UPS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T03:01:44Z",
+   "news_id": 135640307,
+   "headline": "Hilton New Orleans Riverside Completes $80 Million Renovation",
+   "url": "https://travelprnews.com/article/hilton-new-orleans-riverside-completes-80-million-room-overhaul-ahead-of-turning-50/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HLT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T03:01:32Z",
+   "news_id": 135640306,
+   "headline": "Cintas Responds to Regulatory Actions Seeking to Block UniFirst Acquisition",
+   "url": "https://www.businesswire.com/newsroom",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CTAS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T03:01:32Z",
+   "news_id": 135640305,
+   "headline": "Johnson & Johnson Reports 24-Month Data for INLEXZO in High-Risk Bladder Cancer",
+   "url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-24-month-data-for-inlexzo-gemcitabine-intravesical-system-in-bcg-unresponsive-papillary-only-high-risk-nmibc-302956031.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JNJ"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T03:01:30Z",
+   "news_id": 135640304,
+   "headline": "Teamsters Organize Protest at Amazon Chicago Facility",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261202ph11215/teamsters-to-protest-amazon-in-chicago",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AMZN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T03:01:25Z",
+   "news_id": 135640303,
+   "headline": "Meta Partners with Smart Communications for WhatsApp eSIM Service in the Philippines",
+   "url": "https://www.manilatimes.net/2026/12/03/business/sunday-business-it/meta-smart-to-offer-whatsapp-esims-to-philippine-visitors/2482582/amp",
+   "source": "fiscal.ai",
+   "symbols": [
+    "META"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -7004,15 +7017,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-01T01:37:16Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-01T01:52:18Z",
    "fetched": 0,
@@ -8803,10 +8807,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-03T03:07:25Z",
+   "fetched": 8,
+   "news": 8,
+   "signals": 1,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1504
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-03T02:52:17Z",
+ "updated_at": "2026-12-03T03:07:25Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -8824,7 +8837,7 @@
   "last_equity": 101910.20307638134,
   "buying_power": 377420.85
  },
- "pending": 3,
+ "pending": 4,
  "positions": [
   {
    "symbol": "EQL",
