@@ -3347,31 +3347,13 @@
   {
    "t": "2026-12-03T06:52:15Z",
    "v": 102013.44
+  },
+  {
+   "t": "2026-12-03T07:07:17Z",
+   "v": 102013.44
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-02T14:32:07Z",
-   "news_id": 134936035,
-   "headline": "Argus Research Initiates Coverage on Vylor Inc. with Buy Rating",
-   "url": "https://www.marketscreener.com/news/argus-research-initiates-coverage-on-vylor-with-buy-rating-80-price-target-ce7851dcdc8df62c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VYLR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T14:32:06Z",
-   "news_id": 134936034,
-   "headline": "Stephens Downgrades Range Resources to Equalweight",
-   "url": "https://www.marketscreener.com/news/stephens-downgrades-range-resources-to-equalweight-from-overweight-price-target-is-55-ce7851dcdc81fe20",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RRC"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-02T14:32:05Z",
    "news_id": 134936033,
@@ -6712,6 +6694,28 @@
     "META"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-03T07:01:58Z",
+   "news_id": 135656272,
+   "headline": "SVRN, Inc. Granted Extended Stay of Suspension by Nasdaq Hearings Panel",
+   "url": "https://www.prnewswire.com/news-releases/svrn-granted-extended-stay-by-nasdaq-hearings-panel-shares-continue-to-trade-on-nasdaq-as-sec-accounting-consultation-proceeds-302953967.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SVRN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T07:01:58Z",
+   "news_id": 135656270,
+   "headline": "Barclays Adjusts Price Target for SolarEdge Technologies",
+   "url": "https://www.moomoo.com/ja/news/post/1006419792/barclays-maintains-solaredge-technologies-sedgus-with-hold-rating-cuts-target",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SEDG"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -7077,15 +7081,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-01T05:37:27Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-01T05:52:20Z",
    "fetched": 0,
@@ -8876,10 +8871,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-03T07:07:17Z",
+   "fetched": 19,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 754
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-03T06:52:15Z",
+ "updated_at": "2026-12-03T07:07:17Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
