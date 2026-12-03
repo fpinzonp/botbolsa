@@ -3371,64 +3371,13 @@
   {
    "t": "2026-12-03T08:22:19Z",
    "v": 102005.79
+  },
+  {
+   "t": "2026-12-03T08:37:24Z",
+   "v": 102009.34
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-02T15:31:47Z",
-   "news_id": 134993749,
-   "headline": "argenx Partners with Lumanity to Implement Evidence Illuminator Platform",
-   "url": "https://www.globenewswire.com/news-release/2026/12/02/3413848/0/en/lumanity-launches-evidence-illuminator-to-transform-integrated-evidence-generation-planning.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ARGX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T15:31:32Z",
-   "news_id": 134993745,
-   "headline": "Chubb Survey Reveals Gaps in Estate-Transfer Planning and Cyber Insurance Among Affluent North Americans",
-   "url": "https://www.prnewswire.com/news-releases/chubb-survey-finds-majority-of-affluent-north-americans-have-no-estate-transfer-plan-nearly-four-in-10-lack-cyber-insurance-302955470.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T15:31:31Z",
-   "news_id": 134993744,
-   "headline": "Goldman Sachs Raises Price Target for Allianz",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/allianz-aktie-goldman-sachs-group-inc-vergibt-buy-1036816841",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ALV"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T16:02:48Z",
-   "news_id": 135024677,
-   "headline": "Tigress Financial Adjusts McDonald's Price Target",
-   "url": "https://www.marketscreener.com/news/tigress-financial-cuts-mcdonald-s-price-target-to-360-from-390-maintains-buy-rating-ce7851dcdf8ef221",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MCD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T16:02:48Z",
-   "news_id": 135024676,
-   "headline": "HSBC India Launches Apple Pay for Mastercard Credit Cards",
-   "url": "https://www.marketscreener.com/news/hsbc-india-launches-apple-pay-for-visa-and-mastercard-credit-cards-ce7851dcdf8ef527",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MA"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-02T16:02:34Z",
    "news_id": 135024675,
@@ -6754,6 +6703,79 @@
      "outcome": "En cola: mercado cerrado"
     }
    ]
+  },
+  {
+   "t": "2026-12-03T08:32:09Z",
+   "news_id": 135668754,
+   "headline": "ING to Sell Remaining Stake in TMBThanachart Bank",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/ing-verkauft-verbleibende-11-6-beteiligung-an-der-tmbthanachart-bank-ce7851dddb89ff2c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ING"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T08:31:49Z",
+   "news_id": 135668503,
+   "headline": "Drei and Ericsson Partner to Offer Private 5G Networks in Austria",
+   "url": "https://www.finanzen.at/nachrichten/aktien/apa-ots-news-drei-bietet-ericsson-private-5g-netze-fuer-unternehmen-und--1036820073",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ERIC"
+   ],
+   "signals": [
+    {
+     "symbol": "ERIC",
+     "action": "buy",
+     "confidence": 0.78,
+     "impact": "medium",
+     "rationale": "La expansión de la colaboración con Drei para redes 5G privadas en Austria es un catalizador concreto que debería impulsar el sentimiento positivo sobre Ericsson en el corto plazo.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-03T08:31:38Z",
+   "news_id": 135668502,
+   "headline": "Julius Baer Places $400 Million in AT1 Bonds",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/julius-bar-aktie-stabil-bank-platziert-at1-anleihen-ueber-400-millionen-us-dollar-1036818855",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BAER"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T08:31:26Z",
+   "news_id": 135668492,
+   "headline": "TotalEnergies Reaches Final Investment Decision for Teja and Pepulut Gas Fields in Malaysia",
+   "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TTE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T08:31:20Z",
+   "news_id": 135668490,
+   "headline": "Novo Nordisk Receives U.S. FDA Approval for 25 mg Ozempic Pill",
+   "url": "https://www.morningstar.com/news/dow-jones/202612031318/novo-nordisk-gets-us-approval-for-higher-dose-ozempic-pill-to-treat-diabetes",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVO"
+   ],
+   "signals": [
+    {
+     "symbol": "NVO",
+     "action": "buy",
+     "confidence": 0.92,
+     "impact": "high",
+     "rationale": "La aprobación de la FDA para la píldora de 25 mg de Ozempic es una novedad material que ampliará el mercado del producto y genera expectativas de crecimiento inmediato para Novo Nordisk.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
   }
  ],
  "trades": [
@@ -7119,15 +7141,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-01T07:07:14Z",
-   "fetched": 29,
-   "news": 2,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 739
-  },
   {
    "t": "2026-12-01T07:22:15Z",
    "fetched": 0,
@@ -8918,10 +8931,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-03T08:37:24Z",
+   "fetched": 22,
+   "news": 5,
+   "signals": 2,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1280
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-03T08:22:19Z",
+ "updated_at": "2026-12-03T08:37:24Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -8934,12 +8956,12 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102005.79,
+  "equity": 102009.34,
   "cash": 76477.18,
   "last_equity": 102022.24458284584,
-  "buying_power": 377388.84
+  "buying_power": 377398.78
  },
- "pending": 6,
+ "pending": 8,
  "positions": [
   {
    "symbol": "EQL",
@@ -8957,10 +8979,10 @@
    "crypto": false,
    "qty": 177.413972888,
    "avg_entry_price": 28.77,
-   "current_price": 28.55,
-   "market_value": 5065.168926,
-   "unrealized_pl": -39.031074,
-   "unrealized_plpc": -0.00765,
+   "current_price": 28.57,
+   "market_value": 5068.717205,
+   "unrealized_pl": -35.482795,
+   "unrealized_plpc": -0.00695,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
