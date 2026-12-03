@@ -3379,185 +3379,13 @@
   {
    "t": "2026-12-03T08:52:15Z",
    "v": 102009.34
+  },
+  {
+   "t": "2026-12-03T09:07:20Z",
+   "v": 101954.52
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-02T16:02:34Z",
-   "news_id": 135024675,
-   "headline": "Amazon Unveils Trainium3SR AI Inference Chip",
-   "url": "https://www.moomoo.com/stock/AMZN-US/news?chain_id=Name1K9-3FXPhg.1lfsf00&global_content=%7B%22promote_id%22%3A13764,%22sub_promote_id%22%3A57,%22f%22%3A%22www.moomoo.com%2Fhant%2Fstock%2F01081-HK%2Fcompany%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AMZN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T16:02:33Z",
-   "news_id": 135024674,
-   "headline": "Morgan Stanley Adjusts Box, Inc. Price Target",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-box-price-target-to-49-from-36-maintains-equal-weight-rating-ce7851dcdc8cf22c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T16:02:30Z",
-   "news_id": 135024673,
-   "headline": "TD Bank Group Appoints Jason Cowles as Chief AI Officer",
-   "url": "https://www.newswire.ca/news-releases/td-bank-group-appoints-jason-cowles-chief-ai-officer-808561345.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T16:02:24Z",
-   "news_id": 135024671,
-   "headline": "Boeing Successfully Conducts MQ-28 Air-to-Ground Weapon Test",
-   "url": "https://www.newswire.ca/news-releases/autonomous-aircraft-and-undersea-drones-lead-a-busy-week-in-defense-833075628.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T16:02:18Z",
-   "news_id": 135024670,
-   "headline": "Elbit Systems Unveils Iron Hawk Autonomous Interceptor Drone",
-   "url": "https://www.globenewswire.com/news-release/2026/12/02/3413952/0/en/t3-defense-s-c-uav-launch-platform-featured-in-elbit-systems-iron-hawk-autonomous-interceptor-drone.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ESLT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T16:02:18Z",
-   "news_id": 135024669,
-   "headline": "Bell and Nokia Complete 5G Call Using AI-RAN Technology",
-   "url": "https://www.newswire.ca/news-releases/bell-and-nokia-bring-ai-powered-network-technology-to-bell-s-commercial-5g-network-896590516.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NOK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T16:02:17Z",
-   "news_id": 135024668,
-   "headline": "Consortium Including BlackRock's GIP Completes Take-Private Acquisition of AES",
-   "url": "https://www.prnewswire.com/news-releases/aes-announces-completion-of-acquisition-by-a-consortium-led-by-global-infrastructure-partners-and-eqt-302955551.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BLK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T16:02:17Z",
-   "news_id": 135024667,
-   "headline": "BlackRock Seeks Approval for New Exchange-Traded Private-Market Funds",
-   "url": "https://www.marketscreener.com/news/blackrock-seeks-approval-for-new-exchange-traded-private-market-funds-ce7851dcdf8bfe23",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BLK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T16:02:16Z",
-   "news_id": 135024666,
-   "headline": "SpaceX-Tesla Joint Venture Delays Chipmaking Equipment Delivery",
-   "url": "https://www.marketscreener.com/news/spacex-tesla-jv-delays-delivery-of-chipmaking-machine-from-asml-to-2027-ce7851dcdf8cf325",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TSLA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T16:02:13Z",
-   "news_id": 135024665,
-   "headline": "Moderna CEO Stéphane Bancel Discusses Strategic Outlook and mRNA Innovation",
-   "url": "https://www.prnewswire.com/news-releases/t-rowe-price-explores-what-investors-can-learn-from-moderna-ceos-long-term-bet-on-mrna-and-the-next-frontier-in-cancer-treatment-302954837.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MRNA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T16:02:11Z",
-   "news_id": 135024664,
-   "headline": "Star Bulk Reports Findings from Onboard Carbon Capture Operational Trials",
-   "url": "https://www.einpresswire.com/article/960280391/onboard-carbon-capture-works-at-sea-but-carbon-savings-alone-cannot-yet-cover-the-costs-merc-finds",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SBLK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T16:02:09Z",
-   "news_id": 135024662,
-   "headline": "Dell Technologies Named Among Top 10 Patent Holders in IFI S&P 100 Index",
-   "url": "https://www.prnewswire.com/news-releases/ifi-ranks-sp-100-companies-by-global-patent-holdings-302954716.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DELL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T16:02:03Z",
-   "news_id": 135024661,
-   "headline": "Vistra, Diamondback Energy, and KKR's Helix Digital Infrastructure Announce Joint Venture for AI Data Center Power",
-   "url": "https://www.moomoo.com/hans/news/post/1006423037/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KKR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T16:02:03Z",
-   "news_id": 135024660,
-   "headline": "Disney Advertising Secures Ethos as Title Sponsor for Citrus Bowl",
-   "url": "https://www.globenewswire.com/news-release/2026/12/02/3413978/0/en/ethos-named-title-sponsor-of-the-citrus-bowl.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DIS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T16:02:02Z",
-   "news_id": 135024659,
-   "headline": "Palantir Commits £1.34 Million to Apprenticeship Levy Funding in England",
-   "url": "https://www.businesswire.com/newsroom/subject/funding",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PLTR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-02T16:02:01Z",
-   "news_id": 135024658,
-   "headline": "Analyst Rating Updates for Monster Beverage",
-   "url": "https://www.moomoo.com/hans/news/post/1006433307/piper-sandler-maintains-monster-beverage-mnstus-with-buy-rating-maintains",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MNST"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-02T16:01:57Z",
    "news_id": 135023645,
@@ -6780,6 +6608,182 @@
      "outcome": "En cola: mercado cerrado"
     }
    ]
+  },
+  {
+   "t": "2026-12-03T09:02:34Z",
+   "news_id": 135676337,
+   "headline": "Atlas Metals Group Conducts Due Diligence for Planned Acquisition of Namibia Project",
+   "url": "https://www.marketscreener.com/news/atlas-metals-conducts-due-diligence-for-planned-acquisition-of-namibia-project-ce7851dcda8af62d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AMG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T09:02:30Z",
+   "news_id": 135676336,
+   "headline": "BHP Group and Lundin Mining Approve $4.3 Billion Investment for Vicuña Stage 1 Project",
+   "url": "https://www.marketscreener.com/news/bhp-group-approves-4-3-billion-investment-in-argentina-copper-gold-project-ce7851dddb8df721",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BHP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T09:02:03Z",
+   "news_id": 135676326,
+   "headline": "Cloudbreak Discovery Identifies 14 New Gold and Copper Targets at Telfer Southwest",
+   "url": "https://www.voxmarkets.com/articles/rns-hotlist-december-2-alien-andrada-ariana-avacta-cloudcoco-1947-premier-african-reveille-theracryf-zenith-7acf6f8",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CDL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T09:02:03Z",
+   "news_id": 135676325,
+   "headline": "Cloudbreak Discovery Announces Gold Nugget Discoveries at Crofton Gold Project",
+   "url": "https://www.voxmarkets.com/articles/rns-hotlist-december-3-aj-bell-critical-mineral-cloudbreak-connecting-excellence-future-hvivo-mila-mony-wishbone-3746a4b",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CDL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T09:01:56Z",
+   "news_id": 135676034,
+   "headline": "Norman Broadbent Announces Conditional Fundraising of up to £1.65 Million",
+   "url": "https://www.investegate.co.uk/announcement/rns/norman-broadbent--nbb/results-of-oversubscribed-placing-and-subscription/9906067",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NBB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T09:01:56Z",
+   "news_id": 135676032,
+   "headline": "Alien Metals Notes Joint Venture Partner's Mineral Resource Estimate for Munni Munni Project",
+   "url": "https://www.voxmarkets.com/articles/rns-hotlist-december-2-alien-andrada-ariana-avacta-cloudcoco-1947-premier-african-reveille-theracryf-zenith-7acf6f8",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UFO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T09:01:48Z",
+   "news_id": 135676025,
+   "headline": "Sareum Announces Topline Data from 16-Week Regulatory Toxicology Studies for SDC-1801",
+   "url": "https://www.investegate.co.uk/announcement/rns/sareum-holdings--sar/topline-data-from-toxicology-studies-for-sdc-1801-/9903795",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SAR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T09:01:46Z",
+   "news_id": 135676021,
+   "headline": "FIL Limited Reports Reduction in Major Holding of IG Design Group plc",
+   "url": "https://www.investegate.co.uk/announcement/rns/ig-design-group--igr/holding-s-in-company/9905149",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IGR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T09:01:46Z",
+   "news_id": 135676020,
+   "headline": "Premier Miton Group plc Reduces Stake in Roebuck Food Group",
+   "url": "https://www.investegate.co.uk/announcement/rns/roebuck-food-group-public-limited-company-cdi---rfg/holding-s-in-company/9906049",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RFG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T09:01:45Z",
+   "news_id": 135676016,
+   "headline": "Shoe Zone achieves £1.4 million in sales on TikTok Shop",
+   "url": "https://www.retailtechinnovationhub.com/home/2026/12/3/uk-retailer-shoezone-surpasses-14-million-sales-on-tiktok-shop-in-under-a-year",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHOE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T09:01:45Z",
+   "news_id": 135676015,
+   "headline": "Pharos Energy plc Announces Total Voting Rights",
+   "url": "https://www.investegate.co.uk/announcement/rns/pharos-energy--phar/total-voting-rights/9904031",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PHAR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T09:01:43Z",
+   "news_id": 135676014,
+   "headline": "Concurrent Technologies Plc Announces Director Share Option Exercises",
+   "url": "https://www.investegate.co.uk/announcement/rns/concurrent-technologies--cnc/pdmr-dealings-/9906026",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CNC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T09:01:40Z",
+   "news_id": 135676011,
+   "headline": "Navigator Gas Completes Redomiciliation to England and Wales",
+   "url": "https://www.morningstar.com/news/globe-newswire/9888740/navigator-gas-announces-completion-of-its-change-of-domicile-to-england-and-wales",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVGS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T09:01:38Z",
+   "news_id": 135676010,
+   "headline": "683 Capital and Partners Urge KNOP Unitholders to Vote BLUE at Annual Meeting",
+   "url": "https://www.prnewswire.com/news-releases/group-led-by-683-capital-urges-knop-unitholders-to-vote-blue-at-the-annual-meeting-302955917.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "KNOP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T09:01:37Z",
+   "news_id": 135676009,
+   "headline": "Shinhan Financial Group Announces Leadership Changes at Shinhan Bank and Shinhan Securities",
+   "url": "https://www.koreaherald.com/article/10958500",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T09:01:37Z",
+   "news_id": 135676008,
+   "headline": "FIL Limited Discloses Increase in Voting Rights in SThree plc",
+   "url": "https://www.investegate.co.uk/announcement/rns/sthree--stem/holding-s-in-company/9905195",
+   "source": "fiscal.ai",
+   "symbols": [
+    "STEM"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -7145,15 +7149,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-01T07:37:16Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-01T07:52:23Z",
    "fetched": 0,
@@ -8944,10 +8939,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-03T09:07:20Z",
+   "fetched": 52,
+   "news": 16,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1812
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-03T08:52:15Z",
+ "updated_at": "2026-12-03T09:07:20Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -8960,10 +8964,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102009.34,
+  "equity": 101954.52,
   "cash": 76477.18,
   "last_equity": 102022.24458284584,
-  "buying_power": 377398.78
+  "buying_power": 377245.26
  },
  "pending": 8,
  "positions": [
@@ -8983,10 +8987,10 @@
    "crypto": false,
    "qty": 177.413972888,
    "avg_entry_price": 28.77,
-   "current_price": 28.57,
-   "market_value": 5068.717205,
-   "unrealized_pl": -35.482795,
-   "unrealized_plpc": -0.00695,
+   "current_price": 28.55,
+   "market_value": 5065.168926,
+   "unrealized_pl": -39.031074,
+   "unrealized_plpc": -0.00765,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -9016,10 +9020,10 @@
    "crypto": false,
    "qty": 125.072286204,
    "avg_entry_price": 40.81,
-   "current_price": 41.31,
-   "market_value": 5166.736143,
-   "unrealized_pl": 62.536143,
-   "unrealized_plpc": 0.01225,
+   "current_price": 40.9,
+   "market_value": 5115.456506,
+   "unrealized_pl": 11.256506,
+   "unrealized_plpc": 0.00221,
    "opened_at": "2026-12-02T14:37:26Z"
   }
  ]
