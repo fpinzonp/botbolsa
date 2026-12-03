@@ -3591,20 +3591,13 @@
   {
    "t": "2026-12-03T21:52:23Z",
    "v": 102005.14
+  },
+  {
+   "t": "2026-12-03T22:07:31Z",
+   "v": 102006.0
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-03T13:01:56Z",
-   "news_id": 135762876,
-   "headline": "BMO Expands Alternative Investment Platform with Global Royalties Strategy",
-   "url": "https://www.newswire.ca/news-releases/bmo-expands-alternative-investment-platform-with-global-royalties-strategy-for-canadian-investors-851573439.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BMO"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-03T13:01:56Z",
    "news_id": 135762874,
@@ -6947,6 +6940,17 @@
     "MSFT"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-03T22:01:23Z",
+   "news_id": 136468140,
+   "headline": "AXIS Capital Declares Quarterly Dividends and Announces New Share Repurchase Authorization",
+   "url": "https://www.globenewswire.com/news/banks-financial-services",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AXS"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -7362,15 +7366,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-01T20:37:22Z",
-   "fetched": 2,
-   "news": 2,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 713
-  },
   {
    "t": "2026-12-01T20:52:14Z",
    "fetched": 0,
@@ -9161,10 +9156,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-03T22:07:31Z",
+   "fetched": 2,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 635
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-03T21:52:23Z",
+ "updated_at": "2026-12-03T22:07:31Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -9177,10 +9181,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102005.14,
+  "equity": 102006.0,
   "cash": 51014.83,
   "last_equity": 102022.24458284584,
-  "buying_power": 346832.18
+  "buying_power": 346834.61
  },
  "pending": 0,
  "positions": [
@@ -9255,10 +9259,10 @@
    "crypto": false,
    "qty": 177.413972888,
    "avg_entry_price": 28.77,
-   "current_price": 28.3,
-   "market_value": 5020.815433,
-   "unrealized_pl": -83.384567,
-   "unrealized_plpc": -0.01634,
+   "current_price": 28.3049,
+   "market_value": 5021.684761,
+   "unrealized_pl": -82.515239,
+   "unrealized_plpc": -0.01617,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
