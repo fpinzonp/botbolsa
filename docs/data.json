@@ -3503,265 +3503,13 @@
   {
    "t": "2026-12-03T16:22:18Z",
    "v": 101852.06
+  },
+  {
+   "t": "2026-12-03T16:37:15Z",
+   "v": 101846.98
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-03T08:02:16Z",
-   "news_id": 135661833,
-   "headline": "Gallmetzer HealthCare S.p.A. Participates in German Equity Forum 2026",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70286531-pta-news-gallmetzer-healthcare-s-p-a-gallmetzer-healthcare-im-dialog-mit-investoren-beim-deutschen-eigenkapitalforum-2026-unternehmensgruppe-aus-015.htm",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GHC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T08:02:04Z",
-   "news_id": 135661814,
-   "headline": "Baader Bank Expands Omnibus Business in Europe",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-baader-bank-baut-ihr-omnibus-geschaft-in-europa-aus-1036819919",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BWB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T08:02:02Z",
-   "news_id": 135661810,
-   "headline": "Agomab Therapeutics Announces Publication of Preclinical Data for Ontunisertib in Journal of Medicinal Chemistry",
-   "url": "https://www.globenewswire.com/news-release/2026/12/02/3414323/0/en/agomab-announces-publication-in-journal-of-medicinal-chemistry-describing-the-gut-restricted-design-of-ontunisertib.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AGMB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T08:02:01Z",
-   "news_id": 135661808,
-   "headline": "Ahlsell Declares Public Tender Offer for Meier Tobler Group AG Successful",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/meier-tobler-group-ag-ahlsell-publiziert-provisorisches-zwischenergebnis-des-oeffentlichen-kaufangebots-fuer-meier-tobler-ahlsell-halt-91-72-prozent-und-erklart-das-angebot-fuer-zustande-gekommen-1036819895",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MTG"
-   ],
-   "signals": [
-    {
-     "symbol": "MTG",
-     "action": "buy",
-     "confidence": 0.8,
-     "impact": "medium",
-     "rationale": "El éxito del public tender offer de Ahlsell que alcanza 91.72% de participación sugiere una adquisición favorable para Meier Tobler Group, lo que suele elevar su cotización.",
-     "outcome": "Compra $5,092 · enviada"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-03T08:01:58Z",
-   "news_id": 135661694,
-   "headline": "NEWAG S.A. Signs Fourth Executive Agreement for Train Delivery",
-   "url": "https://pap-mediaroom.pl/biznes-i-finanse/newag-sa-292026-zawarcie-umowy-wykonawczej-na-dostawe-elektrycznych-zespolow",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NWG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T08:01:53Z",
-   "news_id": 135661690,
-   "headline": "Just - Evotec Biologics to Develop J.CHO® High Expression System for Fred Hutch Cancer Center",
-   "url": "https://www.prnewswire.com/news-releases/just--evotec-biologics-to-develop-jcho-high-expression-system-for-development-of-novel-oncology-biologic-302956471.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EVO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T08:01:53Z",
-   "news_id": 135661689,
-   "headline": "Carvolix Launches €20 Million Private Placement",
-   "url": "https://www.placera.se/pressmeddelanden/carvolix-launches-a-private-placement-for-an-indicative-amount-of-20-million-with-subscription-commitments-from-its-strategic-shareholders-20261202",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CVX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T08:01:46Z",
-   "news_id": 135661682,
-   "headline": "AcadeMedia AB Holds General Meeting",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/boerse-aktuell-02-12-2026-1036815758",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ACAD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T08:01:33Z",
-   "news_id": 135661675,
-   "headline": "TeamViewer Expands Presence in Porto with New Office",
-   "url": "https://www.prnewswire.com/pt/comunicados-de-imprensa/teamviewer-expande-a-sua-presenca-no-porto-com-um-novo-escritorio-de-maior-dimensao-302953788.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TMV"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T08:01:20Z",
-   "news_id": 135661673,
-   "headline": "Nanobiotix Announces FDA Fast Track Designation for JNJ-1900 in Lung Cancer",
-   "url": "https://www.globenewswire.com/news-release/2026/12/02/3414348/0/en/jnj-1900-granted-fast-track-designation-in-locally-advanced-unresectable-lung-cancer.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NBTX"
-   ],
-   "signals": [
-    {
-     "symbol": "NBTX",
-     "action": "buy",
-     "confidence": 0.85,
-     "impact": "medium",
-     "rationale": "La designación Fast Track de la FDA para JNJ-1900 es un catalizador positivo que podría impulsar rápidamente el valor de Nanobiotix.",
-     "outcome": "Compra $5,092 · enviada"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-03T08:32:09Z",
-   "news_id": 135668754,
-   "headline": "ING to Sell Remaining Stake in TMBThanachart Bank",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/ing-verkauft-verbleibende-11-6-beteiligung-an-der-tmbthanachart-bank-ce7851dddb89ff2c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ING"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T08:31:49Z",
-   "news_id": 135668503,
-   "headline": "Drei and Ericsson Partner to Offer Private 5G Networks in Austria",
-   "url": "https://www.finanzen.at/nachrichten/aktien/apa-ots-news-drei-bietet-ericsson-private-5g-netze-fuer-unternehmen-und--1036820073",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ERIC"
-   ],
-   "signals": [
-    {
-     "symbol": "ERIC",
-     "action": "buy",
-     "confidence": 0.78,
-     "impact": "medium",
-     "rationale": "La expansión de la colaboración con Drei para redes 5G privadas en Austria es un catalizador concreto que debería impulsar el sentimiento positivo sobre Ericsson en el corto plazo.",
-     "outcome": "Ignorada: máximo de 10 posiciones"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-03T08:31:38Z",
-   "news_id": 135668502,
-   "headline": "Julius Baer Places $400 Million in AT1 Bonds",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/julius-bar-aktie-stabil-bank-platziert-at1-anleihen-ueber-400-millionen-us-dollar-1036818855",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BAER"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T08:31:26Z",
-   "news_id": 135668492,
-   "headline": "TotalEnergies Reaches Final Investment Decision for Teja and Pepulut Gas Fields in Malaysia",
-   "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TTE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T08:31:20Z",
-   "news_id": 135668490,
-   "headline": "Novo Nordisk Receives U.S. FDA Approval for 25 mg Ozempic Pill",
-   "url": "https://www.morningstar.com/news/dow-jones/202612031318/novo-nordisk-gets-us-approval-for-higher-dose-ozempic-pill-to-treat-diabetes",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NVO"
-   ],
-   "signals": [
-    {
-     "symbol": "NVO",
-     "action": "buy",
-     "confidence": 0.92,
-     "impact": "high",
-     "rationale": "La aprobación de la FDA para la píldora de 25 mg de Ozempic es una novedad material que ampliará el mercado del producto y genera expectativas de crecimiento inmediato para Novo Nordisk.",
-     "outcome": "Compra $5,092 · enviada"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-03T09:02:34Z",
-   "news_id": 135676337,
-   "headline": "Atlas Metals Group Conducts Due Diligence for Planned Acquisition of Namibia Project",
-   "url": "https://www.marketscreener.com/news/atlas-metals-conducts-due-diligence-for-planned-acquisition-of-namibia-project-ce7851dcda8af62d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AMG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T09:02:30Z",
-   "news_id": 135676336,
-   "headline": "BHP Group and Lundin Mining Approve $4.3 Billion Investment for Vicuña Stage 1 Project",
-   "url": "https://www.marketscreener.com/news/bhp-group-approves-4-3-billion-investment-in-argentina-copper-gold-project-ce7851dddb8df721",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BHP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T09:02:03Z",
-   "news_id": 135676326,
-   "headline": "Cloudbreak Discovery Identifies 14 New Gold and Copper Targets at Telfer Southwest",
-   "url": "https://www.voxmarkets.com/articles/rns-hotlist-december-2-alien-andrada-ariana-avacta-cloudcoco-1947-premier-african-reveille-theracryf-zenith-7acf6f8",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CDL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T09:02:03Z",
-   "news_id": 135676325,
-   "headline": "Cloudbreak Discovery Announces Gold Nugget Discoveries at Crofton Gold Project",
-   "url": "https://www.voxmarkets.com/articles/rns-hotlist-december-3-aj-bell-critical-mineral-cloudbreak-connecting-excellence-future-hvivo-mila-mony-wishbone-3746a4b",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CDL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T09:01:56Z",
-   "news_id": 135676034,
-   "headline": "Norman Broadbent Announces Conditional Fundraising of up to £1.65 Million",
-   "url": "https://www.investegate.co.uk/announcement/rns/norman-broadbent--nbb/results-of-oversubscribed-placing-and-subscription/9906067",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NBB"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-03T09:01:56Z",
    "news_id": 135676032,
@@ -6904,6 +6652,226 @@
     "ANT"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-03T16:32:39Z",
+   "news_id": 135976167,
+   "headline": "Novocure Completes Phase 3 Trial Enrollment for Keytruda Combination Therapy",
+   "url": "https://www.marketscreener.com/news/novocure-completes-phase-3-trial-enrollment-for-keytruda-combination-therapy-ce7851dddd8df322",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVCR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T16:32:30Z",
+   "news_id": 135976166,
+   "headline": "RBC Upgrades MoonLake Immunotherapeutics to Outperform",
+   "url": "https://www.marketscreener.com/news/rbc-upgrades-moonlake-immunotherapeutics-to-outperform-from-sector-perform-raises-price-target-to--ce7851ddda8ef42c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MLTX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T16:32:26Z",
+   "news_id": 135976164,
+   "headline": "Barclays Adjusts Salesforce Price Target",
+   "url": "https://www.moomoo.com/hans/news/post/1006585553/salesforce-price-target-cut-to-237-00-share-from-276",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BCS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T16:32:26Z",
+   "news_id": 135976163,
+   "headline": "Barclays Promotes 106 Employees to Managing Director Roles",
+   "url": "https://www.marketscreener.com/news/barclays-promotes-106-employees-to-managing-director-roles-ce7851dddf89f224",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BCS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T16:32:22Z",
+   "news_id": 135976160,
+   "headline": "ING Groep Exits Stake in TMBThanachart Bank",
+   "url": "https://www.marketscreener.com/news/ing-groep-exits-stake-in-tmbthanachart-bank-ce7851dddb8ff320",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ING"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T16:32:15Z",
+   "news_id": 135976158,
+   "headline": "AcadeMedia AB Shares Traded Ex-Dividend",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_ff8a3965-2580-4832-b45f-8ca4825ffdaa",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ACAD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T16:32:01Z",
+   "news_id": 135976150,
+   "headline": "Danske Bank Initiates Coverage of Zaptec with Buy Rating",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_be83c052-4986-4060-8204-aa2ea40bfeae",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ZAP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T16:31:55Z",
+   "news_id": 135976148,
+   "headline": "HC Wainwright & Co. Announces Price Target for DBV Technologies",
+   "url": "https://www.moomoo.com/hans/news/post/1006418277/dbv-technologies-price-target-announced-at-46-00-share-by?futusource=news_newspage_recommend",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DBVT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T16:31:53Z",
+   "news_id": 135974865,
+   "headline": "SOPHiA GENETICS Participates in 9th Annual Evercore ISI HealthCONx Conference",
+   "url": "https://stockanalysis.com/stocks/soph/revenue/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SOPH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T16:31:52Z",
+   "news_id": 135974864,
+   "headline": "Verbio SE Holds Annual General Meeting",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70297037-tagesvorschau-freitag-4-dezember-vorlaeufige-fassung-015.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VBK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T16:31:49Z",
+   "news_id": 135974860,
+   "headline": "Carvolix Successfully Raises €20 Million in Private Placement",
+   "url": "https://www.placera.se/pressmeddelanden/carvolix-successfully-raises-20-million-in-private-placement-backed-by-its-strategic-shareholders-and-new-institutional-investors-20261203",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CVX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T16:31:45Z",
+   "news_id": 135974857,
+   "headline": "BAT Executives Purchase Shares Under Partnership Share Scheme",
+   "url": "https://kalkinemedia.com/uk/news/announcements/directors-of-british-american-tobacco-plc-acquire-shares-via-hmrc-approved-partnership-share-scheme",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BTI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T16:31:40Z",
+   "news_id": 135974849,
+   "headline": "Atos Group Joins Valuable 500 as Founding Impact Partner",
+   "url": "https://www.globenewswire.com/news-release/2026/12/03/3414531/0/fr/atos-group-renforce-son-engagement-en-faveur-de-l-inclusion-des-personnes-en-situation-de-handicap-gr%C3%A2ce-%C3%A0-un-partenariat-%C3%A9largi-avec-valuable-500-et-une-nouvelle-politique-d-acces.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ATO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T16:31:36Z",
+   "news_id": 135974846,
+   "headline": "Deutsche Bank Hosts Global Space and Defence Tech Summit",
+   "url": "https://news.europawire.eu/deutsche-bank-space-and-defence-tech-summit-highlights-capital-investment-and-industrial-expansion/2026/12/03/15/58/08/191443/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T16:31:35Z",
+   "news_id": 135974843,
+   "headline": "Abenójar Tungsten, S.A. to Join FTSE UK Index Series",
+   "url": "https://www.investegate.co.uk/announcement/rns/aben-jar-tungsten-s-a--abt/ftse-smallcap-ftse-all-share-indices-inclusion/9906218",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ABT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T16:31:35Z",
+   "news_id": 135974842,
+   "headline": "Eni Announces New Natural Gas Discovery in Indonesia's Kutei Basin",
+   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-eni-intermonte-conferma-neutral-202612031716026614",
+   "source": "fiscal.ai",
+   "symbols": [
+    "E"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T16:31:33Z",
+   "news_id": 135974839,
+   "headline": "Fitch Ratings: Generali on track to outperform 2025-2027 targets",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/generali-spa.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "G"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T16:31:30Z",
+   "news_id": 135974836,
+   "headline": "Former UBS Chairman Axel A. Weber Joins Vivox AI Advisory Board",
+   "url": "https://www.prnewswire.com/news-releases/former-ubs-chairman-and-bundesbank-president-axel-weber-chairs-vivox-ai-advisory-board-302955625.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UBS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T16:31:28Z",
+   "news_id": 135974835,
+   "headline": "NatWest Group Joins Government-Backed Partnership for Young Entrepreneurs",
+   "url": "https://www.prnewswire.co.uk/news-releases/government-launches-partnership-to-bring-business-skills-to-every-young-person-in-britain-302956978.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NWG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-03T16:31:23Z",
+   "news_id": 135974833,
+   "headline": "Allianz Hosts and Sponsors 40th Anniversary of 'medium magazin'",
+   "url": "https://news.europawire.eu/at-berlin-media-anniversary-the-battle-for-trust-puts-young-journalists-in-focus/2026/12/03/16/43/09/191510/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ALV"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -7319,15 +7287,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-01T15:07:20Z",
-   "fetched": 6,
-   "news": 4,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 851
-  },
   {
    "t": "2026-12-01T15:22:17Z",
    "fetched": 0,
@@ -9118,10 +9077,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-03T16:37:15Z",
+   "fetched": 55,
+   "news": 20,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 2069
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-03T16:22:18Z",
+ "updated_at": "2026-12-03T16:37:15Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -9134,10 +9102,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101852.06,
+  "equity": 101846.98,
   "cash": 51014.83,
   "last_equity": 102022.24458284584,
-  "buying_power": 346403.57
+  "buying_power": 346389.34
  },
  "pending": 0,
  "positions": [
@@ -9146,10 +9114,10 @@
    "crypto": false,
    "qty": 117.095194297,
    "avg_entry_price": 43.49,
-   "current_price": 43.185,
-   "market_value": 5056.755966,
-   "unrealized_pl": -35.714034,
-   "unrealized_plpc": -0.00701,
+   "current_price": 43.36,
+   "market_value": 5077.247625,
+   "unrealized_pl": -15.222375,
+   "unrealized_plpc": -0.00299,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9157,10 +9125,10 @@
    "crypto": false,
    "qty": 98.422676436,
    "avg_entry_price": 51.86,
-   "current_price": 51.81,
-   "market_value": 5099.278866,
-   "unrealized_pl": -4.921134,
-   "unrealized_plpc": -0.00096,
+   "current_price": 51.8093,
+   "market_value": 5099.20997,
+   "unrealized_pl": -4.99003,
+   "unrealized_plpc": -0.00098,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -9168,10 +9136,10 @@
    "crypto": false,
    "qty": 8.356805277,
    "avg_entry_price": 609.38,
-   "current_price": 617.2175,
-   "market_value": 5157.966461,
-   "unrealized_pl": 65.496461,
-   "unrealized_plpc": 0.01286,
+   "current_price": 618.81,
+   "market_value": 5171.274673,
+   "unrealized_pl": 78.804673,
+   "unrealized_plpc": 0.01547,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9179,10 +9147,10 @@
    "crypto": false,
    "qty": 191.879050489,
    "avg_entry_price": 26.54,
-   "current_price": 26.145,
-   "market_value": 5016.677775,
-   "unrealized_pl": -75.792225,
-   "unrealized_plpc": -0.01488,
+   "current_price": 26.14,
+   "market_value": 5015.71838,
+   "unrealized_pl": -76.75162,
+   "unrealized_plpc": -0.01507,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9190,10 +9158,10 @@
    "crypto": false,
    "qty": 158.053072625,
    "avg_entry_price": 32.22,
-   "current_price": 31.83,
-   "market_value": 5030.829302,
-   "unrealized_pl": -61.640698,
-   "unrealized_plpc": -0.0121,
+   "current_price": 31.715,
+   "market_value": 5012.653198,
+   "unrealized_pl": -79.816802,
+   "unrealized_plpc": -0.01567,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9201,10 +9169,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 41.875,
-   "market_value": 5099.5379,
-   "unrealized_pl": 7.067868,
-   "unrealized_plpc": 0.00139,
+   "current_price": 41.795,
+   "market_value": 5089.7955,
+   "unrealized_pl": -2.674532,
+   "unrealized_plpc": -0.00053,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9212,10 +9180,10 @@
    "crypto": false,
    "qty": 177.413972888,
    "avg_entry_price": 28.77,
-   "current_price": 28.18,
-   "market_value": 4999.525756,
-   "unrealized_pl": -104.674244,
-   "unrealized_plpc": -0.02051,
+   "current_price": 28.15,
+   "market_value": 4994.203337,
+   "unrealized_pl": -109.996663,
+   "unrealized_plpc": -0.02155,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -9223,10 +9191,10 @@
    "crypto": false,
    "qty": 25.194728268,
    "avg_entry_price": 202.59,
-   "current_price": 204.9001,
-   "market_value": 5162.402342,
-   "unrealized_pl": 58.202342,
-   "unrealized_plpc": 0.0114,
+   "current_price": 205.08,
+   "market_value": 5166.934873,
+   "unrealized_pl": 62.734873,
+   "unrealized_plpc": 0.01229,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -9234,10 +9202,10 @@
    "crypto": false,
    "qty": 238.514018691,
    "avg_entry_price": 21.4,
-   "current_price": 20.95,
-   "market_value": 4996.868692,
-   "unrealized_pl": -107.331308,
-   "unrealized_plpc": -0.02103,
+   "current_price": 20.93,
+   "market_value": 4992.098411,
+   "unrealized_pl": -112.101589,
+   "unrealized_plpc": -0.02196,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -9245,10 +9213,10 @@
    "crypto": false,
    "qty": 125.072286204,
    "avg_entry_price": 40.81,
-   "current_price": 41.715,
-   "market_value": 5217.390419,
-   "unrealized_pl": 113.190419,
-   "unrealized_plpc": 0.02218,
+   "current_price": 41.68,
+   "market_value": 5213.012889,
+   "unrealized_pl": 108.812889,
+   "unrealized_plpc": 0.02132,
    "opened_at": "2026-12-02T14:37:26Z"
   }
  ]
