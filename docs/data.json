@@ -3967,117 +3967,13 @@
   {
    "t": "2026-12-04T20:52:13Z",
    "v": 102240.42
+  },
+  {
+   "t": "2026-12-04T21:07:18Z",
+   "v": 102234.19
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-04T11:31:40Z",
-   "news_id": 136746764,
-   "headline": "BlackRock's Tokenized Fund Business Reaches New Scale Milestone",
-   "url": "https://smb.americanpress.com/article/BlackRocks-Tokenized-Fund-Business-Crossed-a-New-Scale-Threshold-What-Happens-If-It-Has-to-Shrink-Fast/6b126948d2b70600021457c8",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BLK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T11:31:40Z",
-   "news_id": 136746763,
-   "headline": "Palantir Technologies CTO Shyam Sankar Sells Shares Worth Over $20 Million",
-   "url": "https://www.marketscreener.com/news/palantir-technologies-insider-sold-shares-worth-20-182-937-according-to-a-recent-sec-filing-ce7851d2d881fe2d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PLTR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T11:31:39Z",
-   "news_id": 136746762,
-   "headline": "Carvana CFO Mark W. Jenkins Sells Shares",
-   "url": "https://www.moomoo.com/ja/news/post/1006685478/carvana-insider-sold-shares-worth-4663254-according-to-a-recent",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CVNA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T11:31:33Z",
-   "news_id": 136746760,
-   "headline": "FDA Approves Alvotech's JYELEI, a Biosimilar to Regeneron's Eylea",
-   "url": "https://www.globenewswire.com/news-release/2026/12/04/3415386/0/en/alvotech-receives-u-s-fda-approval-for-avt06-its-biosimilar-to-eylea.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "REGN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T11:31:32Z",
-   "news_id": 136746759,
-   "headline": "KeyBanc Analyst Adjusts CrowdStrike Price Target",
-   "url": "https://www.moomoo.com/hans/news/post/1006696016/keybanc-maintains-crowdstrike-crwdus-with-buy-rating-raises-target-price",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CRWD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T11:31:28Z",
-   "news_id": 136746758,
-   "headline": "S&P Global Reports November 2026 German Construction PMI",
-   "url": "https://www.finanzen.ch/nachrichten/zinsen/downturn-in-german-construction-sector-eases-1036824432",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SPGI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T11:31:28Z",
-   "news_id": 136746757,
-   "headline": "S&P Global Ratings Releases 'Global Credit Outlook 2027' Report",
-   "url": "https://www.prnewswire.com/news-releases/2027-is-primed-for-a-risk-reward-reset-according-to-sp-global-ratings-302957527.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SPGI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T11:31:23Z",
-   "news_id": 136746756,
-   "headline": "Barclays Maintains Overweight Rating on Meta Platforms with $880 Price Target",
-   "url": "https://www.moomoo.com/hant/news/post/1006686075",
-   "source": "fiscal.ai",
-   "symbols": [
-    "META"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T11:31:20Z",
-   "news_id": 136746755,
-   "headline": "Tesla Updates Driver Assistance Options on China Website, Signaling Imminent FSD Roll-out",
-   "url": "https://www.moomoo.com/hant/news/post/1006693823/tesla-updates-driver-assistance-options-on-china-website-signaling-imminent",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TSLA"
-   ],
-   "signals": [
-    {
-     "symbol": "TSLA",
-     "action": "buy",
-     "confidence": 0.6,
-     "impact": "medium",
-     "rationale": "La eliminación de la opción de Enhanced Autopilot en China y la indicación de un próximo despliegue de FSD sugieren un impulso comercial para Tesla en el importante mercado chino.",
-     "outcome": "Ignorada: confianza 60% < 75%"
-    }
-   ]
-  },
   {
    "t": "2026-12-04T11:31:19Z",
    "news_id": 136746754,
@@ -7359,6 +7255,105 @@
     "INTR"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-04T21:03:01Z",
+   "news_id": 137264679,
+   "headline": "Deutsche Bank Downgrades Coca-Cola to Hold",
+   "url": "https://www.moomoo.com/news/post/1006696115/deutsche-bank-downgrades-coca-cola-to-hold-from-buy-price",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T21:03:01Z",
+   "news_id": 137264678,
+   "headline": "Deutsche Bank Downgrades H&M to Sell",
+   "url": "https://www.marketscreener.com/news/deutsche-bank-downgrades-h-m-to-sell-amid-sales-growth-challenges-ce7851d2dc8ffe2c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T21:03:01Z",
+   "news_id": 137264677,
+   "headline": "Deutsche Bank Lowers Price Target on Core & Main",
+   "url": "https://www.marketscreener.com/news/deutsche-bank-lowers-price-target-on-core-main-to-47-from-55-keeps-buy-rating-ce7851d2da8df52d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T21:02:31Z",
+   "news_id": 137263407,
+   "headline": "TGS Exercises Option to Expand Perito Moreno Pipeline Capacity",
+   "url": "https://www.streetinsider.com/SEC+Filings/Form+6-K+GAS+TRANSPORTER+OF+THE+For%3A+Dec+04/27439344.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TGS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T21:01:59Z",
+   "news_id": 137262137,
+   "headline": "JBS N.V. Insider Purchases Shares Worth $4.7 Million",
+   "url": "https://www.marketscreener.com/news/jbs-n-v-insider-bought-shares-worth-4-746-105-according-to-a-recent-sec-filing-ce7851d2d880f523",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JBS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T21:01:56Z",
+   "news_id": 137262135,
+   "headline": "Pampa Energía Nears Financing for Urea Fertilizer Plant",
+   "url": "https://www.batimes.com.ar/news/economy/pampa-energianears-deal-for-us27-billion-fertiliser-plant.phtml",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PAM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T21:01:43Z",
+   "news_id": 137262133,
+   "headline": "BA Cityflyer Signs Long-Term Support Agreement with Embraer",
+   "url": "https://theaviationhub.co.uk/ba-cityflyer-signs-deal-to-keep-its-embraer-e190-fleet-flying/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EMBJ"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T21:01:38Z",
+   "news_id": 137262132,
+   "headline": "BBVA Cancels 40.2 Million Treasury Shares",
+   "url": "https://www.quantisnow.com/insight/sec-form-6-k-filed-by-banco-bilbao-vizcaya-argentaria-sa-6817128",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BBVA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T21:01:34Z",
+   "news_id": 137262131,
+   "headline": "Copel Partners with Ipardes to Optimize Rural Energy Infrastructure",
+   "url": "https://paiquerefm.com.br/copel-firma-parceria-para-planejar-investimentos-e-melhorar-atendimento-ao-setor-rural-no-parana/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ELPC"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -7774,15 +7769,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-02T19:52:20Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-02T20:07:18Z",
    "fetched": 13,
@@ -9573,11 +9559,20 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-04T21:07:18Z",
+   "fetched": 15,
+   "news": 9,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1288
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-04T20:52:13Z",
- "market_open": true,
+ "updated_at": "2026-12-04T21:07:18Z",
+ "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
  "rules": {
@@ -9589,10 +9584,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102240.42,
+  "equity": 102234.19,
   "cash": 51014.82,
   "last_equity": 102046.7207104564,
-  "buying_power": 347490.97
+  "buying_power": 347473.53
  },
  "pending": 0,
  "positions": [
@@ -9601,10 +9596,10 @@
    "crypto": false,
    "qty": 117.095194297,
    "avg_entry_price": 43.49,
-   "current_price": 44.829,
-   "market_value": 5249.260465,
-   "unrealized_pl": 156.790465,
-   "unrealized_plpc": 0.03079,
+   "current_price": 44.97,
+   "market_value": 5265.770888,
+   "unrealized_pl": 173.300888,
+   "unrealized_plpc": 0.03403,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9612,10 +9607,10 @@
    "crypto": false,
    "qty": 98.422676436,
    "avg_entry_price": 51.86,
-   "current_price": 51.73,
-   "market_value": 5091.405052,
-   "unrealized_pl": -12.794948,
-   "unrealized_plpc": -0.00251,
+   "current_price": 51.7,
+   "market_value": 5088.452372,
+   "unrealized_pl": -15.747628,
+   "unrealized_plpc": -0.00309,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -9623,10 +9618,10 @@
    "crypto": false,
    "qty": 8.356805277,
    "avg_entry_price": 609.38,
-   "current_price": 625.9,
-   "market_value": 5230.524423,
-   "unrealized_pl": 138.054423,
-   "unrealized_plpc": 0.02711,
+   "current_price": 627.11,
+   "market_value": 5240.636157,
+   "unrealized_pl": 148.166157,
+   "unrealized_plpc": 0.0291,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9634,10 +9629,10 @@
    "crypto": false,
    "qty": 191.879050489,
    "avg_entry_price": 26.54,
-   "current_price": 26.665,
-   "market_value": 5116.454881,
-   "unrealized_pl": 23.984881,
-   "unrealized_plpc": 0.00471,
+   "current_price": 26.65,
+   "market_value": 5113.576696,
+   "unrealized_pl": 21.106696,
+   "unrealized_plpc": 0.00414,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9645,10 +9640,10 @@
    "crypto": false,
    "qty": 158.053072625,
    "avg_entry_price": 32.22,
-   "current_price": 31.33,
-   "market_value": 4951.802765,
-   "unrealized_pl": -140.667235,
-   "unrealized_plpc": -0.02762,
+   "current_price": 31.29,
+   "market_value": 4945.480642,
+   "unrealized_pl": -146.989358,
+   "unrealized_plpc": -0.02886,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9656,10 +9651,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 41.29,
-   "market_value": 5028.296595,
-   "unrealized_pl": -64.173437,
-   "unrealized_plpc": -0.0126,
+   "current_price": 41.13,
+   "market_value": 5008.811793,
+   "unrealized_pl": -83.658239,
+   "unrealized_plpc": -0.01643,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9667,10 +9662,10 @@
    "crypto": false,
    "qty": 177.413972888,
    "avg_entry_price": 28.77,
-   "current_price": 28.8199,
-   "market_value": 5113.052957,
-   "unrealized_pl": 8.852957,
-   "unrealized_plpc": 0.00173,
+   "current_price": 28.84,
+   "market_value": 5116.618978,
+   "unrealized_pl": 12.418978,
+   "unrealized_plpc": 0.00243,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -9678,10 +9673,10 @@
    "crypto": false,
    "qty": 25.194728268,
    "avg_entry_price": 202.59,
-   "current_price": 206.115,
-   "market_value": 5193.011417,
-   "unrealized_pl": 88.811417,
-   "unrealized_plpc": 0.0174,
+   "current_price": 206.26,
+   "market_value": 5196.664653,
+   "unrealized_pl": 92.464653,
+   "unrealized_plpc": 0.01812,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -9689,10 +9684,10 @@
    "crypto": false,
    "qty": 238.514018691,
    "avg_entry_price": 21.4,
-   "current_price": 21.11,
-   "market_value": 5035.030935,
-   "unrealized_pl": -69.169065,
-   "unrealized_plpc": -0.01355,
+   "current_price": 21.19,
+   "market_value": 5054.112056,
+   "unrealized_pl": -50.087944,
+   "unrealized_plpc": -0.00981,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -9700,10 +9695,10 @@
    "crypto": false,
    "qty": 125.072286204,
    "avg_entry_price": 40.81,
-   "current_price": 41.71,
-   "market_value": 5216.765058,
-   "unrealized_pl": 112.565058,
-   "unrealized_plpc": 0.02205,
+   "current_price": 41.49,
+   "market_value": 5189.249155,
+   "unrealized_pl": 85.049155,
+   "unrealized_plpc": 0.01666,
    "opened_at": "2026-12-02T14:37:26Z"
   }
  ]
