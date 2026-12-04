@@ -3763,31 +3763,13 @@
   {
    "t": "2026-12-04T08:22:19Z",
    "v": 102151.63
+  },
+  {
+   "t": "2026-12-04T08:37:18Z",
+   "v": 102129.71
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-03T16:01:39Z",
-   "news_id": 135937437,
-   "headline": "Shopify and Break The Web Named Finalist in 2026 Search Engine Land Awards",
-   "url": "https://www.newswire.com/newsroom",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SHOP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T16:01:37Z",
-   "news_id": 135937436,
-   "headline": "Goldman Sachs Leads $700 Million Credit Facility for AlphaSense",
-   "url": "https://www.globenewswire.com/news-release/2026/12/03/3414658/0/en/alphasense-announces-700m-revolving-credit-facility-from-leading-global-investment-banks.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-03T16:01:37Z",
    "news_id": 135937435,
@@ -7101,6 +7083,28 @@
     "SB"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-04T08:31:24Z",
+   "news_id": 136701803,
+   "headline": "Desay SV and Alibaba Cloud Sign Strategic AI Framework Cooperation Agreement",
+   "url": "https://www.marketscreener.com/news/desay-sv-and-alibaba-cloud-sign-strategic-ai-framework-cooperation-agreement-ce7851d2d88af325",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BABA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T08:31:21Z",
+   "news_id": 136701801,
+   "headline": "Roche Reports Potential Cyberattack",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/roche-aktie-gewinnt-pharmakonzern-von-moeglichem-cyberangriff-betroffen-1036823910",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ROP"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -7516,15 +7520,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-02T07:22:15Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-02T07:37:23Z",
    "fetched": 0,
@@ -9315,10 +9310,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-04T08:37:18Z",
+   "fetched": 11,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 682
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-04T08:22:19Z",
+ "updated_at": "2026-12-04T08:37:18Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -9331,10 +9335,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102151.63,
+  "equity": 102129.71,
   "cash": 51014.83,
   "last_equity": 102022.24458284584,
-  "buying_power": 347242.37
+  "buying_power": 347181.0
  },
  "pending": 2,
  "positions": [
@@ -9398,10 +9402,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 41.69,
-   "market_value": 5077.008599,
-   "unrealized_pl": -15.461433,
-   "unrealized_plpc": -0.00304,
+   "current_price": 41.51,
+   "market_value": 5055.088197,
+   "unrealized_pl": -37.381835,
+   "unrealized_plpc": -0.00734,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
