@@ -3919,86 +3919,13 @@
   {
    "t": "2026-12-04T17:52:15Z",
    "v": 102373.42
+  },
+  {
+   "t": "2026-12-04T18:07:16Z",
+   "v": 102269.5
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-04T08:01:31Z",
-   "news_id": 136696153,
-   "headline": "Mutares Subsidiary Successfully Places Shares in Nord Gas Solutions ASA",
-   "url": "https://www.eqs-news.com/news/corporate/mutares-successfully-places-shares-in-nord-gas-solutions-ahead-of-planned-listing-on-euronext-growth-oslo/20959739-8063-47f1-b3e6-c09e948b82dd_en",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MUX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T08:01:27Z",
-   "news_id": 136696150,
-   "headline": "Safe Bulkers, Inc. Announces Sale of a 2006-Built Post-Panamax Class Dry-bulk Vessel",
-   "url": "https://www.morningstar.com/news/globe-newswire/9889683/safe-bulkers-inc-announces-sale-of-a-2006-built-post-panamax-class-dry-bulk-vessel",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T08:31:24Z",
-   "news_id": 136701803,
-   "headline": "Desay SV and Alibaba Cloud Sign Strategic AI Framework Cooperation Agreement",
-   "url": "https://www.marketscreener.com/news/desay-sv-and-alibaba-cloud-sign-strategic-ai-framework-cooperation-agreement-ce7851d2d88af325",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BABA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T08:31:21Z",
-   "news_id": 136701801,
-   "headline": "Roche Reports Potential Cyberattack",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/roche-aktie-gewinnt-pharmakonzern-von-moeglichem-cyberangriff-betroffen-1036823910",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ROP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T09:01:48Z",
-   "news_id": 136707783,
-   "headline": "NewRiver REIT plc Announces Total Voting Rights",
-   "url": "https://www.investegate.co.uk/announcement/rns/newriver-reit--nrr/total-voting-rights/9908433",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NRR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T09:01:48Z",
-   "news_id": 136707780,
-   "headline": "NewRiver REIT plc Announces Director and PDMR Shareholding Transactions",
-   "url": "https://www.investegate.co.uk/announcement/rns/newriver-reit--nrr/director-pdmr-shareholding/9908440",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NRR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T09:01:41Z",
-   "news_id": 136707764,
-   "headline": "Alvotech Receives U.S. FDA Approval for JYELEI™ (aflibercept-cyyn)",
-   "url": "https://www.morningstar.com/news/globe-newswire/1001316828/alvotech-receives-us-fda-approval-for-avt06-its-biosimilar-to-eylea",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ALVO"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-04T09:01:39Z",
    "news_id": 136707761,
@@ -7275,6 +7202,101 @@
     "ARM"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-04T18:02:18Z",
+   "news_id": 137045553,
+   "headline": "Netherlands Rejects Washington's Latest Export-Curb Concessions Regarding ASML",
+   "url": "https://www.marketscreener.com/news/asml-s-china-business-in-focus-as-netherlands-rejects-washington-s-latest-export-curb-concessions-ce7851d2dc8afe27",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ASML"
+   ],
+   "signals": [
+    {
+     "symbol": "ASML",
+     "action": "buy",
+     "confidence": 0.78,
+     "impact": "medium",
+     "rationale": "El rechazo holandés a nuevas restricciones de EE.UU. mantiene abierto el mercado chino para ASML, lo que podría impulsar sus ingresos a corto plazo.",
+     "outcome": "Ignorada: máximo de 10 posiciones"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-04T18:01:50Z",
+   "news_id": 137044427,
+   "headline": "Jazz Pharmaceuticals Announces Initial Clinical Data for JZP6979 in KCNT1-Related Epilepsy",
+   "url": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-announces-preliminary-data-and-profound-seizure-reductions-with-jzp6979-in-patients-with-kcnt1-related-epilepsy-302957932.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JAZZ"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T18:01:45Z",
+   "news_id": 137044424,
+   "headline": "TD Securities Initiates Coverage of Smurfit Westrock with Buy Rating",
+   "url": "https://www.quantisnow.com/insight/td-securities-initiated-coverage-on-smurfit-westrock-plc-with-a-6816815",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SW"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T18:01:39Z",
+   "news_id": 137044421,
+   "headline": "Berenberg Updates Valuation Model for Anglo American Following Coal Business Sale",
+   "url": "https://news.futunn.com/post/1006539450/berenberg-updates-model-for-anglo-american-after-steelmaking-coal-business",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AAL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T18:01:38Z",
+   "news_id": 137044420,
+   "headline": "Morgan Stanley Increases Voting Rights in British Land",
+   "url": "https://kalkinemedia.com/uk/news/announcements/morgan-stanley-increases-stake-in-british-land-co-plc-to-over-6-mark",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BLND"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T18:01:32Z",
+   "news_id": 137044418,
+   "headline": "UBS Asset Management Discloses Stake in DCC Energy PLC",
+   "url": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/irish-takeover-panel-dcc-energy-plc/9910555",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UBS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T18:01:27Z",
+   "news_id": 137044417,
+   "headline": "FDA Approves Roche's Gazyva for Systemic Lupus Erythematosus",
+   "url": "https://www.globenewswire.com/news-release/2026/12/04/3415768/0/en/fda-approves-roche-s-gazyva-gazyvaro-for-systemic-lupus-erythematosus-the-most-common-form-of-lupus.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ROP"
+   ],
+   "signals": [
+    {
+     "symbol": "ROP",
+     "action": "buy",
+     "confidence": 0.82,
+     "impact": "medium",
+     "rationale": "La aprobación de la FDA para Gazyva en lupus sistémico abre una nueva indicación terapéutica, generando potencial de ventas adicionales para Roche.",
+     "outcome": "Ignorada: máximo de 10 posiciones"
+    }
+   ]
   }
  ],
  "trades": [
@@ -7690,15 +7712,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-02T16:52:19Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-02T17:07:15Z",
    "fetched": 45,
@@ -9489,10 +9502,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-04T18:07:16Z",
+   "fetched": 12,
+   "news": 7,
+   "signals": 2,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1367
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-04T17:52:15Z",
+ "updated_at": "2026-12-04T18:07:16Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -9505,10 +9527,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102373.42,
+  "equity": 102269.5,
   "cash": 51014.82,
   "last_equity": 102046.7207104564,
-  "buying_power": 347863.36
+  "buying_power": 347572.38
  },
  "pending": 0,
  "positions": [
@@ -9517,10 +9539,10 @@
    "crypto": false,
    "qty": 117.095194297,
    "avg_entry_price": 43.49,
-   "current_price": 45.135,
-   "market_value": 5285.091595,
-   "unrealized_pl": 192.621595,
-   "unrealized_plpc": 0.03782,
+   "current_price": 45.11,
+   "market_value": 5282.164215,
+   "unrealized_pl": 189.694215,
+   "unrealized_plpc": 0.03725,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9528,10 +9550,10 @@
    "crypto": false,
    "qty": 98.422676436,
    "avg_entry_price": 51.86,
-   "current_price": 51.825,
-   "market_value": 5100.755206,
-   "unrealized_pl": -3.444794,
-   "unrealized_plpc": -0.00067,
+   "current_price": 51.7488,
+   "market_value": 5093.255398,
+   "unrealized_pl": -10.944602,
+   "unrealized_plpc": -0.00214,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -9539,10 +9561,10 @@
    "crypto": false,
    "qty": 8.356805277,
    "avg_entry_price": 609.38,
-   "current_price": 621.72,
-   "market_value": 5195.592977,
-   "unrealized_pl": 103.122977,
-   "unrealized_plpc": 0.02025,
+   "current_price": 622.82,
+   "market_value": 5204.785463,
+   "unrealized_pl": 112.315463,
+   "unrealized_plpc": 0.02206,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9550,10 +9572,10 @@
    "crypto": false,
    "qty": 191.879050489,
    "avg_entry_price": 26.54,
-   "current_price": 26.47,
-   "market_value": 5079.038466,
-   "unrealized_pl": -13.431534,
-   "unrealized_plpc": -0.00264,
+   "current_price": 26.44,
+   "market_value": 5073.282095,
+   "unrealized_pl": -19.187905,
+   "unrealized_plpc": -0.00377,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9561,10 +9583,10 @@
    "crypto": false,
    "qty": 158.053072625,
    "avg_entry_price": 32.22,
-   "current_price": 31.72,
-   "market_value": 5013.443464,
-   "unrealized_pl": -79.026536,
-   "unrealized_plpc": -0.01552,
+   "current_price": 31.56,
+   "market_value": 4988.154972,
+   "unrealized_pl": -104.315028,
+   "unrealized_plpc": -0.02048,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9572,10 +9594,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 41.435,
-   "market_value": 5045.954696,
-   "unrealized_pl": -46.515336,
-   "unrealized_plpc": -0.00913,
+   "current_price": 41.235,
+   "market_value": 5021.598694,
+   "unrealized_pl": -70.871338,
+   "unrealized_plpc": -0.01392,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9583,10 +9605,10 @@
    "crypto": false,
    "qty": 177.413972888,
    "avg_entry_price": 28.77,
-   "current_price": 28.85,
-   "market_value": 5118.393118,
-   "unrealized_pl": 14.193118,
-   "unrealized_plpc": 0.00278,
+   "current_price": 28.75,
+   "market_value": 5100.651721,
+   "unrealized_pl": -3.548279,
+   "unrealized_plpc": -0.0007,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -9594,10 +9616,10 @@
    "crypto": false,
    "qty": 25.194728268,
    "avg_entry_price": 202.59,
-   "current_price": 206.945,
-   "market_value": 5213.923041,
-   "unrealized_pl": 109.723041,
-   "unrealized_plpc": 0.0215,
+   "current_price": 206.39,
+   "market_value": 5199.939967,
+   "unrealized_pl": 95.739967,
+   "unrealized_plpc": 0.01876,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -9605,10 +9627,10 @@
    "crypto": false,
    "qty": 238.514018691,
    "avg_entry_price": 21.4,
-   "current_price": 21.2,
-   "market_value": 5056.497196,
-   "unrealized_pl": -47.702804,
-   "unrealized_plpc": -0.00935,
+   "current_price": 21.14,
+   "market_value": 5042.186355,
+   "unrealized_pl": -62.013645,
+   "unrealized_plpc": -0.01215,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -9616,10 +9638,10 @@
    "crypto": false,
    "qty": 125.072286204,
    "avg_entry_price": 40.81,
-   "current_price": 41.975,
-   "market_value": 5249.909213,
-   "unrealized_pl": 145.709213,
-   "unrealized_plpc": 0.02855,
+   "current_price": 41.965,
+   "market_value": 5248.658491,
+   "unrealized_pl": 144.458491,
+   "unrealized_plpc": 0.0283,
    "opened_at": "2026-12-02T14:37:26Z"
   }
  ]
