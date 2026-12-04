@@ -3875,64 +3875,13 @@
   {
    "t": "2026-12-04T15:22:17Z",
    "v": 102424.82
+  },
+  {
+   "t": "2026-12-04T15:37:19Z",
+   "v": 102358.41
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-03T23:02:02Z",
-   "news_id": 136570663,
-   "headline": "Venture Global Executive Discusses LNG Market Volatility at World LNG Summit",
-   "url": "https://www.einpresswire.com/article/960492770/world-lng-summit-awards-unites-global-industry-leaders-in-istanbul-to-accelerate-lng-investment-and-growth",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T23:02:02Z",
-   "news_id": 136570662,
-   "headline": "Franklin Templeton Canada Announces Final Special Distributions for ETF Series Funds",
-   "url": "https://www.newswire.ca/fr/news-releases/franklin-templeton-canada-annonce-des-distributions-speciales-definitives-liees-aux-fusions-de-fonds-885159317.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BEN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T23:02:02Z",
-   "news_id": 136570661,
-   "headline": "Simmons First National Corporation Appoints Greg Barnes to Board of Directors",
-   "url": "https://www.prnewswire.com/news-releases/simmons-first-national-corporation-appoints-greg-barnes-to-board-of-directors-302957357.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SFNC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T23:02:02Z",
-   "news_id": 136570660,
-   "headline": "Workday CEO Aneel Bhusri to Present at Barclays 24th Annual Global Technology Conference",
-   "url": "https://www.barchart.com/press-releases/9119213/workday-ceo-to-present-at-barclays-24th-annual-global-technology-conference-on-december-10-2026",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WDAY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T23:02:01Z",
-   "news_id": 136570659,
-   "headline": "Goldman Sachs Reduces Stake in SL Green Realty Corp.",
-   "url": "https://insurancenewsnet.com/oarticle/sl-green-realty-corporation-slg-stock-goldman-sachs-group-inc-reduces-stake",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SLG"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-03T23:01:59Z",
    "news_id": 136570656,
@@ -7213,6 +7162,61 @@
     "HSBC"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-04T15:31:45Z",
+   "news_id": 136890754,
+   "headline": "Generali Investments Launches Two Senior CLO Funds for European Institutional Investors",
+   "url": "https://www.milanofinanza.it/news/generali-investments-lancia-due-fondi-senior-clo-dedicati-a-investitori-istituzionali-europei-202612041428544377",
+   "source": "fiscal.ai",
+   "symbols": [
+    "G"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T15:31:45Z",
+   "news_id": 136890753,
+   "headline": "Capital Clean Energy Carriers Executive to Participate in Capital Link Shipping Sectors Webinar Series",
+   "url": "https://www.streetinsider.com/Globe+Newswire/Capital+Link+Shipping+Sectors+Webinar+Series+-+December+2026/27438176.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CCEC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T15:31:43Z",
+   "news_id": 136890751,
+   "headline": "NXP Semiconductors Registers Senior Notes on Nasdaq",
+   "url": "https://kalkinemedia.com/us/news/announcements/nxp-semiconductors-registers-4625-and-4875-senior-notes-on-nasdaq-global-market",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NXPI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T15:31:40Z",
+   "news_id": 136890750,
+   "headline": "ING and Other Major Banks Launch Amsterdam Declaration for Financial Health",
+   "url": "https://news.europawire.eu/five-dutch-and-uk-banks-agree-to-measure-whether-their-services-actually-improve-financial-resilience/2026/12/04/15/55/04/191742/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ING"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T15:31:32Z",
+   "news_id": 136890749,
+   "headline": "Piper Sandler Maintains Hold Rating on TotalEnergies, Raises Price Target to $105",
+   "url": "https://www.moomoo.com/hans/news/post/1006712406/piper-sandler-maintains-totalenergies-tteus-with-hold-rating-raises-target",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TTE"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -7628,15 +7632,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-02T14:07:19Z",
-   "fetched": 299,
-   "news": 40,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 4261
-  },
   {
    "t": "2026-12-02T14:22:27Z",
    "fetched": 0,
@@ -9427,10 +9422,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-04T15:37:19Z",
+   "fetched": 12,
+   "news": 5,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 958
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-04T15:22:17Z",
+ "updated_at": "2026-12-04T15:37:19Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -9443,10 +9447,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102424.82,
+  "equity": 102358.41,
   "cash": 51014.82,
   "last_equity": 102046.7207104564,
-  "buying_power": 348007.27
+  "buying_power": 347821.32
  },
  "pending": 0,
  "positions": [
@@ -9455,10 +9459,10 @@
    "crypto": false,
    "qty": 117.095194297,
    "avg_entry_price": 43.49,
-   "current_price": 45.44,
-   "market_value": 5320.805629,
-   "unrealized_pl": 228.335629,
-   "unrealized_plpc": 0.04484,
+   "current_price": 45.38,
+   "market_value": 5313.779917,
+   "unrealized_pl": 221.309917,
+   "unrealized_plpc": 0.04346,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9466,10 +9470,10 @@
    "crypto": false,
    "qty": 98.422676436,
    "avg_entry_price": 51.86,
-   "current_price": 51.95,
-   "market_value": 5113.058041,
-   "unrealized_pl": 8.858041,
-   "unrealized_plpc": 0.00174,
+   "current_price": 51.9199,
+   "market_value": 5110.095518,
+   "unrealized_pl": 5.895518,
+   "unrealized_plpc": 0.00116,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -9477,10 +9481,10 @@
    "crypto": false,
    "qty": 8.356805277,
    "avg_entry_price": 609.38,
-   "current_price": 627.575,
-   "market_value": 5244.522072,
-   "unrealized_pl": 152.052072,
-   "unrealized_plpc": 0.02986,
+   "current_price": 624.0,
+   "market_value": 5214.646493,
+   "unrealized_pl": 122.176493,
+   "unrealized_plpc": 0.02399,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9488,10 +9492,10 @@
    "crypto": false,
    "qty": 191.879050489,
    "avg_entry_price": 26.54,
-   "current_price": 26.5,
-   "market_value": 5084.794838,
-   "unrealized_pl": -7.675162,
-   "unrealized_plpc": -0.00151,
+   "current_price": 26.525,
+   "market_value": 5089.591814,
+   "unrealized_pl": -2.878186,
+   "unrealized_plpc": -0.00057,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9499,10 +9503,10 @@
    "crypto": false,
    "qty": 158.053072625,
    "avg_entry_price": 32.22,
-   "current_price": 30.9312,
-   "market_value": 4888.7712,
-   "unrealized_pl": -203.6988,
-   "unrealized_plpc": -0.04,
+   "current_price": 31.4,
+   "market_value": 4962.86648,
+   "unrealized_pl": -129.60352,
+   "unrealized_plpc": -0.02545,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9510,10 +9514,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 41.92,
-   "market_value": 5105.018001,
-   "unrealized_pl": 12.547969,
-   "unrealized_plpc": 0.00246,
+   "current_price": 41.58,
+   "market_value": 5063.612798,
+   "unrealized_pl": -28.857234,
+   "unrealized_plpc": -0.00567,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9521,10 +9525,10 @@
    "crypto": false,
    "qty": 177.413972888,
    "avg_entry_price": 28.77,
-   "current_price": 28.93,
-   "market_value": 5132.586236,
-   "unrealized_pl": 28.386236,
-   "unrealized_plpc": 0.00556,
+   "current_price": 28.875,
+   "market_value": 5122.828467,
+   "unrealized_pl": 18.628467,
+   "unrealized_plpc": 0.00365,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -9532,10 +9536,10 @@
    "crypto": false,
    "qty": 25.194728268,
    "avg_entry_price": 202.59,
-   "current_price": 208.93,
-   "market_value": 5263.934577,
-   "unrealized_pl": 159.734577,
-   "unrealized_plpc": 0.03129,
+   "current_price": 208.03,
+   "market_value": 5241.259322,
+   "unrealized_pl": 137.059322,
+   "unrealized_plpc": 0.02685,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -9543,10 +9547,10 @@
    "crypto": false,
    "qty": 238.514018691,
    "avg_entry_price": 21.4,
-   "current_price": 20.92,
-   "market_value": 4989.713271,
-   "unrealized_pl": -114.486729,
-   "unrealized_plpc": -0.02243,
+   "current_price": 20.895,
+   "market_value": 4983.750421,
+   "unrealized_pl": -120.449579,
+   "unrealized_plpc": -0.0236,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -9554,10 +9558,10 @@
    "crypto": false,
    "qty": 125.072286204,
    "avg_entry_price": 40.81,
-   "current_price": 42.11,
-   "market_value": 5266.793972,
-   "unrealized_pl": 162.593972,
-   "unrealized_plpc": 0.03185,
+   "current_price": 41.905,
+   "market_value": 5241.154153,
+   "unrealized_pl": 136.954153,
+   "unrealized_plpc": 0.02683,
    "opened_at": "2026-12-02T14:37:26Z"
   }
  ]
