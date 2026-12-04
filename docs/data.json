@@ -3819,53 +3819,13 @@
   {
    "t": "2026-12-04T11:52:15Z",
    "v": 102106.94
+  },
+  {
+   "t": "2026-12-04T12:07:28Z",
+   "v": 102134.42
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-03T18:01:48Z",
-   "news_id": 136096604,
-   "headline": "Chilean Regulator Orders Anglo American to Curb Los Bronces Discharges",
-   "url": "https://www.mining.com/press-release?id=6b117b013df11a4af6972aa3",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AAL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T18:01:46Z",
-   "news_id": 136096602,
-   "headline": "Nationwide Announces Agreement to Acquire Dale Underwriting Partners",
-   "url": "https://www.prnewswire.com/news-releases/nationwide-to-enter-lloyds-of-london-marketplace-through-acquisition-adding-to-its-broad-diversification-302956949.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WTW"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T18:01:44Z",
-   "news_id": 136096601,
-   "headline": "Pearson Announces Winners of Inaugural Pearson Educator Awards",
-   "url": "https://www.prnewswire.com/news-releases/pearson-honors-48-educators-worldwide-in-inaugural-educator-awards-302956697.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PSO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T18:01:39Z",
-   "news_id": 136096599,
-   "headline": "Morgan Stanley Reduces Holding in British Land",
-   "url": "https://www.investegate.co.uk/announcement/rns/british-land-company--blnd/holding-s-in-company/9908135",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BLND"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-03T18:01:25Z",
    "news_id": 136096592,
@@ -7166,6 +7126,50 @@
     "NVDA"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-04T12:01:37Z",
+   "news_id": 136756145,
+   "headline": "Check Point Named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security",
+   "url": "https://www.prnewswire.com/news-releases/business-technology-latest-news/high-tech-security-list/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CHKP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T12:01:30Z",
+   "news_id": 136756144,
+   "headline": "FDA Approves JYELEI (aflibercept-cyyn), an Interchangeable Biosimilar to Eylea",
+   "url": "https://www.morningstar.com/news/globe-newswire/1001316828/alvotech-receives-us-fda-approval-for-avt06-its-biosimilar-to-eylea",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TEVA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T12:01:30Z",
+   "news_id": 136756143,
+   "headline": "Metalgráfica Iguaçu, a CSN subsidiary, shuts down Ponta Grossa plant",
+   "url": "https://economia.ig.com.br/2026-12-04/fabrica-da-csn-encerra-producao-e-demissoes-podem-chegar-a-100.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SID"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T12:01:29Z",
+   "news_id": 136756142,
+   "headline": "Indian Energy Exchange Incorporates Wholly Owned Subsidiary for Mineral Trading",
+   "url": "https://businessupturn.com/business/indian-energy-exchange-establishes-wholly-owned-subsidiary-with-rs50-crore-capital/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IEX"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -7581,15 +7585,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-02T10:37:19Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-02T10:52:18Z",
    "fetched": 0,
@@ -9380,10 +9375,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-04T12:07:28Z",
+   "fetched": 11,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 905
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-04T11:52:15Z",
+ "updated_at": "2026-12-04T12:07:28Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -9396,10 +9400,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102106.94,
+  "equity": 102134.42,
   "cash": 51014.82,
   "last_equity": 102046.7207104564,
-  "buying_power": 347117.23
+  "buying_power": 347194.15
  },
  "pending": 2,
  "positions": [
@@ -9408,10 +9412,10 @@
    "crypto": false,
    "qty": 117.095194297,
    "avg_entry_price": 43.49,
-   "current_price": 44.57,
-   "market_value": 5218.93281,
-   "unrealized_pl": 126.46281,
-   "unrealized_plpc": 0.02483,
+   "current_price": 44.64,
+   "market_value": 5227.129473,
+   "unrealized_pl": 134.659473,
+   "unrealized_plpc": 0.02644,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9463,10 +9467,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 41.3,
-   "market_value": 5029.514395,
-   "unrealized_pl": -62.955637,
-   "unrealized_plpc": -0.01236,
+   "current_price": 41.4,
+   "market_value": 5041.692396,
+   "unrealized_pl": -50.777636,
+   "unrealized_plpc": -0.00997,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9474,10 +9478,10 @@
    "crypto": false,
    "qty": 177.413972888,
    "avg_entry_price": 28.77,
-   "current_price": 28.63,
-   "market_value": 5079.362044,
-   "unrealized_pl": -24.837956,
-   "unrealized_plpc": -0.00487,
+   "current_price": 28.67,
+   "market_value": 5086.458603,
+   "unrealized_pl": -17.741397,
+   "unrealized_plpc": -0.00348,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
