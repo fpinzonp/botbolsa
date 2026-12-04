@@ -3755,282 +3755,13 @@
   {
    "t": "2026-12-04T07:52:17Z",
    "v": 102141.13
+  },
+  {
+   "t": "2026-12-04T08:07:15Z",
+   "v": 102153.52
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-03T15:31:39Z",
-   "news_id": 135901030,
-   "headline": "HPE, AMD, and Schneider Electric Unveil Validated Liquid-Cooling Reference Design",
-   "url": "https://datacentremagazine.com/news/hpe-and-amd-expand-rack-scale-ai-infrastructure-partnership",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SU"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T15:31:38Z",
-   "news_id": 135901029,
-   "headline": "Alpha Tau Medical Announces New Facility Acquisition and COO Appointment",
-   "url": "https://www.globenewswire.com/news-release/2026/12/03/3414706/0/en/alpha-tau-enters-into-agreement-to-purchase-42-000-sq-ft-building-in-new-hampshire-to-further-scale-u-s-manufacturing-and-appoints-eliran-ron-as-coo.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DRTS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T15:31:36Z",
-   "news_id": 135901028,
-   "headline": "Siemens Energy Joins CarbonX 3.0 Program as Industry Partner",
-   "url": "https://www.prnewswire.com/news-releases/tencent-launches-carbonx-3-0-to-bring-ai-into-the-physical-world-for-climate-action-302955552.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ENR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T15:31:24Z",
-   "news_id": 135901025,
-   "headline": "LVMH Decides Against Minority Stake in Armani",
-   "url": "https://www.abcbourse.com/marches/lvmh-aurait-renonce-a-se-positionner-sur-le-dossier-armani-en-raison-d-un-manque_707087",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T15:31:22Z",
-   "news_id": 135901024,
-   "headline": "Goldman Sachs raises L'Oréal price target to 500 Euro",
-   "url": "https://www.finanzen.ch/analyse/lor%C3%A9al-buy-1124282",
-   "source": "fiscal.ai",
-   "symbols": [
-    "OR"
-   ],
-   "signals": [
-    {
-     "symbol": "OR",
-     "action": "buy",
-     "confidence": 0.8,
-     "impact": "medium",
-     "rationale": "El aumento del precio objetivo por Goldman Sachs sugiere expectativas de crecimiento y puede impulsar la acción en el corto plazo.",
-     "outcome": "Ignorada: máximo de 10 posiciones"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-03T16:03:19Z",
-   "news_id": 135939943,
-   "headline": "Goldman Sachs Downgrades Camtek to Sell From Neutral",
-   "url": "https://www.marketscreener.com/news/goldman-sachs-downgrades-camtek-to-sell-from-neutral-ce7851dddd8af125",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CAMT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T16:02:51Z",
-   "news_id": 135938697,
-   "headline": "HPE Announces Major Networking and AI Infrastructure Portfolio Expansions at Discover Barcelona 2026",
-   "url": "https://www.barchart.com/press-releases/9114515/hpe-accelerates-secure-self-driving-networking-with-new-agentic-ai-and-security-innovations",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HPE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T16:02:27Z",
-   "news_id": 135938696,
-   "headline": "AT&T Launches '12 Days of Connection' Customer Sweepstakes",
-   "url": "https://www.quantisnow.com/insight/att-celebrates-its-customers-with-12-days-of-surprises-and-6814877",
-   "source": "fiscal.ai",
-   "symbols": [
-    "T"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T16:02:22Z",
-   "news_id": 135938695,
-   "headline": "Mizuho Securities Adjusts Sempra Price Target to $82 From $84",
-   "url": "https://www.marketscreener.com/news/mizuho-securities-adjusts-sempra-price-target-to-82-from-84-ce7851dddc81f624",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SRE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T16:02:09Z",
-   "news_id": 135938694,
-   "headline": "Analog Devices Announces New Analog Converter and First Optical Computing Device",
-   "url": "https://www.streetinsider.com/Globe+Newswire//27432809.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ADI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T16:01:56Z",
-   "news_id": 135937451,
-   "headline": "Aflac Launches Kindness Tracker to Support Children Facing Serious Illness",
-   "url": "https://www.morningstar.com/news/accesswire/1548776msn/celebrating-kindness-wednesday-when-kindness-goes-beyond-words",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AFL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T16:01:55Z",
-   "news_id": 135937450,
-   "headline": "Raymond James Adjusts Price Target on ConocoPhillips",
-   "url": "https://www.marketscreener.com/news/raymond-james-adjusts-price-target-on-conocophillips-to-160-from-170-ce7851ddda81f327",
-   "source": "fiscal.ai",
-   "symbols": [
-    "COP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T16:01:55Z",
-   "news_id": 135937449,
-   "headline": "Cascale Publishes Impact Report on Solar Rooftop Initiative in Southeast Asia",
-   "url": "https://www.morningstar.com/news/accesswire/1548754msn/cascale-report-highlights-solar-initiatives-impact-in-southeast-asia",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T16:01:53Z",
-   "news_id": 135937448,
-   "headline": "CVS Health and Washington Spirit Unveil Revitalized Court at Garfield Park",
-   "url": "https://www.morningstar.com/news/accesswire/1548756msn/cvs-health-and-the-washington-spirit-unveil-revitalized-court-at-garfield-park-in-washington-dc",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CVS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T16:01:53Z",
-   "news_id": 135937447,
-   "headline": "Verizon Prepaid Launches New Unlimited Value Plan",
-   "url": "https://www.businesswire.com/newsroom/industry/technology/telecommunications",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VZ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T16:01:52Z",
-   "news_id": 135937446,
-   "headline": "Intuit Announces TurboTax Intelligence and Expanded Full Service Filing for Tax Year 2026",
-   "url": "https://www.barchart.com/press-releases/9121072/intuit-advances-ai-human-intelligence-leadership-for-tax-year-2026-with-turbotax-intelligence-and-expansion-of-full-service-filing-locations",
-   "source": "fiscal.ai",
-   "symbols": [
-    "INTU"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T16:01:49Z",
-   "news_id": 135937445,
-   "headline": "Cellebrite Appoints Stela Llusha as Executive Vice President of Strategy and Operations",
-   "url": "https://www.newswire.ca/news-releases/cellebrite-appoints-stela-llusha-to-lead-it-and-business-operations-882421900.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CLBT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T16:01:47Z",
-   "news_id": 135937444,
-   "headline": "Southern Power Announces Commercial Operation of Millers Branch Solar Facility",
-   "url": "https://www.prnewswire.com/news-releases/southern-powers-millers-branch-solar-facility-largest-in-southern-company-system-now-operational-in-texas-302957052.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T16:01:47Z",
-   "news_id": 135937443,
-   "headline": "Intercontinental Exchange Reports November 2026 Trading Volume",
-   "url": "https://investingnews.com/intercontinental-exchange-reports-november-2026-statistics/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ICE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T16:01:41Z",
-   "news_id": 135937442,
-   "headline": "Mizuho Trust & Banking Corporation and Nasdaq Announce Strategic Partnership",
-   "url": "https://www.morningstar.com/news/globe-newswire/9889338/mizuho-trust-banking-corporation-and-nasdaq-announce-strategic-partnership-to-strengthen-global-investor-engagement-for-japanese-listed-companies",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NDAQ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T16:01:41Z",
-   "news_id": 135937441,
-   "headline": "Wells Fargo Hosts 10th Annual TMT Summit",
-   "url": "https://www.globenewswire.com/news-release/2026/12/03/3414705/0/en/liquidity-services-to-participate-in-wells-fargo-10th-annual-tmt-summit.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WFC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T16:01:40Z",
-   "news_id": 135937440,
-   "headline": "PopSips Doubles Spiked Soda Lineup at Target and H-E-B",
-   "url": "https://www.prnewswire.com/news-releases/popsips-doubles-its-spiked-soda-lineup-at-target-and-h-e-b-302956767.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TGT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T16:01:40Z",
-   "news_id": 135937439,
-   "headline": "Lavazza Expands U.S. Retail Presence with Tablì Launch at Target",
-   "url": "https://www.prnewswire.com/news-releases/lavazzas-tabli-expands-us-retail-presence-with-target-launch-302957036.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TGT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T16:01:39Z",
-   "news_id": 135937438,
-   "headline": "CrowdStrike Named Visionary Leader in Frost Radar: Endpoint Security 2026",
-   "url": "https://natlawreview.com/press-releases/crowdstrike-named-frost-radartm-visionary-leader-endpoint-security",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CRWD"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-03T16:01:39Z",
    "news_id": 135937437,
@@ -7102,6 +6833,270 @@
     "DSX"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-04T08:04:10Z",
+   "news_id": 136696747,
+   "headline": "ABL Diagnostics Extends Patent Protection for Texcell-Acquired Technologies",
+   "url": "https://www.businesswire.com/news/home/20261202335866/en/ABL-Diagnostics-Strengthens-Its-BioSafety-Leadership-With-TEXCELLs-Patented-Technologies-and-Expands-Its-Access-to-Global-Biopharma-Markets",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ABLD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T08:04:10Z",
+   "news_id": 136696746,
+   "headline": "ABL Texcell Diagnostics Secures Over €1.5 Million in Strategic Contract Renewals",
+   "url": "https://www.businesswire.com/news/home/20261203013651/en/ABL-Texcell-Diagnostics-Validates-and-Expands-Its-Proprietary-ATLAS-NGS-Platform-Addressing-an-Additional-Multi-billion-dollar-Routine-Microbiology-Market-With-Same-day-Nanopore-16S-Sequencing",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ABLD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T08:02:55Z",
+   "news_id": 136696372,
+   "headline": "Sequans Communications CEO to Join AT&T and Ericsson for Fireside Chat on 5G eRedCap",
+   "url": "https://www.newsfilecorp.com/release/327036/Sequans-Joins-ATT-and-Ericsson-for-a-Fireside-Chat-on-IoTs-Path-to-5G-eRedCap",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SQNS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T08:02:42Z",
+   "news_id": 136696365,
+   "headline": "Prolight Diagnostics Granted First US Patent for Psyros® Platform",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Fnvidias-vd-bekraftar-chip-har-olagligt-forts-till-kina-2026-12-03",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PRLD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T08:02:36Z",
+   "news_id": 136696360,
+   "headline": "Biogena Group Invest AG Announces Merger Effective Date and Final Trading Day",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70298705-pta-adhoc-biogena-group-invest-ag-firmenbucheintragung-der-verschmelzung-fuer-4-dezember-2026-erwartet-letzter-handelstag-der-aktie-3-dezember-202-015.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BIO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T08:02:14Z",
+   "news_id": 136696334,
+   "headline": "Cantourage Group SE Revises 2026 Financial Guidance",
+   "url": "https://www.placera.se/pressmeddelanden/cantourage-group-se-cantourage-group-se-revises-2026-guidance-group-revenue-of-eur-77-million-to-eur-81-million-and-adjusted-ebitda-of-eur-7-million-to-eur-8-5-million-expected-20261203",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HIGH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T08:02:12Z",
+   "news_id": 136696328,
+   "headline": "UBS Lowers Price Target for Polestar",
+   "url": "https://www.moomoo.com/hans/news/post/1006592610/auto-transport-roundup-market-talk",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PSNY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T08:02:12Z",
+   "news_id": 136696327,
+   "headline": "Polestar Ends Production of Polestar 2",
+   "url": "https://www.motoringresearch.com/car-news/polestar-2-end-of-production/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PSNY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T08:02:11Z",
+   "news_id": 136696324,
+   "headline": "Western Bulk Deploys New Voyage Optimisation Software to Reduce Port Waiting Costs",
+   "url": "https://en.portnews.ru/news/400473/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "WEST"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T08:02:08Z",
+   "news_id": 136696316,
+   "headline": "ABG Sundal Collier Initiates Coverage of Prisjakt",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_60e3e962-23a6-411c-9ff8-f40f74a21999",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ABG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T08:01:59Z",
+   "news_id": 136696306,
+   "headline": "Racing Force Group Renews Partnership with RFK Racing",
+   "url": "https://www.marketscreener.com/news/racing-force-renews-multiyear-partnership-with-rfk-racing-ce7851ddda89f224",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RFG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T08:01:55Z",
+   "news_id": 136696191,
+   "headline": "IWS Fleet Secures 435 Days of New Charter Contracts",
+   "url": "https://live.euronext.com/en/markets/oslo/equities/company-news",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IWS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T08:01:55Z",
+   "news_id": 136696190,
+   "headline": "SEALSQ and Partners Advance Autonomous Energy Transaction Capabilities",
+   "url": "https://www.newsfilecorp.com/release/327044/Eco-Wave-Power-SEALCOIN-SEALSQ-and-WISeQey-Advance-Toward-EndtoEnd-Autonomous-Energy-Transactions-Following-Quantum-Days-Demonstration",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LAES"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T08:01:55Z",
+   "news_id": 136696187,
+   "headline": "SEALSQ Lists on Euronext Growth Paris",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/wiseqey-aktie-zieht-krafitg-an-tochter-sealsq-startet-boersenhandel-in-paris-1036818300",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LAES"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T08:01:55Z",
+   "news_id": 136696186,
+   "headline": "SEALSQ Announces Distribution of Quantum Shield QS7001 Evaluation Kits",
+   "url": "https://www.globenewswire.com/news-release/2026/12/03/3414638/0/en/sealsq-to-provide-qs7001-post-quantum-evaluation-kits-to-partners-as-u-s-industry-urges-faster-migration.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LAES"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T08:01:53Z",
+   "news_id": 136696182,
+   "headline": "Carvolix Receives €1.98 Million in Government Funding for ARTEDRONE",
+   "url": "https://dealroom.co/news/178668-carvolix-lands-1-98-million-france-2030-grant-for-stroke-robot/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CVX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T08:01:47Z",
+   "news_id": 136696177,
+   "headline": "STRATEC SE: Notification of Major Holdings by Morgan Stanley",
+   "url": "https://www.placera.se/pressmeddelanden/stratec-stratec-se-release-according-to-article-40-section-1-of-the-wphg-the-german-securities-trading-act-with-the-objective-of-europe-wide-distribution-20261203",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SBS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T08:01:46Z",
+   "news_id": 136696175,
+   "headline": "Ramsay Santé publishes monthly disclosure of voting rights and share capital",
+   "url": "https://www.ramsaysante.fr/actualites-financieres",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GDS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T08:01:45Z",
+   "news_id": 136696173,
+   "headline": "Trustpilot Releases New Data on UK Electronics Retailer Customer Trust",
+   "url": "https://www.prnewswire.co.uk/news-releases/uk-electronics-industrys-4-48-star-average-leads-on-customer-trust-finds-trustpilot-analysis-of-reviews-302955351.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TRST"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T08:01:44Z",
+   "news_id": 136696170,
+   "headline": "Atos Group Announces 2026 Handi-Entrepreneurs Competition Winner",
+   "url": "https://www.globenewswire.com/news-release/2026/12/03/3414874/0/fr/atos-d%C3%A9voile-la-laur%C3%A9ate-2026-de-son-concours-handi-entrepreneurs-%C3%A9lodie-ailleaume-fondatrice-d-ecrivons-une-histoire-un-projet-qui-fait-des-%C3%A9l%C3%A8ves-les-auteurs-de-leur-propre-livre.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ATO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T08:01:37Z",
+   "news_id": 136696160,
+   "headline": "Opera Limited to Participate in Wells Fargo 10th Annual TMT Summit",
+   "url": "https://www.prnewswire.com/news-releases/opera-to-participate-in-upcoming-investor-conference-302957261.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "OPRA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T08:01:33Z",
+   "news_id": 136696155,
+   "headline": "InstallatørGruppen A/S Reports Share Buyback Transactions",
+   "url": "https://www.globenewswire.com/news-release/2026/12/04/3415376/0/en/regulatory-announcement-no-30-share-buyback.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T08:01:31Z",
+   "news_id": 136696153,
+   "headline": "Mutares Subsidiary Successfully Places Shares in Nord Gas Solutions ASA",
+   "url": "https://www.eqs-news.com/news/corporate/mutares-successfully-places-shares-in-nord-gas-solutions-ahead-of-planned-listing-on-euronext-growth-oslo/20959739-8063-47f1-b3e6-c09e948b82dd_en",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MUX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T08:01:27Z",
+   "news_id": 136696150,
+   "headline": "Safe Bulkers, Inc. Announces Sale of a 2006-Built Post-Panamax Class Dry-bulk Vessel",
+   "url": "https://www.morningstar.com/news/globe-newswire/9889683/safe-bulkers-inc-announces-sale-of-a-2006-built-post-panamax-class-dry-bulk-vessel",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SB"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -7517,15 +7512,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-02T06:52:18Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-02T07:07:20Z",
    "fetched": 24,
@@ -9316,10 +9302,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-04T08:07:15Z",
+   "fetched": 128,
+   "news": 24,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 2438
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-04T07:52:17Z",
+ "updated_at": "2026-12-04T08:07:15Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -9332,10 +9327,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102141.13,
+  "equity": 102153.52,
   "cash": 51014.83,
   "last_equity": 102022.24458284584,
-  "buying_power": 347212.95
+  "buying_power": 347247.64
  },
  "pending": 2,
  "positions": [
@@ -9399,10 +9394,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 41.53,
-   "market_value": 5057.523797,
-   "unrealized_pl": -34.946235,
-   "unrealized_plpc": -0.00686,
+   "current_price": 41.69,
+   "market_value": 5077.008599,
+   "unrealized_pl": -15.461433,
+   "unrealized_plpc": -0.00304,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9410,10 +9405,10 @@
    "crypto": false,
    "qty": 177.413972888,
    "avg_entry_price": 28.77,
-   "current_price": 28.63,
-   "market_value": 5079.362044,
-   "unrealized_pl": -24.837956,
-   "unrealized_plpc": -0.00487,
+   "current_price": 28.59,
+   "market_value": 5072.265485,
+   "unrealized_pl": -31.934515,
+   "unrealized_plpc": -0.00626,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
