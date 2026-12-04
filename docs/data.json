@@ -3735,71 +3735,13 @@
   {
    "t": "2026-12-04T06:52:18Z",
    "v": 102068.21
+  },
+  {
+   "t": "2026-12-04T07:07:24Z",
+   "v": 102081.6
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-03T15:31:52Z",
-   "news_id": 135902242,
-   "headline": "Goldman Sachs Raises Price Target for argenx Following EMPASSION Study Results",
-   "url": "https://www.finanzen.ch/analyse/argen-x-kaufen-1124357",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ARGX"
-   ],
-   "signals": [
-    {
-     "symbol": "ARGX",
-     "action": "buy",
-     "confidence": 0.8,
-     "impact": "high",
-     "rationale": "Los resultados positivos del estudio EMPASSION y el aumento del precio objetivo de Goldman son un catalizador claro para el precio.",
-     "outcome": "Ignorada: máximo de 10 posiciones"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-03T15:31:51Z",
-   "news_id": 135901035,
-   "headline": "Maritime Emissions Reduction Centre Publishes Operational Evidence on Onboard Carbon Capture",
-   "url": "https://natlawreview.com/press-releases/onboard-carbon-capture-works-sea-carbon-savings-alone-cannot-yet-cover-costs",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CCEC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T15:31:50Z",
-   "news_id": 135902239,
-   "headline": "Eni Commences Drilling Operations at Junín-5 Field in Venezuela",
-   "url": "https://www.milanofinanza.it/news/eni-avvia-le-trivellazioni-a-junin-5-il-giacimento-venezuelano-vale-35-miliardi-di-barili-202612031229524320",
-   "source": "fiscal.ai",
-   "symbols": [
-    "E"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T15:31:42Z",
-   "news_id": 135901032,
-   "headline": "Kamada Acquires Myhibbin® from Azurity Pharmaceuticals",
-   "url": "https://www.globenewswire.com/news-release/2026/12/03/3414584/0/en/kamada-acquires-myhibbin-for-the-u-s-market-an-fda-approved-ready-to-use-oral-suspension-for-the-prevention-of-organ-transplant-rejection.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KMDA"
-   ],
-   "signals": [
-    {
-     "symbol": "KMDA",
-     "action": "buy",
-     "confidence": 0.7,
-     "impact": "medium",
-     "rationale": "La adquisición de Myhibbin® refuerza el portafolio de trasplantes de Kamada y puede generar ingresos adicionales pronto.",
-     "outcome": "Ignorada: confianza 70% < 75%"
-    }
-   ]
-  },
   {
    "t": "2026-12-03T15:31:39Z",
    "news_id": 135901030,
@@ -7100,6 +7042,50 @@
     "MRNA"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-04T07:02:11Z",
+   "news_id": 136692665,
+   "headline": "NIQ and Similarweb Launch Agentic Commerce Measurement Tool",
+   "url": "https://www.newswire.co.kr/newsRead.php?no=1048773",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SMWB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T07:01:33Z",
+   "news_id": 136692599,
+   "headline": "Mobilicom Highlights Secured Autonomy Strategy in Robotics Business News Interview",
+   "url": "https://www.newmediawire.com/news/mobilicom-mob-highlights-secured-autonomy-and-future-of-drone-swarms-in-robotics-business-news-interview-7091730",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MOB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T07:01:29Z",
+   "news_id": 136692598,
+   "headline": "Caesarstone Expands ICON Crystalline-Silica Free Range",
+   "url": "https://www.kbbreview.com/products/new-in-kitchens/page/3/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CSTE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T07:01:21Z",
+   "news_id": 136692597,
+   "headline": "Diana Shipping Inc. Announces Time Charter Contract for m/v Newport News with Glencore",
+   "url": "https://www.globenewswire.com/news-release/2026/12/03/3414772/10065/en/diana-shipping-inc-announces-time-charter-contract-for-m-v-newport-news-with-glencore.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DSX"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -7515,15 +7501,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-02T05:37:29Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-02T05:52:22Z",
    "fetched": 0,
@@ -9314,10 +9291,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-04T07:07:24Z",
+   "fetched": 12,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 906
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-04T06:52:18Z",
+ "updated_at": "2026-12-04T07:07:24Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -9330,10 +9316,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102068.21,
+  "equity": 102081.6,
   "cash": 51014.83,
   "last_equity": 102022.24458284584,
-  "buying_power": 347008.78
+  "buying_power": 347046.29
  },
  "pending": 2,
  "positions": [
@@ -9397,10 +9383,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 41.4,
-   "market_value": 5041.692396,
-   "unrealized_pl": -50.777636,
-   "unrealized_plpc": -0.00997,
+   "current_price": 41.51,
+   "market_value": 5055.088197,
+   "unrealized_pl": -37.381835,
+   "unrealized_plpc": -0.00734,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
