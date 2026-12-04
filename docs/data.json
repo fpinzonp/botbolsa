@@ -3959,53 +3959,13 @@
   {
    "t": "2026-12-04T20:22:14Z",
    "v": 102160.49
+  },
+  {
+   "t": "2026-12-04T20:37:15Z",
+   "v": 102218.52
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-04T11:31:48Z",
-   "news_id": 136746768,
-   "headline": "Scotiabank Upgrades Fortinet to Sector Outperform",
-   "url": "https://www.marketscreener.com/news/scotiabank-upgrades-fortinet-to-sector-outperform-from-sector-perform-ce7851d2db8af727",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FTNT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T11:31:46Z",
-   "news_id": 136746767,
-   "headline": "Deutsche Bank Downgrades Coca-Cola to Hold From Buy",
-   "url": "https://www.marketscreener.com/news/deutsche-bank-downgrades-coca-cola-to-hold-from-buy-price-target-is-99-ce7851d2db8aff25",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T11:31:45Z",
-   "news_id": 136746766,
-   "headline": "Citigroup Adjusts Price Target on Altria Group to $78 From $72",
-   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-altria-group-to-78-from-72-ce7851d2db81f321",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T11:31:42Z",
-   "news_id": 136746765,
-   "headline": "Gilead Sciences Awards Liver Research Scholarship to Medical University of Vienna Researchers",
-   "url": "https://www.myscience.at/de/news/wire/benedikt_hofer_und_michael_trauner_erhalten_gilead_sciences_liver_research_scholars_program_award-2026-meduniwien",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GILD"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-04T11:31:40Z",
    "news_id": 136746764,
@@ -7351,6 +7311,50 @@
     "AAPL"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-04T20:31:52Z",
+   "news_id": 137224388,
+   "headline": "Citigroup Lowers Price Target for CI&T to $4.00",
+   "url": "https://www.moomoo.com/hans/news/post/1006600480/ci-t-price-target-cut-to-4-00-share-from?futusource=news_newspage_recommend",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CINT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T20:31:36Z",
+   "news_id": 137224387,
+   "headline": "A10 Global Fund, L.P. Increases Position in Sigma Lithium Corporation",
+   "url": "https://www.newsfilecorp.com/release/327302/A10-Global-Fund-L.P.-Continues-to-Increase-Its-Position-in-Sigma-Lithium-Corporation",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SGML"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T20:31:31Z",
+   "news_id": 137224385,
+   "headline": "IRSA Inversiones y Representaciones S.A. Announces Share Repurchase Program",
+   "url": "https://www.sec.gov/Archives/edgar/data/933267/000093326726000090/form6k.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IRS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T20:31:26Z",
+   "news_id": 137224384,
+   "headline": "Inter & Co Issues 350 Million Reais in Subordinated Financial Bills",
+   "url": "https://www.moomoo.com/hans/news/flash/1006604053/inter-co-has-issued-subordinated-financial-bills-in-the-amount",
+   "source": "fiscal.ai",
+   "symbols": [
+    "INTR"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -7766,15 +7770,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-02T19:22:21Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-02T19:37:29Z",
    "fetched": 0,
@@ -9565,10 +9560,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-04T20:37:15Z",
+   "fetched": 5,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 866
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-04T20:22:14Z",
+ "updated_at": "2026-12-04T20:37:15Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -9581,10 +9585,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102160.49,
+  "equity": 102218.52,
   "cash": 51014.82,
   "last_equity": 102046.7207104564,
-  "buying_power": 347267.16
+  "buying_power": 347429.64
  },
  "pending": 0,
  "positions": [
@@ -9593,10 +9597,10 @@
    "crypto": false,
    "qty": 117.095194297,
    "avg_entry_price": 43.49,
-   "current_price": 44.585,
-   "market_value": 5220.689238,
-   "unrealized_pl": 128.219238,
-   "unrealized_plpc": 0.02518,
+   "current_price": 44.905,
+   "market_value": 5258.1597,
+   "unrealized_pl": 165.6897,
+   "unrealized_plpc": 0.03254,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9604,10 +9608,10 @@
    "crypto": false,
    "qty": 98.422676436,
    "avg_entry_price": 51.86,
-   "current_price": 51.68,
-   "market_value": 5086.483918,
-   "unrealized_pl": -17.716082,
-   "unrealized_plpc": -0.00347,
+   "current_price": 51.677,
+   "market_value": 5086.18865,
+   "unrealized_pl": -18.01135,
+   "unrealized_plpc": -0.00353,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -9615,10 +9619,10 @@
    "crypto": false,
    "qty": 8.356805277,
    "avg_entry_price": 609.38,
-   "current_price": 624.77,
-   "market_value": 5221.081233,
-   "unrealized_pl": 128.611233,
-   "unrealized_plpc": 0.02526,
+   "current_price": 624.93,
+   "market_value": 5222.418322,
+   "unrealized_pl": 129.948322,
+   "unrealized_plpc": 0.02552,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9626,10 +9630,10 @@
    "crypto": false,
    "qty": 191.879050489,
    "avg_entry_price": 26.54,
-   "current_price": 26.55,
-   "market_value": 5094.38879,
-   "unrealized_pl": 1.91879,
-   "unrealized_plpc": 0.00038,
+   "current_price": 26.54,
+   "market_value": 5092.47,
+   "unrealized_pl": 0.0,
+   "unrealized_plpc": 0.0,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9648,10 +9652,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 41.195,
-   "market_value": 5016.727494,
-   "unrealized_pl": -75.742538,
-   "unrealized_plpc": -0.01487,
+   "current_price": 41.225,
+   "market_value": 5020.380894,
+   "unrealized_pl": -72.089138,
+   "unrealized_plpc": -0.01416,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9659,10 +9663,10 @@
    "crypto": false,
    "qty": 177.413972888,
    "avg_entry_price": 28.77,
-   "current_price": 28.795,
-   "market_value": 5108.635349,
-   "unrealized_pl": 4.435349,
-   "unrealized_plpc": 0.00087,
+   "current_price": 28.84,
+   "market_value": 5116.618978,
+   "unrealized_pl": 12.418978,
+   "unrealized_plpc": 0.00243,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -9670,10 +9674,10 @@
    "crypto": false,
    "qty": 25.194728268,
    "avg_entry_price": 202.59,
-   "current_price": 206.2,
-   "market_value": 5195.152969,
-   "unrealized_pl": 90.952969,
-   "unrealized_plpc": 0.01782,
+   "current_price": 206.41,
+   "market_value": 5200.443862,
+   "unrealized_pl": 96.243862,
+   "unrealized_plpc": 0.01886,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -9681,10 +9685,10 @@
    "crypto": false,
    "qty": 238.514018691,
    "avg_entry_price": 21.4,
-   "current_price": 21.1,
-   "market_value": 5032.645794,
-   "unrealized_pl": -71.554206,
-   "unrealized_plpc": -0.01402,
+   "current_price": 21.035,
+   "market_value": 5017.142383,
+   "unrealized_pl": -87.057617,
+   "unrealized_plpc": -0.01706,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -9692,10 +9696,10 @@
    "crypto": false,
    "qty": 125.072286204,
    "avg_entry_price": 40.81,
-   "current_price": 41.455,
-   "market_value": 5184.871625,
-   "unrealized_pl": 80.671625,
-   "unrealized_plpc": 0.0158,
+   "current_price": 41.615,
+   "market_value": 5204.88319,
+   "unrealized_pl": 100.68319,
+   "unrealized_plpc": 0.01973,
    "opened_at": "2026-12-02T14:37:26Z"
   }
  ]
