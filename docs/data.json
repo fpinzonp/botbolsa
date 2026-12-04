@@ -3983,31 +3983,13 @@
   {
    "t": "2026-12-04T21:52:27Z",
    "v": 102233.21
+  },
+  {
+   "t": "2026-12-04T22:07:18Z",
+   "v": 102234.62
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-04T12:32:51Z",
-   "news_id": 136766280,
-   "headline": "TTM Technologies Expands RF Portfolio with 21 New Surface-Mount Components",
-   "url": "https://www.streetinsider.com/Corporate+News/TTM+Technologies+adds+21+RF+surface-mount+components+for+mil-aero+use/27437220.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TTMI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T12:32:49Z",
-   "news_id": 136766279,
-   "headline": "UBS Upgrades Victoria's Secret to Buy",
-   "url": "https://www.marketscreener.com/news/ubs-upgrades-victoria-s-secret-to-buy-from-neutral-price-target-is-110-ce7851d2da8df525",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VSXY"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-04T12:32:49Z",
    "news_id": 136766278,
@@ -7366,6 +7348,28 @@
     "RCL"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-04T22:01:50Z",
+   "news_id": 137339097,
+   "headline": "JPMorgan in talks to sell Barclays' Paris office to Barclays",
+   "url": "https://www.marketscreener.com/news/jpmorgan-in-talks-to-sell-barclays-paris-office-to-the-london-based-bank-ce7851d2df89fe24",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BCS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T22:01:32Z",
+   "news_id": 137339093,
+   "headline": "National Grid Secures Financing for Great Grid Upgrade",
+   "url": "https://news.europawire.eu/national-grid-secures-3-2-billion-financing-package-for-major-uk-electricity-transmission-upgrades/2026/12/04/19/41/04/191989/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NGG"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -7781,15 +7785,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-02T20:52:18Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-02T21:07:15Z",
    "fetched": 8,
@@ -9580,10 +9575,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-04T22:07:18Z",
+   "fetched": 5,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 699
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-04T21:52:27Z",
+ "updated_at": "2026-12-04T22:07:18Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -9596,10 +9600,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102233.21,
+  "equity": 102234.62,
   "cash": 51014.82,
   "last_equity": 102046.7207104564,
-  "buying_power": 347470.77
+  "buying_power": 347474.71
  },
  "pending": 0,
  "positions": [
@@ -9663,10 +9667,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 41.2103,
-   "market_value": 5018.590728,
-   "unrealized_pl": -73.879304,
-   "unrealized_plpc": -0.01451,
+   "current_price": 41.2,
+   "market_value": 5017.336394,
+   "unrealized_pl": -75.133638,
+   "unrealized_plpc": -0.01475,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9674,10 +9678,10 @@
    "crypto": false,
    "qty": 177.413972888,
    "avg_entry_price": 28.77,
-   "current_price": 28.85,
-   "market_value": 5118.393118,
-   "unrealized_pl": 14.193118,
-   "unrealized_plpc": 0.00278,
+   "current_price": 28.865,
+   "market_value": 5121.054327,
+   "unrealized_pl": 16.854327,
+   "unrealized_plpc": 0.0033,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
