@@ -3639,106 +3639,13 @@
   {
    "t": "2026-12-04T00:52:26Z",
    "v": 102042.69
+  },
+  {
+   "t": "2026-12-04T01:07:27Z",
+   "v": 102051.05
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-03T14:32:28Z",
-   "news_id": 135830736,
-   "headline": "Tradeweb Executes First Fully Electronic Portfolio Trade for Agency TBA Mortgage-Backed Securities",
-   "url": "https://natlawreview.com/press-releases/tradeweb-completes-first-fully-electronic-portfolio-trade-mortgage-backed",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TW"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T14:32:25Z",
-   "news_id": 135830735,
-   "headline": "Harmony Biosciences Appoints Adam D. Levy as Chief Financial Officer",
-   "url": "https://www.globenewswire.com/news-release/2026/12/03/3414617/0/en/harmony-biosciences-appoints-adam-d-levy-as-chief-financial-officer.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HRMY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T14:32:25Z",
-   "news_id": 135830734,
-   "headline": "Everforth ECS Recognized with 2026-2027 Elastic Search Partner Award for the Americas",
-   "url": "https://www.newsnow.co.uk/h/Business+&+Finance/Markets",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ESTC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T14:32:24Z",
-   "news_id": 135830733,
-   "headline": "ERock Signs Deal With Joint Venture of Vistra, Diamondback, and Helix Digital",
-   "url": "https://www.marketscreener.com/news/erock-signs-deal-with-jv-of-vistra-diamondback-helix-digital-to-deliver-power-to-ai-data-center-in-ce7851dddc88f22c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VST"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T14:32:23Z",
-   "news_id": 135830731,
-   "headline": "Wiley Publishes 'Finance for Founders'",
-   "url": "https://www.manilatimes.net/2026/12/03/tmt-newswire/globenewswire/why-is-financial-literacy-so-important-for-startup-founders/2482965/amp",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WLY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T14:32:20Z",
-   "news_id": 135830730,
-   "headline": "Ondas Launches AI-Enhanced Battle Resource Optimization Platform",
-   "url": "https://ir.ondas.com/press-releases/detail/344/ondas-launches-ai-enhanced-bro-platform-through-regna-ais",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ONDS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T14:32:20Z",
-   "news_id": 135830729,
-   "headline": "Stryker Price Target Lowered by Analysts",
-   "url": "https://www.moomoo.com/news/post/1006573516/exchange-traded-funds-equity-futures-lower-pre-bell-thursday-amid",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SYK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T14:32:19Z",
-   "news_id": 135830728,
-   "headline": "Snap Starts Shipments of SPECS Augmented Reality Glasses",
-   "url": "https://www.marketscreener.com/news/snap-starts-shipments-of-specs-augmented-reality-glasses-ce7851dddc8cf025",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SNAP"
-   ],
-   "signals": [
-    {
-     "symbol": "SNAP",
-     "action": "buy",
-     "confidence": 0.6,
-     "impact": "medium",
-     "rationale": "El inicio de envíos de los gafas AR SPECS puede generar impulso de demanda y cobertura mediática, potencialmente elevando el precio en el corto plazo.",
-     "outcome": "Ignorada: confianza 60% < 75%"
-    }
-   ]
-  },
   {
    "t": "2026-12-03T14:32:19Z",
    "news_id": 135830727,
@@ -7022,6 +6929,94 @@
     "META"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-04T01:01:54Z",
+   "news_id": 136678688,
+   "headline": "Zhihu Inc. Repurchases 135,000 Class A Ordinary Shares",
+   "url": "https://www.moomoo.com/news/post/1006553151/zhihu-w-02390-hk-repurchased-135000-class-a-ordinary-shares",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ZH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T01:01:48Z",
+   "news_id": 136678685,
+   "headline": "RLX Technology Expands 'Love & Light' Guide Dog Program",
+   "url": "https://www.prnewswire.com/news-releases/rlx-technology-delivers-10-more-guide-dogs-in-china-expanding-mobility-access-for-the-visually-impaired-302956651.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RLX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T01:01:45Z",
+   "news_id": 136678683,
+   "headline": "FinVolution Group Expands Global Footprint with Launch of Daira in Pakistan",
+   "url": "https://www.daira.com.pk/pay-later",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FINV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T01:01:42Z",
+   "news_id": 136678681,
+   "headline": "Tuya Inc. Files Monthly Return of Equity Securities for November 2026",
+   "url": "https://www.moomoo.com/hans/news/post/1006558070/tuya-inc-tuyaus-filed-its-monthly-report-on-shareholding-changes",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TUYA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T01:01:36Z",
+   "news_id": 136678679,
+   "headline": "LexinFintech Holdings Ltd. Reports Third Quarter 2026 Financial Results",
+   "url": "https://www.globenewswire.com/news-release/2026/12/03/3415305/0/en/lexinfintech-holdings-ltd-reports-third-quarter-2026-unaudited-financial-results.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T01:01:35Z",
+   "news_id": 136678677,
+   "headline": "CME Group Reports $7.8 Billion in Cumulative Weekend Crypto Futures Volume",
+   "url": "https://cryptonews.net/news/market/33845682/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CME"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T01:01:26Z",
+   "news_id": 136678672,
+   "headline": "3M and Amazon Web Services Announce Strategic AI Collaboration",
+   "url": "https://www.prnewswire.com/news-releases/3m-expands-its-collaboration-with-aws-to-scale-enterprise-ai-302957339.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AMZN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T01:01:26Z",
+   "news_id": 136678671,
+   "headline": "SentinelOne Integrates Prompt Security with Amazon Bedrock AgentCore",
+   "url": "https://www.newswire.ca/news-releases/ai-agents-move-to-the-center-of-software-security-and-operations-879129715.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AMZN"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -7437,15 +7432,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-01T23:37:23Z",
-   "fetched": 1,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-01T23:52:14Z",
    "fetched": 1,
@@ -9236,10 +9222,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-04T01:07:27Z",
+   "fetched": 19,
+   "news": 8,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1171
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-04T00:52:26Z",
+ "updated_at": "2026-12-04T01:07:27Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -9252,10 +9247,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102042.69,
+  "equity": 102051.05,
   "cash": 51014.83,
   "last_equity": 102022.24458284584,
-  "buying_power": 346937.32
+  "buying_power": 346960.72
  },
  "pending": 2,
  "positions": [
@@ -9319,10 +9314,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 41.55,
-   "market_value": 5059.959397,
-   "unrealized_pl": -32.510635,
-   "unrealized_plpc": -0.00638,
+   "current_price": 41.63,
+   "market_value": 5069.701798,
+   "unrealized_pl": -22.768234,
+   "unrealized_plpc": -0.00447,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9330,10 +9325,10 @@
    "crypto": false,
    "qty": 177.413972888,
    "avg_entry_price": 28.77,
-   "current_price": 28.3178,
-   "market_value": 5023.973401,
-   "unrealized_pl": -80.226599,
-   "unrealized_plpc": -0.01572,
+   "current_price": 28.31,
+   "market_value": 5022.589572,
+   "unrealized_pl": -81.610428,
+   "unrealized_plpc": -0.01599,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
