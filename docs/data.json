@@ -3795,20 +3795,13 @@
   {
    "t": "2026-12-04T10:22:18Z",
    "v": 102116.72
+  },
+  {
+   "t": "2026-12-04T10:37:19Z",
+   "v": 102110.76
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-03T16:31:45Z",
-   "news_id": 135974857,
-   "headline": "BAT Executives Purchase Shares Under Partnership Share Scheme",
-   "url": "https://kalkinemedia.com/uk/news/announcements/directors-of-british-american-tobacco-plc-acquire-shares-via-hmrc-approved-partnership-share-scheme",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BTI"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-03T16:31:40Z",
    "news_id": 135974849,
@@ -7133,6 +7126,17 @@
     "NIO"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-04T10:31:40Z",
+   "news_id": 136730606,
+   "headline": "LATAM Airlines Discontinues ClearPath Service for Long-Haul Fleet",
+   "url": "https://www.finanznachrichten.de/nachrichten-medien/globenewswire-europe.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LTM"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -7548,15 +7552,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-02T09:22:19Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-02T09:31:57Z",
    "fetched": 0,
@@ -9347,10 +9342,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-04T10:37:19Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 658
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-04T10:22:18Z",
+ "updated_at": "2026-12-04T10:37:19Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -9363,10 +9367,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102116.72,
+  "equity": 102110.76,
   "cash": 51014.82,
   "last_equity": 102046.7207104564,
-  "buying_power": 347144.6
+  "buying_power": 347127.91
  },
  "pending": 2,
  "positions": [
@@ -9375,10 +9379,10 @@
    "crypto": false,
    "qty": 117.095194297,
    "avg_entry_price": 43.49,
-   "current_price": 44.45,
-   "market_value": 5204.881387,
-   "unrealized_pl": 112.411387,
-   "unrealized_plpc": 0.02207,
+   "current_price": 44.4,
+   "market_value": 5199.026627,
+   "unrealized_pl": 106.556627,
+   "unrealized_plpc": 0.02092,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9430,10 +9434,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 41.36,
-   "market_value": 5036.821196,
-   "unrealized_pl": -55.648836,
-   "unrealized_plpc": -0.01093,
+   "current_price": 41.33,
+   "market_value": 5033.167795,
+   "unrealized_pl": -59.302237,
+   "unrealized_plpc": -0.01165,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9441,10 +9445,10 @@
    "crypto": false,
    "qty": 177.413972888,
    "avg_entry_price": 28.77,
-   "current_price": 28.55,
-   "market_value": 5065.168926,
-   "unrealized_pl": -39.031074,
-   "unrealized_plpc": -0.00765,
+   "current_price": 28.57,
+   "market_value": 5068.717205,
+   "unrealized_pl": -35.482795,
+   "unrealized_plpc": -0.00695,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
