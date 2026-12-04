@@ -3779,64 +3779,13 @@
   {
    "t": "2026-12-04T09:22:20Z",
    "v": 102107.15
+  },
+  {
+   "t": "2026-12-04T09:37:14Z",
+   "v": 102116.34
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-03T16:01:26Z",
-   "news_id": 135937427,
-   "headline": "Bank of America CDR (CAD Hedged) Declares Dividend",
-   "url": "https://www.moomoo.com/news/post/1006487860/bank-of-america-cdr-cad-hedged-to-go-ex-dividend",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BAC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T16:01:24Z",
-   "news_id": 135937426,
-   "headline": "Anthropic and Tech Peers Issue Joint Statement Supporting Post-Quantum Cryptography Adoption",
-   "url": "https://techmeme.com/index.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ANT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T16:32:39Z",
-   "news_id": 135976167,
-   "headline": "Novocure Completes Phase 3 Trial Enrollment for Keytruda Combination Therapy",
-   "url": "https://www.marketscreener.com/news/novocure-completes-phase-3-trial-enrollment-for-keytruda-combination-therapy-ce7851dddd8df322",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NVCR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T16:32:30Z",
-   "news_id": 135976166,
-   "headline": "RBC Upgrades MoonLake Immunotherapeutics to Outperform",
-   "url": "https://www.marketscreener.com/news/rbc-upgrades-moonlake-immunotherapeutics-to-outperform-from-sector-perform-raises-price-target-to--ce7851ddda8ef42c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MLTX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-03T16:32:26Z",
-   "news_id": 135976164,
-   "headline": "Barclays Adjusts Salesforce Price Target",
-   "url": "https://www.moomoo.com/hans/news/post/1006585553/salesforce-price-target-cut-to-237-00-share-from-276",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BCS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-03T16:32:26Z",
    "news_id": 135976163,
@@ -7117,6 +7066,61 @@
     "NET"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-04T09:32:31Z",
+   "news_id": 136715369,
+   "headline": "Jazz Pharmaceuticals Insider Sold Shares Worth $1,488,120",
+   "url": "https://www.marketscreener.com/news/jazz-pharmaceuticals-insider-sold-shares-worth-1-488-120-according-to-a-recent-sec-filing-ce7851d2d88ef622",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JAZZ"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T09:31:54Z",
+   "news_id": 136715367,
+   "headline": "RELX Announces Share Buyback Program of Up to £250 Million",
+   "url": "https://www.marketscreener.com/news/relx-to-launch-up-to-gbp250-million-share-buyback-ce7851d2d88af727",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RELX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T09:31:44Z",
+   "news_id": 136715115,
+   "headline": "Endeavour Mining PLC: Notification of Major Holdings",
+   "url": "https://www.globenewswire.com/news/industrials-utilities/metals-mining",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EDV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T09:31:43Z",
+   "news_id": 136715113,
+   "headline": "ECARX Integrates Alibaba AI Agents into Flyme AI Assistant",
+   "url": "https://www.marketscreener.com/news/ecarx-adds-tencent-alibaba-baidu-ai-agents-to-flyme-ce7851d2d88ef027",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BABA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-04T09:31:10Z",
+   "news_id": 136715112,
+   "headline": "AstraZeneca Reports Five-Year Survival Data for Tagrisso Combination Therapy",
+   "url": "https://www.nasdaq.com/articles/astrazeneca-tagrisso-plus-chemo-phase-iii-trial-shows-improved-survival-egfrm-lung-cancer",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AZN"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -7532,15 +7536,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-02T08:22:17Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-02T08:37:16Z",
    "fetched": 20,
@@ -9331,10 +9326,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-04T09:37:14Z",
+   "fetched": 8,
+   "news": 5,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 947
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-04T09:22:20Z",
+ "updated_at": "2026-12-04T09:37:14Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -9347,10 +9351,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102107.15,
-  "cash": 51014.83,
-  "last_equity": 102022.24458284584,
-  "buying_power": 347117.81
+  "equity": 102116.34,
+  "cash": 51014.82,
+  "last_equity": 102046.7207104564,
+  "buying_power": 347143.54
  },
  "pending": 2,
  "positions": [
@@ -9414,10 +9418,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 41.37,
-   "market_value": 5038.038996,
-   "unrealized_pl": -54.431036,
-   "unrealized_plpc": -0.01069,
+   "current_price": 41.3566,
+   "market_value": 5036.407144,
+   "unrealized_pl": -56.062888,
+   "unrealized_plpc": -0.01101,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -9436,10 +9440,10 @@
    "crypto": false,
    "qty": 25.194728268,
    "avg_entry_price": 202.59,
-   "current_price": 206.08,
-   "market_value": 5192.129601,
-   "unrealized_pl": 87.929601,
-   "unrealized_plpc": 0.01723,
+   "current_price": 206.51,
+   "market_value": 5202.963335,
+   "unrealized_pl": 98.763335,
+   "unrealized_plpc": 0.01935,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
