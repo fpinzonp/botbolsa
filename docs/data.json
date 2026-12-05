@@ -4119,20 +4119,13 @@
   {
    "t": "2026-12-05T05:52:25Z",
    "v": 102254.84
+  },
+  {
+   "t": "2026-12-05T06:07:15Z",
+   "v": 102254.84
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-04T14:32:37Z",
-   "news_id": 136836389,
-   "headline": "Analysts Adjust Price Targets for SentinelOne Following Earnings",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-raises-price-target-on-sentinelone-to-29-from-23-keeps-equalweight-rating-ce7851d2da81f327",
-   "source": "fiscal.ai",
-   "symbols": [
-    "S"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-04T14:32:35Z",
    "news_id": 136836388,
@@ -7493,6 +7486,17 @@
     "AAPL"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-05T06:01:57Z",
+   "news_id": 137530371,
+   "headline": "Neo Energy Metals and Sibanye-Stillwater Extend Deadlines for Uranium and Gold Mine Deal",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/neo-energy-metals-und-sibanye-stillwater-verlaengern-fristen-fuer-uran-und-goldminen-deal-ce7851d2db8df72c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NEO"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -7908,15 +7912,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-03T05:22:16Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-03T05:37:22Z",
    "fetched": 0,
@@ -9707,10 +9702,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-05T06:07:15Z",
+   "fetched": 2,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 641
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-05T05:52:25Z",
+ "updated_at": "2026-12-05T06:07:15Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
