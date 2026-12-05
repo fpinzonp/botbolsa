@@ -4347,106 +4347,13 @@
   {
    "t": "2026-12-05T19:52:24Z",
    "v": 102254.84
+  },
+  {
+   "t": "2026-12-05T20:07:23Z",
+   "v": 102254.84
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-04T17:31:49Z",
-   "news_id": 137010995,
-   "headline": "MS International plc Announces Director Share Option Exercise and Sale",
-   "url": "https://www.investegate.co.uk/announcement/rns/ms-international--msi/total-voting-rights/9908132",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MSI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T17:31:49Z",
-   "news_id": 137010994,
-   "headline": "Arqit Quantum Inc. Schedules Fiscal Year 2026 Financial Results Announcement",
-   "url": "https://www.globenewswire.com/news-release/2026/12/04/3415598/0/en/arqit-quantum-inc-sets-fiscal-year-2026-conference-call-for-thursday-december-17-2026-at-11-00-a-m-et.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ARQQ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T17:31:46Z",
-   "news_id": 137010991,
-   "headline": "Clarivate Provides Business Update and Reaffirms 2026 Financial Guidance",
-   "url": "https://www.briefs.co/news/clarivate-sets-2026-debt-cut-target-sharpens-focus-and-ai-to/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CLVT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T17:31:46Z",
-   "news_id": 137010990,
-   "headline": "Alvotech Receives U.S. FDA Approval for GOMOSDI™ and GOMOSDI VICI™ (golimumab-akft)",
-   "url": "https://www.quantisnow.com/insight/sec-form-6-k-filed-by-alvotech-6817053",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ALVO"
-   ],
-   "signals": [
-    {
-     "symbol": "ALVO",
-     "action": "buy",
-     "confidence": 0.93,
-     "impact": "medium",
-     "rationale": "La FDA aprobó los biosimilares GOMOSDI™ y GOMOSDI VICI™, un catalizador regulatorio que debería impulsar rápidamente el precio de Alvotech.",
-     "outcome": "Ignorada: máximo de 10 posiciones"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-04T17:31:41Z",
-   "news_id": 137010981,
-   "headline": "IP Group Announces Investor Webinar on Obesity Drug Franchise Exposure",
-   "url": "https://kalkine.co.uk/news/announcements/ip-group-plc-to-host-investor-webinar-on-pfizer-obesity-drug-franchise-exposure",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IPO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T17:31:39Z",
-   "news_id": 137010980,
-   "headline": "Costain Group CFO Helen Willis Appointed as Non-Executive Director at Travis Perkins",
-   "url": "https://www.investegate.co.uk/announcement/rns/travis-perkins--tpk/directorate-and-committee-changes/9910248",
-   "source": "fiscal.ai",
-   "symbols": [
-    "COST"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T17:31:39Z",
-   "news_id": 137010979,
-   "headline": "UK Parliament Debates Future of Cask Ale Following Marston's Brewery Closure Announcement",
-   "url": "https://www.morningadvertiser.co.uk/Article/2026/12/04/marstons-brewery-closure-mps-call-for-government-support/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MARS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T17:31:38Z",
-   "news_id": 137010978,
-   "headline": "Corticeira Amorim Auditorium Inaugurated at Universidade Católica Portuguesa",
-   "url": "https://www.ucp.pt/press/auditorio-corticeira-amorim-inaugurado-na-universidade-catolica-portuguesa-e-um-orgulho",
-   "source": "fiscal.ai",
-   "symbols": [
-    "COR"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-04T17:31:36Z",
    "news_id": 137010976,
@@ -7721,6 +7628,94 @@
     "TEVA"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-05T20:02:00Z",
+   "news_id": 137849737,
+   "headline": "Internal Dispute Reported at Stevanato Holding",
+   "url": "https://www.milanofinanza.it/news/in-casa-stevanato-va-in-scena-l-ennesimo-strappo-tra-il-primogenito-marco-e-il-padre-sergio-e-il-fratello-202612042144248515",
+   "source": "fiscal.ai",
+   "symbols": [
+    "STVN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-05T20:01:54Z",
+   "news_id": 137849114,
+   "headline": "Stellantis Shareholders Reaffirm Support for CEO and 2030 Strategy",
+   "url": "https://tradersunion.com/news/companies/show/4562315-stellantis-shareholders-back-ceo-turnaround/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "STLA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-05T20:01:54Z",
+   "news_id": 137849113,
+   "headline": "Dodge Announces Return to NASCAR Cup Series with New Charger SRT",
+   "url": "https://motorsportsnewswire.com/2026/12/05/back-in-the-race-dodge-debuts-new-2027-dodge-charger-srt-nascar-cup-series-car/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "STLA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-05T20:01:48Z",
+   "news_id": 137849106,
+   "headline": "SEALSQ Provides Update on Proposed Acquisition of QuintessenceLabs",
+   "url": "https://www.quantisnow.com/insight/sec-form-6-k-filed-by-sealsq-corp-6816974",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LAES"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-05T20:01:46Z",
+   "news_id": 137849102,
+   "headline": "Rexel Retains CDP Climate A Rating for Third Consecutive Year",
+   "url": "https://news.europawire.eu/rexel-keeps-cdp-climate-a-rating-as-value-chain-emissions-fall-beyond-its-2030-target/2026/12/05/12/42/03/192219/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RXL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-05T20:01:46Z",
+   "news_id": 137849101,
+   "headline": "Genmab and AbbVie Announce Regulatory Submission Delay for Epcoritamab",
+   "url": "https://www.businesswire.com/newsroom/industry/health/fda",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GMAB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-05T20:01:46Z",
+   "news_id": 137849099,
+   "headline": "Rexel Awarded EcoVadis Gold Medal for Fifth Consecutive Year",
+   "url": "https://news.europawire.eu/rexel-scores-87-out-of-100-at-ecovadis-after-nine-point-annual-rise/2026/12/05/12/40/03/192216/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RXL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-05T20:01:33Z",
+   "news_id": 137849087,
+   "headline": "TotalEnergies Plans Two Additional Solar Power Plants in Uzbekistan",
+   "url": "https://www.uzdaily.uz/en/totalenergies-plans-two-more-solar-plants-in-uzbekistan/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TTE"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -8136,15 +8131,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-03T19:22:17Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-03T19:37:17Z",
    "fetched": 0,
@@ -9935,10 +9921,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-05T20:07:23Z",
+   "fetched": 34,
+   "news": 8,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1201
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-05T19:52:24Z",
+ "updated_at": "2026-12-05T20:07:23Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
