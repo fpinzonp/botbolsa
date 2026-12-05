@@ -4231,62 +4231,13 @@
   {
    "t": "2026-12-05T12:52:15Z",
    "v": 102254.84
+  },
+  {
+   "t": "2026-12-05T13:07:14Z",
+   "v": 102254.84
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-04T15:31:43Z",
-   "news_id": 136890751,
-   "headline": "NXP Semiconductors Registers Senior Notes on Nasdaq",
-   "url": "https://kalkinemedia.com/us/news/announcements/nxp-semiconductors-registers-4625-and-4875-senior-notes-on-nasdaq-global-market",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NXPI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T15:31:40Z",
-   "news_id": 136890750,
-   "headline": "ING and Other Major Banks Launch Amsterdam Declaration for Financial Health",
-   "url": "https://news.europawire.eu/five-dutch-and-uk-banks-agree-to-measure-whether-their-services-actually-improve-financial-resilience/2026/12/04/15/55/04/191742/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ING"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T15:31:32Z",
-   "news_id": 136890749,
-   "headline": "Piper Sandler Maintains Hold Rating on TotalEnergies, Raises Price Target to $105",
-   "url": "https://www.moomoo.com/hans/news/post/1006712406/piper-sandler-maintains-totalenergies-tteus-with-hold-rating-raises-target",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TTE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T16:02:42Z",
-   "news_id": 136919784,
-   "headline": "4C Strategies Signs Letter of Intent with Lockheed Martin",
-   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fdollarn-faller-kraftigt-efter-amerikansk-jobbrapport-2026-12-04",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LMT"
-   ],
-   "signals": [
-    {
-     "symbol": "LMT",
-     "action": "buy",
-     "confidence": 0.6,
-     "impact": "low",
-     "rationale": "La carta de intención con 4C Strategies indica un nuevo vínculo de defensa, pero sin términos financieros concretos; el efecto probable es modestamente positivo en el corto plazo.",
-     "outcome": "Ignorada: confianza 60% < 75%"
-    }
-   ]
-  },
   {
    "t": "2026-12-04T16:02:34Z",
    "news_id": 136919783,
@@ -7614,6 +7565,50 @@
     "SKHY"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-05T13:01:38Z",
+   "news_id": 137621946,
+   "headline": "ASE Test Receives Approval for NT$115.8 Billion Kaohsiung Expansion",
+   "url": "https://fourweekmba.com/ai-ase-to-spend-3-5b-on-ai-chip-test-capacity-in-kaohsiung/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ASX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-05T13:01:27Z",
+   "news_id": 137621944,
+   "headline": "SM Prime Holdings Opens SM Nuvali in Santa Rosa, Laguna",
+   "url": "https://www.manilatimes.net/2026/12/05/news/%20/sm-nuvali-opens-a-new-chapter-in-southern-living/2484246",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-05T13:01:24Z",
+   "news_id": 137621943,
+   "headline": "Bitdeer Sells Entire Weekly Mining Output, Maintains Zero Bitcoin Holdings",
+   "url": "https://phemex.com/news/article/bitdeer-sells-entire-weekly-mining-output-maintains-zero-bitcoin-holdings-105724",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BTDR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-05T13:01:19Z",
+   "news_id": 137621942,
+   "headline": "Baidu Named in China's Proposed Mandatory Standards for Humanoid Robots",
+   "url": "https://af.net/realtime/china-proposes-nine-mandatory-national-standards-for-humanoid-robots/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BIDU"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -8029,15 +8024,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-03T12:07:22Z",
-   "fetched": 8,
-   "news": 4,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 872
-  },
   {
    "t": "2026-12-03T12:22:20Z",
    "fetched": 0,
@@ -9828,10 +9814,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-05T13:07:14Z",
+   "fetched": 8,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 906
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-05T12:52:15Z",
+ "updated_at": "2026-12-05T13:07:14Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
