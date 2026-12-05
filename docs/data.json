@@ -4331,53 +4331,13 @@
   {
    "t": "2026-12-05T18:52:14Z",
    "v": 102254.84
+  },
+  {
+   "t": "2026-12-05T19:07:18Z",
+   "v": 102254.84
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-04T17:01:37Z",
-   "news_id": 136978537,
-   "headline": "Commerzbank Chairman Rejects UniCredit's Call for Supervisory Board Resignation",
-   "url": "https://www.globalbankingandfinance.com/commerzbank-chair-rejects-unicredit-call-supervisory-board/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CBK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T17:32:50Z",
-   "news_id": 137012112,
-   "headline": "GH Research Price Target Raised to $40.00 by Needham",
-   "url": "https://www.moomoo.com/hans/news/post/1006564251",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GHRS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T17:32:41Z",
-   "news_id": 137012111,
-   "headline": "Peel Hunt Upgrades Netcall plc to Buy",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/netcall-plc-von-peel-hunt-zum-kaufen-aufgeruestet-ce7851d2dd8af421",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NET"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T17:32:03Z",
-   "news_id": 137012110,
-   "headline": "Dr. Martens and NEIGHBORHOOD Collaborate on Lowell Moc Toe",
-   "url": "http://broadcastmagz.com/pr-newswire-english/?rkey=20261203AE11531&filter=18821",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DOCS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-04T17:31:49Z",
    "news_id": 137010995,
@@ -7705,6 +7665,50 @@
     "FRHC"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-05T19:02:43Z",
+   "news_id": 137814098,
+   "headline": "Nexxen International Ltd. Reports Share Repurchase Activity",
+   "url": "https://www.quantisnow.com/insight/nexxen-announces-september-2025-share-repurchase-program-summary-6217031?utm_source=reddit",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NEXN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-05T19:01:39Z",
+   "news_id": 137813503,
+   "headline": "Seanergy Maritime CEO to Participate in Capital Link Shipping Sectors Webinar Series",
+   "url": "https://www.globenewswire.com/news-release/2026/12/04/3415660/20326/en/capital-link-shipping-sectors-webinar-series-december-2026.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHIP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-05T19:01:28Z",
+   "news_id": 137813501,
+   "headline": "Pertento Partners Takes 5.4% Stake in Cellebrite, Urges Strategic Review",
+   "url": "https://mlq.ai/news/pertento-takes-54-of-cellebrite-and-pushes-it-to-explore-a-sale/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CLBT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-05T19:01:14Z",
+   "news_id": 137813500,
+   "headline": "Teva Receives U.S. FDA Approvals for Biosimilars to Simponi, Simponi Aria and Eylea",
+   "url": "https://www.medindia.net/health-press-release/teva-receives-us-fda-approvals-for-biosimilars-to-simponi-simponi-aria-and-eylea-766272-1.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TEVA"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -8120,15 +8124,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-03T18:22:18Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-03T18:37:16Z",
    "fetched": 0,
@@ -9919,10 +9914,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-05T19:07:18Z",
+   "fetched": 9,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 919
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-05T18:52:14Z",
+ "updated_at": "2026-12-05T19:07:18Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
