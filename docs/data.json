@@ -4275,31 +4275,13 @@
   {
    "t": "2026-12-05T15:22:23Z",
    "v": 102254.84
+  },
+  {
+   "t": "2026-12-05T15:37:23Z",
+   "v": 102254.84
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-04T17:01:45Z",
-   "news_id": 136978547,
-   "headline": "Klarna Partners with Nintendo for Flexible Payments in the U.S. and Canada",
-   "url": "https://www.marketscreener.com/news/klarna-group-plc-enters-payment-agreement-with-nintendo-co-ltd-ce7851d2dd80f12d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KLAR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T17:01:37Z",
-   "news_id": 136978540,
-   "headline": "Torello Group Places Order for 300 Mercedes-Benz Actros L Trucks",
-   "url": "https://news.europawire.eu/torello-orders-300-actros-l-trucks-as-italy-slovakia-logistics-fleet-expands/2026/12/04/17/04/10/191820/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DTG"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-04T17:01:37Z",
    "news_id": 136978538,
@@ -7649,6 +7631,28 @@
     "VLRS"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-05T15:31:38Z",
+   "news_id": 137691037,
+   "headline": "Dr. Reddy's Laboratories Receives U.S. FDA Approval for Denosumab Biosimilars SYBDENSI and FIDONCY",
+   "url": "https://www.marketscreener.com/news/dr-reddy-s-laboratories-ltd-receives-u-s-fda-approval-for-denosumab-biosimilars-sybdensi-and-fido-ce7851d2d188fe24",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RDY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-05T15:31:36Z",
+   "news_id": 137691036,
+   "headline": "Indian Energy Exchange Reports 19.3% Growth in Electricity Trade Volume for November 2026",
+   "url": "https://energy.economictimes.indiatimes.com/news/power/indian-energy-exchanges-electricity-trade-volume-jumps-19-3-to-13606-mn-units-in-november/136448925",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IEX"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -8064,15 +8068,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-03T14:52:19Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-03T15:07:20Z",
    "fetched": 2,
@@ -9863,10 +9858,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-05T15:37:23Z",
+   "fetched": 4,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 766
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-05T15:22:23Z",
+ "updated_at": "2026-12-05T15:37:23Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
