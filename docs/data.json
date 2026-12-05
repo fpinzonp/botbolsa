@@ -4283,20 +4283,13 @@
   {
    "t": "2026-12-05T15:52:18Z",
    "v": 102254.84
+  },
+  {
+   "t": "2026-12-05T16:07:12Z",
+   "v": 102254.84
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-04T17:01:37Z",
-   "news_id": 136978538,
-   "headline": "Embraer Receives ANAC Certification for Auto Takeoff System",
-   "url": "https://ftnnews.com/travel-news/aviation/embraer-e195-e2-becomes-worlds-first-commercial-airliner-approved-for-automatic-takeoff/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EMBJ"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-04T17:01:37Z",
    "news_id": 136978537,
@@ -7657,6 +7650,17 @@
     "IEX"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-05T16:01:18Z",
+   "news_id": 137708498,
+   "headline": "Freedom Holding Corp. Rejects SEC Fraud Allegations and Intends to Defend Position in Court",
+   "url": "https://www.globenewswire.com/news-release/2026/12/05/3415940/0/en/freedom-holding-corp-rejects-sec-allegations-and-will-defend-its-position-in-court.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FRHC"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -8072,15 +8076,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-03T15:22:20Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-03T15:37:17Z",
    "fetched": 21,
@@ -9871,10 +9866,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-05T16:07:12Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 677
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-05T15:52:18Z",
+ "updated_at": "2026-12-05T16:07:12Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
