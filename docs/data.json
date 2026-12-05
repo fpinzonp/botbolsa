@@ -4363,73 +4363,13 @@
   {
    "t": "2026-12-05T20:52:17Z",
    "v": 102254.84
+  },
+  {
+   "t": "2026-12-05T21:07:18Z",
+   "v": 102254.84
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-04T17:31:36Z",
-   "news_id": 137010976,
-   "headline": "Deutsche Bank Research Raises Price Target for ASOS plc",
-   "url": "https://www.finanzen.ch/analyse/asos-buy-1124562",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ASC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T17:31:27Z",
-   "news_id": 137010970,
-   "headline": "Hunterbrook Capital Discloses Short Position in Arm Holdings",
-   "url": "https://tradersunion.com/news/stocks/show/4548830-arm-holdings-slides-10-17percent-to/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ARM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T18:02:18Z",
-   "news_id": 137045553,
-   "headline": "Netherlands Rejects Washington's Latest Export-Curb Concessions Regarding ASML",
-   "url": "https://www.marketscreener.com/news/asml-s-china-business-in-focus-as-netherlands-rejects-washington-s-latest-export-curb-concessions-ce7851d2dc8afe27",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ASML"
-   ],
-   "signals": [
-    {
-     "symbol": "ASML",
-     "action": "buy",
-     "confidence": 0.78,
-     "impact": "medium",
-     "rationale": "El rechazo holandés a nuevas restricciones de EE.UU. mantiene abierto el mercado chino para ASML, lo que podría impulsar sus ingresos a corto plazo.",
-     "outcome": "Ignorada: máximo de 10 posiciones"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-04T18:01:50Z",
-   "news_id": 137044427,
-   "headline": "Jazz Pharmaceuticals Announces Initial Clinical Data for JZP6979 in KCNT1-Related Epilepsy",
-   "url": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-announces-preliminary-data-and-profound-seizure-reductions-with-jzp6979-in-patients-with-kcnt1-related-epilepsy-302957932.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JAZZ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T18:01:45Z",
-   "news_id": 137044424,
-   "headline": "TD Securities Initiates Coverage of Smurfit Westrock with Buy Rating",
-   "url": "https://www.quantisnow.com/insight/td-securities-initiated-coverage-on-smurfit-westrock-plc-with-a-6816815",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SW"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-04T18:01:39Z",
    "news_id": 137044421,
@@ -7728,6 +7668,70 @@
     "TTE"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-05T21:01:50Z",
+   "news_id": 137886748,
+   "headline": "Roivant Sciences to Join S&P 500 Index",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F8_ff2f187a-f9e3-4e75-9b47-948ef4d2a3b7",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ROIV"
+   ],
+   "signals": [
+    {
+     "symbol": "ROIV",
+     "action": "buy",
+     "confidence": 0.78,
+     "impact": "medium",
+     "rationale": "La inclusión en el S&P 500 suele generar compras de fondos indexados, lo que puede impulsar el precio de ROIV en el corto plazo.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-05T21:01:44Z",
+   "news_id": 137886746,
+   "headline": "Rezolve AI Adopts Dumfries House Principles for AI",
+   "url": "https://www.quantisnow.com/insight/rezolve-ai-praises-the-kings-leadership-as-the-uk-sets-6817997",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RZLV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-05T21:01:42Z",
+   "news_id": 137886744,
+   "headline": "Manchester United Team Bus Blocked by Protesting Fans",
+   "url": "https://esporte.ig.com.br/2026-12-05/torcedores-bloqueiam-onibus-do-manchester-united-e-atrasam-jogo.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MANU"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-05T21:01:38Z",
+   "news_id": 137886741,
+   "headline": "Hays Interim Company Secretary and General Counsel Purchases Shares",
+   "url": "https://www.investegate.co.uk/announcement/rns/hays--has/director-pdmr-shareholding/9910695",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HAS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-05T21:01:31Z",
+   "news_id": 137886738,
+   "headline": "Lloyds Banking Group Co-Coordinates £3.2 Billion Financing for National Grid Electricity Transmission",
+   "url": "https://news.europawire.eu/3-2bn-public-private-financing-backs-the-next-wave-of-britains-high-voltage-grid-expansion/2026/12/05/12/28/03/192198/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LYG"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -8143,15 +8147,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-03T20:22:17Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-03T20:37:16Z",
    "fetched": 2,
@@ -9942,10 +9937,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-05T21:07:18Z",
+   "fetched": 16,
+   "news": 5,
+   "signals": 1,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1035
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-05T20:52:17Z",
+ "updated_at": "2026-12-05T21:07:18Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -9963,7 +9967,7 @@
   "last_equity": 102254.84080342199,
   "buying_power": 347531.34
  },
- "pending": 0,
+ "pending": 1,
  "positions": [
   {
    "symbol": "BSX",

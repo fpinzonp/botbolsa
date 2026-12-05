@@ -1,22 +1,6 @@
 {
- "news_cursor": "2026-12-05T20:02:15Z",
+ "news_cursor": "2026-12-05T21:02:50Z",
  "seen_ids": [
-  136696316,
-  136696315,
-  136696314,
-  136696313,
-  136696312,
-  136696311,
-  136696310,
-  136696309,
-  136696308,
-  136696307,
-  136696306,
-  136696196,
-  136696195,
-  136696194,
-  136696193,
-  136696192,
   136696191,
   136696190,
   136696189,
@@ -2000,7 +1984,23 @@
   137849089,
   137849088,
   137849087,
-  137849086
+  137849086,
+  137887392,
+  137886749,
+  137886748,
+  137886747,
+  137886746,
+  137886745,
+  137886744,
+  137886743,
+  137886742,
+  137886741,
+  137886740,
+  137886739,
+  137886738,
+  137886737,
+  137886736,
+  137886735
  ],
  "opened_at": {
   "RTX": "2026-12-02T14:37:26Z",
@@ -2014,5 +2014,38 @@
   "NBTX": "2026-12-03T14:37:18Z",
   "MTG": "2026-12-03T14:37:18Z"
  },
- "pending": []
+ "pending": [
+  {
+   "news_id": 137886748,
+   "symbol": "ROIV",
+   "action": "buy",
+   "confidence": 0.78,
+   "impact": "medium",
+   "rationale": "La inclusión en el S&P 500 suele generar compras de fondos indexados, lo que puede impulsar el precio de ROIV en el corto plazo.",
+   "asset": {
+    "id": "553f917f-9dd3-4cd1-bd6e-652118d0b077",
+    "class": "us_equity",
+    "exchange": "NASDAQ",
+    "symbol": "ROIV",
+    "name": "Roivant Sciences Ltd. Common Shares",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-05T21:07:18Z",
+   "ref_price": 47.18
+  }
+ ]
 }
