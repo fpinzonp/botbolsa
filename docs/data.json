@@ -4299,6 +4299,10 @@
   {
    "t": "2026-12-05T16:52:15Z",
    "v": 102254.84
+  },
+  {
+   "t": "2026-12-05T17:07:21Z",
+   "v": 102254.84
   }
  ],
  "decisions": [
@@ -8089,15 +8093,6 @@
  ],
  "runs": [
   {
-   "t": "2026-12-03T16:22:18Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
-  {
    "t": "2026-12-03T16:37:15Z",
    "fetched": 55,
    "news": 20,
@@ -9887,10 +9882,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-05T17:07:21Z",
+   "fetched": 0,
+   "news": 0,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 0
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-05T16:52:15Z",
+ "updated_at": "2026-12-05T17:07:21Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -9908,7 +9912,7 @@
   "last_equity": 102254.84080342199,
   "buying_power": 347531.34
  },
- "pending": 1,
+ "pending": 0,
  "positions": [
   {
    "symbol": "BSX",
