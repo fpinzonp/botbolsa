@@ -4135,53 +4135,13 @@
   {
    "t": "2026-12-05T06:52:22Z",
    "v": 102254.84
+  },
+  {
+   "t": "2026-12-05T07:07:19Z",
+   "v": 102254.84
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-04T14:32:35Z",
-   "news_id": 136836388,
-   "headline": "Belite Bio to Participate in the Barclays Virtual Ophthalmology Day",
-   "url": "https://www.globenewswire.com/news-release/2026/12/04/3415501/0/en/belite-bio-to-participate-in-the-barclays-virtual-ophthalmology-day.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BLTE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T14:32:34Z",
-   "news_id": 136836387,
-   "headline": "Academy Sports and Outdoors, Inc. Declares Quarterly Cash Dividend",
-   "url": "https://www.prnewswire.com/news-releases/academy-sports--outdoors-announces-quarterly-cash-dividend-302957359.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ASO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T14:32:34Z",
-   "news_id": 136836386,
-   "headline": "Progyny Insider Executes Stock Sale",
-   "url": "https://www.moomoo.com/t/news/post/1006684838/Y3zraMmzjb",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PGNY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T14:32:30Z",
-   "news_id": 136836385,
-   "headline": "Barclays Downgrades UniFirst to Underweight",
-   "url": "https://www.marketscreener.com/news/barclays-downgrades-unifirst-to-underweight-from-equalweight-price-target-is-182-ce7851d2db8af02d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UNF"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-04T14:32:30Z",
    "news_id": 136836384,
@@ -7509,6 +7469,59 @@
     "NEO"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-05T07:01:45Z",
+   "news_id": 137534913,
+   "headline": "Goldman Sachs Adjusts eToro Group Price Target",
+   "url": "https://www.moomoo.com/hans/news/post/1006712453/goldman-sachs-maintains-etoro-group-etorus-with-hold-rating-cuts",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ETOR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-05T07:01:40Z",
+   "news_id": 137534817,
+   "headline": "Imperial Petroleum Announces Date for Third Quarter and Nine Months 2026 Financial Results",
+   "url": "https://www.globenewswire.com/news-release/2026/12/04/3415565/0/en/imperial-petroleum-inc-announces-the-date-for-the-release-of-the-third-quarter-and-nine-months-2026-financial-and-operating-results-conference-call-and-webcast.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IMPP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-05T07:01:37Z",
+   "news_id": 137534814,
+   "headline": "Radware Announces Post-Quantum Cryptography Support for Key Platforms",
+   "url": "https://www.globenewswire.com/news-release/2026/12/04/3415831/8980/en/radware-helps-customers-accelerate-post-quantum-cryptography-readiness.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RDWR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-05T07:01:35Z",
+   "news_id": 137534812,
+   "headline": "Chemomab Therapeutics Shareholders Approve Merger with Scipher Medicine",
+   "url": "https://www.globenewswire.com/news-release/2026/12/04/3415532/0/en/chemomab-therapeutics-announces-shareholder-approval-of-merger-with-scipher-medicine.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CMMB"
+   ],
+   "signals": [
+    {
+     "symbol": "CMMB",
+     "action": "buy",
+     "confidence": 0.65,
+     "impact": "medium",
+     "rationale": "La aprobación de la fusión con Scipher Medicine es un catalizador positivo que podría impulsar el precio de CMMB en los próximos días.",
+     "outcome": "Ignorada: confianza 65% < 75%"
+    }
+   ]
   }
  ],
  "trades": [
@@ -7924,15 +7937,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-03T06:22:17Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-03T06:37:16Z",
    "fetched": 1,
@@ -9723,10 +9727,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-05T07:07:19Z",
+   "fetched": 24,
+   "news": 4,
+   "signals": 1,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1096
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-05T06:52:22Z",
+ "updated_at": "2026-12-05T07:07:19Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
