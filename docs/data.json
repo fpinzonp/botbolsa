@@ -4563,31 +4563,13 @@
   {
    "t": "2026-12-06T08:52:13Z",
    "v": 102254.84
+  },
+  {
+   "t": "2026-12-06T09:07:15Z",
+   "v": 102254.84
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-04T20:02:46Z",
-   "news_id": 137188046,
-   "headline": "Rio Tinto Hosts Capital Markets Day",
-   "url": "https://www.moomoo.com/stock/RIO-AU?chain_id=Name1K9-3FXPhg.1lgf1h5&global_content=%7B%22promote_id%22%3A13764,%22sub_promote_id%22%3A33,%22f%22%3A%22www.moomoo.com%2Fhans%2Fnews%2Fflash%2F20450098%2Fmicrosoft-introduces-github-copilot-coding-agent-event%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RIO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T20:02:09Z",
-   "news_id": 137188045,
-   "headline": "Oracle Credit Risk Reaches Record High",
-   "url": "https://www.marketscreener.com/news/oracle-credit-risk-hits-record-high-ce7851d2dc8bf72c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ORCL"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-04T20:02:09Z",
    "news_id": 137188044,
@@ -7919,6 +7901,28 @@
     "GDEV"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-06T09:01:52Z",
+   "news_id": 138036268,
+   "headline": "Richard Penny of Oberon Investments Featured in 'The Exchange' Investing Masterclass",
+   "url": "https://www.voxmarkets.com/media/fund-manager-q-and-a",
+   "source": "fiscal.ai",
+   "symbols": [
+    "OBE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T09:01:41Z",
+   "news_id": 138036169,
+   "headline": "Lloyds Banking Group Joins Papa Johns and TrueLayer for Agentic AI Payment Integration",
+   "url": "https://www.retailtechinnovationhub.com/home/2026/12/6/black-friday-bonanzas-and-fast-food-firsts-last-weeks-most-read-retail-technology-articles",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LYG"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -8334,15 +8338,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-04T08:37:18Z",
-   "fetched": 11,
-   "news": 2,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 682
-  },
   {
    "t": "2026-12-04T08:52:20Z",
    "fetched": 0,
@@ -10133,10 +10128,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-06T09:07:15Z",
+   "fetched": 11,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 713
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-06T08:52:13Z",
+ "updated_at": "2026-12-06T09:07:15Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
