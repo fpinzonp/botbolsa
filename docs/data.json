@@ -4415,20 +4415,13 @@
   {
    "t": "2026-12-05T23:52:14Z",
    "v": 102254.84
+  },
+  {
+   "t": "2026-12-06T00:07:24Z",
+   "v": 102254.84
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-04T18:01:39Z",
-   "news_id": 137044421,
-   "headline": "Berenberg Updates Valuation Model for Anglo American Following Coal Business Sale",
-   "url": "https://news.futunn.com/post/1006539450/berenberg-updates-model-for-anglo-american-after-steelmaking-coal-business",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AAL"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-04T18:01:38Z",
    "news_id": 137044420,
@@ -7780,6 +7773,17 @@
     "LYG"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-06T00:01:55Z",
+   "news_id": 138002490,
+   "headline": "Pampa Energía Announces $2.7 Billion Fertilizer Plant in Bahía Blanca",
+   "url": "https://petroleoenergia.com/noticias/pampa-energia-firma-concesion-para-planta-de-fertilizantes-en-puerto-bahia-blanca/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PAM"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -8195,15 +8199,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-03T23:37:14Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-03T23:52:17Z",
    "fetched": 0,
@@ -9994,10 +9989,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-06T00:07:24Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 679
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-05T23:52:14Z",
+ "updated_at": "2026-12-06T00:07:24Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
