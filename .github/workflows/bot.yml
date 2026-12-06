@@ -1,9 +1,9 @@
 name: Trading bot
 
 on:
-  schedule:
-    - cron: "7,22,37,52 * * * *"   # cada 15 min, fuera del minuto 0 (hora pico de GitHub)
-  workflow_dispatch:          # botón "Run workflow" para correrlo a mano
+  # Sin "schedule": el horario de GitHub fallaba y además coincidía con cron-job.org, que lanza
+  # el bot cada 15 min (minutos 7, 22, 37 y 52) vía workflow_dispatch.
+  workflow_dispatch:          # cron-job.org, o el botón "Run workflow" para correrlo a mano
   push:                       # al subir cambios de código solo se corren las pruebas
     paths: ["bot/**", "backtest/**", "tests/**", "requirements.txt", ".github/workflows/**"]
 
@@ -22,6 +22,9 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+
+      # Partir siempre del último estado guardado (la ejecución pudo esperar en cola).
+      - run: git pull --ff-only origin main
 
       - uses: actions/setup-python@v5
         with:
@@ -59,8 +62,14 @@ jobs:
           git add data docs/data.json
           if ! git diff --cached --quiet; then
             git commit -m "bot: ejecución $(date -u +%Y-%m-%dT%H:%MZ)"
-            git pull --rebase
-            git push
+            # Si otra ejecución guardó entre medias, gana la versión de esta (la más reciente)
+            # en vez de fallar por conflicto. Se reintenta por si el push choca de nuevo.
+            for i in 1 2 3; do
+              git pull --rebase -X theirs && git push && exit 0
+              git rebase --abort 2>/dev/null || true
+              sleep 5
+            done
+            exit 1
           fi
 
       # cron-job.org lanza el bot con un token de GitHub que vence. Una semana antes se abre
