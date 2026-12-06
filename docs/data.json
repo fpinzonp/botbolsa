@@ -4615,31 +4615,13 @@
   {
    "t": "2026-12-06T11:52:20Z",
    "v": 102254.84
+  },
+  {
+   "t": "2026-12-06T12:07:15Z",
+   "v": 102254.84
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-04T20:02:09Z",
-   "news_id": 137188044,
-   "headline": "Walmart of Mexico and Central America Reopens Stores in Nuevo León",
-   "url": "https://supplychaindigital.com/logistics/articles/walmarts-growth-strategy-supply-chain-modernisation",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WMT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T20:02:09Z",
-   "news_id": 137188043,
-   "headline": "Walmart Initiates Buyback of Flipkart Employee Shares",
-   "url": "https://www.moomoo.com/stock/WMT-CA?chain_id=Name1K9-3FXPhg.1lfo5sg&global_content=%7B%22promote_id%22%3A%22%22,%22sub_promote_id%22%3A64,%22subpromote_id%22%3A%22%22,%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Fmichael-mccarthy-ceo-151064678%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WMT"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-04T20:01:43Z",
    "news_id": 137186793,
@@ -7971,6 +7953,28 @@
     "LYG"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-06T12:01:55Z",
+   "news_id": 138053735,
+   "headline": "CSN Negotiates Early Receipt of Up to R$ 8 Billion from Cement Business Sale",
+   "url": "https://www.estadao.com.br/economia/coluna-da-broad/csn-negocia-antecipar-ate-r-8-bilhoes-da-venda-do-negocio-de-cimentos/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SID"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T12:01:21Z",
+   "news_id": 138053636,
+   "headline": "Honda to Appoint Director Shikama as New President",
+   "url": "https://www.manilatimes.net/author/reuters",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HMC"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -8386,15 +8390,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-04T11:52:15Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-04T12:07:28Z",
    "fetched": 11,
@@ -10185,10 +10180,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-06T12:07:15Z",
+   "fetched": 2,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 719
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-06T11:52:20Z",
+ "updated_at": "2026-12-06T12:07:15Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
