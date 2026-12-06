@@ -4739,31 +4739,13 @@
   {
    "t": "2026-12-06T19:22:18Z",
    "v": 102254.84
+  },
+  {
+   "t": "2026-12-06T20:22:17Z",
+   "v": 102254.84
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-04T21:31:31Z",
-   "news_id": 137300296,
-   "headline": "Thredd Partners with Visa to Expand Agentic Commerce Capabilities",
-   "url": "https://af.net/realtime/thredd-brings-visa-agentic-commerce-tools-to-apac-issuers/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "V"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T21:31:26Z",
-   "news_id": 137300295,
-   "headline": "Royal Caribbean's Legend of the Seas Misses Inaugural Cabo Rojo Port Call",
-   "url": "https://travelhost.com/cruises/legend-of-the-seas-misses-inaugural-cabo-rojo-visit",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RCL"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-04T22:01:50Z",
    "news_id": 137339097,
@@ -8095,6 +8077,28 @@
     "LWLG"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-06T20:01:48Z",
+   "news_id": 138118520,
+   "headline": "Stellantis Warns of Potential Third Shift Cut at Windsor Assembly Plant",
+   "url": "https://www.cbc.ca/lite/story/9.7450155",
+   "source": "fiscal.ai",
+   "symbols": [
+    "STLA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T20:01:31Z",
+   "news_id": 138118516,
+   "headline": "TotalEnergies Completes Acquisition of Shell's Dutch Renewable Energy Business",
+   "url": "https://www.finanznachrichten.de/nachrichten-medien/pv-magazine.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TTE"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -8510,15 +8514,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-04T19:22:16Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-04T19:37:16Z",
    "fetched": 0,
@@ -10309,10 +10304,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-06T20:22:17Z",
+   "fetched": 12,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 712
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-06T19:22:18Z",
+ "updated_at": "2026-12-06T20:22:17Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
