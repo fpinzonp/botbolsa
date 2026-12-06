@@ -4751,20 +4751,13 @@
   {
    "t": "2026-12-06T20:52:17Z",
    "v": 102254.84
+  },
+  {
+   "t": "2026-12-06T21:07:15Z",
+   "v": 102254.84
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-04T22:01:50Z",
-   "news_id": 137339097,
-   "headline": "JPMorgan in talks to sell Barclays' Paris office to Barclays",
-   "url": "https://www.marketscreener.com/news/jpmorgan-in-talks-to-sell-barclays-paris-office-to-the-london-based-bank-ce7851d2df89fe24",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BCS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-04T22:01:32Z",
    "news_id": 137339093,
@@ -8107,6 +8100,17 @@
     "TTE"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-06T21:01:35Z",
+   "news_id": 138128187,
+   "headline": "Manchester United Increases January Transfer Budget",
+   "url": "https://www.teamtalk.com/manchester-united/man-utd-transfer-news-increase-january-budget-contact-made-striker-richarlison",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MANU"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -8522,15 +8526,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-04T20:07:19Z",
-   "fetched": 7,
-   "news": 7,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 1146
-  },
   {
    "t": "2026-12-04T20:22:14Z",
    "fetched": 0,
@@ -10321,10 +10316,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-06T21:07:15Z",
+   "fetched": 2,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 636
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-06T20:52:17Z",
+ "updated_at": "2026-12-06T21:07:15Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
