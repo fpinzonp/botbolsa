@@ -4531,31 +4531,13 @@
   {
    "t": "2026-12-06T06:52:25Z",
    "v": 102254.84
+  },
+  {
+   "t": "2026-12-06T07:07:15Z",
+   "v": 102254.84
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-04T19:02:17Z",
-   "news_id": 137113246,
-   "headline": "Cushman & Wakefield Participates in MIPIM Asia Summit 2026",
-   "url": "https://riaugreen.com/view/MediaOutReach/115661/From-Living-Assets-to-C-REIT-Policy--Cushman---Wakefield-Highlights-Key-Drivers-Shaping-APAC-Real-Estate-at-MIPIM-Asia-Summit-2026.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CWK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:16Z",
-   "news_id": 137113245,
-   "headline": "Insider Transaction: Alamar Biosciences, Inc. Director Sells Shares",
-   "url": "https://www.moomoo.com/news/post/1006704396/independent-director-of-alamar-biosciences-sold-33-of-their-shares",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ALMR"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-04T20:02:46Z",
    "news_id": 137188046,
@@ -7887,6 +7869,28 @@
     "CHWY"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-06T07:02:29Z",
+   "news_id": 138026290,
+   "headline": "AudioCodes Insider Shabtai Adlersberg Acquires Company Stock",
+   "url": "https://stockiqai.com/en/stock/AUDC",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AUDC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T07:01:44Z",
+   "news_id": 138026210,
+   "headline": "GDEV Inc. Officer Files Statement of Changes in Beneficial Ownership",
+   "url": "https://www.moomoo.com/hans/news/notice/1000403518/statement-of-changes-in-beneficial-ownership-of-securities-officer-reingold",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GDEV"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -8302,15 +8306,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-04T06:52:18Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-04T07:07:24Z",
    "fetched": 12,
@@ -10101,10 +10096,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-06T07:07:15Z",
+   "fetched": 2,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 718
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-06T06:52:25Z",
+ "updated_at": "2026-12-06T07:07:15Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
