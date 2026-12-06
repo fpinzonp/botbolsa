@@ -4447,476 +4447,13 @@
   {
    "t": "2026-12-06T01:52:16Z",
    "v": 102254.84
+  },
+  {
+   "t": "2026-12-06T02:07:29Z",
+   "v": 102254.84
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-04T18:01:32Z",
-   "news_id": 137044418,
-   "headline": "UBS Asset Management Discloses Stake in DCC Energy PLC",
-   "url": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/irish-takeover-panel-dcc-energy-plc/9910555",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UBS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T18:01:27Z",
-   "news_id": 137044417,
-   "headline": "FDA Approves Roche's Gazyva for Systemic Lupus Erythematosus",
-   "url": "https://www.globenewswire.com/news-release/2026/12/04/3415768/0/en/fda-approves-roche-s-gazyva-gazyvaro-for-systemic-lupus-erythematosus-the-most-common-form-of-lupus.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ROP"
-   ],
-   "signals": [
-    {
-     "symbol": "ROP",
-     "action": "buy",
-     "confidence": 0.82,
-     "impact": "medium",
-     "rationale": "La aprobación de la FDA para Gazyva en lupus sistémico abre una nueva indicación terapéutica, generando potencial de ventas adicionales para Roche.",
-     "outcome": "Ignorada: máximo de 10 posiciones"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-04T19:03:14Z",
-   "news_id": 137114522,
-   "headline": "JPMorgan Adjusts Price Target on Healthpeak Properties to $21 From $22",
-   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-healthpeak-properties-to-21-from-22-ce7851d2dc8df32d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DOC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:03:13Z",
-   "news_id": 137114521,
-   "headline": "UBS Adjusts Price Target on Choice Hotels International to $130",
-   "url": "https://www.marketscreener.com/news/ubs-adjusts-pt-on-choice-hotels-international-to-130-from-120-maintains-neutral-rating-ce7851d2dd8fff25",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CHH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:03:11Z",
-   "news_id": 137114520,
-   "headline": "Viking Holdings Ltd Executives Report Share Sales in SEC Filings",
-   "url": "https://www.moomoo.com/stock/VIK-US?chain_id=Name1K9-3FXPhg.1lh5hr0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FAS-US%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VIK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:03:03Z",
-   "news_id": 137114519,
-   "headline": "Chewy's Fiscal Third-Quarter Gross Margin Likely to Decline Slightly, RBC Says",
-   "url": "https://www.marketscreener.com/news/chewy-s-fiscal-third-quarter-gross-margin-likely-to-decline-slightly-rbc-says-ce7851d2dd8cf122",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CHWY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:03:03Z",
-   "news_id": 137114518,
-   "headline": "Medline's Refiling of Medical Device Reports with FDA Nearing Completion",
-   "url": "https://www.marketscreener.com/news/medline-s-refiling-of-medical-device-reports-with-fda-winds-down-rbc-says-ce7851d2dc88f226",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MDLN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:03:00Z",
-   "news_id": 137114517,
-   "headline": "Herc Holdings Maintains Quarterly Dividend at $0.70 a Share",
-   "url": "https://www.marketscreener.com/news/herc-holdings-maintains-quarterly-dividend-at-0-70-a-share-payable-dec-28-to-holders-of-record-as-ce7851d2dd88f42c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HRI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:03:00Z",
-   "news_id": 137114516,
-   "headline": "UBS Adjusts Price Target on Polaris to $69 From $61, Maintains Neutral Rating",
-   "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-polaris-to-69-from-61-maintains-neutral-rating-ce7851d2dd8eff27",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PII"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:03:00Z",
-   "news_id": 137114515,
-   "headline": "Pentagon to Waive Ban on Use of Chinese Critical Minerals for Defense Contractors",
-   "url": "https://www.marketscreener.com/news/pentagon-to-waive-ban-on-use-of-chinese-critical-minerals-for-defense-contractors-ce7851d2dc89ff26",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:51Z",
-   "news_id": 137113276,
-   "headline": "Vistra Corp. Receives Analyst Rating Updates",
-   "url": "https://www.moomoo.com/stock/VST-US?chain_id=Name1K9-3FXPhg.1lh5lbg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FCAT-US%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VST"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:49Z",
-   "news_id": 137113275,
-   "headline": "UBS Adjusts Price Target on Darden Restaurants to $276 From $240",
-   "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-darden-restaurants-to-276-from-240-maintains-buy-rating-ce7851d2dd8ef72c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DRI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:49Z",
-   "news_id": 137113274,
-   "headline": "Morgan Stanley Maintains BCE Rating in Telecom Sector Update",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-upgrades-rogers-telus-to-equal-weight-raises-price-targets-maintains-bce-rating-ce7851d2dd8ffe23",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BCE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:45Z",
-   "news_id": 137113273,
-   "headline": "Kimco Realty Traded Ex-Dividend",
-   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fdollarn-faller-kraftigt-efter-amerikansk-jobbrapport-2026-12-04",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KIM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:43Z",
-   "news_id": 137113272,
-   "headline": "Boeing Nears First 737 Max 7 Delivery to Southwest Airlines",
-   "url": "https://theaircurrent.com/aircraft-production/boeing-southwest-737-max-7-nearing-delivery/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BA"
-   ],
-   "signals": [
-    {
-     "symbol": "BA",
-     "action": "buy",
-     "confidence": 0.72,
-     "impact": "medium",
-     "rationale": "La primera entrega del 737 Max 7 a Southwest es un catalizador positivo que puede impulsar el precio de Boeing en el corto plazo.",
-     "outcome": "Ignorada: confianza 72% < 75%"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-04T19:02:43Z",
-   "news_id": 137113271,
-   "headline": "Boeing Faces Production Challenges at Wichita Facility",
-   "url": "https://www.marketscreener.com/news/boeing-production-snags-at-wichita-facility-threaten-737-max-ramp-up-ce7851d2dc8ff622",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:42Z",
-   "news_id": 137113270,
-   "headline": "MDA Space Successfully Launches Two Satellites for MDA CHORUS Constellation",
-   "url": "https://kalkine.ca/news/announcements/mda-space-places-two-mda-chorustmsatellites-on-orbit-commissioning-underway-ahead-of-2027-commercial-launch",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MDA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:41Z",
-   "news_id": 137113269,
-   "headline": "FortisBC Subsidiaries Receive Regulatory Approval for 2027 Rate Increases",
-   "url": "https://www.newswire.ca/news-releases/gas-rates-will-change-for-fortisbc-customers-on-january-1-842266242.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FTS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:36Z",
-   "news_id": 137113268,
-   "headline": "Celsius Holdings Plans 2027 Strategy to Stabilize Core Brand",
-   "url": "https://www.bevnet.com/news/2026/celsius-looks-to-stabilize-in-2027-with-innovation-smaller-cans",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CELH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:33Z",
-   "news_id": 137113267,
-   "headline": "Tesla Rolls Out Assisted Driving Features in China",
-   "url": "https://www.marketscreener.com/news/tesla-to-roll-out-assisted-driving-features-for-eligible-models-in-china-ce7851d2da8cf32d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TSLA"
-   ],
-   "signals": [
-    {
-     "symbol": "TSLA",
-     "action": "buy",
-     "confidence": 0.85,
-     "impact": "high",
-     "rationale": "Tesla comienza a desplegar su software de conducción asistida en China, ampliando su oferta tecnológica en un mercado clave y recibiendo apoyo regulatorio en la UE.",
-     "outcome": "Ignorada: máximo de 10 posiciones"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-04T19:02:33Z",
-   "news_id": 137113266,
-   "headline": "France to Support Approval of Tesla Assisted Driving in EU",
-   "url": "https://www.manilatimes.net/2026/12/04/world/americas-emea/france-says-will-back-teslas-assisted-driving-tech-for-eu/2483840",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TSLA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:31Z",
-   "news_id": 137113265,
-   "headline": "Deutsche Bank Adjusts Price Target for Alexandria Real Estate Equities",
-   "url": "https://www.marketscreener.com/news/deutsche-bank-cuts-price-target-on-alexandria-real-estate-equities-to-44-from-55-keeps-hold-ratin-ce7851d2da8df320",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ARE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:30Z",
-   "news_id": 137113264,
-   "headline": "UBS Adjusts Oklo Price Target to $26 From $41, Maintains Neutral Rating",
-   "url": "https://www.marketscreener.com/news/ubs-adjusts-oklo-price-target-to-26-from-41-maintains-neutral-rating-ce7851d2dd8fff26",
-   "source": "fiscal.ai",
-   "symbols": [
-    "OKLO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:29Z",
-   "news_id": 137113263,
-   "headline": "UBS Adjusts Price Target on National Beverage to $34 From $31, Maintains Sell Rating",
-   "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-national-beverage-to-34-from-31-maintains-sell-rating-ce7851d2dd8ef524",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FIZZ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:29Z",
-   "news_id": 137113262,
-   "headline": "Viasat Enhances JetXP Service Capacity",
-   "url": "https://avi-go.com/news/articles/5f839c16405a1e8f4fd1bed18e3ba45f",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VSAT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:27Z",
-   "news_id": 137113261,
-   "headline": "Federated Hermes Market Commentary: AI and Earnings Stability",
-   "url": "https://www.credemeuromobiliarepb.it/it/breaking-news",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FHI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:27Z",
-   "news_id": 137113260,
-   "headline": "Celanese LCP Technologies Support Precision and Signal Integrity in AI Infrastructure",
-   "url": "https://www.streetinsider.com/Press+Releases?before_id=27437825",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:27Z",
-   "news_id": 137113259,
-   "headline": "JFrog Price Target Raised to $130.00/Share From $118.00 by KeyBanc",
-   "url": "https://www.moomoo.com/th/news/post/1006714641",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FROG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:27Z",
-   "news_id": 137113258,
-   "headline": "Raymond James Adjusts Price Target on Costco Wholesale",
-   "url": "https://www.marketscreener.com/news/raymond-james-adjusts-costco-wholesale-price-target-to-1-200-from-1-050-ce7851d2da8ff127",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RJF"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:27Z",
-   "news_id": 137113257,
-   "headline": "Raymond James Adjusts Price Target on Veeva Systems",
-   "url": "https://www.marketscreener.com/news/raymond-james-adjusts-price-target-on-veeva-systems-to-300-from-330-ce7851d2db80f52d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RJF"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:23Z",
-   "news_id": 137113256,
-   "headline": "Franklin Templeton, Inc. Announces Preliminary Month-End Assets Under Management",
-   "url": "https://www.streetinsider.com/Press+Releases?before_id=27435341",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BEN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:21Z",
-   "news_id": 137113255,
-   "headline": "Evercore Initiates Coverage of Uber Technologies with Buy Rating",
-   "url": "https://www.moomoo.com/stock/UBER-US?chain_id=Name1K9-3FXPhg.1lh5os0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A107%2C%22f%22%3A%22www.moomoo.com%2Fetfs%2FCQQQ-US%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UBER"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:21Z",
-   "news_id": 137113254,
-   "headline": "Lyft Partners with Dallas County DWI Taskforce for Holiday Safe-Ride Campaign",
-   "url": "https://couriertexas.com/local/culture/free-lyft-rides/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LYFT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:21Z",
-   "news_id": 137113253,
-   "headline": "Caesars Entertainment Names Lyft Official Rideshare Partner in Las Vegas",
-   "url": "https://cdcgaming.com/brief/las-vegas-caesars-names-lyft-rideshare-partner-for-eight-resorts/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LYFT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:20Z",
-   "news_id": 137113252,
-   "headline": "BofA Securities Maintains Hold Rating on Cleveland-Cliffs",
-   "url": "https://www.moomoo.com/hans/news/post/1006706872/bofa-securities-maintains-cleveland-cliffs-clfus-with-hold-rating-maintains",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CLF"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:19Z",
-   "news_id": 137113251,
-   "headline": "Vishay Intertechnology Products Named Finalists for 2026 Elektra Awards",
-   "url": "https://www.globenewswire.com/news-release/2026/12/04/3415708/0/en/vishay-intertechnology-products-named-2026-elektra-awards-finalists-in-three-categories.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VSH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:18Z",
-   "news_id": 137113250,
-   "headline": "Jefferies Maintains Hold Rating on Pool Corporation and Raises Price Target",
-   "url": "https://www.moomoo.com/hans/news/post/1006722541",
-   "source": "fiscal.ai",
-   "symbols": [
-    "POOL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:17Z",
-   "news_id": 137113249,
-   "headline": "National Fuel Gas Seeks Federal Approval for Pipeline Expansion",
-   "url": "https://www.naturalgasintel.com/news/national-fuel-seeks-approval-to-expand-natural-gas-supply-to-shippingport-power/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NFG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:17Z",
-   "news_id": 137113248,
-   "headline": "S&P Upgrades KLA Corporation Credit Rating to 'A'",
-   "url": "https://www.streetinsider.com/Investing?before_id=27294081",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KLAC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T19:02:17Z",
-   "news_id": 137113247,
-   "headline": "National Fuel Gas Company Declares Quarterly Dividend",
-   "url": "https://www.globenewswire.com/news-release/2026/12/04/3415774/0/en/national-fuel-declares-quarterly-dividend.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NFG"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-04T19:02:17Z",
    "news_id": 137113246,
@@ -7812,6 +7349,464 @@
     "JKS"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-06T02:04:08Z",
+   "news_id": 138003043,
+   "headline": "Embecta Expands into GLP-1 Drug Delivery Market with New Partnerships",
+   "url": "https://www.smartkarma.com/insights/embecta-corp-could-the-glp-1-boom-reverse-its-decline?utm_medium=feed&utm_source=RSS",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EMBC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:03:25Z",
+   "news_id": 138002964,
+   "headline": "Director Stephen M. Case Increases Stake in Maui Land & Pineapple Co., Inc.",
+   "url": "https://kalkinemedia.com/us/news/announcements/stephen-m-case-acquires-4000-shares-of-maui-land-pineapple-over-two-days",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MLP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:03:22Z",
+   "news_id": 138002963,
+   "headline": "Agility Robotics Reports Over $300 Million in Conditional Multiyear Orders",
+   "url": "https://pluang.com/en/news-feed/saham-robot-humanoid-agility-berpotensi-unggul-pada-2027",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AGLT"
+   ],
+   "signals": [
+    {
+     "symbol": "AGLT",
+     "action": "buy",
+     "confidence": 0.78,
+     "impact": "medium",
+     "rationale": "La empresa anunció más de $300 M en pedidos condicionales multianuales, lo que indica una demanda sustancial y un impulso de ingresos a futuro, catalizador positivo para el precio en el corto plazo.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-06T02:03:09Z",
+   "news_id": 138002961,
+   "headline": "Avalyn Pharma Inc. Executives Execute Routine Insider Stock Sales",
+   "url": "https://www.moomoo.com/hans/news/post/1006689141/avalyn-pharma-insider-sold-shares-worth-428492-according-to-a?futusource=news_newspage_recommend",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AVLN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:03:01Z",
+   "news_id": 138002959,
+   "headline": "Hallador Energy Company Enters Into $75 Million At-the-Market Equity Offering Program",
+   "url": "https://www.quantisnow.com/insight/hallador-energy-company-filed-sec-form-8-k-entry-into-a-6817767",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HNRG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:03:01Z",
+   "news_id": 138002958,
+   "headline": "Wall Street Analysts Update Ratings and Price Targets for Phreesia",
+   "url": "https://www.moomoo.com/ja/news/post/1006709271/a-quick-look-at-today-s-ratings-for-phreesia-phrus",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PHR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:03:00Z",
+   "news_id": 138002957,
+   "headline": "Algoma Steel and City of Sault Ste. Marie Sign Framework Agreement",
+   "url": "https://www.sootoday.com/local-news/city-strikes-a-deal-with-algoma-steel-13097367",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ASTL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:57Z",
+   "news_id": 138002888,
+   "headline": "Virtus Investment Partners Announces Portfolio Management Changes for Several Closed-End Funds",
+   "url": "https://www.businesswire.com/news/home/20261204893263/en/Virtus-Closed-End-Funds-Announce-Portfolio-Management-Changes",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VRTS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:56Z",
+   "news_id": 138002887,
+   "headline": "Shoulder Innovations Insider Executes Stock Sale",
+   "url": "https://www.moomoo.com/hans/news/post/1006742268/shoulder-innovations-insider-sold-shares-worth-553831-according-to-a",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:53Z",
+   "news_id": 138002886,
+   "headline": "Accel Entertainment Reports Insider Share Disposals",
+   "url": "https://www.kalkine.co.in/article/consumer/accel-entertainment-nyse-acel-insider-sale-follows-growth-in-gaming-operations",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ACEL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:50Z",
+   "news_id": 138002885,
+   "headline": "Trustco Bank to Participate in New York Cannabis Banking Summit",
+   "url": "https://highlycapitalized.com/new-york-regulators-convene-lenders-and-cannabis-operators-in-manhattan/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TRST"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:49Z",
+   "news_id": 138002884,
+   "headline": "Smith & Wesson Brands, Inc. Declares Dividend",
+   "url": "https://www.moomoo.com/hans/news/post/1006758047/smith-wesson-brands-to-go-ex-dividend-on-december-17th",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SWBI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:48Z",
+   "news_id": 138002882,
+   "headline": "Goldman Sachs Maintains Neutral Rating on Keurig Dr Pepper",
+   "url": "https://www.barchart.com/story/news/9156870/keurig-dr-pepper-is-preparing-for-a-major-split-its-18-billion-coffee-deal-sets-up-a-huge-2027",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:48Z",
+   "news_id": 138002881,
+   "headline": "Life360 Enters Into AWS Private Pricing Addendum",
+   "url": "https://www.moomoo.com/stock/360-AU?chain_id=Name1K9-3FXPhg.1lh8k90&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FGNE-AU%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LIF"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:46Z",
+   "news_id": 138002880,
+   "headline": "Red Violet Officer James P. Reilly Files Notice of Proposed Stock Sale",
+   "url": "https://www.quantisnow.com/insight/sec-form-144-filed-by-red-violet-inc-6817972",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RDVT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:44Z",
+   "news_id": 138002879,
+   "headline": "Ceribell Executives Report Insider Stock Sales",
+   "url": "https://www.moomoo.com/hans/news/post/1006727620/ceribell-insider-sold-shares-worth-258716-according-to-a-recent",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CBLL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:43Z",
+   "news_id": 138002878,
+   "headline": "Trump Media Meets Margin Call on Bitcoin-Backed Loan",
+   "url": "https://www.barchart.com/story/news/9153320/trump-media-reportedly-pays-25-million-to-cover-bitcoin-loan-margin-call",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DJT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:42Z",
+   "news_id": 138002877,
+   "headline": "CleanSpark Shares Decline Following Passage of Bipartisan American Affordability and Jobs Act",
+   "url": "https://tickeron.com/blogs/why-is-cleanspark-clsk-stock-down-7-66-today-53677/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CLSK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:39Z",
+   "news_id": 138002876,
+   "headline": "Riskified Director Sells $5.54 Million in Common Stock",
+   "url": "https://www.moomoo.com/hans/news/post/1006742290/riskified-rskdus-director-sells-us-5-54-million-in-common",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RSKD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:35Z",
+   "news_id": 138002875,
+   "headline": "Butterfly Network Executive Nicholas Caezza Reports Sale of Class A Common Stock",
+   "url": "https://www.moomoo.com/ja/news/notice/1006741377/statement-of-changes-in-beneficial-ownership-of-securities-officer-caezza",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BFLY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:31Z",
+   "news_id": 138002874,
+   "headline": "Analysis of Sunshine Silver Mining & Refining's Cash Burn and Runway",
+   "url": "https://www.moomoo.com/th/news/post/1006707895/companies-like-sunshine-silver-mining-refining-nyse-ssmr-are-in",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SSMR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:28Z",
+   "news_id": 138002873,
+   "headline": "Applied Industrial Technologies, Inc. Insider Files Form 144",
+   "url": "https://www.streetinsider.com/SEC+Filings?before_id=27439438",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AIT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:26Z",
+   "news_id": 138002872,
+   "headline": "USA Rare Earth Market Performance and Analyst Outlook",
+   "url": "https://www.tikr.com/blog/usa-rare-earth-soars-12-in-a-week-as-congress-sends-trump-a-permitting-bill-is-it-time-to-buy?",
+   "source": "fiscal.ai",
+   "symbols": [
+    "USAR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:26Z",
+   "news_id": 138002871,
+   "headline": "Dick's Sporting Goods Launches Trade-In Program for Bats",
+   "url": "https://www.streetinsider.com/Press+Releases?before_id=26096491",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DKS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:24Z",
+   "news_id": 138002870,
+   "headline": "Barclays Raises Price Target for American Healthcare REIT",
+   "url": "https://www.moomoo.com/stock/AHR-US?chain_id=Name1K9-3FXPhg.1lh5hr0&global_content=%7B%22promote_id%22%3A13764,%22sub_promote_id%22%3A109,%22f%22%3A%22www.moomoo.com%2Fsectors%2FS%26P-500-BK91326%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AHR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:23Z",
+   "news_id": 138002869,
+   "headline": "SkyWest Reports Strategic Progress on Debt Reduction and Fleet Expansion",
+   "url": "https://www.nasdaq.com/articles/skywest-3-key-takeaways-long-term-investors",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SKYW"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:20Z",
+   "news_id": 138002868,
+   "headline": "Sprouts Farmers Market Identified as Retailer in Miyoko's Creamery Product Recall",
+   "url": "https://www.recall411.com/states/VA.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SFM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:19Z",
+   "news_id": 138002867,
+   "headline": "U.S. House of Representatives Passes American Franchise Act",
+   "url": "https://www.moomoo.com/stock/MCD-US?chain_id=Name1K9-3FXPhg.1lau8g0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A64%2C%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Fmoney-9898-101621046%2Fpost%2Fall%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MCD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:18Z",
+   "news_id": 138002866,
+   "headline": "Analyst Rating Updates for The Toronto-Dominion Bank",
+   "url": "https://www.moomoo.com/stock/TD-US?chain_id=Name1K9-3FXPhg.1lh7o50&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FRY-US%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:18Z",
+   "news_id": 138002865,
+   "headline": "Analysts Update Ratings and Price Targets for BRP Inc.",
+   "url": "https://www.moomoo.com/news/post/1006781493/a-quick-look-at-today-s-ratings-for-brp-inc",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DOO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:17Z",
+   "news_id": 138002864,
+   "headline": "OPENLANE Europe Outlines Operational Procedures for Professional Dealers",
+   "url": "https://natlawreview.com/press-releases/openlane-details-legal-and-procedural-checks-dealers-buying-damaged-cars",
+   "source": "fiscal.ai",
+   "symbols": [
+    "OPLN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:17Z",
+   "news_id": 138002863,
+   "headline": "Michigan Attorney General Challenges Utility Political Spending",
+   "url": "https://www.michigan.gov/ag/news/press-releases/2026/12/04/state-of-michigan-responds-to-utilities-prop-2-legal-challenge",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CMS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:14Z",
+   "news_id": 138002862,
+   "headline": "Red Rock Resorts Operational and Development Updates",
+   "url": "https://www.nasdaq.com/articles/red-rock-3-key-takeaways-long-term-investors",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RRR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:11Z",
+   "news_id": 138002861,
+   "headline": "FTI Consulting Overseeing Store Closures for David Jones",
+   "url": "https://thetimes.com.au/business-news/54272-david-jones-is-closing-half-its-stores-what-would-make-the-rest-worth-saving",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FCN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:11Z",
+   "news_id": 138002860,
+   "headline": "CG Oncology Reports Positive Phase 3 Clinical Trial Data for Cretostimogene Grenadenorepvec",
+   "url": "https://mugglehead.com/cg-oncology-pivot-006-cretostimogene-recurrence-free-survival-suo/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CGON"
+   ],
+   "signals": [
+    {
+     "symbol": "CGON",
+     "action": "buy",
+     "confidence": 0.85,
+     "impact": "medium",
+     "rationale": "Los datos positivos del ensayo fase 3 aumentan significativamente la probabilidad de aprobación y comercialización del tratamiento, lo que suele generar un impulso en el precio de la acción.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-06T02:02:09Z",
+   "news_id": 138002859,
+   "headline": "Bitmine Immersion Technologies Reports $12.4 Billion Unrealized Loss on Ethereum Holdings",
+   "url": "https://www.moomoo.com/hant/news/post/1006782772",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BMNR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:08Z",
+   "news_id": 138002858,
+   "headline": "Spyre Therapeutics CFO Executes Insider Stock Sale",
+   "url": "https://www.moomoo.com/ja/news/post/1006690331/spyre-therapeutics-insider-sold-shares-worth-1563963-according-to-a",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SYRE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:08Z",
+   "news_id": 138002857,
+   "headline": "CEO Sumit Singh Sells $1.2 Million in Chewy Stock",
+   "url": "https://www.moomoo.com/ja/news/post/1006782028/have-insiders-sold-chewy-shares-recently",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CHWY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:08Z",
+   "news_id": 138002856,
+   "headline": "RingCentral Insiders Execute Significant Stock Sales Following Year-to-Date Rally",
+   "url": "https://www.basisreport.com/news/rng-ringcentral-insiders-sell-millions",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RNG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-06T02:02:08Z",
+   "news_id": 138002855,
+   "headline": "William Blair Maintains Buy Rating on Chewy",
+   "url": "https://www.moomoo.com/hans/news/post/1006777453/william-blair-maintains-chewy-chwyus-with-buy-rating",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CHWY"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -8227,15 +8222,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-04T01:37:17Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-04T01:52:18Z",
    "fetched": 0,
@@ -10026,10 +10012,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-06T02:07:29Z",
+   "fetched": 74,
+   "news": 40,
+   "signals": 2,
+   "orders": 0,
+   "errors": [],
+   "tokens": 4551
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-06T01:52:16Z",
+ "updated_at": "2026-12-06T02:07:29Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -10047,7 +10042,7 @@
   "last_equity": 102254.84080342199,
   "buying_power": 347531.34
  },
- "pending": 1,
+ "pending": 3,
  "positions": [
   {
    "symbol": "BSX",
