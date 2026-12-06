@@ -4431,20 +4431,13 @@
   {
    "t": "2026-12-06T00:52:17Z",
    "v": 102254.84
+  },
+  {
+   "t": "2026-12-06T01:07:14Z",
+   "v": 102254.84
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-04T18:01:38Z",
-   "news_id": 137044420,
-   "headline": "Morgan Stanley Increases Voting Rights in British Land",
-   "url": "https://kalkinemedia.com/uk/news/announcements/morgan-stanley-increases-stake-in-british-land-co-plc-to-over-6-mark",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BLND"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-04T18:01:32Z",
    "news_id": 137044418,
@@ -7796,6 +7789,17 @@
     "PAM"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-06T01:01:32Z",
+   "news_id": 138002551,
+   "headline": "JinkoSolar Files Patent Infringement Lawsuit Against Tongwei in Europe",
+   "url": "https://www.finanznachrichten.de/nachrichten-medien/pv-magazine.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JKS"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -8211,15 +8215,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-04T00:37:18Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-04T00:52:26Z",
    "fetched": 0,
@@ -10010,10 +10005,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-06T01:07:14Z",
+   "fetched": 3,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 633
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-06T00:52:17Z",
+ "updated_at": "2026-12-06T01:07:14Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
