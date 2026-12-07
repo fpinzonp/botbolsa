@@ -4915,20 +4915,13 @@
   {
    "t": "2026-12-07T06:52:19Z",
    "v": 102269.1
+  },
+  {
+   "t": "2026-12-07T07:07:16Z",
+   "v": 102249.96
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-04T22:32:04Z",
-   "news_id": 137379418,
-   "headline": "Postal Realty Trust Raises 2026 AFFO and Acquisition Guidance",
-   "url": "https://www.nasdaq.com/articles/postal-realty-trust-pstl-26-last-earnings-report-can-it-continue",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PSTL"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-04T23:03:02Z",
    "news_id": 137423004,
@@ -8271,6 +8264,17 @@
     "PLTR"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-07T07:01:31Z",
+   "news_id": 138183108,
+   "headline": "eToro Comments on Launch of 23-Hour U.S. Stock Trading",
+   "url": "https://www.marketscreener.com/news/arrival-of-extended-u-s-trading-lands-to-much-fanfare-little-action-in-asia-ce7851d3d988f123",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ETOR"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -8686,15 +8690,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-05T05:52:25Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-05T06:07:15Z",
    "fetched": 2,
@@ -10485,10 +10480,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-07T07:07:16Z",
+   "fetched": 3,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 641
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-07T06:52:19Z",
+ "updated_at": "2026-12-07T07:07:16Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -10501,10 +10505,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102269.1,
+  "equity": 102249.96,
   "cash": 51014.82,
   "last_equity": 102254.84080342199,
-  "buying_power": 347571.27
+  "buying_power": 347517.67
  },
  "pending": 1,
  "positions": [
@@ -10568,10 +10572,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 41.37,
-   "market_value": 5038.038996,
-   "unrealized_pl": -54.431036,
-   "unrealized_plpc": -0.01069,
+   "current_price": 41.2128,
+   "market_value": 5018.895178,
+   "unrealized_pl": -73.574854,
+   "unrealized_plpc": -0.01445,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
