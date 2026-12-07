@@ -5075,194 +5075,13 @@
   {
    "t": "2026-12-07T16:52:16Z",
    "v": 102100.52
+  },
+  {
+   "t": "2026-12-07T17:07:16Z",
+   "v": 102178.66
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-07T02:02:08Z",
-   "news_id": 138167808,
-   "headline": "Truist Maintains Buy Rating and Raises Price Target on Brixmor Property Group",
-   "url": "https://www.moomoo.com/stock/BRX-US?chain_id=Name1K9-3FXPhg.1lhan2g&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FBRX-US%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TFC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T02:02:06Z",
-   "news_id": 138167807,
-   "headline": "Reddit Withdraws Appeal and Agrees to Pay £14.5 Million Fine",
-   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F8_9a11c001-aded-49c3-9354-da32f19f3f6b",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RDDT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T02:01:56Z",
-   "news_id": 138167788,
-   "headline": "Hasbro Reveals Product Lineup at CCXP Brazil 2026",
-   "url": "https://www.sknr.net/tag/iron-man-game/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HAS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T02:01:43Z",
-   "news_id": 138167786,
-   "headline": "Opposition to Proposed Equinix Data Center in Chartwell, Johannesburg",
-   "url": "https://af.net/realtime/schools-fight-maccons-58000-square-metre-joburg-data-centre/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EQIX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T02:01:40Z",
-   "news_id": 138167785,
-   "headline": "Cognizant Secures Three-Year Data and AI Engagement with Tyro",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261206ny11810/tyro-selects-cognizant-to-unify-data-platform-and-deploy-agentic-ai-to-transform-the-merchant-experience",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CTSH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T02:01:39Z",
-   "news_id": 138167784,
-   "headline": "Marriott International Outlines 2027 Luxury Expansion Plans",
-   "url": "https://www.asianhospitality.com/marriott-plans-next-phase-of-luxury-expansion/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MAR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T02:01:39Z",
-   "news_id": 138167783,
-   "headline": "L3Harris Announces Operational Updates and Major International Radio Order",
-   "url": "https://www.newsbreak.com/marketbeat-318743589/5051174596283-l3harris-technologies-targets-53-billion-backlog-as-radio-and-missile-production-expands",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LHX"
-   ],
-   "signals": [
-    {
-     "symbol": "LHX",
-     "action": "buy",
-     "confidence": 0.78,
-     "impact": "medium",
-     "rationale": "La orden internacional de radios tácticas y la expansión de la producción de misiles refuerzan el backlog y pueden impulsar ingresos a corto plazo.",
-     "outcome": "Ignorada: máximo de 10 posiciones"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-07T02:01:37Z",
-   "news_id": 138167782,
-   "headline": "Sun Life Philippines Launches 'Magical Lights, Brighter Holidays' Campaign",
-   "url": "https://www.manilatimes.net/2026/12/07/tmt-newswire/%20/ek-brings-magic-of-filipino-christmas-in-pasko-ng-saribuhay/2484425",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SLF"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T02:01:36Z",
-   "news_id": 138167781,
-   "headline": "Bank of America Reaffirms Buy Rating on Amazon",
-   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F8_9a11c001-aded-49c3-9354-da32f19f3f6b",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AMZN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T02:01:36Z",
-   "news_id": 138167780,
-   "headline": "Fortinet Urges Accelerated Transition to Post-Quantum Cryptography",
-   "url": "https://securitybrief.com.au/story/fortinet-urges-faster-shift-to-post-quantum-cryptography",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FTNT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T02:01:36Z",
-   "news_id": 138167779,
-   "headline": "YouTube Implements New AI Protection Mechanisms for Musicians",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/alphabet-aktie-youtube-zieht-die-reissleine-bei-ki-musik-fakes-und-massen-uploads-1036827137",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GOOG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T02:01:36Z",
-   "news_id": 138167778,
-   "headline": "Google Suspends AI Cryptography Research Following NSA Request",
-   "url": "https://www.euro2day.gr/news/world/article/2383504/to-ai-prokalei-synagermo-stis-yphresies-plhroforio.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GOOG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T02:01:26Z",
-   "news_id": 138167777,
-   "headline": "JPMorgan Chase CEO Jamie Dimon Criticizes Rising Costs of AI-Driven Cybersecurity",
-   "url": "https://www.pymnts.com/news/banking/2026/banks-grow-weary-over-cost-of-ai-powered-threat-protections/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JPM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T02:01:26Z",
-   "news_id": 138167776,
-   "headline": "BlackRock CEO Larry Fink Participates in Abu Dhabi Financial Forum",
-   "url": "https://www.prnewswire.com/kr/news-releases/u0061u0064u0066u0077u002Cu002DuC6B4uC6A9u002DuC790uC0B0u002Du0037u0031uC870u002DuB2ECuB7ECu002DuC774uC0C1uC744u002DuB300uD45CuD558uB294u002D-302958601.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BLK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T02:01:25Z",
-   "news_id": 138167775,
-   "headline": "Palantir Enters SIPRI Top 100 Arms Manufacturers Ranking",
-   "url": "https://michaelwest.com.au/european-rearmament-fuels-record-bonanza-in-arms-sales/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PLTR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T07:01:31Z",
-   "news_id": 138183108,
-   "headline": "eToro Comments on Launch of 23-Hour U.S. Stock Trading",
-   "url": "https://www.marketscreener.com/news/arrival-of-extended-u-s-trading-lands-to-much-fanfare-little-action-in-asia-ce7851d3d988f123",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ETOR"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-07T08:02:38Z",
    "news_id": 138186513,
@@ -8422,6 +8241,182 @@
     "TTE"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-07T17:02:06Z",
+   "news_id": 138424345,
+   "headline": "Deutsche Bank Analysts Update Outlook on Luxury Sector",
+   "url": "https://www.milanofinanza.it/fashion/lusso-deutsche-bank-taglia-le-stime-per-il-2027-downgrade-per-hermes-e-lvmh-kering-resta-neutral-202612071727036568",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T17:01:55Z",
+   "news_id": 138423333,
+   "headline": "Italian Government Engages Snam and Terna for Energy Bill Relief Measures",
+   "url": "https://www.milanofinanza.it/news/caro-bollette-meloni-promette-2-5-miliardi-il-governo-cerca-coperture-si-guarda-ai-gestori-delle-202612071038575996",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SRG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T17:01:50Z",
+   "news_id": 138424334,
+   "headline": "Schouw & Co. Share Buy-back Programme, Week 49 2026",
+   "url": "https://www.globenewswire.com/news-release/2026/12/07/3416230/0/en/schouw-co-share-buy-back-programme-week-49-2026.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SCHO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T17:01:49Z",
+   "news_id": 138423331,
+   "headline": "Logitech G Unveils PRO X3 SUPERSTRIKE Gaming Mouse",
+   "url": "https://www.cgmagonline.com/review/hardware/logitech-g-pro-x3-superstrike-mouse/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LOGI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T17:01:48Z",
+   "news_id": 138424329,
+   "headline": "Groupe SEB: Monthly Disclosure of the Total Number of Shares and Voting Rights",
+   "url": "https://www.businesswire.com/news/home/20261207697679/en/Groupe-SEB-Monthly-Disclosure-of-the-Total-Number-of-Shares-and-Voting-Rights-30.11.2026",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T17:01:48Z",
+   "news_id": 138423329,
+   "headline": "Fresenius Medical Care Completes First Tranche of Share Buyback Program",
+   "url": "https://www.prnewswire.com/news-releases/fresenius-medical-care-exceeds--1-billion-in-share-buybacks-in-2026-302958838.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FMS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T17:01:46Z",
+   "news_id": 138423327,
+   "headline": "Italian Government Explores Investment Remodulation for Terna and Snam to Reduce Energy Costs",
+   "url": "https://www.milanofinanza.it/news/caro-bollette-meloni-promette-2-5-miliardi-il-governo-cerca-coperture-si-guarda-ai-gestori-delle-202612071038575996",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TRN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T17:01:41Z",
+   "news_id": 138423321,
+   "headline": "flatexDEGIRO SE Reports Weekly Share Buyback Results",
+   "url": "https://www.eqs-news.com/news/other-capital-market-information/flatexdegiro-se-release-of-a-capital-market-information/db3f9f50-a89e-459e-9a64-5271d687c272_en",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FTK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T17:01:33Z",
+   "news_id": 138423310,
+   "headline": "Daimler Truck Launches Festive eActros 600 Christmas Tour",
+   "url": "https://news.europawire.eu/daimler-truck-brings-christmas-greetings-to-six-german-sites-with-festive-eactros-600-tour/2026/12/07/11/57/12/192356/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DTG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T17:01:32Z",
+   "news_id": 138423309,
+   "headline": "REALM Acquires Enclave Place, Transocean's U.S. Headquarters",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261207da12758/realm-acquires-enclave-place-transoceans-us-headquarters-in-houstons-energy-corridor",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RIG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T17:01:31Z",
+   "news_id": 138423308,
+   "headline": "Transamerica Announces Enhanced Long-Term Care Rider and Caregiving Support",
+   "url": "https://www.prnewswire.com/news-releases/transamerica-enhances-long-term-care-rider-and-adds-new-caregiving-support-solution-302958700.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AEG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T17:01:29Z",
+   "news_id": 138423307,
+   "headline": "UniCredit Increases Stake in Commerzbank to Nearly 50 Percent",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/unicredit-haelt-knapp-50-prozent-an-der-commerzbank-ce7851d3dd8fff24",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CBK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T17:01:24Z",
+   "news_id": 138423304,
+   "headline": "Vale S.A. Announces Resignation of Board Member Franklin Lee Feder",
+   "url": "https://www.nasdaq.com/articles/vale-sa-announces-resignation-member-board-directors",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VALE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T17:01:24Z",
+   "news_id": 138423303,
+   "headline": "Heidelberg Materials North America Surpasses 10 Million Tons of Coal Ash Beneficiation",
+   "url": "https://www.globenewswire.com/news-release/2026/12/07/3416357/0/en/heidelberg-materials-surpasses-10-million-tons-of-harvested-coal-ash-beneficiated-into-high-quality-scms-for-concrete.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HEI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T17:01:24Z",
+   "news_id": 138423302,
+   "headline": "Food Lion Opens New Store in Wren, South Carolina",
+   "url": "https://www.globenewswire.com/news-release/2026/12/07/3416367/0/en/food-lion-opens-new-store-in-easley-s-c-on-dec-9.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T17:01:21Z",
+   "news_id": 138423299,
+   "headline": "Erste Bank Polska S.A. Receives Notification of Share Transactions by Person Closely Associated with Management",
+   "url": "https://pap-mediaroom.pl/biznes-i-finanse/erste-bank-polska-sa-442026-informacja-o-transakcjach-osoby-blisko-zwiazanej-z",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EBS"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -8897,15 +8892,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-05T15:37:23Z",
-   "fetched": 4,
-   "news": 2,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 766
-  },
   {
    "t": "2026-12-05T15:52:18Z",
    "fetched": 0,
@@ -10696,10 +10682,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-07T17:07:16Z",
+   "fetched": 53,
+   "news": 16,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1844
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-07T16:52:16Z",
+ "updated_at": "2026-12-07T17:07:16Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -10712,10 +10707,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102100.52,
+  "equity": 102178.66,
   "cash": 71348.3,
   "last_equity": 102254.84080342199,
-  "buying_power": 371499.4
+  "buying_power": 371718.2
  },
  "pending": 0,
  "positions": [
@@ -10724,10 +10719,10 @@
    "crypto": false,
    "qty": 117.095194297,
    "avg_entry_price": 43.49,
-   "current_price": 44.01,
-   "market_value": 5153.359501,
-   "unrealized_pl": 60.889501,
-   "unrealized_plpc": 0.01196,
+   "current_price": 43.94,
+   "market_value": 5145.162837,
+   "unrealized_pl": 52.692837,
+   "unrealized_plpc": 0.01035,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -10735,10 +10730,10 @@
    "crypto": false,
    "qty": 516.154545454,
    "avg_entry_price": 9.9,
-   "current_price": 9.79,
-   "market_value": 5053.153,
-   "unrealized_pl": -56.777,
-   "unrealized_plpc": -0.01111,
+   "current_price": 9.93,
+   "market_value": 5125.414636,
+   "unrealized_pl": 15.484636,
+   "unrealized_plpc": 0.00303,
    "opened_at": "2026-12-07T15:37:15Z"
   },
   {
@@ -10746,10 +10741,10 @@
    "crypto": false,
    "qty": 8.356805277,
    "avg_entry_price": 609.38,
-   "current_price": 617.56,
-   "market_value": 5160.828667,
-   "unrealized_pl": 68.358667,
-   "unrealized_plpc": 0.01342,
+   "current_price": 618.2,
+   "market_value": 5166.177022,
+   "unrealized_pl": 73.707022,
+   "unrealized_plpc": 0.01447,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -10757,10 +10752,10 @@
    "crypto": false,
    "qty": 191.879050489,
    "avg_entry_price": 26.54,
-   "current_price": 26.685,
-   "market_value": 5120.292462,
-   "unrealized_pl": 27.822462,
-   "unrealized_plpc": 0.00546,
+   "current_price": 26.74,
+   "market_value": 5130.84581,
+   "unrealized_pl": 38.37581,
+   "unrealized_plpc": 0.00754,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -10779,10 +10774,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 41.225,
-   "market_value": 5020.380894,
-   "unrealized_pl": -72.089138,
-   "unrealized_plpc": -0.01416,
+   "current_price": 41.21,
+   "market_value": 5018.554194,
+   "unrealized_pl": -73.915838,
+   "unrealized_plpc": -0.01451,
    "opened_at": "2026-12-03T14:37:18Z"
   }
  ]
