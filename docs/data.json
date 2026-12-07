@@ -5043,20 +5043,13 @@
   {
    "t": "2026-12-07T14:52:18Z",
    "v": 102300.9
+  },
+  {
+   "t": "2026-12-07T15:07:17Z",
+   "v": 102374.45
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-06T14:03:01Z",
-   "news_id": 138065843,
-   "headline": "NeOnc Technologies Holdings, Inc. Issues Letter to Shareholders",
-   "url": "https://neonc.com/neonc-technologies-holdings-inc-nasdaq-nthi-issues-letter-to-shareholders/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NTHI"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-06T14:02:59Z",
    "news_id": 138065709,
@@ -8381,6 +8374,17 @@
     "MA"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-07T15:01:25Z",
+   "news_id": 138315972,
+   "headline": "JPMorgan Adjusts BP Price Target",
+   "url": "https://www.finanzen.ch/analyse/bp-overweight-1124900",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BP"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -8846,15 +8850,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-05T13:52:17Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-05T13:53:00Z",
    "fetched": 0,
@@ -10645,10 +10640,19 @@
    "orders": 5,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-07T15:07:17Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 617
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-07T14:52:18Z",
+ "updated_at": "2026-12-07T15:07:17Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -10661,10 +10665,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102300.9,
+  "equity": 102374.45,
   "cash": 76458.23,
   "last_equity": 102254.84080342199,
-  "buying_power": 378192.4
+  "buying_power": 378398.34
  },
  "pending": 0,
  "positions": [
@@ -10673,10 +10677,10 @@
    "crypto": false,
    "qty": 117.095194297,
    "avg_entry_price": 43.49,
-   "current_price": 44.79,
-   "market_value": 5244.693753,
-   "unrealized_pl": 152.223753,
-   "unrealized_plpc": 0.02989,
+   "current_price": 44.66,
+   "market_value": 5229.471377,
+   "unrealized_pl": 137.001377,
+   "unrealized_plpc": 0.0269,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -10684,10 +10688,10 @@
    "crypto": false,
    "qty": 8.356805277,
    "avg_entry_price": 609.38,
-   "current_price": 624.39,
-   "market_value": 5217.905647,
-   "unrealized_pl": 125.435647,
-   "unrealized_plpc": 0.02463,
+   "current_price": 625.39,
+   "market_value": 5226.262452,
+   "unrealized_pl": 133.792452,
+   "unrealized_plpc": 0.02627,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -10695,10 +10699,10 @@
    "crypto": false,
    "qty": 191.879050489,
    "avg_entry_price": 26.54,
-   "current_price": 26.89,
-   "market_value": 5159.627668,
-   "unrealized_pl": 67.157668,
-   "unrealized_plpc": 0.01319,
+   "current_price": 26.735,
+   "market_value": 5129.886415,
+   "unrealized_pl": 37.416415,
+   "unrealized_plpc": 0.00735,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -10706,10 +10710,10 @@
    "crypto": false,
    "qty": 158.053072625,
    "avg_entry_price": 32.22,
-   "current_price": 32.92,
-   "market_value": 5203.107151,
-   "unrealized_pl": 110.637151,
-   "unrealized_plpc": 0.02173,
+   "current_price": 33.59,
+   "market_value": 5309.002709,
+   "unrealized_pl": 216.532709,
+   "unrealized_plpc": 0.04252,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -10717,10 +10721,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 41.2,
-   "market_value": 5017.336394,
-   "unrealized_pl": -75.133638,
-   "unrealized_plpc": -0.01475,
+   "current_price": 41.235,
+   "market_value": 5021.598694,
+   "unrealized_pl": -70.871338,
+   "unrealized_plpc": -0.01392,
    "opened_at": "2026-12-03T14:37:18Z"
   }
  ]
