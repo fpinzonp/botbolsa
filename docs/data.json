@@ -4939,53 +4939,13 @@
   {
    "t": "2026-12-07T08:22:18Z",
    "v": 102222.16
+  },
+  {
+   "t": "2026-12-07T08:37:16Z",
+   "v": 102246.53
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-04T23:02:33Z",
-   "news_id": 137421509,
-   "headline": "Carlyle Group Insider Sold Shares Worth $1,033,500",
-   "url": "https://www.marketscreener.com/news/carlyle-group-insider-sold-shares-worth-1-033-500-according-to-a-recent-sec-filing-ce7851d2df8ef52c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T23:02:31Z",
-   "news_id": 137421508,
-   "headline": "Atmos Energy Corporation Appoints Matthew R. Gibson to Board of Directors",
-   "url": "https://www.businesswire.com/newsroom?industry=1000130",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ATO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T23:02:27Z",
-   "news_id": 137421507,
-   "headline": "Quantinuum Files Form S-1 for Share Resale",
-   "url": "https://thedefiant.io/frontier/technology/quantinuum-files-for-resale-of-up-to-127-million-shares",
-   "source": "fiscal.ai",
-   "symbols": [
-    "QNT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T23:02:26Z",
-   "news_id": 137421506,
-   "headline": "Paylocity Holding Insider Sold Shares Worth $1,664,207",
-   "url": "https://www.marketscreener.com/news/paylocity-holding-insider-sold-shares-worth-1-664-207-according-to-a-recent-sec-filing-ce7851d2df8af024",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PCTY"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-04T23:02:26Z",
    "news_id": 137421505,
@@ -8295,6 +8255,50 @@
     "PDX"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-07T08:32:31Z",
+   "news_id": 138189608,
+   "headline": "SK Hynix and Samsung Expand Japan Operations to Deepen Supplier Ties",
+   "url": "https://www.marketscreener.com/news/sk-hynix-sk-hynix-samsung-expand-japan-operations-to-deepen-supplier-ties-ce7851d3d889fe27",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SKHY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T08:32:23Z",
+   "news_id": 138189607,
+   "headline": "ASE Technology Unit Signs NT$576 Million Facility Engineering Contracts",
+   "url": "https://www.marketscreener.com/news/ase-technology-unit-signs-nt-576-million-facility-engineering-contracts-ce7851d3d889f225",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ASX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T08:31:53Z",
+   "news_id": 138189488,
+   "headline": "flatexDEGIRO Invests in Post-Trade Infrastructure Provider Seturion",
+   "url": "https://www.finanzen.at/nachrichten/aktien/ots-boerse-stuttgart-neun-fuehrende-globale-finanzinstitute-investieren-in--1036827743",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FTK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T08:31:27Z",
+   "news_id": 138189478,
+   "headline": "ING expands refinancing line for ALBIS Leasing AG",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-albis-leasing-ag-baut-refinanzierungslinie-mit-der-ing-deutlich-aus-1036827745",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ING"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -8710,15 +8714,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-05T07:22:24Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-05T07:37:15Z",
    "fetched": 0,
@@ -10509,10 +10504,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-07T08:37:16Z",
+   "fetched": 18,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 849
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-07T08:22:18Z",
+ "updated_at": "2026-12-07T08:37:16Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -10525,10 +10529,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102222.16,
+  "equity": 102246.53,
   "cash": 51014.82,
   "last_equity": 102254.84080342199,
-  "buying_power": 347439.84
+  "buying_power": 347508.08
  },
  "pending": 1,
  "positions": [
@@ -10592,10 +10596,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 40.97,
-   "market_value": 4989.326992,
-   "unrealized_pl": -103.14304,
-   "unrealized_plpc": -0.02025,
+   "current_price": 41.12,
+   "market_value": 5007.593993,
+   "unrealized_pl": -84.876039,
+   "unrealized_plpc": -0.01667,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -10603,10 +10607,10 @@
    "crypto": false,
    "qty": 177.413972888,
    "avg_entry_price": 28.77,
-   "current_price": 28.83,
-   "market_value": 5114.844838,
-   "unrealized_pl": 10.644838,
-   "unrealized_plpc": 0.00209,
+   "current_price": 28.8644,
+   "market_value": 5120.947879,
+   "unrealized_pl": 16.747879,
+   "unrealized_plpc": 0.00328,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
