@@ -4979,53 +4979,13 @@
   {
    "t": "2026-12-07T10:52:17Z",
    "v": 102600.49
+  },
+  {
+   "t": "2026-12-07T11:07:20Z",
+   "v": 102604.34
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-04T23:02:07Z",
-   "news_id": 137421485,
-   "headline": "WisdomTree Launches Efficient Copper Plus Copper Miners Fund (CPMN)",
-   "url": "https://natlawreview.com/press-releases/wisdomtree-launches-efficient-copper-plus-copper-miners-fund-cpmn",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T23:02:06Z",
-   "news_id": 137421484,
-   "headline": "Stoke Therapeutics and Biogen Present Long-Term Clinical Data for Zorevunersen at AES 2026",
-   "url": "https://www.globenewswire.com/news-release/2026/12/04/3415711/0/en/stoke-therapeutics-and-biogen-present-long-term-clinical-data-that-support-the-disease-modifying-potential-of-zorevunersen-an-investigational-medicine-for-the-treatment-of-dravet-s.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "STOK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T23:02:04Z",
-   "news_id": 137421483,
-   "headline": "AllianceBernstein Global High Income Fund, Inc. Declares Monthly and Special Distributions",
-   "url": "https://www.prnewswire.com/news-releases/alliancebernstein-global-high-income-fund-inc-monthly-and-special-distributions-302958193.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-04T23:02:04Z",
-   "news_id": 137421482,
-   "headline": "Henry Schein Insider Purchases Shares Worth $833,130",
-   "url": "https://www.marketscreener.com/news/henry-schein-insider-bought-shares-worth-833-130-according-to-a-recent-sec-filing-ce7851d2df8af32c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HSIC"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-04T23:02:03Z",
    "news_id": 137421481,
@@ -8335,6 +8295,50 @@
     "MC"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-07T11:02:15Z",
+   "news_id": 138212930,
+   "headline": "Mizuho Downgrades GoodRx Holdings to Underperform",
+   "url": "https://www.marketscreener.com/news/mizuho-downgrades-goodrx-holdings-to-underperform-from-neutral-price-target-is-2-ce7851d3d880ff25",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MFG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T11:01:52Z",
+   "news_id": 138212746,
+   "headline": "Lloyds Banking Group Launches Wallet for Tokenized Deposits",
+   "url": "https://www.tokenpost.com/news/business/70360",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LYG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T11:01:44Z",
+   "news_id": 138212745,
+   "headline": "VinFast Acquires Manufacturing Plant in Mexico",
+   "url": "https://natlawreview.com/article/foley-automotive-update-december-2026",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VFS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T11:01:38Z",
+   "news_id": 138212743,
+   "headline": "Anglo American Completes Sale of Steelmaking Coal Business",
+   "url": "https://www.drycargomag.com/anglo-american-completes-sale-of-steelmaking-coal-business-for-up-to-us39-billion",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AAL"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -8750,15 +8754,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-05T09:52:17Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-05T10:07:14Z",
    "fetched": 0,
@@ -10549,10 +10544,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-07T11:07:20Z",
+   "fetched": 10,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 882
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-07T10:52:17Z",
+ "updated_at": "2026-12-07T11:07:20Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -10565,10 +10569,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102600.49,
+  "equity": 102604.34,
   "cash": 51014.82,
   "last_equity": 102254.84080342199,
-  "buying_power": 348499.15
+  "buying_power": 348509.94
  },
  "pending": 1,
  "positions": [
@@ -10632,10 +10636,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 41.38,
-   "market_value": 5039.256796,
-   "unrealized_pl": -53.213236,
-   "unrealized_plpc": -0.01045,
+   "current_price": 41.42,
+   "market_value": 5044.127996,
+   "unrealized_pl": -48.342036,
+   "unrealized_plpc": -0.00949,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -10643,10 +10647,10 @@
    "crypto": false,
    "qty": 177.413972888,
    "avg_entry_price": 28.77,
-   "current_price": 28.95,
-   "market_value": 5136.134515,
-   "unrealized_pl": 31.934515,
-   "unrealized_plpc": 0.00626,
+   "current_price": 28.94,
+   "market_value": 5134.360375,
+   "unrealized_pl": 30.160375,
+   "unrealized_plpc": 0.00591,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -10654,10 +10658,10 @@
    "crypto": false,
    "qty": 25.194728268,
    "avg_entry_price": 202.59,
-   "current_price": 206.05,
-   "market_value": 5191.37376,
-   "unrealized_pl": 87.17376,
-   "unrealized_plpc": 0.01708,
+   "current_price": 206.08,
+   "market_value": 5192.129601,
+   "unrealized_pl": 87.929601,
+   "unrealized_plpc": 0.01723,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
