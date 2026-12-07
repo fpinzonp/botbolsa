@@ -5019,20 +5019,13 @@
   {
    "t": "2026-12-07T13:22:16Z",
    "v": 102612.28
+  },
+  {
+   "t": "2026-12-07T13:37:14Z",
+   "v": 102610.58
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-05T14:03:42Z",
-   "news_id": 137640218,
-   "headline": "Bogota Financial Corp. Receives Regulatory Approvals for GSL Savings Bank Merger",
-   "url": "https://www.globenewswire.com/news-release/2026/12/04/3415548/0/en/bogota-savings-bank-and-gsl-savings-bank-announce-receipt-of-regulatory-approvals-and-targeted-closing-date-of-pending-merger.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BSBK"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-05T14:03:41Z",
    "news_id": 137640216,
@@ -8384,6 +8377,17 @@
     "BDX"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-07T13:31:26Z",
+   "news_id": 138255205,
+   "headline": "Grupo Aeroportuario del Pacífico Reports 1.2% Decrease in November 2026 Passenger Traffic",
+   "url": "https://www.nasdaq.com/articles/grupo-aeroportuario-del-pacifico-reports-12-decrease-november-2026-passenger-traffic",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PAC"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -8799,15 +8803,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-05T12:22:23Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-05T12:37:16Z",
    "fetched": 0,
@@ -10598,10 +10593,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-07T13:37:14Z",
+   "fetched": 2,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 671
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-07T13:22:16Z",
+ "updated_at": "2026-12-07T13:37:14Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -10614,10 +10618,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102612.28,
+  "equity": 102610.58,
   "cash": 51014.82,
   "last_equity": 102254.84080342199,
-  "buying_power": 348532.16
+  "buying_power": 348527.4
  },
  "pending": 3,
  "positions": [
@@ -10626,10 +10630,10 @@
    "crypto": false,
    "qty": 117.095194297,
    "avg_entry_price": 43.49,
-   "current_price": 45.4673,
-   "market_value": 5324.002328,
-   "unrealized_pl": 231.532328,
-   "unrealized_plpc": 0.04547,
+   "current_price": 45.38,
+   "market_value": 5313.779917,
+   "unrealized_pl": 221.309917,
+   "unrealized_plpc": 0.04346,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -10681,10 +10685,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 41.16,
-   "market_value": 5012.465194,
-   "unrealized_pl": -80.004838,
-   "unrealized_plpc": -0.01571,
+   "current_price": 41.23,
+   "market_value": 5020.989794,
+   "unrealized_pl": -71.480238,
+   "unrealized_plpc": -0.01404,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
