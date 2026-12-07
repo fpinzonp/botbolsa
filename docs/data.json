@@ -4995,20 +4995,13 @@
   {
    "t": "2026-12-07T11:52:15Z",
    "v": 102615.2
+  },
+  {
+   "t": "2026-12-07T12:07:17Z",
+   "v": 102617.4
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-05T03:01:46Z",
-   "news_id": 137517437,
-   "headline": "Plexus Receives Eaton's Global Supplier Excellence Award",
-   "url": "https://iconnect007.com/landing/smt/news",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ETN"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-05T03:01:46Z",
    "news_id": 137517436,
@@ -8342,6 +8335,17 @@
     "MSFT"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-07T12:01:47Z",
+   "news_id": 138224856,
+   "headline": "CSN and MRS Logística Evaluate Proposal for Rio-Minas Railway Auction",
+   "url": "https://www.cnnbrasil.com.br/infra/csn-e-mrs-estudam-proposta-em-leilao-ferroviario-do-corredor-rio-minas/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SID"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -8757,15 +8761,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-05T10:52:16Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-05T11:07:17Z",
    "fetched": 0,
@@ -10556,10 +10551,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-07T12:07:17Z",
+   "fetched": 6,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 642
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-07T11:52:15Z",
+ "updated_at": "2026-12-07T12:07:17Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -10572,10 +10576,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102615.2,
+  "equity": 102617.4,
   "cash": 51014.82,
   "last_equity": 102254.84080342199,
-  "buying_power": 348540.34
+  "buying_power": 348546.52
  },
  "pending": 1,
  "positions": [
@@ -10584,10 +10588,10 @@
    "crypto": false,
    "qty": 117.095194297,
    "avg_entry_price": 43.49,
-   "current_price": 45.12,
-   "market_value": 5283.335167,
-   "unrealized_pl": 190.865167,
-   "unrealized_plpc": 0.03748,
+   "current_price": 45.05,
+   "market_value": 5275.138503,
+   "unrealized_pl": 182.668503,
+   "unrealized_plpc": 0.03587,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -10639,10 +10643,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 41.39,
-   "market_value": 5040.474596,
-   "unrealized_pl": -51.995436,
-   "unrealized_plpc": -0.01021,
+   "current_price": 41.3999,
+   "market_value": 5041.680218,
+   "unrealized_pl": -50.789814,
+   "unrealized_plpc": -0.00997,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -10650,10 +10654,10 @@
    "crypto": false,
    "qty": 177.413972888,
    "avg_entry_price": 28.77,
-   "current_price": 29.01,
-   "market_value": 5146.779353,
-   "unrealized_pl": 42.579353,
-   "unrealized_plpc": 0.00834,
+   "current_price": 29.02,
+   "market_value": 5148.553493,
+   "unrealized_pl": 44.353493,
+   "unrealized_plpc": 0.00869,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -10661,10 +10665,10 @@
    "crypto": false,
    "qty": 25.194728268,
    "avg_entry_price": 202.59,
-   "current_price": 206.07,
-   "market_value": 5191.877654,
-   "unrealized_pl": 87.677654,
-   "unrealized_plpc": 0.01718,
+   "current_price": 206.27,
+   "market_value": 5196.9166,
+   "unrealized_pl": 92.7166,
+   "unrealized_plpc": 0.01816,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
@@ -10672,10 +10676,10 @@
    "crypto": false,
    "qty": 238.514018691,
    "avg_entry_price": 21.4,
-   "current_price": 21.19,
-   "market_value": 5054.112056,
-   "unrealized_pl": -50.087944,
-   "unrealized_plpc": -0.00981,
+   "current_price": 21.2,
+   "market_value": 5056.497196,
+   "unrealized_pl": -47.702804,
+   "unrealized_plpc": -0.00935,
    "opened_at": "2026-12-02T14:37:26Z"
   },
   {
