@@ -5091,75 +5091,13 @@
   {
    "t": "2026-12-07T17:52:18Z",
    "v": 102166.48
+  },
+  {
+   "t": "2026-12-07T18:07:20Z",
+   "v": 102122.07
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-07T08:31:53Z",
-   "news_id": 138189488,
-   "headline": "flatexDEGIRO Invests in Post-Trade Infrastructure Provider Seturion",
-   "url": "https://www.finanzen.at/nachrichten/aktien/ots-boerse-stuttgart-neun-fuehrende-globale-finanzinstitute-investieren-in--1036827743",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FTK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T08:31:27Z",
-   "news_id": 138189478,
-   "headline": "ING expands refinancing line for ALBIS Leasing AG",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-albis-leasing-ag-baut-refinanzierungslinie-mit-der-ing-deutlich-aus-1036827745",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ING"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T09:02:00Z",
-   "news_id": 138193233,
-   "headline": "Clarivate Integrates IP Intelligence into Harvey AI Platform",
-   "url": "https://www.prnewswire.com/news-releases/clarivates-ipone-connects-derwent-patent-compumark-trademark-and-darts-ip-litigation-to-harvey-302958529.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CLVT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T09:01:59Z",
-   "news_id": 138193100,
-   "headline": "Trading Suspension of Sterling Digital PLC on Xetra",
-   "url": "https://www.finanznachrichten.de/nachrichten-medien/xetra-newsboard.htm",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ASIC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T09:01:58Z",
-   "news_id": 138193099,
-   "headline": "YouGov Survey Reveals Australian Landlord Rent Increase Plans",
-   "url": "https://news.china.com.au/584222.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "YOU"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T09:01:57Z",
-   "news_id": 138193098,
-   "headline": "Rome Resources Reports Positive Assay Results from New Brunswick Project",
-   "url": "https://www.voxmarkets.com/articles/rome-resources-completes-2026-exploration-programme-in-new-brunswick",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RMR"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-07T09:01:56Z",
    "news_id": 138193096,
@@ -8429,6 +8367,72 @@
     "HSBC"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-07T18:02:33Z",
+   "news_id": 138485953,
+   "headline": "WPP Media Raises 2026 Global Advertising Growth Forecast",
+   "url": "https://news.designrush.com/wpp-media-global-ad-growth-ai-search-2027",
+   "source": "fiscal.ai",
+   "symbols": [
+    "WPP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T18:01:35Z",
+   "news_id": 138484896,
+   "headline": "Pearson plc Notified of Major Shareholding by Artisan Partners Limited Partnership",
+   "url": "https://www.nasdaq.com/articles/pearson-plc-notified-12116274-shareholding-artisan-partners-limited-partnership",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PSO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T18:01:31Z",
+   "news_id": 138484893,
+   "headline": "Haleon Opens New North American Headquarters in New Jersey",
+   "url": "https://www.businesswire.com/newsroom/industry/health",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HLN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T18:01:26Z",
+   "news_id": 138484891,
+   "headline": "Sanofi Raises 2026 Financial Guidance and Updates R&D Strategy",
+   "url": "https://pluang.com/en/news-feed/sanofi-naikkan-panduan-2026-dan-perluas-aliansi-regeneron",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SNY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T18:01:24Z",
+   "news_id": 138484890,
+   "headline": "Airbus Reports November 2026 Aircraft Deliveries and Orders",
+   "url": "https://www.airdatanews.com/airbus-delivers-88-aircraft-in-november-but-faces-record-breaking-december-to-meet-2026-target/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AIR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T18:01:20Z",
+   "news_id": 138484888,
+   "headline": "DZ Bank Increases Fair Value for L'Oréal",
+   "url": "https://www.finanzen.ch/analyse/lor%C3%A9al-kaufen-1124909",
+   "source": "fiscal.ai",
+   "symbols": [
+    "OR"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -8904,15 +8908,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-05T16:37:15Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-05T16:52:15Z",
    "fetched": 0,
@@ -10703,10 +10698,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-07T18:07:20Z",
+   "fetched": 15,
+   "news": 6,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 993
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-07T17:52:18Z",
+ "updated_at": "2026-12-07T18:07:20Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -10719,10 +10723,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102166.48,
+  "equity": 102122.07,
   "cash": 71348.3,
   "last_equity": 102254.84080342199,
-  "buying_power": 371684.11
+  "buying_power": 371559.77
  },
  "pending": 0,
  "positions": [
@@ -10731,10 +10735,10 @@
    "crypto": false,
    "qty": 117.095194297,
    "avg_entry_price": 43.49,
-   "current_price": 43.855,
-   "market_value": 5135.209746,
-   "unrealized_pl": 42.739746,
-   "unrealized_plpc": 0.00839,
+   "current_price": 43.86,
+   "market_value": 5135.795222,
+   "unrealized_pl": 43.325222,
+   "unrealized_plpc": 0.00851,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -10742,10 +10746,10 @@
    "crypto": false,
    "qty": 516.154545454,
    "avg_entry_price": 9.9,
-   "current_price": 10.02,
-   "market_value": 5171.868545,
-   "unrealized_pl": 61.938545,
-   "unrealized_plpc": 0.01212,
+   "current_price": 9.94,
+   "market_value": 5130.576182,
+   "unrealized_pl": 20.646182,
+   "unrealized_plpc": 0.00404,
    "opened_at": "2026-12-07T15:37:15Z"
   },
   {
@@ -10753,10 +10757,10 @@
    "crypto": false,
    "qty": 8.356805277,
    "avg_entry_price": 609.38,
-   "current_price": 614.67,
-   "market_value": 5136.6775,
-   "unrealized_pl": 44.2075,
-   "unrealized_plpc": 0.00868,
+   "current_price": 614.625,
+   "market_value": 5136.301443,
+   "unrealized_pl": 43.831443,
+   "unrealized_plpc": 0.00861,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -10764,10 +10768,10 @@
    "crypto": false,
    "qty": 191.879050489,
    "avg_entry_price": 26.54,
-   "current_price": 26.67,
-   "market_value": 5117.414277,
-   "unrealized_pl": 24.944277,
-   "unrealized_plpc": 0.0049,
+   "current_price": 26.675,
+   "market_value": 5118.373672,
+   "unrealized_pl": 25.903672,
+   "unrealized_plpc": 0.00509,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -10786,10 +10790,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 40.96,
-   "market_value": 4988.109192,
-   "unrealized_pl": -104.36084,
-   "unrealized_plpc": -0.02049,
+   "current_price": 40.92,
+   "market_value": 4983.237991,
+   "unrealized_pl": -109.232041,
+   "unrealized_plpc": -0.02145,
    "opened_at": "2026-12-03T14:37:18Z"
   }
  ]
