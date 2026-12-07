@@ -5119,174 +5119,13 @@
   {
    "t": "2026-12-07T19:52:27Z",
    "v": 101941.5
+  },
+  {
+   "t": "2026-12-07T20:07:14Z",
+   "v": 101961.21
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-07T11:31:35Z",
-   "news_id": 138218306,
-   "headline": "JPMorgan Chase Withdraws Major Holdings Notification for Bodycote Plc",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70319815-bodycote-plc-holding-s-in-company-disregard-008.htm",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JPM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T11:31:35Z",
-   "news_id": 138218305,
-   "headline": "JPMorgan Chase Strategic Investment Group Participates in Blue Origin Funding Round",
-   "url": "https://michaelwest.com.au/blue-origins-first-fundraising-tops-us10-billion/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JPM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T11:31:34Z",
-   "news_id": 138218304,
-   "headline": "S&P Global Ratings Named Rating Agency of the Year at 2026 SLF European Awards",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261207ny12120/sp-global-ratings-wins-rating-agency-of-the-year-at-the-2026-dealcatalyst-specialist-lender-finance-european-awards",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SPGI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T11:31:33Z",
-   "news_id": 138218303,
-   "headline": "Alphabet's Wing Expands Drone Delivery Partnership with DoorDash",
-   "url": "https://www.moomoo.com/news/post/1006843889/alphabet-s-wing-drone-delivery-service-expands-partnership-with-doordash",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GOOG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T11:31:32Z",
-   "news_id": 138218302,
-   "headline": "Pfizer Hosts APAC Academic Symposium & Innovation Summit",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261207cn13452/sn-bioscience-showcases-proprietary-obesity-delivery-platforms-at-pfizer-apac-innovation-summit",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PFE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T11:31:29Z",
-   "news_id": 138218301,
-   "headline": "RBC Capital Markets Maintains Sector Perform Rating for McDonald's",
-   "url": "https://www.finanzen.ch/analyse/mcdonalds-sector-perform-1124829",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MCD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T11:31:27Z",
-   "news_id": 138218300,
-   "headline": "Delta Air Lines Sponsors Girls LEAD! Award at JA Africa COY 2026",
-   "url": "https://africa.com/apo/company-of-the-year-coy-2026-makes-the-case-for-entrepreneurship-education-as-economic-infrastructure",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DAL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T11:31:24Z",
-   "news_id": 138218299,
-   "headline": "Bernstein Downgrades Micron Technology to Market-Perform",
-   "url": "https://www.morningstar.com/news/marketwatch/2026120720/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MU"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T11:31:23Z",
-   "news_id": 138218298,
-   "headline": "Microsoft Addresses December 2026 Exchange Server Vulnerability",
-   "url": "https://natlawreview.com/press-releases/epc-group-launches-exchange-zero-day-response-consulting-after-microsoft",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MSFT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T12:01:47Z",
-   "news_id": 138224856,
-   "headline": "CSN and MRS Logística Evaluate Proposal for Rio-Minas Railway Auction",
-   "url": "https://www.cnnbrasil.com.br/infra/csn-e-mrs-estudam-proposta-em-leilao-ferroviario-do-corredor-rio-minas/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SID"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T12:34:21Z",
-   "news_id": 138232587,
-   "headline": "BofA Securities Downgrades Vera Therapeutics to Neutral From Buy",
-   "url": "https://www.marketscreener.com/news/bofa-securities-downgrades-vera-therapeutics-to-neutral-from-buy-ce7851d3da88f62d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VERA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T12:33:34Z",
-   "news_id": 138232256,
-   "headline": "UBS Initiates Coverage on Sunoco LP With Buy Rating",
-   "url": "https://www.marketscreener.com/news/ubs-initiates-coverage-on-sunoco-lp-with-buy-rating-89-price-target-ce7851d3da89ff25",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SUNC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T12:33:20Z",
-   "news_id": 138232255,
-   "headline": "Bunge Global and Nestlé Place First Resources on Grievance Lists Over Deforestation Concerns",
-   "url": "https://www.marketscreener.com/news/bunge-global-nestle-place-first-resources-on-grievance-lists-over-deforestation-concerns-ce7851d3d88ef022",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T12:33:19Z",
-   "news_id": 138232254,
-   "headline": "BofA and Morgan Stanley Update Roblox Ratings and Price Targets",
-   "url": "https://www.marketscreener.com/news/bofa-upgrades-roblox-to-buy-from-neutral-ce7851d3da89f32c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RBLX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T12:33:02Z",
-   "news_id": 138232252,
-   "headline": "Ares Management General Counsel Executes Stock Sale",
-   "url": "https://www.moomoo.com/stock/ARES-US?chain_id=Name1K9-3FXPhg.1lhd0t0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FARES-US%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ARES"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-07T12:33:02Z",
    "news_id": 138232251,
@@ -8457,6 +8296,171 @@
     "PBR.A"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-07T20:02:54Z",
+   "news_id": 138620527,
+   "headline": "Wells Fargo Adjusts Price Target on The TJX Companies",
+   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-tjx-companies-inc-to-130-from-135-ce7851d3db8cfe24",
+   "source": "fiscal.ai",
+   "symbols": [
+    "WFC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T20:02:25Z",
+   "news_id": 138620526,
+   "headline": "Mizuho Adjusts Price Target on Fortinet",
+   "url": "https://www.moomoo.com/stock/FTNT-US?chain_id=Name1K9-3FXPhg.1lhdt10&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FS-US%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FTNT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T20:02:04Z",
+   "news_id": 138620525,
+   "headline": "Needham Analyst Commentary on Medtronic's Long-Term Financial Targets",
+   "url": "https://www.marketscreener.com/news/medtronic-likely-to-set-long-term-financial-targets-in-line-with-or-slightly-above-2020-levels-need-ce7851d3da8ff722",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MDT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T20:01:58Z",
+   "news_id": 138619323,
+   "headline": "Aeromexico Announces Boeing 787 Dreamliner Cabin Overhaul",
+   "url": "https://recommend.com/travel-interests/aeromexico-plans-first-premium-economy-cabin-for-its-787-fleet/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AERO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T20:01:58Z",
+   "news_id": 138619322,
+   "headline": "Aeromexico to Resume Mexico City-Caracas Route in April 2027",
+   "url": "https://www.aviacionline.com/english/commercial-aviation/latin-america-and-caribbean/mexico/aeromexico-returns-to-caracas-after-10-years-with-four-weekly-flights-from-april_a6b16dd24187bed94811b5316",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AERO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T20:01:51Z",
+   "news_id": 138619321,
+   "headline": "Meta Launches Muse AI Agent in the European Union",
+   "url": "https://www.moomoo.com/stock/META-US?chain_id=Name1K9-3FXPhg.1lhdifg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A107%2C%22f%22%3A%22www.moomoo.com%2Fetfs%2FUYG-US%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "META"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T20:01:50Z",
+   "news_id": 138619320,
+   "headline": "Goldman Sachs Global Institute Releases 'The AI Swing States' Report",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/goldman-sachs-says-ai-could-give-small-nations-more-influence/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T20:01:50Z",
+   "news_id": 138619319,
+   "headline": "Charles Schwab Releases Trading Activity Index for November 2026",
+   "url": "https://investingnews.com/schwab-trading-activity-index-stax-score-declines-sharply-in-november-amid-investor-caution/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SCHW"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T20:01:45Z",
+   "news_id": 138619318,
+   "headline": "National Petroleum Council Releases New Reports on Energy Systems",
+   "url": "https://www.prnewswire.com/news-releases/expert-panel-delivers-report-to-energy-secretary-wright-on-boosting-gas-storage-deliverability-and-expanding-produced-water-options-302959336.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "COP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T20:01:45Z",
+   "news_id": 138619317,
+   "headline": "Ryan Lance to Step Down as Chair of the National Petroleum Council",
+   "url": "https://www.prnewswire.com/news-releases/national-petroleum-council-announces-leadership-transition-mike-wirth-to-chair-the-council-as-ryan-lance-steps-down-302959115.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "COP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T20:01:41Z",
+   "news_id": 138619316,
+   "headline": "Citigroup Files Preliminary Terms for 10-Year Autocallable Notes",
+   "url": "https://www.quantisnow.com/insight/sec-form-fwp-filed-by-citigroup-inc-6818741",
+   "source": "fiscal.ai",
+   "symbols": [
+    "C"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T20:01:41Z",
+   "news_id": 138619315,
+   "headline": "General Dynamics Land Systems President Discusses Future Combat Vehicle Strategy",
+   "url": "https://www.dvidshub.net/news/580880/army-war-college-industry-day-strengthens-government-industry-collaboration",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T20:01:29Z",
+   "news_id": 138619313,
+   "headline": "UnitedHealthcare Wins Gold in 11th Annual Health Plan Monitor Awards",
+   "url": "https://www.globenewswire.com/news-release/2026/12/07/3416755/0/en/corporate-insight-announces-11th-annual-health-plan-monitor-awards-recognizing-leading-digital-member-experiences.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UNH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T20:01:29Z",
+   "news_id": 138619312,
+   "headline": "Pfizer to Supply Drugs for Relay Therapeutics' Phase 3 Breast Cancer Trial",
+   "url": "https://www.biospace.com/press-releases/relay-therapeutics-completes-fda-meeting-on-design-of-phase-3-trial-of-zovegalisib-triplet-combination-in-front-line-hr-her2-pi3k%CE%B1-mutated-breast-cancer",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PFE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T20:01:25Z",
+   "news_id": 138619311,
+   "headline": "RBC Global Asset Management (U.S.) Inc. Named to Best Places to Work List",
+   "url": "https://www.prnewswire.com/news-releases/rbc-global-asset-management-us-earns-best-place-to-work-recognition-for-fourth-straight-year-302958404.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RY"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -8932,15 +8936,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-05T18:22:15Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-05T18:37:15Z",
    "fetched": 0,
@@ -10731,10 +10726,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-07T20:07:14Z",
+   "fetched": 16,
+   "news": 15,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1697
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-07T19:52:27Z",
+ "updated_at": "2026-12-07T20:07:14Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -10747,10 +10751,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101941.5,
+  "equity": 101961.21,
   "cash": 71348.3,
   "last_equity": 102254.84080342199,
-  "buying_power": 371054.15
+  "buying_power": 371109.35
  },
  "pending": 0,
  "positions": [
@@ -10759,10 +10763,10 @@
    "crypto": false,
    "qty": 117.095194297,
    "avg_entry_price": 43.49,
-   "current_price": 43.825,
-   "market_value": 5131.69689,
-   "unrealized_pl": 39.22689,
-   "unrealized_plpc": 0.0077,
+   "current_price": 43.87,
+   "market_value": 5136.966174,
+   "unrealized_pl": 44.496174,
+   "unrealized_plpc": 0.00874,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -10770,10 +10774,10 @@
    "crypto": false,
    "qty": 516.154545454,
    "avg_entry_price": 9.9,
-   "current_price": 9.825,
-   "market_value": 5071.218409,
-   "unrealized_pl": -38.711591,
-   "unrealized_plpc": -0.00758,
+   "current_price": 9.88,
+   "market_value": 5099.606909,
+   "unrealized_pl": -10.323091,
+   "unrealized_plpc": -0.00202,
    "opened_at": "2026-12-07T15:37:15Z"
   },
   {
@@ -10781,10 +10785,10 @@
    "crypto": false,
    "qty": 8.356805277,
    "avg_entry_price": 609.38,
-   "current_price": 616.375,
-   "market_value": 5150.925853,
-   "unrealized_pl": 58.455853,
-   "unrealized_plpc": 0.01148,
+   "current_price": 616.02,
+   "market_value": 5147.959187,
+   "unrealized_pl": 55.489187,
+   "unrealized_plpc": 0.0109,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -10792,10 +10796,10 @@
    "crypto": false,
    "qty": 191.879050489,
    "avg_entry_price": 26.54,
-   "current_price": 26.465,
-   "market_value": 5078.079071,
-   "unrealized_pl": -14.390929,
-   "unrealized_plpc": -0.00283,
+   "current_price": 26.525,
+   "market_value": 5089.591814,
+   "unrealized_pl": -2.878186,
+   "unrealized_plpc": -0.00057,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -10803,10 +10807,10 @@
    "crypto": false,
    "qty": 158.053072625,
    "avg_entry_price": 32.22,
-   "current_price": 32.85,
-   "market_value": 5192.043436,
-   "unrealized_pl": 99.573436,
-   "unrealized_plpc": 0.01955,
+   "current_price": 32.7,
+   "market_value": 5168.335475,
+   "unrealized_pl": 75.865475,
+   "unrealized_plpc": 0.0149,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -10814,10 +10818,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 40.805,
-   "market_value": 4969.23329,
-   "unrealized_pl": -123.236742,
-   "unrealized_plpc": -0.0242,
+   "current_price": 40.815,
+   "market_value": 4970.45109,
+   "unrealized_pl": -122.018942,
+   "unrealized_plpc": -0.02396,
    "opened_at": "2026-12-03T14:37:18Z"
   }
  ]
