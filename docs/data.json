@@ -5151,53 +5151,13 @@
   {
    "t": "2026-12-07T21:52:16Z",
    "v": 102015.15
+  },
+  {
+   "t": "2026-12-07T22:07:18Z",
+   "v": 101992.72
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-07T13:02:19Z",
-   "news_id": 138242020,
-   "headline": "JPMorgan Adjusts Price Target on Honeywell International to $260 From $241",
-   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-honeywell-international-to-260-from-241-ce7851d3db8ef52c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HON"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T13:02:19Z",
-   "news_id": 138242019,
-   "headline": "Morgan Stanley Adjusts Dell Technologies Price Target",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-dell-technologies-price-target-to-435-from-408-ce7851d3da8af622",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DELL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T13:02:19Z",
-   "news_id": 138242018,
-   "headline": "RBC Capital Markets Increases Suncor Energy Price Target",
-   "url": "https://www.marketscreener.com/news/rbc-lifts-price-target-on-suncor-energy-to-ca-114-from-ca-110-keeps-outperform-rating-ce7851d3db81f521",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SU"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T13:02:19Z",
-   "news_id": 138242017,
-   "headline": "Dell Technologies Announces Updates to AI Data Platform",
-   "url": "https://www.varindia.com/news/dell-adds-nvidia-gpu-acceleration-and-ai-agent-access-controls-to-its-data-platform",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DELL"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-07T13:02:18Z",
    "news_id": 138242016,
@@ -8471,6 +8431,50 @@
     "LLY"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-07T22:02:21Z",
+   "news_id": 138767241,
+   "headline": "NatWest Group Publishes Prospectus for £40 Billion Euro Medium Term Note Programme",
+   "url": "https://tradersunion.com/news/institutions/show/4602207-natwest-40-billion-note-programme-prospectus/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NWG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T22:01:33Z",
+   "news_id": 138765977,
+   "headline": "Golar LNG CFO Granted 150,000 Share Options",
+   "url": "https://kalkinemedia.com/us/news/announcements/golar-lng-cfo-granted-150000-share-options-at-4065-exercise-price",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GLNG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T22:01:19Z",
+   "news_id": 138765974,
+   "headline": "Jefferies Maintains 'Buy' Rating on Diageo",
+   "url": "https://www.finanzen.ch/analyse/diageo-buy-1124907",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DEO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-07T22:01:11Z",
+   "news_id": 138765973,
+   "headline": "HSBC Acts as Custodian for CSOP Hang Seng Pioneer Technology Index ETF Secondary Listing in Malaysia",
+   "url": "https://www.sinchew.com.my/news/20261207/mysinchew/8166664",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HSBC"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -8946,15 +8950,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-05T20:22:27Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-05T20:37:16Z",
    "fetched": 0,
@@ -10745,10 +10740,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-07T22:07:18Z",
+   "fetched": 7,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 881
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-07T21:52:16Z",
+ "updated_at": "2026-12-07T22:07:18Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -10761,10 +10765,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102015.15,
+  "equity": 101992.72,
   "cash": 71348.3,
   "last_equity": 102254.84080342199,
-  "buying_power": 371260.39
+  "buying_power": 371197.57
  },
  "pending": 0,
  "positions": [
@@ -10773,10 +10777,10 @@
    "crypto": false,
    "qty": 117.095194297,
    "avg_entry_price": 43.49,
-   "current_price": 43.9,
-   "market_value": 5140.47903,
-   "unrealized_pl": 48.00903,
-   "unrealized_plpc": 0.00943,
+   "current_price": 43.75,
+   "market_value": 5122.91475,
+   "unrealized_pl": 30.44475,
+   "unrealized_plpc": 0.00598,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -10828,10 +10832,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 40.94,
-   "market_value": 4985.673592,
-   "unrealized_pl": -106.79644,
-   "unrealized_plpc": -0.02097,
+   "current_price": 40.9,
+   "market_value": 4980.802391,
+   "unrealized_pl": -111.667641,
+   "unrealized_plpc": -0.02193,
    "opened_at": "2026-12-03T14:37:18Z"
   }
  ]
