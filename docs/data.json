@@ -5231,194 +5231,13 @@
   {
    "t": "2026-12-08T02:52:14Z",
    "v": 102017.76
+  },
+  {
+   "t": "2026-12-08T03:07:19Z",
+   "v": 102017.76
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-07T14:32:14Z",
-   "news_id": 138291282,
-   "headline": "TD Cowen Adjusts Price Target on Mastercard",
-   "url": "https://www.marketscreener.com/news/td-cowen-adjusts-price-target-on-mastercard-to-781-from-726-ce7851d3da8afe21",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T15:01:25Z",
-   "news_id": 138315972,
-   "headline": "JPMorgan Adjusts BP Price Target",
-   "url": "https://www.finanzen.ch/analyse/bp-overweight-1124900",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T15:32:15Z",
-   "news_id": 138342381,
-   "headline": "Deutsche Bank Enters Enterprise Agreement with AlphaSense for AI-Powered Intelligence",
-   "url": "https://www.globenewswire.com/news-release/2026/12/07/3416257/0/en/alphasense-announces-enterprise-agreement-with-deutsche-bank-to-deliver-ai-powered-market-intelligence.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T15:32:15Z",
-   "news_id": 138342380,
-   "headline": "Deutsche Bank Research Downgrades LVMH to Hold",
-   "url": "https://www.marketscreener.com/news/deutsche-bank-research-downgrades-lvmh-to-hold-cuts-pt-ce7851d3da81f222",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T15:32:04Z",
-   "news_id": 138342378,
-   "headline": "Novartis Canada Announces Recipients of Annual Health Equity Initiative",
-   "url": "https://www.newswire.ca/fr/news-releases/faire-progresser-la-sante-des-femmes-novartis-canada-annonce-les-organismes-beneficiaires-de-son-initiative-d-equite-en-matiere-de-la-sante-2026-835594866.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NVS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T15:31:53Z",
-   "news_id": 138341514,
-   "headline": "eToro Group Ltd. Reports November 2026 Business Metrics",
-   "url": "https://www.globenewswire.com/news-release/2026/12/07/3416274/0/en/etoro-reports-selected-november-business-metrics.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ETOR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T15:31:50Z",
-   "news_id": 138341513,
-   "headline": "Diana Shipping Inc. Announces Time Charter Contract for m/v DSI Phoenix with Fednav International",
-   "url": "https://www.morningstar.com/news/globe-newswire/9890975/diana-shipping-inc-announces-time-charter-contract-for-mv-dsi-phoenix-with-fednav-international",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DSX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T15:31:46Z",
-   "news_id": 138341512,
-   "headline": "BrainsWay Receives FDA Clearance for Expanded Deep TMS Indications",
-   "url": "https://www.globenewswire.com/news-release/2026/12/07/3416371/17676/en/brainsway-announces-fda-clearance-expanding-deep-tms-indications-to-treat-major-depression-and-comorbid-ptsd-symptoms.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BWAY"
-   ],
-   "signals": [
-    {
-     "symbol": "BWAY",
-     "action": "buy",
-     "confidence": 0.92,
-     "impact": "medium",
-     "rationale": "La FDA aprobó una ampliación de indicaciones para el sistema Deep TMS de BrainsWay, lo que representa un catalizador concreto que probablemente impulse el precio en el corto plazo.",
-     "outcome": "Compra $5,110 · enviada"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-07T15:31:40Z",
-   "news_id": 138341510,
-   "headline": "Playtika Launches 'Fortune's Ultimate Slots' Following Rebrand",
-   "url": "https://www.globenewswire.com/news-release/2026/12/07/3416275/0/en/introducing-fortune-s-ultimate-slots-a-bold-new-look-and-brand-new-game-experience.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PLTK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T15:31:27Z",
-   "news_id": 138341505,
-   "headline": "AlphaValue Raises Price Target for L'Oréal",
-   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-l-oreal-alphavalue-alza-target-price-202612071500021171",
-   "source": "fiscal.ai",
-   "symbols": [
-    "OR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T15:31:26Z",
-   "news_id": 138341503,
-   "headline": "Novo Nordisk to Present New Rare Blood Disorder Data at ASH 2026",
-   "url": "https://www.prnewswire.com/news-releases/novo-to-present-new-data-on-etavopivat-in-sickle-cell-disease-and-denecimig-in-hemophilia-a-at-the-american-society-of-hematology-2026-meeting-302958391.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NVO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T15:31:21Z",
-   "news_id": 138341502,
-   "headline": "Lobbying Commissioner of Quebec Concludes Investigation into SAP Canada Inc.",
-   "url": "https://www.newswire.ca/fr/news-releases/saaqclic-lobbyisme-quebec-conclut-son-enquete-concernant-les-activites-de-sap-canada-inc--831995255.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SAP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T16:03:27Z",
-   "news_id": 138369327,
-   "headline": "Citigroup Maintains Buy Rating on Airbnb",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/airbnb-inc-citigroup-bleibt-bei-seiner-kaufempfehlung-ce7851d3da8cf525",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ABNB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T16:02:54Z",
-   "news_id": 138368431,
-   "headline": "UBS Adjusts Price Target on Franco-Nevada to $300 From $280, Keeps Buy Rating",
-   "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-franco-nevada-to-300-from-280-keeps-buy-rating-ce7851d3dd8ff324",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FNV"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T16:02:39Z",
-   "news_id": 138368430,
-   "headline": "Netwrix Integrates CrowdStrike Signals for AI Agent Security",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261207ny12965/netwrix-delivers-agentic-ai-security-with-1secure",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CRWD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T16:02:39Z",
-   "news_id": 138368429,
-   "headline": "Wedbush and Mizuho Securities Raise Price Targets on CrowdStrike",
-   "url": "https://www.marketscreener.com/news/wedbush-raises-price-target-on-crowdstrike-holdings-to-300-from-250-keeps-outperform-rating-ce7851d3da88f322",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CRWD"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-07T16:02:35Z",
    "news_id": 138368428,
@@ -8596,6 +8415,182 @@
     "MS"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-08T03:03:12Z",
+   "news_id": 138936174,
+   "headline": "S&P Global Revises Outlook on CPI Property Group to Negative",
+   "url": "https://www.marketscreener.com/news/s-p-global-revises-outlook-on-cpi-property-group-to-negative-rating-affirmed-ce7851d3dd8df622",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SPGI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T03:02:14Z",
+   "news_id": 138936122,
+   "headline": "Meta to Implement New Online Safety Measures for Teenagers in the UK",
+   "url": "https://www.marketscreener.com/news/meta-to-launch-anti-grooming-measures-on-facebook-instagram-in-uk-ce7851d3db88f224",
+   "source": "fiscal.ai",
+   "symbols": [
+    "META"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T03:02:10Z",
+   "news_id": 138936121,
+   "headline": "PTAB Conducts Oral Arguments in Regeneron Patent Case",
+   "url": "https://www.moomoo.com/stock/IBB-US?chain_id=Name1K9-3FXPhg.1lheejg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A107%2C%22f%22%3A%22www.moomoo.com%2Fetfs%2FIBB-US%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "REGN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T03:02:02Z",
+   "news_id": 138936120,
+   "headline": "Goldman Sachs Adjusts Price Target on Veeva Systems",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-veeva-systems-to-190-from-180-ce7851d3dd8dfe23",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T03:01:54Z",
+   "news_id": 138936071,
+   "headline": "Allstate CEO Confirms Intentional System Shutdown During Outage",
+   "url": "https://www.tokenpost.com/news/technology/70711",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ALL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T03:01:50Z",
+   "news_id": 138936070,
+   "headline": "UBS Maintains Buy Rating and Raises Price Target for Targa Resources",
+   "url": "https://www.moomoo.com/news/post/1006861861/ubs-maintains-targa-resources-trgpus-with-buy-rating-raises-target",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TRGP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T03:01:48Z",
+   "news_id": 138936069,
+   "headline": "Gajoen Tokyo Joins Hilton's LXR Hotels & Resorts Collection",
+   "url": "https://travelprnews.com/article/tokyos-historic-gajoen-opens-under-hiltons-lxr-brand-with-japanese-art-at-the-heart-of-the-stay/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HLT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T03:01:45Z",
+   "news_id": 138936068,
+   "headline": "Cadence Joins Rapidus Collaborative Open Rapid Ecosystem (CORE)",
+   "url": "https://www.prnewswire.com/news-releases/rapidus-expands-rapidus-core-ecosystem-for-advanced-semiconductor-development-and-mass-production-302959590.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CDNS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T03:01:41Z",
+   "news_id": 138936067,
+   "headline": "ICE Futures U.S. Files to Accept USDC Stablecoin as Margin",
+   "url": "https://www.moomoo.com/th/news/post/1006876066/nyse-owner-ice-turns-to-circle-s-usdc-for-futures",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ICE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T03:01:41Z",
+   "news_id": 138936066,
+   "headline": "FedEx Concludes 2026 'Protecting One Kilometer of A River Course' Program in China",
+   "url": "https://newsroom.fedex.com/news-archive",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FDX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T03:01:38Z",
+   "news_id": 138936065,
+   "headline": "Johnson & Johnson Innovation – JJDC, Inc. Co-Leads $95 Million Series B Financing for Georgiamune",
+   "url": "https://natlawreview.com/press-releases/georgiamune-announces-95-million-series-b-financing-advance-first-class",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JNJ"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T03:01:36Z",
+   "news_id": 138936064,
+   "headline": "StoneX Maintains Buy Rating for Texas Instruments",
+   "url": "https://www.moomoo.com/news/post/1006846092/stonex-maintains-texas-instruments-txnus-with-buy-rating-maintains-target",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TXN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T03:01:34Z",
+   "news_id": 138936063,
+   "headline": "Construction Resources Opens New Design Center in Charleston",
+   "url": "https://www.globenewswire.com/news-release/2026/12/07/3416614/0/en/construction-resources-opens-new-design-center-in-charleston.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T03:01:32Z",
+   "news_id": 138936062,
+   "headline": "Apple Releases Release Candidate Versions for iOS 27.3 and Related Software",
+   "url": "https://appleosophy.com/2026/12/07/apple-rolls-out-rc-versions-of-ios-27-3-watchos-27-3-macos-27-3-and-more/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AAPL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T03:01:27Z",
+   "news_id": 138936061,
+   "headline": "Bfore Research Report Identifies SEO Poisoning Network Utilizing Cloudflare Pages",
+   "url": "https://www.einpresswire.com/article/960719433/bfore-uncovers-500-000-domain-network-sending-kids-roblox-searches-to-adult-sites",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NET"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T03:01:21Z",
+   "news_id": 138936060,
+   "headline": "Philip Morris International Extends Revolving Credit Facilities",
+   "url": "https://www.nasdaq.com/articles/philip-morris-international-inc-extends-20-billion-and-eu15-billion-revolving-credit",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PM"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -9071,15 +9066,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-06T01:07:14Z",
-   "fetched": 3,
-   "news": 1,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 633
-  },
   {
    "t": "2026-12-06T01:22:14Z",
    "fetched": 0,
@@ -10870,10 +10856,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-08T03:07:19Z",
+   "fetched": 16,
+   "news": 16,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1731
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-08T02:52:14Z",
+ "updated_at": "2026-12-08T03:07:19Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
