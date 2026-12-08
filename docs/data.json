@@ -5511,51 +5511,13 @@
   {
    "t": "2026-12-08T20:22:15Z",
    "v": 102078.78
+  },
+  {
+   "t": "2026-12-08T20:37:28Z",
+   "v": 102164.72
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-08T12:32:47Z",
-   "news_id": 139038728,
-   "headline": "ManpowerGroup Releases Employment Outlook Survey for Q1 2027",
-   "url": "https://www.euro2day.gr/news/economy/article/2383763/agora-ergasias-poy-anoigoyn-theseis-poy-erhontai-p.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MAN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T12:32:45Z",
-   "news_id": 139038727,
-   "headline": "Ninth Circuit Rules Against California's Private Detention Ban in GEO Group Case",
-   "url": "https://immigration-analytics.com/library/geo-group-v-newsom-en-banc-ab32-private-detention-preliminary-injunction/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GEO"
-   ],
-   "signals": [
-    {
-     "symbol": "GEO",
-     "action": "buy",
-     "confidence": 0.78,
-     "impact": "low",
-     "rationale": "La decisión judicial que invalida la prohibición estatal a instalaciones privadas de detención es una victoria legal que podría mejorar brevemente el sentimiento hacia GEO.",
-     "outcome": "Ignorada: impacto bajo"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-08T12:32:42Z",
-   "news_id": 139038726,
-   "headline": "Carbon Mapper Awarded Colorado Contract Utilizing Planet Labs Satellite Data",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261208la14260/carbon-mapper-awarded-contract-to-help-colorado-accelerate-methane-mitigation",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PL"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-08T12:32:41Z",
    "news_id": 139038724,
@@ -8858,6 +8820,39 @@
     "AAPL"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-08T20:32:00Z",
+   "news_id": 139630370,
+   "headline": "Nubank Testing New Financial Products in Brazil",
+   "url": "https://www.marketscreener.com/news/nubank-testing-overdraft-consortium-and-pos-terminals-in-brazil-executive-says-ce7850dadd80f623",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NU"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T20:32:00Z",
+   "news_id": 139630369,
+   "headline": "Nu Holdings Ltd. Hosts First Investor Day on Fifth Anniversary of NYSE Listing",
+   "url": "https://nu.com/en/newsroom/company/five-years-after-our-nyse-debut-a-letter-to-our-investors",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NU"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T20:31:57Z",
+   "news_id": 139628727,
+   "headline": "Sigma Lithium Concludes Arbitration with LG Energy Solution",
+   "url": "https://www.newsfilecorp.com/release/327731/Sigma-Lithium-Prevails-Concludes-2024-Arbitration-with-LG-Energy-Solution-100-of-Production-Remains-Available-for-Offtake",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SGML"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -9433,15 +9428,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-06T18:07:16Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-06T18:22:17Z",
    "fetched": 0,
@@ -11232,10 +11218,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-08T20:37:28Z",
+   "fetched": 4,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 769
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-08T20:22:15Z",
+ "updated_at": "2026-12-08T20:37:28Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -11248,10 +11243,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102078.78,
+  "equity": 102164.72,
   "cash": 71381.69,
   "last_equity": 102046.08720613486,
-  "buying_power": 371478.62
+  "buying_power": 371719.25
  },
  "pending": 0,
  "positions": [
@@ -11260,10 +11255,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 290.455,
-   "market_value": 5120.934251,
-   "unrealized_pl": 26.534251,
-   "unrealized_plpc": 0.00521,
+   "current_price": 289.96,
+   "market_value": 5112.207039,
+   "unrealized_pl": 17.807039,
+   "unrealized_plpc": 0.0035,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11271,10 +11266,10 @@
    "crypto": false,
    "qty": 170.552393706,
    "avg_entry_price": 29.87,
-   "current_price": 29.97,
-   "market_value": 5111.455239,
-   "unrealized_pl": 17.055239,
-   "unrealized_plpc": 0.00335,
+   "current_price": 30.15,
+   "market_value": 5142.15467,
+   "unrealized_pl": 47.75467,
+   "unrealized_plpc": 0.00937,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11282,10 +11277,10 @@
    "crypto": false,
    "qty": 516.154545454,
    "avg_entry_price": 9.9,
-   "current_price": 9.66,
-   "market_value": 4986.052909,
-   "unrealized_pl": -123.877091,
-   "unrealized_plpc": -0.02424,
+   "current_price": 9.665,
+   "market_value": 4988.633682,
+   "unrealized_pl": -121.296318,
+   "unrealized_plpc": -0.02374,
    "opened_at": "2026-12-07T15:37:15Z"
   },
   {
@@ -11293,10 +11288,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 22.75,
-   "market_value": 5256.126984,
-   "unrealized_pl": 161.726984,
-   "unrealized_plpc": 0.03175,
+   "current_price": 22.885,
+   "market_value": 5287.317188,
+   "unrealized_pl": 192.917188,
+   "unrealized_plpc": 0.03787,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11304,10 +11299,10 @@
    "crypto": false,
    "qty": 6.919498546,
    "avg_entry_price": 736.238322,
-   "current_price": 736.81,
-   "market_value": 5098.355724,
-   "unrealized_pl": 3.955725,
-   "unrealized_plpc": 0.00078,
+   "current_price": 737.155,
+   "market_value": 5100.742951,
+   "unrealized_pl": 6.342952,
+   "unrealized_plpc": 0.00125,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11315,10 +11310,10 @@
    "crypto": false,
    "qty": 850.484140233,
    "avg_entry_price": 5.99,
-   "current_price": 6.025,
-   "market_value": 5124.166945,
-   "unrealized_pl": 29.766945,
-   "unrealized_plpc": 0.00584,
+   "current_price": 6.0577,
+   "market_value": 5151.977776,
+   "unrealized_pl": 57.577776,
+   "unrealized_plpc": 0.0113,
    "opened_at": "2026-12-08T14:37:25Z"
   }
  ]
