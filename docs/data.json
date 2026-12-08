@@ -5359,53 +5359,13 @@
   {
    "t": "2026-12-08T10:52:13Z",
    "v": 102045.79
+  },
+  {
+   "t": "2026-12-08T11:07:18Z",
+   "v": 102047.01
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-07T17:01:24Z",
-   "news_id": 138423303,
-   "headline": "Heidelberg Materials North America Surpasses 10 Million Tons of Coal Ash Beneficiation",
-   "url": "https://www.globenewswire.com/news-release/2026/12/07/3416357/0/en/heidelberg-materials-surpasses-10-million-tons-of-harvested-coal-ash-beneficiated-into-high-quality-scms-for-concrete.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HEI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T17:01:24Z",
-   "news_id": 138423302,
-   "headline": "Food Lion Opens New Store in Wren, South Carolina",
-   "url": "https://www.globenewswire.com/news-release/2026/12/07/3416367/0/en/food-lion-opens-new-store-in-easley-s-c-on-dec-9.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T17:01:21Z",
-   "news_id": 138423299,
-   "headline": "Erste Bank Polska S.A. Receives Notification of Share Transactions by Person Closely Associated with Management",
-   "url": "https://pap-mediaroom.pl/biznes-i-finanse/erste-bank-polska-sa-442026-informacja-o-transakcjach-osoby-blisko-zwiazanej-z",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EBS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T17:32:31Z",
-   "news_id": 138454814,
-   "headline": "JPMorgan Maintains Neutral Rating on Trane Technologies",
-   "url": "https://ch.marketscreener.com/boerse-nachrichten/trane-technologies-plc-jpmorgan-chase-bekraeftigt-seine-neutrale-bewertung-ce7851d3db80f221",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TT"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-07T17:32:27Z",
    "news_id": 138454813,
@@ -8715,6 +8675,50 @@
     "BZ"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-08T11:01:43Z",
+   "news_id": 139005619,
+   "headline": "Sarantis Group acquires Baba brand from Unilever in Hungary",
+   "url": "https://www.euro2day.gr/news/economy/124/list.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T11:01:36Z",
+   "news_id": 139005617,
+   "headline": "Diageo Launches Guinness Mini Kegs for Pre-Order in the UK",
+   "url": "https://www.agronews.gr/branding/232370/varelisia-guinness-sto-spiti-fernei-i-diageo/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DEO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T11:01:33Z",
+   "news_id": 139005616,
+   "headline": "Infosys and TITAN Group Announce Strategic Partnership",
+   "url": "https://www.prnewswire.com/news-releases/business-technology-latest-news/computer-software-list/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "INFY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T11:01:29Z",
+   "news_id": 139005615,
+   "headline": "HSBC Chief Multi-Asset Strategist Forecasts U.S. Stock Rebound",
+   "url": "https://www.moomoo.com/news/post/1006960303/two-thirds-of-the-decline-originated-from-chip-giants-analysts",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HSBC"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -9190,15 +9194,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-06T08:52:13Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-06T09:07:15Z",
    "fetched": 11,
@@ -10989,10 +10984,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-08T11:07:18Z",
+   "fetched": 6,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 836
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-08T10:52:13Z",
+ "updated_at": "2026-12-08T11:07:18Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -11005,10 +11009,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102045.79,
+  "equity": 102047.01,
   "cash": 71347.76,
   "last_equity": 102046.08720613486,
-  "buying_power": 371345.52
+  "buying_power": 371348.93
  },
  "pending": 4,
  "positions": [
@@ -11072,10 +11076,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 41.05,
-   "market_value": 4999.069393,
-   "unrealized_pl": -93.400639,
-   "unrealized_plpc": -0.01834,
+   "current_price": 41.06,
+   "market_value": 5000.287193,
+   "unrealized_pl": -92.182839,
+   "unrealized_plpc": -0.0181,
    "opened_at": "2026-12-03T14:37:18Z"
   }
  ]
