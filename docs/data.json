@@ -5495,20 +5495,13 @@
   {
    "t": "2026-12-08T19:22:16Z",
    "v": 102014.27
+  },
+  {
+   "t": "2026-12-08T19:37:16Z",
+   "v": 102028.52
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-08T12:33:05Z",
-   "news_id": 139039242,
-   "headline": "Biohaven Director John Yetimoglu Reports Open-Market Share Purchase",
-   "url": "https://www.streetinsider.com/SEC+Filings/Form+4+Biohaven+Ltd.+For%3A+Dec+07+Filed+by%3A+Yetimoglu+John/27447755.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BHVN"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-08T12:33:04Z",
    "news_id": 139039240,
@@ -8851,6 +8844,17 @@
     "LASR"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-08T19:32:01Z",
+   "news_id": 139532336,
+   "headline": "Brazil Regulator Authorizes Petrobras to Resume Operations at P-77 Platform",
+   "url": "https://www.marketscreener.com/news/brazil-regulator-authorizes-petrobras-to-resume-operations-in-p-77-platform-ce7850dadd8bf220",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PBR.A"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -9426,15 +9430,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-06T17:07:16Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-06T17:22:17Z",
    "fetched": 0,
@@ -11225,10 +11220,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-08T19:37:16Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 622
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-08T19:22:16Z",
+ "updated_at": "2026-12-08T19:37:16Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -11241,10 +11245,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102014.27,
+  "equity": 102028.52,
   "cash": 71381.69,
   "last_equity": 102046.08720613486,
-  "buying_power": 371297.98
+  "buying_power": 371337.9
  },
  "pending": 0,
  "positions": [
@@ -11253,10 +11257,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 290.88,
-   "market_value": 5128.427313,
-   "unrealized_pl": 34.027313,
-   "unrealized_plpc": 0.00668,
+   "current_price": 291.265,
+   "market_value": 5135.215144,
+   "unrealized_pl": 40.815144,
+   "unrealized_plpc": 0.00801,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11264,10 +11268,10 @@
    "crypto": false,
    "qty": 170.552393706,
    "avg_entry_price": 29.87,
-   "current_price": 29.85,
-   "market_value": 5090.988952,
-   "unrealized_pl": -3.411048,
-   "unrealized_plpc": -0.00067,
+   "current_price": 29.87,
+   "market_value": 5094.4,
+   "unrealized_pl": 0.0,
+   "unrealized_plpc": 0.0,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11275,10 +11279,10 @@
    "crypto": false,
    "qty": 516.154545454,
    "avg_entry_price": 9.9,
-   "current_price": 9.635,
-   "market_value": 4973.149045,
-   "unrealized_pl": -136.780955,
-   "unrealized_plpc": -0.02677,
+   "current_price": 9.66,
+   "market_value": 4986.052909,
+   "unrealized_pl": -123.877091,
+   "unrealized_plpc": -0.02424,
    "opened_at": "2026-12-07T15:37:15Z"
   },
   {
@@ -11286,10 +11290,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 22.455,
-   "market_value": 5187.970612,
-   "unrealized_pl": 93.570612,
-   "unrealized_plpc": 0.01837,
+   "current_price": 22.535,
+   "market_value": 5206.453696,
+   "unrealized_pl": 112.053696,
+   "unrealized_plpc": 0.022,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11297,10 +11301,10 @@
    "crypto": false,
    "qty": 6.919498546,
    "avg_entry_price": 736.238322,
-   "current_price": 736.16,
-   "market_value": 5093.85805,
-   "unrealized_pl": -0.541949,
-   "unrealized_plpc": -0.00011,
+   "current_price": 736.77,
+   "market_value": 5098.078944,
+   "unrealized_pl": 3.678945,
+   "unrealized_plpc": 0.00072,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11308,10 +11312,10 @@
    "crypto": false,
    "qty": 850.484140233,
    "avg_entry_price": 5.99,
-   "current_price": 6.065,
-   "market_value": 5158.186311,
-   "unrealized_pl": 63.786311,
-   "unrealized_plpc": 0.01252,
+   "current_price": 6.0279,
+   "market_value": 5126.633349,
+   "unrealized_pl": 32.233349,
+   "unrealized_plpc": 0.00633,
    "opened_at": "2026-12-08T14:37:25Z"
   }
  ]
