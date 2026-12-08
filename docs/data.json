@@ -5399,80 +5399,13 @@
   {
    "t": "2026-12-08T13:22:19Z",
    "v": 102005.0
+  },
+  {
+   "t": "2026-12-08T13:37:20Z",
+   "v": 102018.92
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-07T22:32:29Z",
-   "news_id": 138805257,
-   "headline": "Pacific Biosciences of California Names Brian Donnelly Chief Business Officer and Neil Ward Global Sales Chief",
-   "url": "https://www.marketscreener.com/news/pacific-biosciences-of-california-names-brian-donnelly-chief-business-officer-neil-ward-global-sale-ce7851d3df8ff726",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PACB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T22:32:28Z",
-   "news_id": 138805256,
-   "headline": "BitGo Launches Monad Staking Service for Institutional Clients",
-   "url": "https://en.bloomingbit.io/feed/news/126098",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BTGO"
-   ],
-   "signals": [
-    {
-     "symbol": "BTGO",
-     "action": "buy",
-     "confidence": 0.7,
-     "impact": "medium",
-     "rationale": "Lanzamiento del servicio de staking para Monad atrae a clientes institucionales y puede impulsar la demanda del token.",
-     "outcome": "Ignorada: confianza 70% < 75%"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-07T22:32:24Z",
-   "news_id": 138805254,
-   "headline": "Barrington Raises Price Target on Deluxe to $37 From $31",
-   "url": "https://www.marketscreener.com/news/barrington-raises-price-target-on-deluxe-to-37-from-31-keeps-outperform-rating-ce7851d3da8bf022",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DLX"
-   ],
-   "signals": [
-    {
-     "symbol": "DLX",
-     "action": "buy",
-     "confidence": 0.8,
-     "impact": "medium",
-     "rationale": "Aumento del objetivo de precio a $37 desde $31 indica expectativa de mejor desempeño para Deluxe.",
-     "outcome": "En cola: mercado cerrado"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-07T22:32:21Z",
-   "news_id": 138805252,
-   "headline": "UBS Adjusts Price Target on Franco-Nevada to $300 From $280",
-   "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-franco-nevada-to-300-from-280-keeps-buy-rating-ce7851d3dd8ff324",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FNV"
-   ],
-   "signals": [
-    {
-     "symbol": "FNV",
-     "action": "buy",
-     "confidence": 0.8,
-     "impact": "medium",
-     "rationale": "UBS eleva el objetivo de precio a $300, reforzando una visión alcista para Franco‑Nevada.",
-     "outcome": "En cola: mercado cerrado"
-    }
-   ]
-  },
   {
    "t": "2026-12-07T22:32:19Z",
    "news_id": 138805251,
@@ -8818,6 +8751,59 @@
     "FDX"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-08T13:32:21Z",
+   "news_id": 139073930,
+   "headline": "OMA Reports November 2026 Passenger Traffic Results",
+   "url": "https://www.streetinsider.com/SEC+Filings/Form+6-K+Central+North+Airport+For%3A+Dec+08/27447944.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "OMAB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T13:31:35Z",
+   "news_id": 139073277,
+   "headline": "DHT Holdings Completes Acquisition of Ten VLCC Newbuilds",
+   "url": "https://www.streetinsider.com/Corporate+News/DHT+Holdings+acquires+10+VLCC+newbuildings+in+share-based+deal/27447709.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DHT"
+   ],
+   "signals": [
+    {
+     "symbol": "DHT",
+     "action": "buy",
+     "confidence": 0.78,
+     "impact": "medium",
+     "rationale": "La finalización de la adquisición de diez VLCC nuevos representa un aumento significativo de la capacidad de transporte, lo que debería mejorar los ingresos de DHT en el corto plazo.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-08T13:31:25Z",
+   "news_id": 139073275,
+   "headline": "Arch Capital Group Names Allan Voltz President and CEO of Arch U.S. Mortgage",
+   "url": "https://insurancenewsnet.com/oarticle/arch-capital-group-names-allan-voltz-president-and-ceo-of-arch-u-s-mortgage",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ACGL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T13:31:23Z",
+   "news_id": 139073274,
+   "headline": "Emvolon and Vista Energy Announce Partnership for Gas-to-Methanol Projects in Argentina",
+   "url": "https://www.globenewswire.com/news-release/2026/12/08/3417174/0/en/emvolon-and-vista-energy-s-vx-ventures-sign-agreement-to-explore-gas-to-methanol-projects-in-argentina.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VIST"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -9293,15 +9279,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-06T11:07:15Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-06T11:22:18Z",
    "fetched": 0,
@@ -11092,10 +11069,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-08T13:37:20Z",
+   "fetched": 5,
+   "news": 4,
+   "signals": 1,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1038
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-08T13:22:19Z",
+ "updated_at": "2026-12-08T13:37:20Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -11108,12 +11094,12 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102005.0,
+  "equity": 102018.92,
   "cash": 71347.76,
   "last_equity": 102046.08720613486,
-  "buying_power": 371231.31
+  "buying_power": 371270.29
  },
- "pending": 10,
+ "pending": 11,
  "positions": [
   {
    "symbol": "BSX",
@@ -11142,10 +11128,10 @@
    "crypto": false,
    "qty": 8.356805277,
    "avg_entry_price": 609.38,
-   "current_price": 618.0,
-   "market_value": 5164.505661,
-   "unrealized_pl": 72.035661,
-   "unrealized_plpc": 0.01415,
+   "current_price": 618.5,
+   "market_value": 5168.684064,
+   "unrealized_pl": 76.214064,
+   "unrealized_plpc": 0.01497,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -11175,10 +11161,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 40.77,
-   "market_value": 4964.97099,
-   "unrealized_pl": -127.499042,
-   "unrealized_plpc": -0.02504,
+   "current_price": 40.85,
+   "market_value": 4974.713391,
+   "unrealized_pl": -117.756641,
+   "unrealized_plpc": -0.02312,
    "opened_at": "2026-12-03T14:37:18Z"
   }
  ]

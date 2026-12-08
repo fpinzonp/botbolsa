@@ -1,11 +1,6 @@
 {
- "news_cursor": "2026-12-08T13:03:21Z",
+ "news_cursor": "2026-12-08T13:32:21Z",
  "seen_ids": [
-  138186410,
-  138189728,
-  138189608,
-  138189607,
-  138189606,
   138189605,
   138189489,
   138189488,
@@ -2000,7 +1995,12 @@
   139053815,
   139053814,
   139053813,
-  139053812
+  139053812,
+  139073930,
+  139073277,
+  139073276,
+  139073275,
+  139073274
  ],
  "opened_at": {
   "LMT": "2026-12-03T14:37:18Z",
@@ -2329,6 +2329,38 @@
    },
    "t": "2026-12-08T13:07:16Z",
    "ref_price": 40.93
+  },
+  {
+   "news_id": 139073277,
+   "symbol": "DHT",
+   "action": "buy",
+   "confidence": 0.78,
+   "impact": "medium",
+   "rationale": "La finalización de la adquisición de diez VLCC nuevos representa un aumento significativo de la capacidad de transporte, lo que debería mejorar los ingresos de DHT en el corto plazo.",
+   "asset": {
+    "id": "81300a51-3264-4158-a483-59db108ea2d8",
+    "class": "us_equity",
+    "exchange": "NYSE",
+    "symbol": "DHT",
+    "name": "DHT HOLDINGS, INC.",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-08T13:37:20Z",
+   "ref_price": 22.91
   }
  ]
 }
