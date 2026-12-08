@@ -1,20 +1,6 @@
 {
- "news_cursor": "2026-12-08T11:32:54Z",
+ "news_cursor": "2026-12-08T12:02:11Z",
  "seen_ids": [
-  137886749,
-  137886748,
-  137886747,
-  137886746,
-  137886745,
-  137886744,
-  137886743,
-  137886742,
-  137886741,
-  137886740,
-  137886739,
-  137886738,
-  137886737,
-  137886736,
   137886735,
   138002490,
   138002553,
@@ -2000,7 +1986,21 @@
   139015553,
   139015552,
   139015551,
-  139015550
+  139015550,
+  139027064,
+  139027063,
+  139027062,
+  139026680,
+  139026679,
+  139026678,
+  139026677,
+  139026676,
+  139026675,
+  139026674,
+  139026673,
+  139026672,
+  139026671,
+  139026670
  ],
  "opened_at": {
   "LMT": "2026-12-03T14:37:18Z",
@@ -2201,6 +2201,38 @@
    },
    "t": "2026-12-08T11:37:16Z",
    "ref_price": 289.54
+  },
+  {
+   "news_id": 139026672,
+   "symbol": "ESLT",
+   "action": "buy",
+   "confidence": 0.78,
+   "impact": "medium",
+   "rationale": "Elbit Systems obtuvo contratos tácticos por $150 M, un catalizador concreto que supera expectativas y debería impulsar su precio en el corto plazo.",
+   "asset": {
+    "id": "1b0cfd63-32bc-4e81-931d-bf3c1b9ebd48",
+    "class": "us_equity",
+    "exchange": "NASDAQ",
+    "symbol": "ESLT",
+    "name": "Elbit Systems Ltd. Ordinary Shares",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": false,
+    "easy_to_borrow": false,
+    "borrow_status": "hard_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-08T12:07:15Z",
+   "ref_price": 720.355
   }
  ]
 }

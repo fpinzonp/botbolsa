@@ -5375,53 +5375,13 @@
   {
    "t": "2026-12-08T11:52:19Z",
    "v": 101995.49
+  },
+  {
+   "t": "2026-12-08T12:07:15Z",
+   "v": 102005.3
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-07T19:02:23Z",
-   "news_id": 138549227,
-   "headline": "BMO Capital Adjusts HCA Healthcare Price Target to $535 From $495",
-   "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-hca-healthcare-price-target-to-535-from-495-ce7851d3dc89fe23",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HCA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T19:02:23Z",
-   "news_id": 138549226,
-   "headline": "BofA Securities Adjusts TELUS Price Target to $10, Maintains Underperform Rating",
-   "url": "https://www.moomoo.com/stock/T-CA?chain_id=Name1K9-3FXPhg.1lhdpgg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FBNS-CA%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "T"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T19:02:23Z",
-   "news_id": 138549225,
-   "headline": "Canada Life Assurance Co. Reduces Position in Kimco Realty",
-   "url": "https://insurancenewsnet.com/oarticle/kimco-realty-corporation-kim-stock-canada-life-assurance-co-trims-position",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KIM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T19:02:23Z",
-   "news_id": 138549224,
-   "headline": "FIL Limited Reports Change in Beneficial Ownership of Ero Copper Corp.",
-   "url": "https://kalkinemedia.com/us/news/announcements/fil-limited-and-affiliates-reveal-28-stake-in-ero-copper-corp-in-latest-sec-filing",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ERO"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-07T19:02:22Z",
    "news_id": 138549222,
@@ -8749,6 +8709,59 @@
     "MSFT"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-08T12:01:50Z",
+   "news_id": 139026679,
+   "headline": "Northern Star Resources Rejects Gold Fields' $25 Billion Takeover Bid",
+   "url": "https://www.marketscreener.com/news/gold-fields-s-sweetened-offer-for-northern-star-resources-gets-rejected-ce7850dad989f12d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GFI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T12:01:43Z",
+   "news_id": 139026676,
+   "headline": "Atlas Lithium Completes Detailed Engineering and Early Works at Its Neves Lithium Project",
+   "url": "https://www.newsfilecorp.com/release/327418/Atlas-Lithium-Completes-Detailed-Engineering-and-Early-Works-at-Its-Fully-Permitted-Neves-Lithium-Project",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ATLX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T12:01:43Z",
+   "news_id": 139026675,
+   "headline": "Edenor and Edesur Present Summer Operational Plans to ENReGE",
+   "url": "https://editorialrn.com.ar/edenor-y-edesur-presentaron-sus-planes-para-afrontar-el-verano-preven-record-de-demanda-electrica-de-32-000-mw/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EDN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T12:01:34Z",
+   "news_id": 139026672,
+   "headline": "Elbit Systems Awarded $150 Million Tactical Communications Contracts",
+   "url": "https://www.prnewswire.com/news-releases/heavy-industry-manufacturing-latest-news/heavy-industry-manufacturing-latest-news-list/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ESLT"
+   ],
+   "signals": [
+    {
+     "symbol": "ESLT",
+     "action": "buy",
+     "confidence": 0.78,
+     "impact": "medium",
+     "rationale": "Elbit Systems obtuvo contratos tácticos por $150 M, un catalizador concreto que supera expectativas y debería impulsar su precio en el corto plazo.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
   }
  ],
  "trades": [
@@ -9224,15 +9237,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-06T09:52:26Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-06T10:07:15Z",
    "fetched": 0,
@@ -11023,10 +11027,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-08T12:07:15Z",
+   "fetched": 14,
+   "news": 4,
+   "signals": 1,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1081
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-08T11:52:19Z",
+ "updated_at": "2026-12-08T12:07:15Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -11039,22 +11052,22 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101995.49,
+  "equity": 102005.3,
   "cash": 71347.76,
   "last_equity": 102046.08720613486,
-  "buying_power": 371204.68
+  "buying_power": 371232.16
  },
- "pending": 6,
+ "pending": 7,
  "positions": [
   {
    "symbol": "BSX",
    "crypto": false,
    "qty": 117.095194297,
    "avg_entry_price": 43.49,
-   "current_price": 44.0,
-   "market_value": 5152.188549,
-   "unrealized_pl": 59.718549,
-   "unrealized_plpc": 0.01173,
+   "current_price": 44.115,
+   "market_value": 5165.654496,
+   "unrealized_pl": 73.184496,
+   "unrealized_plpc": 0.01437,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -11106,10 +11119,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 40.95,
-   "market_value": 4986.891392,
-   "unrealized_pl": -105.57864,
-   "unrealized_plpc": -0.02073,
+   "current_price": 40.92,
+   "market_value": 4983.237991,
+   "unrealized_pl": -109.232041,
+   "unrealized_plpc": -0.02145,
    "opened_at": "2026-12-03T14:37:18Z"
   }
  ]
