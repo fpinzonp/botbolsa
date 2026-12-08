@@ -5387,31 +5387,13 @@
   {
    "t": "2026-12-08T12:37:15Z",
    "v": 102011.65
+  },
+  {
+   "t": "2026-12-08T12:52:18Z",
+   "v": 102039.87
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-07T21:32:15Z",
-   "news_id": 138729545,
-   "headline": "Scotiabank Acts as Joint Lead Bookrunner for Apotex Health Corp. Secondary Offering",
-   "url": "https://www.newswire.ca/news-releases/apotex-health-corp-announces-approximately-653-million-bought-deal-secondary-offering-and-concurrent-block-trade-816189613.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BNS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T21:32:12Z",
-   "news_id": 138729544,
-   "headline": "Booking Holdings Inc. Files SEC Form 8-A12B",
-   "url": "https://quantisnow.com/insight/sec-form-8-a12b-filed-by-booking-holdings-inc-6818919",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BKNG"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-07T21:32:08Z",
    "news_id": 138729543,
@@ -8806,6 +8788,28 @@
     "BRC"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-08T12:49:05Z",
+   "news_id": 139047559,
+   "headline": "Goldman Sachs and Stifel Adjust Price Targets for Carnival Corporation",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-carnival-to-35-from-32-ce7850dad88ff626",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CCL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T12:48:59Z",
+   "news_id": 139047558,
+   "headline": "Broadridge Raises Fiscal Year 2027 Guidance and Sets Three-Year Growth Objectives",
+   "url": "https://www.streetinsider.com/Corporate+News/Broadridge+raises+FY2027+guidance%2C+sets+3-year+growth+targets/27447885.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BR"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -9281,15 +9285,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-06T10:37:14Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-06T10:52:18Z",
    "fetched": 0,
@@ -11080,10 +11075,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 4638
+  },
+  {
+   "t": "2026-12-08T12:52:18Z",
+   "fetched": 2,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 709
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-08T12:37:15Z",
+ "updated_at": "2026-12-08T12:52:18Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -11096,10 +11100,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102011.65,
+  "equity": 102039.87,
   "cash": 71347.76,
   "last_equity": 102046.08720613486,
-  "buying_power": 371249.92
+  "buying_power": 371328.95
  },
  "pending": 9,
  "positions": [
@@ -11108,10 +11112,10 @@
    "crypto": false,
    "qty": 117.095194297,
    "avg_entry_price": 43.49,
-   "current_price": 44.3,
-   "market_value": 5187.317107,
-   "unrealized_pl": 94.847107,
-   "unrealized_plpc": 0.01862,
+   "current_price": 44.2,
+   "market_value": 5175.607588,
+   "unrealized_pl": 83.137588,
+   "unrealized_plpc": 0.01633,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -11130,10 +11134,10 @@
    "crypto": false,
    "qty": 8.356805277,
    "avg_entry_price": 609.38,
-   "current_price": 613.5155,
-   "market_value": 5127.029568,
-   "unrealized_pl": 34.559568,
-   "unrealized_plpc": 0.00679,
+   "current_price": 618.44,
+   "market_value": 5168.182656,
+   "unrealized_pl": 75.712656,
+   "unrealized_plpc": 0.01487,
    "opened_at": "2026-12-03T14:37:18Z"
   },
   {
@@ -11163,10 +11167,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 40.94,
-   "market_value": 4985.673592,
-   "unrealized_pl": -106.79644,
-   "unrealized_plpc": -0.02097,
+   "current_price": 40.93,
+   "market_value": 4984.455791,
+   "unrealized_pl": -108.014241,
+   "unrealized_plpc": -0.02121,
    "opened_at": "2026-12-03T14:37:18Z"
   }
  ]
