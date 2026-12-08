@@ -5463,64 +5463,13 @@
   {
    "t": "2026-12-08T17:22:16Z",
    "v": 101742.84
+  },
+  {
+   "t": "2026-12-08T17:37:17Z",
+   "v": 101748.42
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-08T11:01:29Z",
-   "news_id": 139005615,
-   "headline": "HSBC Chief Multi-Asset Strategist Forecasts U.S. Stock Rebound",
-   "url": "https://www.moomoo.com/news/post/1006960303/two-thirds-of-the-decline-originated-from-chip-giants-analysts",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HSBC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T11:32:54Z",
-   "news_id": 139015939,
-   "headline": "HPE to Host Annual 'Discover More' Event in Mumbai",
-   "url": "https://www.varindia.com/news/hpe-discover-more-mumbai-2026-to-highlight-the-future-of-agentic-enterprise",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HPE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T11:32:51Z",
-   "news_id": 139015938,
-   "headline": "Wells Fargo Adjusts Price Target on Bank of America to $58 From $64",
-   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-bank-of-america-to-58-from-64-ce7850dad889f521",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BAC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T11:32:46Z",
-   "news_id": 139015937,
-   "headline": "Salesforce Collaborates with AICTE to Upskill Students",
-   "url": "https://www.varindia.com/news/the-future-belongs-to-those-who-collaborate-and-grow-together-",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CRM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T11:32:46Z",
-   "news_id": 139015936,
-   "headline": "Daiwa Securities Adjusts Price Target on Salesforce",
-   "url": "https://www.marketscreener.com/news/daiwa-securities-adjusts-price-target-on-salesforce-to-263-from-315-ce7850dad889f62d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CRM"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-08T11:32:42Z",
    "news_id": 139015935,
@@ -8846,6 +8795,61 @@
     "MT"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-08T17:33:06Z",
+   "news_id": 139354735,
+   "headline": "VTEX Appoints Luiza Lavini Cano as President of Conversational AI Platform in Brazil",
+   "url": "https://medium.com/@roanmonteiro/ai-tech-radar-dec-7-c5f70f741e80",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VTEX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T17:32:28Z",
+   "news_id": 139353307,
+   "headline": "Mizuho Initiates Coverage of GH Research with Outperform Rating",
+   "url": "https://www.marketscreener.com/news/mizuho-initiates-gh-research-at-outperform-with-42-price-target-ce7850dad98ef427",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GHRS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T17:32:22Z",
+   "news_id": 139353302,
+   "headline": "Rezolve AI Reports 2026 Year-to-Date Operational Metrics",
+   "url": "https://www.globenewswire.com/news-release/2026/12/08/3417340/0/en/rezolve-ai-powered-193-billion-in-customer-gmv-128-million-orders-and-19-billion-searches-in-2026-to-date.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RZLV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T17:32:11Z",
+   "news_id": 139353301,
+   "headline": "Ecora Royalties PLC Notes Positive Pre-Feasibility Study Results for Phalaborwa Rare Earths Project",
+   "url": "https://www.newswire.com/newsroom/en/metals-and-mining/ecora-royalties-plc-announces-phalaborwa-pre-feasibility-study-1550589",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ECOR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T17:31:38Z",
+   "news_id": 139351878,
+   "headline": "GSK and University of Oxford Announce $130 Million Research Partnership",
+   "url": "https://www.marketscreener.com/news/gsk-oxford-university-strike-130-million-drug-research-partnership-ce7850dadd88ff26",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GSK"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -9421,15 +9425,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-06T15:07:15Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-06T15:22:15Z",
    "fetched": 0,
@@ -11220,10 +11215,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-08T17:37:17Z",
+   "fetched": 26,
+   "news": 5,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 950
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-08T17:22:16Z",
+ "updated_at": "2026-12-08T17:37:17Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -11236,10 +11240,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101742.84,
+  "equity": 101748.42,
   "cash": 71381.69,
   "last_equity": 102046.08720613486,
-  "buying_power": 366506.69
+  "buying_power": 366515.51
  },
  "pending": 0,
  "positions": [
@@ -11248,10 +11252,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 290.6225,
-   "market_value": 5123.887399,
-   "unrealized_pl": 29.487399,
-   "unrealized_plpc": 0.00579,
+   "current_price": 289.93,
+   "market_value": 5111.678117,
+   "unrealized_pl": 17.278117,
+   "unrealized_plpc": 0.00339,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11270,10 +11274,10 @@
    "crypto": false,
    "qty": 516.154545454,
    "avg_entry_price": 9.9,
-   "current_price": 9.6,
-   "market_value": 4955.083636,
-   "unrealized_pl": -154.846364,
-   "unrealized_plpc": -0.0303,
+   "current_price": 9.595,
+   "market_value": 4952.502864,
+   "unrealized_pl": -157.427136,
+   "unrealized_plpc": -0.03081,
    "opened_at": "2026-12-07T15:37:15Z"
   },
   {
@@ -11281,10 +11285,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 22.15,
-   "market_value": 5117.503855,
-   "unrealized_pl": 23.103855,
-   "unrealized_plpc": 0.00454,
+   "current_price": 22.175,
+   "market_value": 5123.279819,
+   "unrealized_pl": 28.879819,
+   "unrealized_plpc": 0.00567,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11292,10 +11296,10 @@
    "crypto": false,
    "qty": 6.919498546,
    "avg_entry_price": 736.238322,
-   "current_price": 734.0,
-   "market_value": 5078.911933,
-   "unrealized_pl": -15.488066,
-   "unrealized_plpc": -0.00304,
+   "current_price": 734.88,
+   "market_value": 5085.001091,
+   "unrealized_pl": -9.398908,
+   "unrealized_plpc": -0.00184,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11303,10 +11307,10 @@
    "crypto": false,
    "qty": 850.484140233,
    "avg_entry_price": 5.99,
-   "current_price": 5.925,
-   "market_value": 5039.118531,
-   "unrealized_pl": -55.281469,
-   "unrealized_plpc": -0.01085,
+   "current_price": 5.935,
+   "market_value": 5047.623372,
+   "unrealized_pl": -46.776628,
+   "unrealized_plpc": -0.00918,
    "opened_at": "2026-12-08T14:37:25Z"
   }
  ]
