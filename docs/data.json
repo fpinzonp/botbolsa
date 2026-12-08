@@ -5559,20 +5559,13 @@
   {
    "t": "2026-12-08T23:22:18Z",
    "v": 102205.84
+  },
+  {
+   "t": "2026-12-08T23:37:16Z",
+   "v": 102192.34
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-08T14:33:19Z",
-   "news_id": 139124567,
-   "headline": "Intuit Expands Anthropic Partnership with QuickBooks Integration in Claude",
-   "url": "https://www.marketscreener.com/news/intuit-expands-anthropic-partnership-with-quickbooks-integration-in-claude-ce7850dadb8cf725",
-   "source": "fiscal.ai",
-   "symbols": [
-    "INTU"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-08T14:33:19Z",
    "news_id": 139124566,
@@ -8897,6 +8890,17 @@
     "MTN"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-08T23:31:44Z",
+   "news_id": 139944812,
+   "headline": "Volaris Increases Charlotte-Guadalajara Flight Frequency for Holiday Season",
+   "url": "https://travelprnews.com/article/charlottes-mexico-air-links-expand-as-volaris-adds-guadalajara-flight-and-american-doubles-mexico-city-service/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VLRS"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -9472,15 +9476,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-06T21:37:16Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-06T21:52:16Z",
    "fetched": 0,
@@ -11271,10 +11266,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-08T23:37:16Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 622
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-08T23:22:18Z",
+ "updated_at": "2026-12-08T23:37:16Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -11287,10 +11291,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102205.84,
+  "equity": 102192.34,
   "cash": 71381.69,
   "last_equity": 102046.08720613486,
-  "buying_power": 371834.37
+  "buying_power": 371796.57
  },
  "pending": 2,
  "positions": [
@@ -11299,10 +11303,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 291.0,
-   "market_value": 5130.543,
-   "unrealized_pl": 36.143,
-   "unrealized_plpc": 0.00709,
+   "current_price": 290.91,
+   "market_value": 5128.956234,
+   "unrealized_pl": 34.556234,
+   "unrealized_plpc": 0.00678,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11332,10 +11336,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 23.0107,
-   "market_value": 5316.358734,
-   "unrealized_pl": 221.958734,
-   "unrealized_plpc": 0.04357,
+   "current_price": 23.06,
+   "market_value": 5327.748934,
+   "unrealized_pl": 233.348934,
+   "unrealized_plpc": 0.0458,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11354,10 +11358,10 @@
    "crypto": false,
    "qty": 850.484140233,
    "avg_entry_price": 5.99,
-   "current_price": 6.0574,
-   "market_value": 5151.722631,
-   "unrealized_pl": 57.322631,
-   "unrealized_plpc": 0.01125,
+   "current_price": 6.03,
+   "market_value": 5128.419366,
+   "unrealized_pl": 34.019366,
+   "unrealized_plpc": 0.00668,
    "opened_at": "2026-12-08T14:37:25Z"
   }
  ]
