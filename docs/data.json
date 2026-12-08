@@ -5423,31 +5423,13 @@
   {
    "t": "2026-12-08T14:52:16Z",
    "v": 101723.26
+  },
+  {
+   "t": "2026-12-08T15:07:17Z",
+   "v": 101773.43
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-08T00:01:34Z",
-   "news_id": 138930952,
-   "headline": "Palantir Executive Participates in 2026 Army War College Industry Day",
-   "url": "https://www.dvidshub.net/news/580880/army-war-college-industry-day-strengthens-government-industry-collaboration",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PLTR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T00:01:34Z",
-   "news_id": 138930951,
-   "headline": "ASUR Announces Total Passenger Traffic for November 2026",
-   "url": "https://www.quantisnow.com/insight/sec-form-6-k-filed-by-grupo-aeroportuario-del-sureste-sa-6819470",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ASR"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-08T01:03:21Z",
    "news_id": 138931811,
@@ -8806,6 +8788,28 @@
     "PAYC"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-08T15:01:41Z",
+   "news_id": 139158255,
+   "headline": "PDD Holdings Upgrades Merchant Payment Services",
+   "url": "https://www.moomoo.com/ja/news/post/1006990534",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PDD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T15:01:38Z",
+   "news_id": 139158254,
+   "headline": "AstraZeneca Supports Lung Cancer Research Foundation and OUCH-International Initiative",
+   "url": "https://www.prnewswire.com/news-releases/lung-cancer-research-foundation-and-oncology-advocates-united-for-climate-and-health--international-announce-research-grant-award-302959459.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AZN"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -9381,15 +9385,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-06T12:37:17Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-06T12:52:17Z",
    "fetched": 0,
@@ -11180,10 +11175,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-08T15:07:17Z",
+   "fetched": 3,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 711
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-08T14:52:16Z",
+ "updated_at": "2026-12-08T15:07:17Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -11196,10 +11200,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101723.26,
+  "equity": 101773.43,
   "cash": 71381.69,
   "last_equity": 102046.08720613486,
-  "buying_power": 366414.45
+  "buying_power": 366592.33
  },
  "pending": 0,
  "positions": [
@@ -11208,10 +11212,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 288.075,
-   "market_value": 5078.973109,
-   "unrealized_pl": -15.426891,
-   "unrealized_plpc": -0.00303,
+   "current_price": 289.0375,
+   "market_value": 5095.942689,
+   "unrealized_pl": 1.542689,
+   "unrealized_plpc": 0.0003,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11219,10 +11223,10 @@
    "crypto": false,
    "qty": 170.552393706,
    "avg_entry_price": 29.87,
-   "current_price": 29.83,
-   "market_value": 5087.577904,
-   "unrealized_pl": -6.822096,
-   "unrealized_plpc": -0.00134,
+   "current_price": 30.01,
+   "market_value": 5118.277335,
+   "unrealized_pl": 23.877335,
+   "unrealized_plpc": 0.00469,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11230,10 +11234,10 @@
    "crypto": false,
    "qty": 516.154545454,
    "avg_entry_price": 9.9,
-   "current_price": 9.575,
-   "market_value": 4942.179773,
-   "unrealized_pl": -167.750227,
-   "unrealized_plpc": -0.03283,
+   "current_price": 9.67,
+   "market_value": 4991.214455,
+   "unrealized_pl": -118.715545,
+   "unrealized_plpc": -0.02323,
    "opened_at": "2026-12-07T15:37:15Z"
   },
   {
@@ -11241,10 +11245,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 21.87,
-   "market_value": 5052.813061,
-   "unrealized_pl": -41.586939,
-   "unrealized_plpc": -0.00816,
+   "current_price": 21.97,
+   "market_value": 5075.916916,
+   "unrealized_pl": -18.483084,
+   "unrealized_plpc": -0.00363,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11252,10 +11256,10 @@
    "crypto": false,
    "qty": 6.919498546,
    "avg_entry_price": 736.238322,
-   "current_price": 736.2,
-   "market_value": 5094.13483,
-   "unrealized_pl": -0.265169,
-   "unrealized_plpc": -5e-05,
+   "current_price": 732.895,
+   "market_value": 5071.265887,
+   "unrealized_pl": -23.134112,
+   "unrealized_plpc": -0.00454,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11263,10 +11267,10 @@
    "crypto": false,
    "qty": 850.484140233,
    "avg_entry_price": 5.99,
-   "current_price": 5.98,
-   "market_value": 5085.895159,
-   "unrealized_pl": -8.504841,
-   "unrealized_plpc": -0.00167,
+   "current_price": 5.925,
+   "market_value": 5039.118531,
+   "unrealized_pl": -55.281469,
+   "unrealized_plpc": -0.01085,
    "opened_at": "2026-12-08T14:37:25Z"
   }
  ]
