@@ -5519,192 +5519,13 @@
   {
    "t": "2026-12-08T20:52:20Z",
    "v": 102107.96
+  },
+  {
+   "t": "2026-12-08T21:07:15Z",
+   "v": 102192.34
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-08T12:32:41Z",
-   "news_id": 139038724,
-   "headline": "Sunbelt Rentals Holdings, Inc. Reports Fiscal Q2 2027 Results and Raises Revenue Growth Outlook",
-   "url": "https://www.marketscreener.com/news/sunbelt-rentals-fiscal-q2-adjusted-earnings-revenue-rise-fiscal-2027-revenue-growth-outlook-raise-ce7850dad88ef320",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SUNB"
-   ],
-   "signals": [
-    {
-     "symbol": "SUNB",
-     "action": "buy",
-     "confidence": 0.73,
-     "impact": "medium",
-     "rationale": "Resultados del Q2 superan estimaciones y la empresa eleva su guía de ingresos, lo que suele impulsar el precio en el corto plazo.",
-     "outcome": "Ignorada: confianza 73% < 75%"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-08T12:32:39Z",
-   "news_id": 139038722,
-   "headline": "James Hardie Industries Files Form 4 Insider Transaction Report",
-   "url": "https://www.streetinsider.com/SEC+Filings?before_id=27446592",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JHX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T12:32:39Z",
-   "news_id": 139038721,
-   "headline": "William Blair Upgrades Ulta Beauty to Outperform",
-   "url": "https://www.marketscreener.com/news/william-blair-upgrades-ulta-beauty-to-outperform-from-market-perform-ce7850dad88bf022",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ULTA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T12:32:38Z",
-   "news_id": 139038720,
-   "headline": "JPMorgan Initiates Entegris at Neutral With $155 Price Target",
-   "url": "https://www.marketscreener.com/news/jpmorgan-initiates-entegris-at-neutral-with-155-price-target-ce7850dad98ef62d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ENTG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T12:32:37Z",
-   "news_id": 139038719,
-   "headline": "Uranium Energy Corp. Reports Results from Resource Delineation Drilling at Roughrider Project",
-   "url": "https://www.prnewswire.com/news-releases/uranium-energy-corp-intersects-18-34-u3o8-over-24-2-meters-at-roughrider-302959827.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UEC"
-   ],
-   "signals": [
-    {
-     "symbol": "UEC",
-     "action": "buy",
-     "confidence": 0.78,
-     "impact": "medium",
-     "rationale": "Intercepciones de alta ley en el programa de perforación aumentan la probabilidad de recursos significativos, generando interés inmediato.",
-     "outcome": "Compra $5,094 · enviada"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-08T12:32:37Z",
-   "news_id": 139038718,
-   "headline": "Oppenheimer Initiates Coverage of MasTec with Outperform Rating",
-   "url": "https://www.marketscreener.com/news/oppenheimer-initiates-mastec-at-outperform-with-275-price-target-ce7850dad88ef12c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MTZ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T12:32:37Z",
-   "news_id": 139038717,
-   "headline": "AECOM Awarded Two U.S. Army Corps of Engineers Mobile District Contracts",
-   "url": "https://www.streetinsider.com/Corporate+News/AECOM+wins+two+Army+Corps+of+Engineers+contracts+in+the+Southeast/27447749.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ACM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T12:32:36Z",
-   "news_id": 139038716,
-   "headline": "The Brink's Company Prices $3.626 Billion in Senior Notes to Finance NCR Atleos Acquisition",
-   "url": "https://www.atmmarketplace.com/news/brinks-prices-3626b-in-debt-for-ncr-atleos-acquisition/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NATL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T12:32:34Z",
-   "news_id": 139038715,
-   "headline": "Morgan Stanley Downgrades Zoetis to Equalweight",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-downgrades-zoetis-to-equalweight-from-overweight-ce7850dad981f124",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ZTS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T12:32:34Z",
-   "news_id": 139038714,
-   "headline": "MoffettNathanson Downgrades Lyft to Sell From Neutral",
-   "url": "https://www.marketscreener.com/news/moffetnathanson-downgrades-lyft-to-sell-from-neutral-ce7850dad981fe21",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LYFT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T12:32:33Z",
-   "news_id": 139038713,
-   "headline": "Saledock Integrates Shift4 into Celerant ONE to Power Unified Commerce for UK Retailers",
-   "url": "https://www.prnewswire.co.uk/news-releases/saledock-integrates-shift4-into-celerant-one-to-power-unified-commerce-for-uk-retailers-302959727.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FOUR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T12:32:33Z",
-   "news_id": 139038712,
-   "headline": "Brady Corporation Reports Fiscal 2027 First-Quarter Financial Results",
-   "url": "https://www.globenewswire.com/news-release/2026/12/08/3417004/0/en/brady-corporation-reports-fiscal-2027-first-quarter-results.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BRC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T12:49:05Z",
-   "news_id": 139047559,
-   "headline": "Goldman Sachs and Stifel Adjust Price Targets for Carnival Corporation",
-   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-carnival-to-35-from-32-ce7850dad88ff626",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CCL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T12:48:59Z",
-   "news_id": 139047558,
-   "headline": "Broadridge Raises Fiscal Year 2027 Guidance and Sets Three-Year Growth Objectives",
-   "url": "https://www.streetinsider.com/Corporate+News/Broadridge+raises+FY2027+guidance%2C+sets+3-year+growth+targets/27447885.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T13:03:21Z",
-   "news_id": 139055129,
-   "headline": "ING Receives Approval to Sell Russian Banking Business",
-   "url": "https://www.marketscreener.com/news/ing-gets-russian-president-s-approval-to-sell-local-banking-business-ce7850dad88bf622",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ING"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-08T13:03:19Z",
    "news_id": 139055128,
@@ -8857,6 +8678,171 @@
     "SGML"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-08T21:02:34Z",
+   "news_id": 139679691,
+   "headline": "Copel Commits to Infrastructure Improvements in Terra Boa Following Service Complaints",
+   "url": "https://www.tribunadecianorte.com.br/cidades/copel-promete-linha-expressa-e-equipe-fixa-apos-reuniao-em-terra-boa/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ELPC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T21:02:34Z",
+   "news_id": 139679690,
+   "headline": "Copel Launches 'Operation Summer' to Strengthen Coastal Power Grid",
+   "url": "https://cbncuritiba.com.br/materias/operacao-verao-copel-anuncia-reforco-de-equipes-no-litoral-do-estado/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ELPC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T21:01:49Z",
+   "news_id": 139678031,
+   "headline": "Budweiser Adds 'U.S. Farmed' Seal to Cans & Packaging",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F1_8351abbb-6af2-4075-b12b-950a768e6883",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BUD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T21:01:46Z",
+   "news_id": 139678030,
+   "headline": "LATAM Airlines Resumes Direct Flight Connection Between Santiago and Quito",
+   "url": "https://www.globenewswire.com/news/consumer-products-services/travel-leisure",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LTM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T21:01:41Z",
+   "news_id": 139678029,
+   "headline": "VINCI Discloses Share Transactions",
+   "url": "https://www.manilatimes.net/2026/12/09/tmt-newswire/globenewswire/vinci-disclosure-of-transactions-on-shares-from-november-30-2026-to-december-4-2026/2486195",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T21:01:40Z",
+   "news_id": 139678028,
+   "headline": "Merck Foundation Outlines Strategic Priorities for 2027 and Beyond",
+   "url": "https://africa.com/apo/merck-foundation-chairman-and-chief-executive-officer-ceo-together-with-11-african-and-asian-first-ladies-celebrate-a-decade-of-impact-transforming-patient-care-empowering-women-supporting-girls-educa",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MRK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T21:01:38Z",
+   "news_id": 139678027,
+   "headline": "Bradesco Seguros Launches Year-End Campaign Featuring Antonio Fagundes",
+   "url": "https://vgnews.com.br/entretenimento/antonio-fagundes-le-drummond-em-filmes-da-bradesco-seguros/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BBD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T21:01:35Z",
+   "news_id": 139678026,
+   "headline": "Bank of America Securities Adjusts Equinor Price Target",
+   "url": "https://www.moomoo.com/ja/news/post/1006987490/bofa-securities-maintains-equinor-eqnrus-with-buy-rating-raises-target",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EQNR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T21:01:35Z",
+   "news_id": 139678025,
+   "headline": "EssilorLuxottica Discloses Share Capital and Voting Rights as of November 30, 2026",
+   "url": "https://www.manilatimes.net/2026/12/09/tmt-newswire/globenewswire/essilorluxottica-disclosure-of-share-capital-and-voting-rights-outstanding-as-of-november-30-2026/2486216",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T21:01:34Z",
+   "news_id": 139678024,
+   "headline": "Novartis Joins Wellcome Leap's Quantum for Bio 2.0 Program",
+   "url": "https://www.fidelity.com/news/article/technology/202612080838PRIMZONEFULLFEED9891862",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T21:01:34Z",
+   "news_id": 139678023,
+   "headline": "Deutsche Bank Research Maintains 'Buy' Rating on Sanofi",
+   "url": "https://www.finanzen.ch/analyse/sanofi-buy-1125047",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SNY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T21:01:31Z",
+   "news_id": 139678022,
+   "headline": "L'Oréal Dermatological Beauty Division Supports New Skin of Color Society Initiative",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261207dc13946/c-o-r-r-e-c-t-i-o-n-skin-of-color-society",
+   "source": "fiscal.ai",
+   "symbols": [
+    "OR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T21:01:31Z",
+   "news_id": 139678021,
+   "headline": "Phycus Biotechnologies to Supply Biobased Glycolic Acid to L'Oréal",
+   "url": "https://www.einpresswire.com/article/961157903/phycus-biotechnologies-reaches-milestone-with-l-or-al-in-scaling-biobased-glycolic-acid",
+   "source": "fiscal.ai",
+   "symbols": [
+    "OR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T21:01:27Z",
+   "news_id": 139678019,
+   "headline": "Roche Announces New Clinical Data for Wilserdly at SABCS 2026",
+   "url": "https://www.globenewswire.com/news-release/2026/12/08/3417655/0/en/roche-sabcs-2026-data-reinforce-the-role-of-wilserdly-as-a-potential-new-standard-of-care-in-early-stage-er-positive-breast-cancer.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ROP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T21:01:24Z",
+   "news_id": 139678018,
+   "headline": "LVMH Discloses Share Repurchase Transactions",
+   "url": "https://www.globenewswire.com/news-release/2026/12/08/3417626/0/en/lvmh-share-transactions-disclosure.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MC"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -9432,15 +9418,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-06T18:37:13Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-06T18:52:16Z",
    "fetched": 0,
@@ -11231,11 +11208,20 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-08T21:07:15Z",
+   "fetched": 19,
+   "news": 15,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1738
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-08T20:52:20Z",
- "market_open": true,
+ "updated_at": "2026-12-08T21:07:15Z",
+ "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
  "rules": {
@@ -11247,10 +11233,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102107.96,
+  "equity": 102192.34,
   "cash": 71381.69,
   "last_equity": 102046.08720613486,
-  "buying_power": 371560.3
+  "buying_power": 371796.57
  },
  "pending": 0,
  "positions": [
@@ -11259,10 +11245,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 289.93,
-   "market_value": 5111.678117,
-   "unrealized_pl": 17.278117,
-   "unrealized_plpc": 0.00339,
+   "current_price": 290.91,
+   "market_value": 5128.956234,
+   "unrealized_pl": 34.556234,
+   "unrealized_plpc": 0.00678,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11270,10 +11256,10 @@
    "crypto": false,
    "qty": 170.552393706,
    "avg_entry_price": 29.87,
-   "current_price": 30.2,
-   "market_value": 5150.68229,
-   "unrealized_pl": 56.28229,
-   "unrealized_plpc": 0.01105,
+   "current_price": 30.22,
+   "market_value": 5154.093338,
+   "unrealized_pl": 59.693338,
+   "unrealized_plpc": 0.01172,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11281,10 +11267,10 @@
    "crypto": false,
    "qty": 516.154545454,
    "avg_entry_price": 9.9,
-   "current_price": 9.59,
-   "market_value": 4949.922091,
-   "unrealized_pl": -160.007909,
-   "unrealized_plpc": -0.03131,
+   "current_price": 9.6,
+   "market_value": 4955.083636,
+   "unrealized_pl": -154.846364,
+   "unrealized_plpc": -0.0303,
    "opened_at": "2026-12-07T15:37:15Z"
   },
   {
@@ -11292,10 +11278,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 22.945,
-   "market_value": 5301.179501,
-   "unrealized_pl": 206.779501,
-   "unrealized_plpc": 0.04059,
+   "current_price": 23.06,
+   "market_value": 5327.748934,
+   "unrealized_pl": 233.348934,
+   "unrealized_plpc": 0.0458,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11303,10 +11289,10 @@
    "crypto": false,
    "qty": 6.919498546,
    "avg_entry_price": 736.238322,
-   "current_price": 736.02,
-   "market_value": 5092.88932,
-   "unrealized_pl": -1.510679,
-   "unrealized_plpc": -0.0003,
+   "current_price": 739.41,
+   "market_value": 5116.34642,
+   "unrealized_pl": 21.946421,
+   "unrealized_plpc": 0.00431,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11314,10 +11300,10 @@
    "crypto": false,
    "qty": 850.484140233,
    "avg_entry_price": 5.99,
-   "current_price": 6.02,
-   "market_value": 5119.914524,
-   "unrealized_pl": 25.514524,
-   "unrealized_plpc": 0.00501,
+   "current_price": 6.03,
+   "market_value": 5128.419366,
+   "unrealized_pl": 34.019366,
+   "unrealized_plpc": 0.00668,
    "opened_at": "2026-12-08T14:37:25Z"
   }
  ]
