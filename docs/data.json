@@ -5295,42 +5295,13 @@
   {
    "t": "2026-12-08T06:52:17Z",
    "v": 102029.93
+  },
+  {
+   "t": "2026-12-08T07:07:15Z",
+   "v": 102023.85
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-07T16:02:35Z",
-   "news_id": 138368428,
-   "headline": "JPMorgan Adjusts Price Target on Emerson Electric to $190 From $184",
-   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-emerson-electric-to-190-from-184-ce7851d3db8ff726",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EMR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T16:02:31Z",
-   "news_id": 138368427,
-   "headline": "Peachtree Group Acquires Graduate by Hilton Seattle",
-   "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612070900BIZWIRE_USPR_____20261207_BW172779",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HLT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-07T16:02:25Z",
-   "news_id": 138368426,
-   "headline": "New Street Research Adjusts Price Target on Applied Materials to $463 From $425",
-   "url": "https://www.marketscreener.com/news/new-street-research-adjusts-price-target-on-applied-materials-to-463-from-425-ce7851d3dd8dfe26",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AMAT"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-07T16:02:19Z",
    "news_id": 138368425,
@@ -8651,6 +8622,39 @@
     "PM"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-08T07:01:59Z",
+   "news_id": 138948655,
+   "headline": "Valens Semiconductor SVP of R&D Executes Stock Options and Sells Shares",
+   "url": "https://kalkine.com/news/announcements/valens-semiconductor-svp-david-chairman-sells-9000-shares",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VLN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T07:01:58Z",
+   "news_id": 138948653,
+   "headline": "GDEV Director Andrew Jeremy Sheppard Discloses Sale of 8,418 Shares",
+   "url": "https://kalkinemedia.com/us/news/announcements/gdev-inc-director-andrew-jeremy-sheppard-sells-8418-shares-at-751-each",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GDEV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-08T07:01:48Z",
+   "news_id": 138948649,
+   "headline": "Toro Corp. Announces Financial Results for the Third Quarter Ended September 30, 2026",
+   "url": "https://www.globenewswire.com/news-release/2026/12/07/3416368/0/en/toro-corp-reports-net-income-of-1-6-million-for-the-three-months-ended-september-30-2026-and-2-7-million-for-the-nine-months-ended-september-30-2026.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TORO"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -9126,15 +9130,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-06T04:52:18Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-06T05:07:17Z",
    "fetched": 0,
@@ -10925,10 +10920,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-08T07:07:15Z",
+   "fetched": 23,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 800
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-08T06:52:17Z",
+ "updated_at": "2026-12-08T07:07:15Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -10941,10 +10945,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102029.93,
+  "equity": 102023.85,
   "cash": 71348.3,
   "last_equity": 102254.84080342199,
-  "buying_power": 371301.78
+  "buying_power": 371284.73
  },
  "pending": 4,
  "positions": [
@@ -11008,10 +11012,10 @@
    "crypto": false,
    "qty": 121.780009564,
    "avg_entry_price": 41.816962,
-   "current_price": 41.05,
-   "market_value": 4999.069393,
-   "unrealized_pl": -93.400639,
-   "unrealized_plpc": -0.01834,
+   "current_price": 41.0,
+   "market_value": 4992.980392,
+   "unrealized_pl": -99.48964,
+   "unrealized_plpc": -0.01954,
    "opened_at": "2026-12-03T14:37:18Z"
   }
  ]
