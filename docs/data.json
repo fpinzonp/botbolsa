@@ -5887,238 +5887,13 @@
   {
    "t": "2026-12-09T19:52:17Z",
    "v": 101760.21
+  },
+  {
+   "t": "2026-12-09T20:07:23Z",
+   "v": 101932.67
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-09T11:31:36Z",
-   "news_id": 140128170,
-   "headline": "Micron Appoints Lu Donghui as Senior Vice President of Global Manufacturing Expansion",
-   "url": "https://news.pchome.com.tw/cat/finance",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MU"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T11:31:34Z",
-   "news_id": 140128169,
-   "headline": "Hewlett Packard Enterprise Singapore Recognized as a 2026 HR Asia Best Company to Work for in Asia",
-   "url": "https://www.prnewswire.com/apac/news-releases/top-employers-outperform-hr-market-baselines-by-over-14-as-43-companies-win-hr-asia-best-companies-to-work-for-in-asia-2026-302961734.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HPE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T11:31:30Z",
-   "news_id": 140128168,
-   "headline": "Michael Burry Discloses Short Position in Palo Alto Networks",
-   "url": "https://www.morningstar.com/news/marketwatch/2026120998/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PANW"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T11:31:28Z",
-   "news_id": 140128167,
-   "headline": "Tesla CFO Vaibhav Taneja Sells Shares",
-   "url": "https://www.moomoo.com/futures/XTSLA2706-US",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TSLA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T11:31:27Z",
-   "news_id": 140128166,
-   "headline": "Hilton Yala Resort Participates in Wild Lanka International Symposium 2026",
-   "url": "https://www.newswire.lk/business/hilton-yala-strengthens-its-commitment-to-wildlife-conservation-through-participation-in-wild-lanka-international-symposium-2026/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HLT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T12:01:39Z",
-   "news_id": 140142103,
-   "headline": "Teva Announces Date for Fourth Quarter and Full Year 2026 Financial Results",
-   "url": "https://indovizka.com/news/detail/24248/teva-to-host-conference-call-to-discuss-fourth-quarter-and-full-year-2026-financial-results-on-january-27-2027-at-8-am-et",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TEVA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T12:01:39Z",
-   "news_id": 140142102,
-   "headline": "Teva Releases Q4 2026 Aide Memoire",
-   "url": "https://www.riauone.com/global/Teva-Releases-Q4-2026-Aide-Memoire",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TEVA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T12:01:25Z",
-   "news_id": 140142100,
-   "headline": "HDFC Bank Announces CFO Transition",
-   "url": "https://trendlyne.com/latest-news/533/HDFCBANK/hdfc-bank-ltd/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HDB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T12:01:24Z",
-   "news_id": 140142099,
-   "headline": "Nokia Collaborates with SK Telecom and NVIDIA on RAN Digital Twin Technology",
-   "url": "https://www.globenewswire.com/news-release/2026/12/09/3417985/0/en/nokia-and-sk-telecom-collaborate-on-ran-digital-twin-using-nvidia-technology-to-advance-ai-native-networks.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NOK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T12:01:23Z",
-   "news_id": 140142098,
-   "headline": "TSMC Executive Reports Insider Share Purchase",
-   "url": "https://www.quantisnow.com/insight/vp-chue-san-yoo-bought-3788-worth-of-shares-54-units-6821676",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TSM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T12:34:19Z",
-   "news_id": 140157999,
-   "headline": "Aramark Mobilizes Services at Dounreay Nuclear Site",
-   "url": "https://electricityinfo.org/category/news/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ARMK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T12:34:09Z",
-   "news_id": 140157998,
-   "headline": "JPMorgan Upgrades Antero Resources to Overweight From Neutral, Price Target is $45",
-   "url": "https://www.marketscreener.com/news/jpmorgan-upgrades-antero-resources-to-overweight-from-neutral-price-target-is-45-ce7850dad08af225",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AR"
-   ],
-   "signals": [
-    {
-     "symbol": "AR",
-     "action": "buy",
-     "confidence": 0.68,
-     "impact": "medium",
-     "rationale": "JPMorgan eleva a calificación a Overweight y fija un PT de $45, lo que suele generar presión alcista en el corto plazo.",
-     "outcome": "Ignorada: confianza 68% < 75%"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-09T12:34:06Z",
-   "news_id": 140157997,
-   "headline": "Stagwell Insider Sells Shares Worth $1.4 Million",
-   "url": "https://www.marketscreener.com/news/stagwell-insider-sold-shares-worth-1-425-308-according-to-a-recent-sec-filing-ce7850dad18ff42c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "STGW"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T12:33:58Z",
-   "news_id": 140157400,
-   "headline": "EXIM Increases Potential Financing for HyProMag Texas Rare Earth Recycling Plant",
-   "url": "https://www.mining.com/press-release?id=6b19398679b9d040b02ddf36",
-   "source": "fiscal.ai",
-   "symbols": [
-    "USAR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T12:33:57Z",
-   "news_id": 140157399,
-   "headline": "Piper Sandler Adjusts Price Target on Robinhood Markets to $110 From $145",
-   "url": "https://www.marketscreener.com/news/piper-sandler-adjusts-price-target-on-robinhood-markets-to-110-from-145-maintains-overweight-rati-ce7850dbd988f125",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PIPR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T12:33:57Z",
-   "news_id": 140157398,
-   "headline": "Piper Sandler Adjusts Price Target on Nasdaq to $130 From $112",
-   "url": "https://www.marketscreener.com/news/piper-sandler-adjusts-price-target-on-nasdaq-to-130-from-112-keeps-overweight-rating-ce7850dbd988f123",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PIPR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T12:33:57Z",
-   "news_id": 140157397,
-   "headline": "Piper Sandler Adjusts Price Target on Willis Towers Watson to $413 From $360",
-   "url": "https://www.marketscreener.com/news/piper-sandler-adjusts-price-target-on-willis-towers-watson-public-to-413-from-360-keeps-overweigh-ce7850dbd988f426",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PIPR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T12:33:56Z",
-   "news_id": 140157396,
-   "headline": "Wells Fargo Adjusts Price Target on UDR, Inc.",
-   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-udr-to-40-from-39-ce7850dad08efe23",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UDR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T12:33:51Z",
-   "news_id": 140157395,
-   "headline": "The Campbell's Company Reports Q1 Fiscal 2027 Financial Results",
-   "url": "https://www.marketscreener.com/news/cpb-campbell-s-expects-fiscal-2027-adjusted-eps-range-1-65-to-1-80-vs-factset-est-of-1-68-ce7850dbd98af126",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CPB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T12:33:48Z",
-   "news_id": 140157394,
-   "headline": "Wells Fargo Adjusts Price Target on Mid-America Apartment Communities",
-   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-mid-america-apartment-communities-to-129-from-131-ce7850dad080f425",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MAA"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-09T12:33:46Z",
    "news_id": 140157393,
@@ -9225,6 +9000,226 @@
     "NU"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-09T20:03:02Z",
+   "news_id": 140725453,
+   "headline": "Goldman Sachs Adjusts Price Target on AutoZone",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-autozone-to-3-670-from-3-917-ce7850dbd981f326",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T20:03:02Z",
+   "news_id": 140725452,
+   "headline": "Goldman Sachs Asset Management Releases Market Commentary on Gold Trends",
+   "url": "https://www.moomoo.com/news/post/1007095428/goldman-sachs-analysis-of-gold-trends-the-federal-reserve-emerges",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T20:03:02Z",
+   "news_id": 140725451,
+   "headline": "The Goldman Sachs Group, Inc. Files Voting Rights Notification for Adtran Holdings, Inc.",
+   "url": "https://www.eqs-news.com/news/voting-rights/the-goldman-sachs-group-inc-wilmington-de-united-states-of-america-usa/85d4c3a6-2e9c-4ebd-bf6f-003c7e276c04_en",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T20:02:43Z",
+   "news_id": 140723795,
+   "headline": "RBC Royal Bank Announces Increase to Prime Rate",
+   "url": "https://www.newswire.ca/news-releases/rbc-royal-bank-announces-change-to-prime-rate-852256905.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T20:02:35Z",
+   "news_id": 140723794,
+   "headline": "German Transport Minister Signals Potential EU Approval for Tesla's Full Self-Driving System",
+   "url": "https://www.marketscreener.com/news/tesla-s-full-self-driving-system-has-good-chance-of-eu-approval-german-transport-minister-says-ce7850dbdb89f42d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TSLA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T20:02:05Z",
+   "news_id": 140723793,
+   "headline": "SanDisk Shares Decline Following MiniMax's Open-Source Storage Launch",
+   "url": "https://www.milanofinanza.it/news/la-diretta-da-wall-street-futures-sulle-borse-usa-in-calo-nasdaq-0-4-in-attesa-della-riunione-della-202612091500363217",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SNDK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T20:02:04Z",
+   "news_id": 140723792,
+   "headline": "TD Canada Trust Increases Prime Rate",
+   "url": "https://www.newswire.ca/news-releases/td-canada-trust-announces-change-to-td-prime-rate-883959807.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T20:01:54Z",
+   "news_id": 140722140,
+   "headline": "Merck Completes Acquisition of Rapid Micro Biosystems",
+   "url": "https://www.globenewswire.com/news-release/2026/12/09/3418411/0/en/merck-completes-acquisition-of-rapid-micro-biosystems-advancing-automation-in-pharmaceutical-quality-control.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MRK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T20:01:54Z",
+   "news_id": 140722139,
+   "headline": "Merck Launches 'United for Rare' Platform for Rare Tumor Care",
+   "url": "https://menanewswire.com/united-for-rare-merck-rare-tumor-care-mear/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MRK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T20:01:53Z",
+   "news_id": 140722138,
+   "headline": "Analysts See Potential for BP to Resume Share Buybacks in 2027",
+   "url": "https://www.globalbankingandfinance.com/bp-slashes-debt-analysts-see-room-buyback-return/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T20:01:48Z",
+   "news_id": 140722137,
+   "headline": "BlackRock, Inc. Discloses Voting Rights Change in Evonik Industries AG",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-evonik-industries-ag-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036834604",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BLK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T20:01:42Z",
+   "news_id": 140722136,
+   "headline": "IBM Greater China Chairman Discusses AI Adoption and Data Readiness",
+   "url": "https://www.einnews.com/pr_news/961379856/ibm-s-chen-xudong-asia-pacific-sees-closer-cooperation-on-ai-applications",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IBM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T20:01:37Z",
+   "news_id": 140722135,
+   "headline": "Rivian Announces In-Vehicle Starbucks Integration",
+   "url": "https://www.fidelity.com/news/article/technology/202612091315BIZWIRE_USPR_____20261209_BW691279",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SBUX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T20:01:35Z",
+   "news_id": 140722133,
+   "headline": "Bank of America Facilitates $200 Million Refinancing for Allegiant Stadium",
+   "url": "https://www.einpresswire.com/article/961442903/redemption-bank-joins-28-million-financing-deal-for-raiders-allegiant-stadium",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BAC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T20:01:34Z",
+   "news_id": 140722132,
+   "headline": "Texas Instruments Executive to Keynote Sensors Converge 2027",
+   "url": "https://www.globenewswire.com/news-release/2026/12/09/3418681/0/en/forge-s-sensors-converge-2027-opens-registration-amid-strong-industry-momentum-and-expanded-focus-on-intelligent-systems.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TXN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T20:01:34Z",
+   "news_id": 140722131,
+   "headline": "Salesforce Releases Seventh Edition of Small and Medium Business Trends Report",
+   "url": "https://www.einpresswire.com/article/961442743/mike-koenigs-urges-founders-to-build-ai-agents-with-their-teams-as-salesforce-survey-finds-expertise-gap",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CRM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T20:01:32Z",
+   "news_id": 140722130,
+   "headline": "Air New Zealand Addresses Safety Report on Airbus A320neo Engine Switch Defect",
+   "url": "https://www.barchart.com/story/news/9208275/new-zealand-finds-design-problems-with-an-airbus-jet-switch-that-killed-an-engine-during-a-flight",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AIR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T20:01:31Z",
+   "news_id": 140722129,
+   "headline": "Visa Partners with Karta to Launch Visa Infinite Card for Affluent Consumers",
+   "url": "https://www.fidelity.com/news/article/default/202612091100BIZWIRE_USPR_____20261209_BW974918",
+   "source": "fiscal.ai",
+   "symbols": [
+    "V"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T20:01:29Z",
+   "news_id": 140722128,
+   "headline": "Baird Adjusts Price Target on CVS Health to $104 From $107",
+   "url": "https://www.moomoo.com/hans/news/post/1007122918/baird-adjusts-price-target-on-cvs-health-to-104-from",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CVS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T20:01:29Z",
+   "news_id": 140722127,
+   "headline": "Oracle Collaborates with NATO DIANA on AI-Enabled Defense Innovation",
+   "url": "https://www.newswiretoday.com/news/187380/Oracle-and-Palantir-Accelerate-NATO-Warfighting-Innovation/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ORCL"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -9830,15 +9825,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-07T17:52:18Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-07T18:07:20Z",
    "fetched": 15,
@@ -11629,10 +11615,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-09T20:07:23Z",
+   "fetched": 21,
+   "news": 20,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 2045
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-09T19:52:17Z",
+ "updated_at": "2026-12-09T20:07:23Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -11645,10 +11640,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101760.21,
+  "equity": 101932.67,
   "cash": 65892.7,
   "last_equity": 102191.7979283613,
-  "buying_power": 359978.74
+  "buying_power": 360400.45
  },
  "pending": 0,
  "positions": [
@@ -11657,10 +11652,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 288.935,
-   "market_value": 5094.135539,
-   "unrealized_pl": -0.264461,
-   "unrealized_plpc": -5e-05,
+   "current_price": 289.465,
+   "market_value": 5103.479827,
+   "unrealized_pl": 9.079827,
+   "unrealized_plpc": 0.00178,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11668,10 +11663,10 @@
    "crypto": false,
    "qty": 170.552393706,
    "avg_entry_price": 29.87,
-   "current_price": 31.2,
-   "market_value": 5321.234684,
-   "unrealized_pl": 226.834684,
-   "unrealized_plpc": 0.04453,
+   "current_price": 31.18,
+   "market_value": 5317.823636,
+   "unrealized_pl": 223.423636,
+   "unrealized_plpc": 0.04386,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11679,10 +11674,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 25.6401,
-   "market_value": 4894.705649,
-   "unrealized_pl": -204.244351,
-   "unrealized_plpc": -0.04006,
+   "current_price": 25.77,
+   "market_value": 4919.503613,
+   "unrealized_pl": -179.446387,
+   "unrealized_plpc": -0.03519,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
@@ -11690,10 +11685,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 22.62,
-   "market_value": 5226.091973,
-   "unrealized_pl": 131.691973,
-   "unrealized_plpc": 0.02585,
+   "current_price": 22.695,
+   "market_value": 5243.419864,
+   "unrealized_pl": 149.019864,
+   "unrealized_plpc": 0.02925,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11701,10 +11696,10 @@
    "crypto": false,
    "qty": 6.919498546,
    "avg_entry_price": 736.238322,
-   "current_price": 750.72,
-   "market_value": 5194.605948,
-   "unrealized_pl": 100.205949,
-   "unrealized_plpc": 0.01967,
+   "current_price": 754.215,
+   "market_value": 5218.789596,
+   "unrealized_pl": 124.389597,
+   "unrealized_plpc": 0.02442,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11712,10 +11707,10 @@
    "crypto": false,
    "qty": 6.904794705,
    "avg_entry_price": 740.4,
-   "current_price": 740.12,
-   "market_value": 5110.376657,
-   "unrealized_pl": -1.933343,
-   "unrealized_plpc": -0.00038,
+   "current_price": 743.56,
+   "market_value": 5134.129151,
+   "unrealized_pl": 21.819151,
+   "unrealized_plpc": 0.00427,
    "opened_at": "2026-12-09T14:37:15Z"
   },
   {
@@ -11723,10 +11718,10 @@
    "crypto": false,
    "qty": 850.484140233,
    "avg_entry_price": 5.99,
-   "current_price": 5.91,
-   "market_value": 5026.361269,
-   "unrealized_pl": -68.038731,
-   "unrealized_plpc": -0.01336,
+   "current_price": 5.9999,
+   "market_value": 5102.819793,
+   "unrealized_pl": 8.419793,
+   "unrealized_plpc": 0.00165,
    "opened_at": "2026-12-08T14:37:25Z"
   }
  ]
