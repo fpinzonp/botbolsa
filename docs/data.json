@@ -5711,163 +5711,13 @@
   {
    "t": "2026-12-09T08:52:15Z",
    "v": 102057.09
+  },
+  {
+   "t": "2026-12-09T09:07:20Z",
+   "v": 102046.59
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-08T17:01:53Z",
-   "news_id": 139309807,
-   "headline": "Goldman Sachs Adjusts Ströer Price Target",
-   "url": "https://www.finanzen.ch/analyse/stroeer-seco-sell-1125128",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SAX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T17:01:52Z",
-   "news_id": 139311168,
-   "headline": "ING Bank Śląski Announces Eighth Tranche of Share Buyback Program",
-   "url": "https://pap-mediaroom.pl/biznes-i-finanse/ing-bank-slaski-sa-252026-szczegolowe-informacje-dotyczace-odkupu-viii-transzy",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ING"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T17:01:52Z",
-   "news_id": 139309806,
-   "headline": "Continental Receives 'A' Climate Rating from CDP",
-   "url": "https://news.europawire.eu/continental-secures-cdps-highest-climate-rating-as-tire-production-emissions-intensity-falls-70-percent/2026/12/08/14/18/04/192561/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CON"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T17:01:48Z",
-   "news_id": 139309804,
-   "headline": "Suzano Achieves CDP Triple A Rating for First Time",
-   "url": "https://www.quantisnow.com/insight/suzano-earns-cdp-triple-a-for-the-first-time-with-6820270",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SUZ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T17:01:46Z",
-   "news_id": 139309802,
-   "headline": "Mars and Danone USA Launch Regenerative Agriculture Partnership",
-   "url": "https://www.prnewswire.com/news-releases/mars-and-danone-usa-launch-regenerative-agriculture-partnership-to-invest-in-us-dairy-farms-302959723.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T17:01:41Z",
-   "news_id": 139309800,
-   "headline": "ArcelorMittal Completes First Phase of Global Ports Standardization Programme",
-   "url": "https://www.einpresswire.com/article/961254162/arcelormittal-standardises-global-port-operations-with-lloyd-s-register",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T17:33:06Z",
-   "news_id": 139354735,
-   "headline": "VTEX Appoints Luiza Lavini Cano as President of Conversational AI Platform in Brazil",
-   "url": "https://medium.com/@roanmonteiro/ai-tech-radar-dec-7-c5f70f741e80",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VTEX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T17:32:28Z",
-   "news_id": 139353307,
-   "headline": "Mizuho Initiates Coverage of GH Research with Outperform Rating",
-   "url": "https://www.marketscreener.com/news/mizuho-initiates-gh-research-at-outperform-with-42-price-target-ce7850dad98ef427",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GHRS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T17:32:22Z",
-   "news_id": 139353302,
-   "headline": "Rezolve AI Reports 2026 Year-to-Date Operational Metrics",
-   "url": "https://www.globenewswire.com/news-release/2026/12/08/3417340/0/en/rezolve-ai-powered-193-billion-in-customer-gmv-128-million-orders-and-19-billion-searches-in-2026-to-date.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RZLV"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T17:32:11Z",
-   "news_id": 139353301,
-   "headline": "Ecora Royalties PLC Notes Positive Pre-Feasibility Study Results for Phalaborwa Rare Earths Project",
-   "url": "https://www.newswire.com/newsroom/en/metals-and-mining/ecora-royalties-plc-announces-phalaborwa-pre-feasibility-study-1550589",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ECOR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T17:31:38Z",
-   "news_id": 139351878,
-   "headline": "GSK and University of Oxford Announce $130 Million Research Partnership",
-   "url": "https://www.marketscreener.com/news/gsk-oxford-university-strike-130-million-drug-research-partnership-ce7850dadd88ff26",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GSK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T18:02:41Z",
-   "news_id": 139396190,
-   "headline": "Congstar Reaches Eight Million Customer Milestone",
-   "url": "https://www.telcotitans.com/deutsche-telekomwatch/deutsche-telekomwatch-congstar-twinkles/11152.article",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DTE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T18:02:34Z",
-   "news_id": 139396189,
-   "headline": "easyJet Expands In-House Maintenance Capabilities with IMT Aviation Acquisition",
-   "url": "https://aviationweek.com/mro/aircraft-propulsion/mro-memo-how-easyjet-pursuing-supply-chain-control-through-ma",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EZJ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T18:02:29Z",
-   "news_id": 139396187,
-   "headline": "First Abu Dhabi Bank Shareholders Approve AED 15 Billion Rights Issue",
-   "url": "https://www.wam.ae/en/article/c3ncy8t-fab-shareholders-approve-aed15-billion-rights",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FAB"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-08T18:01:48Z",
    "news_id": 139394737,
@@ -9049,6 +8899,160 @@
     "ALV"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-09T09:04:06Z",
+   "news_id": 140067949,
+   "headline": "Cloudbreak Discovery Commences Field Exploration at Emerald Gold Mine",
+   "url": "https://www.marketscreener.com/news/cloudbreak-discovery-kicks-off-field-exploration-at-australia-s-historic-emerald-gold-mine-ce7851d3d888ff2d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CDL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T09:03:06Z",
+   "news_id": 140067562,
+   "headline": "Norman Broadbent Extends Retail Offer Participation Deadline",
+   "url": "https://www.marketscreener.com/news/norman-broadbent-extends-retail-offer-participation-deadline-ce7851d3d08ff62c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NBB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T09:02:34Z",
+   "news_id": 140067174,
+   "headline": "Sintana Energy Launches Second Seismic Exploration Campaign in Uruguay",
+   "url": "https://www.moomoo.com/hans/news/post/1007088787",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SEI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T09:02:18Z",
+   "news_id": 140067168,
+   "headline": "Distil plc Classified as AIM Rule 15 Cash Shell Following Subsidiary Administration",
+   "url": "https://www.thedrinksbusiness.com/2026/12/redleg-rum-owner-distils-operating-company-enters-administration/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DIS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T09:02:12Z",
+   "news_id": 140067164,
+   "headline": "Kendrick Resources Provides In-House Mineral Resource Estimate for Teufelskuppe Project",
+   "url": "https://www.investegate.co.uk/announcement/rns/kendrick-resources--ken/non-jorc-2012-mre-for-teufelskuppe-carbonatite/9914520",
+   "source": "fiscal.ai",
+   "symbols": [
+    "KEN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T09:02:09Z",
+   "news_id": 140067163,
+   "headline": "Mind Gym plc Announces Conclusion of Strategic Review",
+   "url": "https://www.marketscreener.com/news/mind-gym-plc-announces-the-conclusion-of-its-strategic-review-ce7850dad18df121",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MIND"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T09:01:51Z",
+   "news_id": 140066792,
+   "headline": "Vertical Aerospace Secures Joint UK-EU Certification Basis for Valo Aircraft",
+   "url": "https://aviationweek.com/aerospace/advanced-air-mobility/vertical-aerospace-secures-joint-uk-eu-certification-basis-valo",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EVTL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T09:01:43Z",
+   "news_id": 140066788,
+   "headline": "Nokia and SK Telecom Collaborate on RAN Digital Twin Using NVIDIA Technology",
+   "url": "https://www.moomoo.com/hans/news/post/1007085601/nokia-and-sk-telecom-collaborate-on-ran-digital-twin-using",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SKM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T09:01:43Z",
+   "news_id": 140066787,
+   "headline": "M&C Saatchi Global CEO Zaid Al-Qassab Departs for Rival",
+   "url": "https://roastbrief.us/mc-saatchi-global-ceo-and-pg-veteran-zaid-al-qassab-joins-rival-as-independent-senior-advisor/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SAA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T09:01:37Z",
+   "news_id": 140066781,
+   "headline": "Gorilla Technology Seeks $1.7 Billion in Debt Financing for India AI Infrastructure",
+   "url": "https://stocktwits.com/news-articles/markets/equity/grrr-stock-gorilla-technology-nvidia-chips-india-ai-rollout-funding/cN5jmqPR9vS",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GRRR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T09:01:33Z",
+   "news_id": 140066778,
+   "headline": "KNOT Offshore Partners LP Updates 2026 Annual Meeting Date",
+   "url": "https://www.businesswire.com/newsroom/industry/energy",
+   "source": "fiscal.ai",
+   "symbols": [
+    "KNOP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T09:01:30Z",
+   "news_id": 140066774,
+   "headline": "Volution Group Reports 12% Revenue Growth in Trading Update",
+   "url": "https://ukinvestormagazine.co.uk/volutions-acquisitions-help-drive-12-growth/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FAN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T09:01:26Z",
+   "news_id": 140066773,
+   "headline": "Kier Group plc Announces PDMR Share Acquisitions",
+   "url": "https://www.investegate.co.uk/announcement/rns/kier-group--kie/director-pdmr-shareholding/9915342",
+   "source": "fiscal.ai",
+   "symbols": [
+    "KIE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T09:01:20Z",
+   "news_id": 140066767,
+   "headline": "Princes Group Confirms Permanent Appointment of Giuseppe Mastrolia as CEO",
+   "url": "https://grocerytrader.co.uk/princes-group-confirms-giuseppe-mastrolia-as-permanent-chief-executive-officer/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PRN"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -9624,15 +9628,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-07T06:52:19Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-07T07:07:16Z",
    "fetched": 3,
@@ -11423,10 +11418,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-09T09:07:20Z",
+   "fetched": 54,
+   "news": 14,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1604
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-09T08:52:15Z",
+ "updated_at": "2026-12-09T09:07:20Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -11439,10 +11443,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102057.09,
+  "equity": 102046.59,
   "cash": 71381.15,
   "last_equity": 102191.7979283613,
-  "buying_power": 367402.96
+  "buying_power": 367312.32
  },
  "pending": 2,
  "positions": [
@@ -11484,10 +11488,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 23.05,
-   "market_value": 5325.438549,
-   "unrealized_pl": 231.038549,
-   "unrealized_plpc": 0.04535,
+   "current_price": 23.0,
+   "market_value": 5313.886621,
+   "unrealized_pl": 219.486621,
+   "unrealized_plpc": 0.04308,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11495,10 +11499,10 @@
    "crypto": false,
    "qty": 6.919498546,
    "avg_entry_price": 736.238322,
-   "current_price": 739.41,
-   "market_value": 5116.34642,
-   "unrealized_pl": 21.946421,
-   "unrealized_plpc": 0.00431,
+   "current_price": 728.5,
+   "market_value": 5040.854691,
+   "unrealized_pl": -53.545308,
+   "unrealized_plpc": -0.01051,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11506,10 +11510,10 @@
    "crypto": false,
    "qty": 850.484140233,
    "avg_entry_price": 5.99,
-   "current_price": 5.9,
-   "market_value": 5017.856427,
-   "unrealized_pl": -76.543573,
-   "unrealized_plpc": -0.01503,
+   "current_price": 5.99,
+   "market_value": 5094.4,
+   "unrealized_pl": 0.0,
+   "unrealized_plpc": 0.0,
    "opened_at": "2026-12-08T14:37:25Z"
   }
  ]
