@@ -5695,273 +5695,13 @@
   {
    "t": "2026-12-09T07:52:25Z",
    "v": 102111.88
+  },
+  {
+   "t": "2026-12-09T08:07:15Z",
+   "v": 102103.37
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-08T16:32:15Z",
-   "news_id": 139270858,
-   "headline": "Lloyds Banking Group Appoints Rob McCann as Lead Director for Strategic Debt Finance Asset Management",
-   "url": "https://news.europawire.eu/lloyds-expands-manchester-debt-finance-leadership-with-rob-mccann-appointment/2026/12/08/16/02/04/192690/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LYG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T16:32:15Z",
-   "news_id": 139270857,
-   "headline": "Lloyds Banking Group Participates in Industry-Wide Anti-Fraud Operational Sprint",
-   "url": "https://www.globenewswire.com/news-release/2026/12/08/3417104/0/en/uk-banks-cryptoasset-firms-and-city-of-london-police-pilot-collaborative-model-to-combat-money-mule-activity.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LYG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T16:32:12Z",
-   "news_id": 139270849,
-   "headline": "Baader Bank to Manage Banking Procedures for Centrotherm International AG Minority Shareholder Exclusion",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-transfer-of-the-shares-held-by-minority-shareholders-of-centrotherm-international-ag-to-centrotherm-acquico-ag-as-the-majority-shareholder-in-exchange-for-an-appropriate-cash-settlement-1036831469",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BWB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T16:32:10Z",
-   "news_id": 139270846,
-   "headline": "Diageo Hosts Holiday Gifting Event for Johnnie Walker and Don Julio",
-   "url": "https://www.newswire.ca/news-releases/johnnie-walker-and-don-julio-bring-the-art-of-luxury-holiday-gifting-to-yorkdale-shopping-centre-829088578.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DEO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T16:32:07Z",
-   "news_id": 139270837,
-   "headline": "Materialise Reports Weekly Share Buyback Activity",
-   "url": "https://www.quantisnow.com/insight/sec-form-6-k-filed-by-materialise-nv-6818913",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MTLS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T16:32:06Z",
-   "news_id": 139270834,
-   "headline": "Fastned B.V. Announces Extraordinary General Meeting for January 2027",
-   "url": "https://nl.marketscreener.com/beursnieuws/regio/lokale/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FAST"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T16:32:05Z",
-   "news_id": 139270832,
-   "headline": "AstraZeneca Joins Wellcome Leap's $40 Million Quantum for Bio 2.0 Program",
-   "url": "https://www.globenewswire.com/news-release/2026/12/08/3417237/0/en/wellcome-leap-launches-40-million-quantum-computing-program-to-help-design-safer-and-more-effective-drugs.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AZN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T16:32:00Z",
-   "news_id": 139269538,
-   "headline": "Deutsche Bank Named Best Germany Financial Advisor at 2026 Mergermarket European M&A Awards",
-   "url": "https://news.europawire.eu/deutsche-bank-wins-best-germany-financial-advisor-honour-at-2026-mergermarket-european-ma-awards/2026/12/08/16/00/11/192687/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T16:31:58Z",
-   "news_id": 139269536,
-   "headline": "Barclays Participates in Collaborative Industry Sprint to Combat Money Mule Activity",
-   "url": "https://www.globenewswire.com/news-release/2026/12/08/3417104/0/en/uk-banks-cryptoasset-firms-and-city-of-london-police-pilot-collaborative-model-to-combat-money-mule-activity.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BCS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T16:31:57Z",
-   "news_id": 139269535,
-   "headline": "LVMH Sets New 2030 Disability Inclusion Target",
-   "url": "https://news.europawire.eu/lvmh-raises-disability-employment-ambition-above-3-by-2030-after-beating-earlier-goal/2026/12/08/16/52/06/192750/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T16:31:56Z",
-   "news_id": 139269533,
-   "headline": "SAP Participates in Inaugural United Nations Youth Townhall",
-   "url": "https://news.sap.com/features/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SAP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T16:31:55Z",
-   "news_id": 139269532,
-   "headline": "NatWest Markets Participates in LCH Digital Collateral Pilots",
-   "url": "https://news.europawire.eu/lch-tests-tokenised-securities-and-central-bank-money-to-improve-cross-market-collateral-mobility/2026/12/08/15/23/04/192626/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NWG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T16:31:41Z",
-   "news_id": 139269531,
-   "headline": "Allianz Partners Releases 2026 European Holiday Destination Index",
-   "url": "https://www.prnewswire.com/news-releases/seasons-greetings-from-across-the-pond-with-the-top-european-holiday-destinations-for-2026-302959813.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ALV"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T17:02:29Z",
-   "news_id": 139311216,
-   "headline": "Indra Group Retains CDP 'A' Climate Rating for Third Consecutive Year",
-   "url": "https://news.europawire.eu/indra-retains-cdp-climate-a-rating-while-reporting-a-67-emissions-reduction/2026/12/08/14/58/07/192592/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IDR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T17:02:25Z",
-   "news_id": 139311213,
-   "headline": "Brenntag Expands Strategic Partnership with Cargill for Exclusive DACH Distribution",
-   "url": "https://news.europawire.eu/brenntag-secures-exclusive-distribution-rights-for-cargill-food-ingredients-across-the-dach-region/2026/12/08/14/03/05/192555/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BNR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T17:02:15Z",
-   "news_id": 139311205,
-   "headline": "Ericsson Leases 18,700 Square Meters of Office Space in Hagastaden",
-   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_10cbc975-4c90-41d1-95c7-c6cf02a28e77",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ERIC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T17:02:14Z",
-   "news_id": 139311204,
-   "headline": "UniCredit Completes Takeover of Commerzbank",
-   "url": "https://www.milanofinanza.it/news/unicredit-commerzbank-gli-hedge-fund-mettono-nel-mirino-la-scalata-ecco-come-202612081029393312",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CBK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T17:02:07Z",
-   "news_id": 139311200,
-   "headline": "Vectorworks Announces Availability of Trace Ultra",
-   "url": "https://www.globenewswire.com/news-release/2026/12/08/3417464/0/en/morpholio-unveils-trace-ultra-extending-the-power-of-sketching-across-the-design-process.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NEM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T17:02:05Z",
-   "news_id": 139311195,
-   "headline": "Telenor Sverige Announces Outcome of Mandatory Cash Offer for Bahnhof AB",
-   "url": "https://news.cision.com/telenor-sverige/r/telenor-sverige-announces-the-outcome-of-the-mandatory-cash-offer-to-the-shareholders-of-bahnhof-and,c4434462",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TEL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T17:02:05Z",
-   "news_id": 139311193,
-   "headline": "Causaly Announces Agreement with Springer Nature",
-   "url": "https://www.prnewswire.com/news-releases/causaly-announces-agreement-with-springer-nature-bringing-world-leading-research-into-its-agentic-ai-platform-302959882.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SPG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T17:02:01Z",
-   "news_id": 139311189,
-   "headline": "Julius Baer Comments on Digital Asset Selloff and Encryption Risks",
-   "url": "https://www.moomoo.com/th/news/post/1006972685/bitcoin-selloff-overstates-near-term-encryption-risks-julius-baer-says",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BAER"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T17:01:59Z",
-   "news_id": 139311187,
-   "headline": "Klarna Named Preferred Flexible Payments Partner for WooPayments",
-   "url": "https://investingnews.com/woo-names-klarna-a-preferred-partner-in-new-global-deal/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KLAR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T17:01:57Z",
-   "news_id": 139311180,
-   "headline": "Dassault Aviation Discloses Total Shares and Voting Rights",
-   "url": "https://www.manilatimes.net/2026/12/08/tmt-newswire/globenewswire/dassault-aviation-total-number-of-shares-and-voting-rights-30-11-26/2486066",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T17:01:56Z",
-   "news_id": 139309812,
-   "headline": "Goldman Sachs downgrades JCDecaux to Sell",
-   "url": "https://www.finanzen.ch/analyse/jcdecaux-sell-1125125",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DEC"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-08T17:01:55Z",
    "news_id": 139309811,
@@ -9033,6 +8773,270 @@
     "GSL"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-09T08:03:39Z",
+   "news_id": 140047988,
+   "headline": "Millennium Capital Partners Reduces Short Position in BioInvent International",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_b8c664b7-88a5-42b0-9b79-5fb1f14c82a2",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BINV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T08:03:38Z",
+   "news_id": 140047986,
+   "headline": "Aeffe and Pollini Request Extension for Restructuring Plans",
+   "url": "https://www.milanofinanza.it/fashion/aeffe-e-pollini-chiedono-altri-60-giorni-per-presentare-i-piani-di-ristrutturazione-202612071457164454",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AEF"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T08:03:30Z",
+   "news_id": 140047977,
+   "headline": "Norwegian Offshore Directorate Upgrades Copper and Zinc Resource Estimates",
+   "url": "https://live.euronext.com/nb/markets/oslo/equities/company-news",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GEM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T08:03:13Z",
+   "news_id": 140047960,
+   "headline": "Dustin Group AB Announces Capital Markets Day 2027",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F1_a80e03e4-a8bf-47f6-81cc-0717aad9f3d2",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DUST"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T08:03:10Z",
+   "news_id": 140047954,
+   "headline": "ABEO SA Reports Quarterly Financial Results",
+   "url": "https://www.finanzen.at/nachrichten/aktien/boerse-aktuell-08-12-2026-1036831192",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ABEO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T08:03:06Z",
+   "news_id": 140047949,
+   "headline": "SENS accelerates data center investment with grid connection application in Motala",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F39_86228d0c-048d-4731-9e82-0d3ed50df00c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SENS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T08:02:40Z",
+   "news_id": 140047687,
+   "headline": "Cube Labs Raises €720,000 in Capital Increase",
+   "url": "https://dealroom.co/news/180153-cube-labs-draws-720-000-from-institutional-investor-in-capital-raise/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CUBE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T08:02:37Z",
+   "news_id": 140047682,
+   "headline": "Trans Polonia Secures Exclusive Acquisition Negotiations in Southern Europe",
+   "url": "https://news.inbox.lv/15136p2-poland-s-trans-polonia-secures-exclusive-talks-to-acquire-southern-european-hazardous-goods-carrier?language=en",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TRN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T08:02:26Z",
+   "news_id": 140047671,
+   "headline": "Reporting of Transactions by Persons Discharging Managerial Responsibilities in InstallatørGruppen A/S",
+   "url": "https://www.streetinsider.com/Globe+Newswire?before_id=27303496",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T08:02:21Z",
+   "news_id": 140047663,
+   "headline": "Zaptec Highlights Potential of Vehicle-to-Grid (V2G) Technology for Businesses",
+   "url": "https://transportandenergy.com/2026/12/08/zaptec-reveals-how-evs-can-cut-business-costs-and-balance-grid/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ZAP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T08:02:16Z",
+   "news_id": 140047659,
+   "headline": "SEALSQ Corp Faces Short Report Allegations",
+   "url": "https://www.moomoo.com/news/post/1007000704/unusual-options-activity-sealsq-corp-down-8-3-the-most",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LAES"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T08:02:15Z",
+   "news_id": 140047657,
+   "headline": "3iQ Digital Holdings Opens First Middle East Office in Abu Dhabi",
+   "url": "https://www.prnewswire.com/ae/news-releases/3iq-opens-first-middle-east-office-in-abu-dhabi-appoints-rachel-pether-as-senior-executive-officer-302960470.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CNCK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T08:02:14Z",
+   "news_id": 140047655,
+   "headline": "DBV Technologies Reports Total Voting Rights and Shares as of November 30, 2026",
+   "url": "https://www.globenewswire.com/news-release/2026/12/08/3417801/0/en/information-regarding-the-total-number-of-voting-rights-and-total-number-of-shares-of-the-company-as-of-november-30-2026.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DBVT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T08:02:07Z",
+   "news_id": 140047643,
+   "headline": "Baader Bank Partners with Bank Millennium in Poland",
+   "url": "https://www.eqs-news.com/news/corporate/baader-bank-expands-european-partner-network-through-partnership-with-bank-millennium-in-poland/6cb38434-f54b-4cbe-a551-4f8a3433bced_en",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BWB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T08:02:06Z",
+   "news_id": 140047640,
+   "headline": "MPCM Lowers Price Target for Stabilus SE",
+   "url": "https://www.finanzen.ch/analyse/stabilus-se-buy-1125052",
+   "source": "fiscal.ai",
+   "symbols": [
+    "STM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T08:02:06Z",
+   "news_id": 140047639,
+   "headline": "Pierre & Vacances-Center Parcs Reports Full-Year 2025/2026 Financial Results",
+   "url": "https://www.businesswire.com/newsroom",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VAC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T08:02:03Z",
+   "news_id": 140047636,
+   "headline": "Alantra Advises In-Telecom on Strategic Growth Investment from WestView Capital Partners",
+   "url": "https://businessnewsthisweek.com/business/westview-capital-invests-in-in-telecom-for-expansion/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ALNT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T08:02:02Z",
+   "news_id": 140047635,
+   "headline": "MoonLake Immunotherapeutics Appoints Owen Hughes as Class I Director",
+   "url": "https://www.nasdaq.com/articles/moonlake-immunotherapeutics-appoints-owen-hughes-class-i-director",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MLTX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T08:02:00Z",
+   "news_id": 140047631,
+   "headline": "Morgan Stanley Increases Stake in Italmobiliare to 5.50%",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-rises-to-5-50-of-italmobiliare-through-financial-instruments-ce7850dada8cf627",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ITM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T08:01:57Z",
+   "news_id": 140047465,
+   "headline": "Ramsay Santé Announces Completion of Shareholding Structure Changes",
+   "url": "https://www.globenewswire.com/news-release/2026/12/09/3417976/0/en/ramsay-sant%C3%A9-enters-a-new-phase-of-its-development-with-a-broader-shareholder-base-and-a-renewed-governance-structure.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GDS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T08:01:56Z",
+   "news_id": 140047464,
+   "headline": "Ariston Group India Launches New Water Heater Product Line",
+   "url": "https://www.prnewswire.com/in/news-releases/racold-launches-eryos-and-eryos-plus-its-slimmest-ever-water-heaters-designed-for-modern-homes-302961714.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ARIS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T08:01:52Z",
+   "news_id": 140047462,
+   "headline": "NewPrinces Subsidiary Princes Group PLC Appoints New CEO",
+   "url": "https://www.marketscreener.com/news/newprinces-giuseppe-mastrolia-appointed-ceo-of-princes-group-ce7850dad189f222",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NWL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T08:01:49Z",
+   "news_id": 140047461,
+   "headline": "HORNBACH Group Reports Q3 Growth and Raises Full-Year Outlook",
+   "url": "https://www.finanzen.at/nachrichten/aktien/hornbach-aktie-gefragt-umsatz-und-gewinn-legen-zu-ausblick-wird-optimistischer-1036833599",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HBM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T08:01:48Z",
+   "news_id": 140047456,
+   "headline": "Inventiva Delays Phase 3 NATiV3 Topline Results Due to Liver Histology Read Issues",
+   "url": "https://www.globenewswire.com/news-release/2026/12/08/3417763/0/en/inventiva-provides-update-on-phase-3-nativ3-clinical-trial-of-lanifibranor-in-mash.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IVA"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -9608,15 +9612,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-07T05:52:13Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-07T06:07:19Z",
    "fetched": 0,
@@ -11407,10 +11402,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-09T08:07:15Z",
+   "fetched": 163,
+   "news": 24,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 2456
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-09T07:52:25Z",
+ "updated_at": "2026-12-09T08:07:15Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -11423,10 +11427,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102111.88,
+  "equity": 102103.37,
   "cash": 71381.69,
   "last_equity": 102046.08720613486,
-  "buying_power": 367509.38
+  "buying_power": 367492.37
  },
  "pending": 2,
  "positions": [
@@ -11490,10 +11494,10 @@
    "crypto": false,
    "qty": 850.484140233,
    "avg_entry_price": 5.99,
-   "current_price": 5.97,
-   "market_value": 5077.390317,
-   "unrealized_pl": -17.009683,
-   "unrealized_plpc": -0.00334,
+   "current_price": 5.96,
+   "market_value": 5068.885476,
+   "unrealized_pl": -25.514524,
+   "unrealized_plpc": -0.00501,
    "opened_at": "2026-12-08T14:37:25Z"
   }
  ]
