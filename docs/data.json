@@ -5903,31 +5903,13 @@
   {
    "t": "2026-12-09T20:52:23Z",
    "v": 102008.41
+  },
+  {
+   "t": "2026-12-09T21:07:15Z",
+   "v": 102077.38
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-09T12:33:46Z",
-   "news_id": 140157393,
-   "headline": "Truist Adjusts Price Target on Academy Sports and Outdoors to $60 From $54",
-   "url": "https://www.marketscreener.com/news/truist-adjusts-price-target-on-academy-sports-and-outdoors-to-60-from-54-maintains-hold-rating-ce7850dad088f024",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ASO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T12:33:45Z",
-   "news_id": 140157392,
-   "headline": "Canaccord Genuity Initiates CoreWeave at Buy With $80 Price Target",
-   "url": "https://www.marketscreener.com/news/canaccord-genuity-initiates-coreweave-at-buy-with-80-price-target-ce7850dad08ff524",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CRWV"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-09T12:33:35Z",
    "news_id": 140157391,
@@ -9232,6 +9214,28 @@
     "ORCL"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-09T21:01:51Z",
+   "news_id": 140821624,
+   "headline": "Eni CEO Discusses New Offshore Projects with Sonatrach in Algeria",
+   "url": "https://www.milanofinanza.it/news/eni-guarda-all-offshore-in-algeria-i-nuovi-progetti-con-sonatrach-202612091828485646",
+   "source": "fiscal.ai",
+   "symbols": [
+    "E"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T21:01:47Z",
+   "news_id": 140821621,
+   "headline": "Deutsche Bank Appoints Michael Diederich as CEO for Germany",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/deutsche-bank-michal-diederich-wird-ceo-fuer-deutschland-und-mitglied-des-vorstands-1036835336",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DB"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -9837,15 +9841,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-07T18:52:18Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-07T19:07:21Z",
    "fetched": 137,
@@ -11636,11 +11631,20 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-09T21:07:15Z",
+   "fetched": 9,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 713
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-09T20:52:23Z",
- "market_open": true,
+ "updated_at": "2026-12-09T21:07:15Z",
+ "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
  "rules": {
@@ -11652,10 +11656,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102008.41,
+  "equity": 102077.38,
   "cash": 65892.7,
   "last_equity": 102191.7979283613,
-  "buying_power": 364694.79
+  "buying_power": 360805.58
  },
  "pending": 0,
  "positions": [
@@ -11664,10 +11668,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 291.51,
-   "market_value": 5139.534674,
-   "unrealized_pl": 45.134674,
-   "unrealized_plpc": 0.00886,
+   "current_price": 291.54,
+   "market_value": 5140.063596,
+   "unrealized_pl": 45.663596,
+   "unrealized_plpc": 0.00896,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11675,10 +11679,10 @@
    "crypto": false,
    "qty": 170.552393706,
    "avg_entry_price": 29.87,
-   "current_price": 31.15,
-   "market_value": 5312.707064,
-   "unrealized_pl": 218.307064,
-   "unrealized_plpc": 0.04285,
+   "current_price": 31.31,
+   "market_value": 5339.995447,
+   "unrealized_pl": 245.595447,
+   "unrealized_plpc": 0.04821,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11686,10 +11690,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 26.255,
-   "market_value": 5012.090313,
-   "unrealized_pl": -86.859687,
-   "unrealized_plpc": -0.01703,
+   "current_price": 26.2979,
+   "market_value": 5020.27994,
+   "unrealized_pl": -78.67006,
+   "unrealized_plpc": -0.01543,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
@@ -11697,10 +11701,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 22.5888,
-   "market_value": 5218.88357,
-   "unrealized_pl": 124.48357,
-   "unrealized_plpc": 0.02444,
+   "current_price": 22.7,
+   "market_value": 5244.575057,
+   "unrealized_pl": 150.175057,
+   "unrealized_plpc": 0.02948,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11708,10 +11712,10 @@
    "crypto": false,
    "qty": 6.919498546,
    "avg_entry_price": 736.238322,
-   "current_price": 752.95,
-   "market_value": 5210.03643,
-   "unrealized_pl": 115.636431,
-   "unrealized_plpc": 0.0227,
+   "current_price": 753.96,
+   "market_value": 5217.025124,
+   "unrealized_pl": 122.625125,
+   "unrealized_plpc": 0.02407,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11719,10 +11723,10 @@
    "crypto": false,
    "qty": 6.904794705,
    "avg_entry_price": 740.4,
-   "current_price": 738.37,
-   "market_value": 5098.293266,
-   "unrealized_pl": -14.016734,
-   "unrealized_plpc": -0.00274,
+   "current_price": 741.49,
+   "market_value": 5119.836226,
+   "unrealized_pl": 7.526226,
+   "unrealized_plpc": 0.00147,
    "opened_at": "2026-12-09T14:37:15Z"
   },
   {
@@ -11730,10 +11734,10 @@
    "crypto": false,
    "qty": 850.484140233,
    "avg_entry_price": 5.99,
-   "current_price": 6.025,
-   "market_value": 5124.166945,
-   "unrealized_pl": 29.766945,
-   "unrealized_plpc": 0.00584,
+   "current_price": 6.0,
+   "market_value": 5102.904841,
+   "unrealized_pl": 8.504841,
+   "unrealized_plpc": 0.00167,
    "opened_at": "2026-12-08T14:37:25Z"
   }
  ]
