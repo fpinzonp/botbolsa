@@ -5759,64 +5759,13 @@
   {
    "t": "2026-12-09T11:52:19Z",
    "v": 101844.72
+  },
+  {
+   "t": "2026-12-09T12:07:16Z",
+   "v": 101879.27
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-08T20:01:58Z",
-   "news_id": 139579553,
-   "headline": "Duke Energy Ohio & Kentucky Shares Holiday Energy-Saving Tips",
-   "url": "https://www.prnewswire.com/news-releases/duke-energy-ohio--kentucky-share-six-simple-ways-to-save-energy-and-money-during-the-holidays-302961022.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DUK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T20:01:41Z",
-   "news_id": 139579552,
-   "headline": "McDonald's Appoints Burson as Global Communications Agency Partner",
-   "url": "https://www.afaqs.com/news/newbizwins/burson-to-handle-mcdonalds-global-communication-mandate-12876509",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MCD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T20:01:39Z",
-   "news_id": 139579551,
-   "headline": "BlindPay Adds Mastercard and Visa Card Payments for Stablecoin Funding",
-   "url": "https://www.prnewswire.com/news-releases/blindpay-adds-visa-and-mastercard-card-payments-for-stablecoin-funding-302960113.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T20:01:34Z",
-   "news_id": 139579550,
-   "headline": "Apple Launches Managed Financing for iPhone in South Africa",
-   "url": "https://appleosophy.com/wire/j655606/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AAPL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T20:32:00Z",
-   "news_id": 139630370,
-   "headline": "Nubank Testing New Financial Products in Brazil",
-   "url": "https://www.marketscreener.com/news/nubank-testing-overdraft-consortium-and-pos-terminals-in-brazil-executive-says-ce7850dadd80f623",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NU"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-08T20:32:00Z",
    "news_id": 139630369,
@@ -9115,6 +9064,61 @@
     "HLT"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-09T12:01:39Z",
+   "news_id": 140142103,
+   "headline": "Teva Announces Date for Fourth Quarter and Full Year 2026 Financial Results",
+   "url": "https://indovizka.com/news/detail/24248/teva-to-host-conference-call-to-discuss-fourth-quarter-and-full-year-2026-financial-results-on-january-27-2027-at-8-am-et",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TEVA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T12:01:39Z",
+   "news_id": 140142102,
+   "headline": "Teva Releases Q4 2026 Aide Memoire",
+   "url": "https://www.riauone.com/global/Teva-Releases-Q4-2026-Aide-Memoire",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TEVA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T12:01:25Z",
+   "news_id": 140142100,
+   "headline": "HDFC Bank Announces CFO Transition",
+   "url": "https://trendlyne.com/latest-news/533/HDFCBANK/hdfc-bank-ltd/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HDB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T12:01:24Z",
+   "news_id": 140142099,
+   "headline": "Nokia Collaborates with SK Telecom and NVIDIA on RAN Digital Twin Technology",
+   "url": "https://www.globenewswire.com/news-release/2026/12/09/3417985/0/en/nokia-and-sk-telecom-collaborate-on-ran-digital-twin-using-nvidia-technology-to-advance-ai-native-networks.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NOK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T12:01:23Z",
+   "news_id": 140142098,
+   "headline": "TSMC Executive Reports Insider Share Purchase",
+   "url": "https://www.quantisnow.com/insight/vp-chue-san-yoo-bought-3788-worth-of-shares-54-units-6821676",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TSM"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -9690,15 +9694,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-07T09:52:13Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-07T10:07:16Z",
    "fetched": 17,
@@ -11489,10 +11484,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-09T12:07:16Z",
+   "fetched": 7,
+   "news": 5,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 927
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-09T11:52:19Z",
+ "updated_at": "2026-12-09T12:07:16Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -11505,10 +11509,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101844.72,
+  "equity": 101879.27,
   "cash": 71381.15,
   "last_equity": 102191.7979283613,
-  "buying_power": 366801.5
+  "buying_power": 366871.02
  },
  "pending": 3,
  "positions": [
@@ -11517,10 +11521,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 291.96,
-   "market_value": 5147.468503,
-   "unrealized_pl": 53.068503,
-   "unrealized_plpc": 0.01042,
+   "current_price": 291.99,
+   "market_value": 5147.997425,
+   "unrealized_pl": 53.597425,
+   "unrealized_plpc": 0.01052,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11572,10 +11576,10 @@
    "crypto": false,
    "qty": 850.484140233,
    "avg_entry_price": 5.99,
-   "current_price": 5.91,
-   "market_value": 5026.361269,
-   "unrealized_pl": -68.038731,
-   "unrealized_plpc": -0.01336,
+   "current_price": 5.95,
+   "market_value": 5060.380634,
+   "unrealized_pl": -34.019366,
+   "unrealized_plpc": -0.00668,
    "opened_at": "2026-12-08T14:37:25Z"
   }
  ]
