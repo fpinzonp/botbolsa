@@ -5743,75 +5743,13 @@
   {
    "t": "2026-12-09T10:52:15Z",
    "v": 102037.78
+  },
+  {
+   "t": "2026-12-09T11:07:25Z",
+   "v": 102037.78
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-08T19:03:16Z",
-   "news_id": 139485144,
-   "headline": "Goldman Sachs Lowers Price Target for Glencore",
-   "url": "https://www.moomoo.com/news/post/1006995977/goldman-sachs-cuts-glencore-pt-keeps-at-buy",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T19:03:16Z",
-   "news_id": 139485143,
-   "headline": "Goldman Sachs Adjusts Price Target on Eli Lilly",
-   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-eli-lilly-to-1-665-from-1-573-ce7850dad880f327",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T19:03:11Z",
-   "news_id": 139485142,
-   "headline": "Synaptics Insider Executes Stock Sale",
-   "url": "https://www.marketscreener.com/news/synaptics-insider-sold-shares-worth-293-913-according-to-a-recent-sec-filing-ce7850dadd8ff123",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SYNA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T19:03:00Z",
-   "news_id": 139485141,
-   "headline": "Stifel Announces Price Target for Roblox at $50.00/Share",
-   "url": "https://www.moomoo.com/hant/news/post/1006974604",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RBLX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T19:03:00Z",
-   "news_id": 139485140,
-   "headline": "Barclays Adjusts Tyson Foods Price Target to $78 From $75",
-   "url": "https://www.marketscreener.com/news/barclays-adjusts-tyson-foods-price-target-to-78-from-75-ce7850dadb8ffe23",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TSN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T19:02:59Z",
-   "news_id": 139483525,
-   "headline": "Activist Investor Ancora Urges Owens Corning to Conduct Strategic Review",
-   "url": "https://www.marketscreener.com/news/owens-corning-urged-by-activist-investor-ancora-to-launch-strategic-review-including-potential-sale-ce7850dadd8ef42c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "OC"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-08T19:02:56Z",
    "news_id": 139483524,
@@ -9081,6 +9019,72 @@
     "ASML"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-09T11:03:08Z",
+   "news_id": 140116124,
+   "headline": "Shell plc Continues Share Buy-Back Programme",
+   "url": "https://www.streetinsider.com/Globe+Newswire/Transaction+in+Own+Shares/27453453.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHEL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T11:01:50Z",
+   "news_id": 140115268,
+   "headline": "Rio Tinto Enters $2.75 Billion Silver Streaming Agreement with Franco-Nevada",
+   "url": "https://www.marketscreener.com/news/rio-tinto-announces-usd-2-75-billion-streaming-agreement-with-franco-nevada-international-corporatio-ce7850dad18df22c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RIO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T11:01:48Z",
+   "news_id": 140115266,
+   "headline": "Petrobras Launches Pilot Program for Autonomous Robots in Industrial Operations",
+   "url": "https://espianews.com.br/economia/frota-360-integra-robos-de-varias-marcas-na-petrobras/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PBR.A"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T11:01:39Z",
+   "news_id": 140115264,
+   "headline": "Elsevier Announces New AI Capabilities for LeapSpace Research Workspace",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70339592-elsevier-limited-elsevier-continues-rapid-expansion-of-leapspace-008.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RELX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T11:01:31Z",
+   "news_id": 140115262,
+   "headline": "UBS Maintains 'Buy' Rating for Barclays",
+   "url": "https://www.finanzen.ch/analyse/barclays-buy-1125190",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BCS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T11:01:25Z",
+   "news_id": 140115261,
+   "headline": "SK Hynix Denies Plans to Sell Stake in China Packaging Subsidiary",
+   "url": "https://news.futunn.com/post/1006893322/sk-hynix-says-no-plans-to-sell-stake-in-china",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SKHY"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -9656,15 +9660,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-07T08:52:22Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-07T09:07:16Z",
    "fetched": 26,
@@ -11455,10 +11450,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-09T11:07:25Z",
+   "fetched": 16,
+   "news": 6,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 983
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-09T10:52:15Z",
+ "updated_at": "2026-12-09T11:07:25Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
