@@ -1,7 +1,6 @@
 {
- "news_cursor": "2026-12-09T13:05:05Z",
+ "news_cursor": "2026-12-09T13:31:22Z",
  "seen_ids": [
-  139095568,
   139095567,
   139095566,
   139095565,
@@ -2000,7 +1999,8 @@
   140174176,
   140174175,
   140174174,
-  140174173
+  140174173,
+  140195100
  ],
  "opened_at": {
   "BWAY": "2026-12-07T15:37:15Z",
@@ -2011,39 +2011,6 @@
   "DHT": "2026-12-08T14:37:25Z"
  },
  "pending": [
-  {
-   "news_id": 139727893,
-   "symbol": "PLTR",
-   "action": "buy",
-   "confidence": 0.86,
-   "impact": "medium",
-   "rationale": "El contrato de $300 millones con el ejército polaco es un catalizador material que debería impulsar el precio de Palantir en el corto plazo.",
-   "asset": {
-    "id": "80e04a93-e1a8-4503-ab61-2ef1992650b4",
-    "class": "us_equity",
-    "exchange": "NASDAQ",
-    "symbol": "PLTR",
-    "name": "Palantir Technologies Inc. Class A Common Stock",
-    "status": "active",
-    "tradable": true,
-    "marginable": true,
-    "maintenance_margin_requirement": 30,
-    "margin_requirement_long": "30",
-    "margin_requirement_short": "30",
-    "shortable": true,
-    "easy_to_borrow": true,
-    "borrow_status": "easy_to_borrow",
-    "fractionable": true,
-    "attributes": [
-     "fractional_eh_enabled",
-     "has_options",
-     "has_options_extended_hours",
-     "overnight_tradable"
-    ]
-   },
-   "t": "2026-12-08T21:37:16Z",
-   "ref_price": 184.02
-  },
   {
    "news_id": 139831770,
    "symbol": "FNV",
