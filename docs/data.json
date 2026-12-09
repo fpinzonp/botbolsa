@@ -5703,53 +5703,13 @@
   {
    "t": "2026-12-09T08:22:18Z",
    "v": 102102.83
+  },
+  {
+   "t": "2026-12-09T08:37:18Z",
+   "v": 102057.09
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-08T17:01:55Z",
-   "news_id": 139309811,
-   "headline": "Cloudflare and Nebius Partner to Simplify and Secure AI Production for Enterprises",
-   "url": "https://www.barchart.com/press-releases/9187351/cloudflare-and-nebius-partner-to-simplify-and-secure-ai-production-for-enterprises",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NBIS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T17:01:55Z",
-   "news_id": 139309810,
-   "headline": "Alcon Shares Decline Following Analyst Downgrade",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-schweiz-wenig-bewegt-warten-auf-us-zinsentscheid-1036831931",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ALC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T17:01:55Z",
-   "news_id": 139309809,
-   "headline": "Petrobras Signs Four-Year Contract with Seagems for Pipe-Laying Support Vessel",
-   "url": "https://teitimes.com/pr-newswire?rkey=20261208EN14589&filter=24146",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PBR.A"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-08T17:01:54Z",
-   "news_id": 139309808,
-   "headline": "Energa Obrót to Supply Electricity to Dino Polska Stores",
-   "url": "https://enerad.pl/energa-i-dino-polska-nowa-umowa-na-sprzedaz-energii-elektrycznej-do-2029-roku/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DNP"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-08T17:01:53Z",
    "news_id": 139309807,
@@ -9041,6 +9001,50 @@
     "IVA"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-09T08:31:52Z",
+   "news_id": 140056807,
+   "headline": "Vinci Wins 1.3 Billion Euro Contract for French Motorway Link",
+   "url": "https://www.marketscreener.com/news/vinci-wins-1-41-billion-contract-for-french-motorway-link-ce7850dad18af223",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T08:31:52Z",
+   "news_id": 140056806,
+   "headline": "Simply Launches 'Simply Sing' App for Meta Ray-Ban Display Glasses",
+   "url": "https://www.accessnewswire.com/newsroom/en/business-and-professional-services/simply-brings-singing-to-meta-ray-ban-display-glasses-with-the-l-1549722",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T08:31:45Z",
+   "news_id": 140056802,
+   "headline": "Spotify to Reduce Workforce by Approximately 400 Roles",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/spotify-to-axe-around-400-roles-1036834045",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SPOT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-09T08:31:42Z",
+   "news_id": 140056799,
+   "headline": "Allianz Commercial Releases Report on Renewable Energy Risk Landscape",
+   "url": "https://riaugreen.com/view/Bisnis/115783/Allianz--Pesatnya-Pertumbuhan-Energi-Terbarukan-Memunculkan-Risiko-Risiko-Baru.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ALV"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -9616,15 +9620,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-07T06:22:17Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-07T06:37:17Z",
    "fetched": 1,
@@ -11415,10 +11410,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-09T08:37:18Z",
+   "fetched": 18,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 853
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-09T08:22:18Z",
+ "updated_at": "2026-12-09T08:37:18Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -11431,10 +11435,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102102.83,
+  "equity": 102057.09,
   "cash": 71381.15,
   "last_equity": 102191.7979283613,
-  "buying_power": 367490.21
+  "buying_power": 367402.96
  },
  "pending": 2,
  "positions": [
@@ -11443,10 +11447,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 291.5,
-   "market_value": 5139.358366,
-   "unrealized_pl": 44.958366,
-   "unrealized_plpc": 0.00883,
+   "current_price": 291.8,
+   "market_value": 5144.647586,
+   "unrealized_pl": 50.247586,
+   "unrealized_plpc": 0.00986,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11498,10 +11502,10 @@
    "crypto": false,
    "qty": 850.484140233,
    "avg_entry_price": 5.99,
-   "current_price": 5.96,
-   "market_value": 5068.885476,
-   "unrealized_pl": -25.514524,
-   "unrealized_plpc": -0.00501,
+   "current_price": 5.9,
+   "market_value": 5017.856427,
+   "unrealized_pl": -76.543573,
+   "unrealized_plpc": -0.01503,
    "opened_at": "2026-12-08T14:37:25Z"
   }
  ]
