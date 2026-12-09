@@ -5919,20 +5919,13 @@
   {
    "t": "2026-12-09T21:52:18Z",
    "v": 102138.08
+  },
+  {
+   "t": "2026-12-09T22:07:25Z",
+   "v": 102058.38
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-09T13:03:17Z",
-   "news_id": 140175580,
-   "headline": "Morgan Stanley Adjusts Price Target on Navan",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-navan-to-42-from-38-maintains-overweight-rating-ce7850dbd989f327",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-09T13:03:12Z",
    "news_id": 140175579,
@@ -9257,6 +9250,17 @@
     "AMZN"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-09T22:02:13Z",
+   "news_id": 140924326,
+   "headline": "Mesoblast Files Mixed Shelf Offering of 3.23 Million Ordinary Shares",
+   "url": "https://www.moomoo.com/stock/MSB-AU?chain_id=Name1K9-3FXPhg.1lhei40&global_content=%7B%22promote_id%22%3A13764,%22sub_promote_id%22%3A57,%22f%22%3A%22www.moomoo.com%2Fstock%2FSUMKF-US%2Fearnings%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MESO"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -9862,15 +9866,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-07T20:07:14Z",
-   "fetched": 16,
-   "news": 15,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 1697
-  },
   {
    "t": "2026-12-07T20:22:20Z",
    "fetched": 0,
@@ -11661,10 +11656,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-09T22:07:25Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 638
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-09T21:52:18Z",
+ "updated_at": "2026-12-09T22:07:25Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -11677,10 +11681,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102138.08,
+  "equity": 102058.38,
   "cash": 65892.7,
   "last_equity": 102191.7979283613,
-  "buying_power": 365057.86
+  "buying_power": 360786.33
  },
  "pending": 1,
  "positions": [
@@ -11689,10 +11693,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 291.45,
-   "market_value": 5138.47683,
-   "unrealized_pl": 44.07683,
-   "unrealized_plpc": 0.00865,
+   "current_price": 291.0123,
+   "market_value": 5130.759858,
+   "unrealized_pl": 36.359858,
+   "unrealized_plpc": 0.00714,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11711,10 +11715,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 26.3247,
-   "market_value": 5025.396071,
-   "unrealized_pl": -73.553929,
-   "unrealized_plpc": -0.01443,
+   "current_price": 26.3,
+   "market_value": 5020.680831,
+   "unrealized_pl": -78.269169,
+   "unrealized_plpc": -0.01535,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
@@ -11722,10 +11726,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 22.7,
-   "market_value": 5244.575057,
-   "unrealized_pl": 150.175057,
-   "unrealized_plpc": 0.02948,
+   "current_price": 22.75,
+   "market_value": 5256.126984,
+   "unrealized_pl": 161.726984,
+   "unrealized_plpc": 0.03175,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11744,10 +11748,10 @@
    "crypto": false,
    "qty": 6.904794705,
    "avg_entry_price": 740.4,
-   "current_price": 743.6109,
-   "market_value": 5134.480605,
-   "unrealized_pl": 22.170605,
-   "unrealized_plpc": 0.00434,
+   "current_price": 744.5008,
+   "market_value": 5140.625182,
+   "unrealized_pl": 28.315182,
+   "unrealized_plpc": 0.00554,
    "opened_at": "2026-12-09T14:37:15Z"
   },
   {
@@ -11755,10 +11759,10 @@
    "crypto": false,
    "qty": 850.484140233,
    "avg_entry_price": 5.99,
-   "current_price": 6.05,
-   "market_value": 5145.429048,
-   "unrealized_pl": 51.029048,
-   "unrealized_plpc": 0.01002,
+   "current_price": 5.9501,
+   "market_value": 5060.465683,
+   "unrealized_pl": -33.934317,
+   "unrealized_plpc": -0.00666,
    "opened_at": "2026-12-08T14:37:25Z"
   }
  ]
