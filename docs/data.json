@@ -6167,20 +6167,13 @@
   {
    "t": "2026-12-10T13:22:16Z",
    "v": 101946.9
+  },
+  {
+   "t": "2026-12-10T13:37:19Z",
+   "v": 101930.2
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-09T21:31:58Z",
-   "news_id": 140871657,
-   "headline": "Morgan Stanley Upgrades Saia to Equal Weight",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-upgrades-saia-to-equal-weight-from-underweight-adjusts-price-target-to-300-from-28-ce7850dbd88ff62c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-09T21:31:54Z",
    "news_id": 140871656,
@@ -9532,6 +9525,17 @@
     "BDX"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-10T13:34:28Z",
+   "news_id": 141258119,
+   "headline": "Deutsche Bank Lowers Price Target on Aeromexico",
+   "url": "https://www.marketscreener.com/news/deutsche-bank-lowers-price-target-to-aeromexico-to-23-from-25-keeps-buy-rating-ce7850dbd080f621",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AERO"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -10137,15 +10141,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-08T11:37:16Z",
-   "fetched": 39,
-   "news": 39,
-   "signals": 2,
-   "orders": 0,
-   "errors": [],
-   "tokens": 4411
-  },
   {
    "t": "2026-12-08T11:52:19Z",
    "fetched": 0,
@@ -11936,10 +11931,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-10T13:37:19Z",
+   "fetched": 2,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 662
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-10T13:22:16Z",
+ "updated_at": "2026-12-10T13:37:19Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -11952,22 +11956,22 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101946.9,
+  "equity": 101930.2,
   "cash": 65892.59,
   "last_equity": 102092.94315424967,
-  "buying_power": 360494.55
+  "buying_power": 360447.78
  },
- "pending": 7,
+ "pending": 6,
  "positions": [
   {
    "symbol": "ABBV",
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 291.25,
-   "market_value": 5134.950683,
-   "unrealized_pl": 40.550683,
-   "unrealized_plpc": 0.00796,
+   "current_price": 289.55,
+   "market_value": 5104.978439,
+   "unrealized_pl": 10.578439,
+   "unrealized_plpc": 0.00208,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11975,10 +11979,10 @@
    "crypto": false,
    "qty": 170.552393706,
    "avg_entry_price": 29.87,
-   "current_price": 31.31,
-   "market_value": 5339.995447,
-   "unrealized_pl": 245.595447,
-   "unrealized_plpc": 0.04821,
+   "current_price": 31.5,
+   "market_value": 5372.400402,
+   "unrealized_pl": 278.000402,
+   "unrealized_plpc": 0.05457,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11986,10 +11990,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 26.2,
-   "market_value": 5001.59079,
-   "unrealized_pl": -97.35921,
-   "unrealized_plpc": -0.01909,
+   "current_price": 26.2623,
+   "market_value": 5013.483886,
+   "unrealized_pl": -85.466114,
+   "unrealized_plpc": -0.01676,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
@@ -11997,10 +12001,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 22.9,
-   "market_value": 5290.782766,
-   "unrealized_pl": 196.382766,
-   "unrealized_plpc": 0.03855,
+   "current_price": 22.87,
+   "market_value": 5283.85161,
+   "unrealized_pl": 189.45161,
+   "unrealized_plpc": 0.03719,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12019,10 +12023,10 @@
    "crypto": false,
    "qty": 6.904794705,
    "avg_entry_price": 740.4,
-   "current_price": 729.99,
-   "market_value": 5040.431087,
-   "unrealized_pl": -71.878913,
-   "unrealized_plpc": -0.01406,
+   "current_price": 726.5,
+   "market_value": 5016.333353,
+   "unrealized_pl": -95.976647,
+   "unrealized_plpc": -0.01877,
    "opened_at": "2026-12-09T14:37:15Z"
   },
   {
