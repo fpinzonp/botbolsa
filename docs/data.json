@@ -6223,280 +6223,13 @@
   {
    "t": "2026-12-10T16:52:26Z",
    "v": 100503.18
+  },
+  {
+   "t": "2026-12-10T17:07:19Z",
+   "v": 100655.63
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-10T03:01:39Z",
-   "news_id": 141145961,
-   "headline": "BNY Increases Prime Lending Rate to 7.25%",
-   "url": "https://www.prnewswire.com/news-releases/bny-increases-prime-lending-rate-to-7-25-302962548.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BNY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T03:01:33Z",
-   "news_id": 141145960,
-   "headline": "Lockheed Martin Completes Initial Testing for IFPC 2nd Interceptor",
-   "url": "https://news.lockheedmartin.com/news-releases",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LMT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T03:01:33Z",
-   "news_id": 141145959,
-   "headline": "Fei-Fei Li Appointed as AMD Executive Vice President and Chief Scientist",
-   "url": "https://www.moomoo.com/news/post/1007181763/fei-fei-li-assumes-new-role-appointed-as-amd-vice",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AMD"
-   ],
-   "signals": [
-    {
-     "symbol": "AMD",
-     "action": "buy",
-     "confidence": 0.78,
-     "impact": "medium",
-     "rationale": "La incorporación de Fei‑Fei Li, referente mundial en IA, como EVP y Chief Scientist es un catalizador concreto que puede acelerar la innovación y demanda de productos AMD.",
-     "outcome": "Compra $5,055 · enviada"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-10T03:01:29Z",
-   "news_id": 141145958,
-   "headline": "RBC Capital Markets Analyst Highlights DRAM Upcycle Durability for Micron",
-   "url": "https://news.futunn.com/hk/post/1006950396/micron-s-stock-is-bouncing-back-from-a-bruising-selloff",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MU"
-   ],
-   "signals": [
-    {
-     "symbol": "MU",
-     "action": "buy",
-     "confidence": 0.75,
-     "impact": "medium",
-     "rationale": "RBC indica que la fase alcista del ciclo DRAM se extenderá varios trimestres gracias al fuerte impulso de la IA, lo que favorece a Micron.",
-     "outcome": "Ignorada: máximo de 10 posiciones"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-10T06:32:12Z",
-   "news_id": 141158153,
-   "headline": "Mesoblast Implements Strategic Initiatives to Accelerate Commercial Execution and Operating Efficiency",
-   "url": "https://www.globenewswire.com/news-release/2026/12/09/3418788/0/en/mesoblast-advances-next-phase-of-commercial-growth-and-value-creation.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MESO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T07:01:31Z",
-   "news_id": 141159866,
-   "headline": "Canaccord Genuity Maintains Hold Rating on InMode",
-   "url": "https://www.moomoo.com/hans/news/post/1007161758/inmode-is-maintained-at-hold-by-canaccord-genuity",
-   "source": "fiscal.ai",
-   "symbols": [
-    "INMD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T08:03:11Z",
-   "news_id": 141164674,
-   "headline": "Turbon AG Debuts on Frankfurt Stock Exchange's Scale Segment",
-   "url": "https://www.marketscreener.com/news/turbon-debuts-on-frankfurt-bourse-s-scale-segment-ce7850dad181fe22",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TUR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T08:02:48Z",
-   "news_id": 141164501,
-   "headline": "Gaming Corps Expands Partnership with Evoke plc",
-   "url": "https://g3newswire.com/gaming-corps-expands-evoke-partnership-with-rollout-across-six-new-markets/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GCOR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T08:02:30Z",
-   "news_id": 141164484,
-   "headline": "PAREF Appoints Stéphanie Zolesio as Chief Executive Officer",
-   "url": "https://www.actusnews.com/fr/amp/paref/cp/2026/12/09/paref-annonce-la-nomination-de-stephanie-zolesio-en-qualite-de-directrice-generale-et-entre-dans-une-nouvelle-phase-de-son",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PAR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T08:02:18Z",
-   "news_id": 141164474,
-   "headline": "Valtecne S.p.A. Equity Traded Cum Capital Adjustment",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70349759-xfra-capital-adjustment-information-10-12-2026-029.htm",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VLT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T08:02:17Z",
-   "news_id": 141164473,
-   "headline": "Stillfront Divests North American Games Portfolio to Deca Games",
-   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_4c7c7e80-2655-4c33-a773-94de3f1c490e",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SF"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T08:02:17Z",
-   "news_id": 141164472,
-   "headline": "Stillfront Initiates Share Buyback Program",
-   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F1_178d984e-97ca-4983-86e4-b7b0a816d66e",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SF"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T08:02:13Z",
-   "news_id": 141164468,
-   "headline": "Mutares Completes EUR 165 Million Bond Tap Issue and Early Redemption",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-mutares-platziert-erfolgreich-die-aufstockung-der-anleihe-2024-2029-um-eur-165-mio-und-loest-die-anleihe-2023-2027-vorzeitig-ab-1036834474",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MUX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T08:02:09Z",
-   "news_id": 141164461,
-   "headline": "Atrem S.A. Joins Consortium to Sign EPC Contract with ORLEN S.A.",
-   "url": "https://pap-mediaroom.pl/biznes-i-finanse/atrem-sa-332026-zawarcie-przez-konsorcjum-z-udzialem-emitenta-umowy-z-orlen-spolka",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ATR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T08:02:00Z",
-   "news_id": 141164454,
-   "headline": "Jumia Technologies AG Announces Executive Leadership Transition",
-   "url": "https://www.moomoo.com/ja/news/notice/1007158525/report-of-foreign-private-issuer-rules-13a-16-and-15d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JMIA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T08:01:59Z",
-   "news_id": 141164344,
-   "headline": "SEALSQ Enters Long-Term Agreements with Texas Instruments",
-   "url": "https://www.globenewswire.com/news-release/2026/12/09/3418773/0/fr/sealsq-signe-des-accords-de-long-terme-d-achat-de-licence-et-de-d%C3%A9veloppement-avec-texas-instruments.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LAES"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T08:01:59Z",
-   "news_id": 141164343,
-   "headline": "SEALSQ's Wecan Group Selected for RegTech100 2027",
-   "url": "https://www.globenewswire.com/news-release/2026/12/09/3418711/0/en/sealsq-s-wecan-group-named-to-the-regtech100-for-2027-as-financial-institutions-face-new-urgency-to-migrate-to-post-quantum-cryptography.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LAES"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T08:01:54Z",
-   "news_id": 141164339,
-   "headline": "Baader Bank and Infront Partner for Retirement Provision Accounts",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-baader-bank-und-infront-kooperieren-beim-altersvorsorgedepot-1036835747",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BWB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T08:01:53Z",
-   "news_id": 141164335,
-   "headline": "Nanobiotix Discloses Monthly Voting Rights and Share Capital",
-   "url": "https://www.morningstar.com/news/globe-newswire/9892421/voting-rights-and-shares-capital-of-the-company",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NBTX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T08:01:50Z",
-   "news_id": 141164332,
-   "headline": "Bouygues, TF1, and RTL Group Sign Memorandum of Understanding for M6 Acquisition",
-   "url": "https://www.globenewswire.com/news-release/2026/12/09/3418760/0/en/the-bouygues-group-tf1-group-and-rtl-group-sign-a-memorandum-of-understanding-to-enter-into-exclusive-negotiations-to-create-a-leading-french-player-in-tv-broadcasting-and-free-str.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MMT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T08:01:49Z",
-   "news_id": 141164331,
-   "headline": "Webuild Completes Squeeze-Out and Delisting of Trevi - Finanziaria Industriale S.p.A.",
-   "url": "https://it.marketscreener.com/notizie/webuild-conclude-squeeze-out-e-acquisce-100-trevi-delisting-da-oggi-ce7850dbdb8df624",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TFIN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T08:01:48Z",
-   "news_id": 141164329,
-   "headline": "doValue Reported Among Top Financial Servicers in Greek Loan Restructuring Data",
-   "url": "https://www.euro2day.gr/news/economy/article/2384055/exodikastikos-rekor-examhnoy-me-2332-rythmiseis-to.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DOV"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T08:01:40Z",
-   "news_id": 141164318,
-   "headline": "TF1 and RTL Group Sign Memorandum of Understanding for Potential M6 Acquisition",
-   "url": "https://www.globenewswire.com/news-release/2026/12/09/3418760/0/en/the-bouygues-group-tf1-group-and-rtl-group-sign-a-memorandum-of-understanding-to-enter-into-exclusive-negotiations-to-create-a-leading-french-player-in-tv-broadcasting-and-free-str.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TFI"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-10T08:31:51Z",
    "news_id": 141169391,
@@ -9570,6 +9303,259 @@
     "SAP"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-10T17:03:02Z",
+   "news_id": 141456286,
+   "headline": "AlphaValue/Baader Europe Downgrades Indra Sistemas to Sell",
+   "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-indra-sistemas-to-sell-ce7850d8d98af421",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IDR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T17:03:02Z",
+   "news_id": 141456285,
+   "headline": "Indra Group Joins EU-Funded EVOLVE Program for Military Training",
+   "url": "https://news.europawire.eu/indra-group-to-shape-interoperable-european-military-training-through-evolve-programme/2026/12/10/13/12/17/193529/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IDR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T17:02:52Z",
+   "news_id": 141455093,
+   "headline": "Stellantis Appoints Enrico Galliera as CEO of Maserati",
+   "url": "https://www.morningstar.com/news/globe-newswire/1001317597/stellantis-appoints-enrico-galliera-ceo-of-maserati-santo-ficili-to-continue-as-ceo-of-alfa-romeo",
+   "source": "fiscal.ai",
+   "symbols": [
+    "STLA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T17:02:52Z",
+   "news_id": 141455092,
+   "headline": "Maserati Announces Strategic Plan to Reduce Costs and Collaborate with Chinese Automakers",
+   "url": "https://www.marketscreener.com/news/stellantis-owned-maserati-introduces-strategic-plan-to-lower-costs-collaborates-with-chinese-automa-ce7850d8d98ef222",
+   "source": "fiscal.ai",
+   "symbols": [
+    "STLA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T17:02:31Z",
+   "news_id": 141455090,
+   "headline": "AF Gruppen Subsidiary Nominated for Forsvarsbygg Construction Project",
+   "url": "https://ch.marketscreener.com/boerse-nachrichten/af-gruppen-tochter-fuer-bau-von-anlage-fuer-norwegens-forsvarsbygg-nominiert-ce7850dbd18ff125",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AFG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T17:02:26Z",
+   "news_id": 141455089,
+   "headline": "Technip Energies Appoints Richard de Visser as Board Observer",
+   "url": "https://www.morningstar.com/news/globe-newswire/1001317600/technip-energies-continues-strengthening-its-board",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T17:02:12Z",
+   "news_id": 141455081,
+   "headline": "Austrian Post Acquires 90% Stake in Seven Senders",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-adhoc-oesterreichische-post-ag-oesterreichische-post-uebernimmt-90-prozent-an-seven-senders-mehrheitsuebernahme-staerkt-europaeisches-cross-border-e-commerce-netzwerk-1036837011",
+   "source": "fiscal.ai",
+   "symbols": [
+    "POST"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T17:02:06Z",
+   "news_id": 141455077,
+   "headline": "STMicroelectronics Reveals Advanced Digital MEMS Vibration Sensor",
+   "url": "https://www.einnews.com/pr_news/961609362/stmicroelectronics-reveals-advanced-digital-mems-vibration-sensor-for-early-fault-signature-detection",
+   "source": "fiscal.ai",
+   "symbols": [
+    "STM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T17:02:03Z",
+   "news_id": 141455075,
+   "headline": "JP Morgan maintains neutral rating on Terna",
+   "url": "https://www.milanofinanza.it/news/enel-tra-le-utility-da-comprare-nel-2027-un-anno-a-due-facce-secondo-jp-morgan-tutti-i-nuovi-target-202612101426264511",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TRN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T17:01:59Z",
+   "news_id": 141455069,
+   "headline": "Klarna Global Membership Program Surpasses 4 Million Members",
+   "url": "https://investingnews.com/klarna-s-global-membership-program-reaches-4-million-members/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "KLAR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T17:01:58Z",
+   "news_id": 141455068,
+   "headline": "UBS Adjusts Ambev SA Price Target to $2.67 From $2.85, Maintains Sell Rating",
+   "url": "https://www.marketscreener.com/news/ubs-adjusts-ambev-sa-price-target-to-2-67-from-2-85-maintains-sell-rating-ce7850d8d889f320",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ABEV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T17:01:55Z",
+   "news_id": 141455065,
+   "headline": "Tikehau Capital Joins MatHolding as Capital Partner",
+   "url": "https://news.europawire.eu/tikehau-backs-matholdings-global-growth-as-regenerative-agriculture-strategy-expands-into-precision-irrigation/2026/12/10/14/47/05/193566/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TKO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T17:01:55Z",
+   "news_id": 141455064,
+   "headline": "Tikehau Capital and Cresco Real Estate Plan €100 Million Munich-Sendling Redevelopment",
+   "url": "https://news.europawire.eu/munich-sendling-set-for-200-plus-homes-as-tikehau-and-cresco-plan-e100m-redevelopment/2026/12/10/12/30/05/193494/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TKO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T17:01:54Z",
+   "news_id": 141455062,
+   "headline": "MTU Maintenance Signs 12-Year MRO Agreement with Centrum Air",
+   "url": "https://news.europawire.eu/mtu-maintenance-to-support-centrum-airs-leap-1a-engines-under-12-year-mro-agreement/2026/12/10/14/45/10/193563/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MTX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T17:01:54Z",
+   "news_id": 141453902,
+   "headline": "Zegna Relocates and Renews Flagship Store in St. Moritz",
+   "url": "https://www.milanofinanza.it/fashion/zegna-apre-un-nuovo-negozio-a-st-moritz-202612101522258428",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ZGN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T17:01:53Z",
+   "news_id": 141453901,
+   "headline": "Rowenta Highlights New X-Clean Vision Pro Floor Cleaner",
+   "url": "https://assodigitale.it/pulizie-il-78-degli-intervistati-le-rimanda-per-riposare/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T17:01:47Z",
+   "news_id": 141453893,
+   "headline": "Ericsson Expands Strategic Partnership with Swisscom to Italy",
+   "url": "https://www.prnewswire.com/news-releases/swisscom-group-and-ericsson-expand-strategic-partnership-from-switzerland-to-italy-302963402.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ERIC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T17:01:38Z",
+   "news_id": 141453879,
+   "headline": "Alcon Receives FDA Approval for New Precision1 Multifocal Contact Lens",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/alcon-fda-erteilt-zulassung-fuer-neue-kontaktlinse-precision1-aktie-schwachelt-1036835702",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ALC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T17:01:38Z",
+   "news_id": 141453878,
+   "headline": "JP Morgan Downgrades Endesa to Underweight",
+   "url": "https://www.milanofinanza.it/news/enel-tra-le-utility-da-comprare-nel-2027-un-anno-a-due-facce-secondo-jp-morgan-tutti-i-nuovi-target-202612101426264511",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ELE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T17:01:38Z",
+   "news_id": 141453875,
+   "headline": "ArcelorMittal Initiates Controlled Shutdown of Kryvy Rih Steel Plant",
+   "url": "https://ultimosegundo.ig.com.br/agencias/dw/2026-12-10/guerra-devasta-centro-metalurgico-da-ucrania.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T17:01:33Z",
+   "news_id": 141453867,
+   "headline": "Bernstein Research Maintains Outperform Rating on Danone",
+   "url": "https://www.finanzen.ch/analyse/danone-outperform-1125283",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T17:01:27Z",
+   "news_id": 141453863,
+   "headline": "Itaú Unibanco Migrates 18,000 Data Routines to Cloud Architecture",
+   "url": "https://rbtv.com.br/noticia/41214/itau-unibanco-avanca-na-modernizacao-de-sua-plataforma-de-dados-e-migra-mais-de-18-mil-processos-analiticos-para-a-nuvem",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ITUB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T17:01:25Z",
+   "news_id": 141453862,
+   "headline": "USDA Launches New Investigation into JBS and National Beef",
+   "url": "https://www.morningstar.com/news/dow-jones/202612107054/usda-starts-new-probe-into-two-brazilian-meatpackers-commodities-roundup",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JBS"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -10225,15 +10211,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-08T15:07:17Z",
-   "fetched": 3,
-   "news": 2,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 711
-  },
   {
    "t": "2026-12-08T15:22:18Z",
    "fetched": 0,
@@ -12024,10 +12001,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-10T17:07:19Z",
+   "fetched": 76,
+   "news": 23,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 2280
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-10T16:52:26Z",
+ "updated_at": "2026-12-10T17:07:19Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -12040,10 +12026,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100503.18,
+  "equity": 100655.63,
   "cash": 50102.65,
   "last_equity": 102092.94315424967,
-  "buying_power": 341532.08
+  "buying_power": 341958.95
  },
  "pending": 0,
  "positions": [
@@ -12052,10 +12038,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 289.76,
-   "market_value": 5108.680893,
-   "unrealized_pl": 14.280893,
-   "unrealized_plpc": 0.0028,
+   "current_price": 290.19,
+   "market_value": 5116.262107,
+   "unrealized_pl": 21.862107,
+   "unrealized_plpc": 0.00429,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12063,10 +12049,10 @@
    "crypto": false,
    "qty": 11.582779636,
    "avg_entry_price": 436.444459,
-   "current_price": 417.55,
-   "market_value": 4836.389637,
-   "unrealized_pl": -218.850355,
-   "unrealized_plpc": -0.04329,
+   "current_price": 419.4999,
+   "market_value": 4858.974899,
+   "unrealized_pl": -196.265093,
+   "unrealized_plpc": -0.03882,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -12085,10 +12071,10 @@
    "crypto": false,
    "qty": 81.339340305,
    "avg_entry_price": 62.15,
-   "current_price": 61.16,
-   "market_value": 4974.714053,
-   "unrealized_pl": -80.525947,
-   "unrealized_plpc": -0.01593,
+   "current_price": 61.335,
+   "market_value": 4988.948438,
+   "unrealized_pl": -66.291562,
+   "unrealized_plpc": -0.01311,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -12096,10 +12082,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 25.95,
-   "market_value": 4953.865687,
-   "unrealized_pl": -145.084313,
-   "unrealized_plpc": -0.02845,
+   "current_price": 26.065,
+   "market_value": 4975.819234,
+   "unrealized_pl": -123.130766,
+   "unrealized_plpc": -0.02415,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
@@ -12107,10 +12093,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 22.33,
-   "market_value": 5159.090794,
-   "unrealized_pl": 64.690794,
-   "unrealized_plpc": 0.0127,
+   "current_price": 22.36,
+   "market_value": 5166.02195,
+   "unrealized_pl": 71.62195,
+   "unrealized_plpc": 0.01406,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12118,10 +12104,10 @@
    "crypto": false,
    "qty": 6.919498546,
    "avg_entry_price": 736.238322,
-   "current_price": 758.75,
-   "market_value": 5250.169522,
-   "unrealized_pl": 155.769523,
-   "unrealized_plpc": 0.03058,
+   "current_price": 762.685,
+   "market_value": 5277.397749,
+   "unrealized_pl": 182.99775,
+   "unrealized_plpc": 0.03592,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12129,10 +12115,10 @@
    "crypto": false,
    "qty": 13.397397503,
    "avg_entry_price": 377.33,
-   "current_price": 375.715,
-   "market_value": 5033.603203,
-   "unrealized_pl": -21.636797,
-   "unrealized_plpc": -0.00428,
+   "current_price": 376.32,
+   "market_value": 5041.708628,
+   "unrealized_pl": -13.531372,
+   "unrealized_plpc": -0.00268,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -12140,10 +12126,10 @@
    "crypto": false,
    "qty": 6.904794705,
    "avg_entry_price": 740.4,
-   "current_price": 703.28,
-   "market_value": 4856.00402,
-   "unrealized_pl": -256.30598,
-   "unrealized_plpc": -0.05014,
+   "current_price": 707.76,
+   "market_value": 4886.9375,
+   "unrealized_pl": -225.3725,
+   "unrealized_plpc": -0.04408,
    "opened_at": "2026-12-09T14:37:15Z"
   },
   {
@@ -12151,10 +12137,10 @@
    "crypto": false,
    "qty": 19.25438964,
    "avg_entry_price": 262.55,
-   "current_price": 262.9,
-   "market_value": 5061.979036,
-   "unrealized_pl": 6.739036,
-   "unrealized_plpc": 0.00133,
+   "current_price": 263.57,
+   "market_value": 5074.879477,
+   "unrealized_pl": 19.639477,
+   "unrealized_plpc": 0.00388,
    "opened_at": "2026-12-10T14:37:15Z"
   }
  ]
