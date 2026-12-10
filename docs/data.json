@@ -6063,20 +6063,13 @@
   {
    "t": "2026-12-10T06:52:13Z",
    "v": 101935.81
+  },
+  {
+   "t": "2026-12-10T07:07:17Z",
+   "v": 101980.37
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-09T15:31:34Z",
-   "news_id": 140326763,
-   "headline": "Lesaka Amends Senior Financing Arrangements to Support Strategic Growth Initiatives",
-   "url": "https://www.morningstar.com/news/globe-newswire/9892703/lesaka-amends-senior-financing-arrangements-to-support-strategic-growth-initiatives",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LSAK"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-09T16:04:04Z",
    "news_id": 140370014,
@@ -9437,6 +9430,17 @@
     "MESO"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-10T07:01:31Z",
+   "news_id": 141159866,
+   "headline": "Canaccord Genuity Maintains Hold Rating on InMode",
+   "url": "https://www.moomoo.com/hans/news/post/1007161758/inmode-is-maintained-at-hold-by-canaccord-genuity",
+   "source": "fiscal.ai",
+   "symbols": [
+    "INMD"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -10042,15 +10046,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-08T05:07:18Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-08T05:22:17Z",
    "fetched": 0,
@@ -11841,10 +11836,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-10T07:07:17Z",
+   "fetched": 15,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 627
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-10T06:52:13Z",
+ "updated_at": "2026-12-10T07:07:17Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -11857,10 +11861,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101935.81,
+  "equity": 101980.37,
   "cash": 65892.7,
   "last_equity": 102191.7979283613,
-  "buying_power": 364491.52
+  "buying_power": 364616.29
  },
  "pending": 5,
  "positions": [
@@ -11924,10 +11928,10 @@
    "crypto": false,
    "qty": 6.904794705,
    "avg_entry_price": 740.4,
-   "current_price": 730.0,
-   "market_value": 5040.500135,
-   "unrealized_pl": -71.809865,
-   "unrealized_plpc": -0.01405,
+   "current_price": 733.99,
+   "market_value": 5068.050266,
+   "unrealized_pl": -44.259734,
+   "unrealized_plpc": -0.00866,
    "opened_at": "2026-12-09T14:37:15Z"
   },
   {
@@ -11935,10 +11939,10 @@
    "crypto": false,
    "qty": 850.484140233,
    "avg_entry_price": 5.99,
-   "current_price": 6.03,
-   "market_value": 5128.419366,
-   "unrealized_pl": 34.019366,
-   "unrealized_plpc": 0.00668,
+   "current_price": 6.05,
+   "market_value": 5145.429048,
+   "unrealized_pl": 51.029048,
+   "unrealized_plpc": 0.01002,
    "opened_at": "2026-12-08T14:37:25Z"
   }
  ]
