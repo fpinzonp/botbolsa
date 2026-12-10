@@ -6079,196 +6079,13 @@
   {
    "t": "2026-12-10T07:52:20Z",
    "v": 102035.5
+  },
+  {
+   "t": "2026-12-10T08:07:17Z",
+   "v": 102045.17
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-09T16:04:04Z",
-   "news_id": 140370014,
-   "headline": "Truist Adjusts Price Target on Academy Sports and Outdoors",
-   "url": "https://www.marketscreener.com/news/truist-adjusts-price-target-on-academy-sports-and-outdoors-to-60-from-54-maintains-hold-rating-ce7850dad088f024",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TFC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T16:04:04Z",
-   "news_id": 140370013,
-   "headline": "Truist Adjusts Price Target on SailPoint",
-   "url": "https://www.marketscreener.com/news/truist-adjusts-price-target-on-sailpoint-to-32-from-27-maintains-buy-rating-ce7850dad088ff24",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TFC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T16:04:04Z",
-   "news_id": 140370012,
-   "headline": "Truist Initiates Coverage on Oracle with Buy Rating",
-   "url": "https://traderzeitung.de/newsticker/mtnewswires/truist-startet-oracle-mit-buy-und-einem-kursziel-von-150-usd-180220.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TFC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T16:03:16Z",
-   "news_id": 140368672,
-   "headline": "Boeing to Distribute Layoff Notices Amid 737 Production Challenges",
-   "url": "https://www.marketscreener.com/news/boeing-to-distribute-layoff-notices-amid-737-production-challenges-ce7850dad181f72d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T16:02:47Z",
-   "news_id": 140367333,
-   "headline": "Piper Sandler Adjusts Robinhood Markets Price Target",
-   "url": "https://www.marketscreener.com/news/piper-sandler-adjusts-robinhood-markets-price-target-to-110-from-145-ce7850dbd981f422",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HOOD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T16:02:47Z",
-   "news_id": 140367332,
-   "headline": "UK Ministry of Defence Postpones Satellite Contract Decision",
-   "url": "https://www.marketscreener.com/news/lockheed-martin-airbus-await-decision-as-uk-defense-ministry-satellite-contract-award-further-delay-ce7850dbd881f623",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LMT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T16:02:44Z",
-   "news_id": 140367331,
-   "headline": "American Express Launches AI Tools for Travel, Dining, and Hotel Recommendations",
-   "url": "https://www.marketscreener.com/news/american-express-launches-ai-tools-for-travel-dining-hotel-recommendations-ce7850dbd88ffe20",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AXP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T16:02:42Z",
-   "news_id": 140367330,
-   "headline": "UK Competition Authority Investigates Meta Over WhatsApp AI Agent Access",
-   "url": "https://www.marketscreener.com/news/meta-under-investigation-in-uk-over-possibly-blocking-usage-of-rival-ai-agents-on-whatsapp-ce7850dbdb89f024",
-   "source": "fiscal.ai",
-   "symbols": [
-    "META"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T16:02:42Z",
-   "news_id": 140367329,
-   "headline": "Simply Launches 'Simply Sing' App for Meta Ray-Ban Smart Glasses",
-   "url": "https://www.fidelity.com/news/article/technology/202612090300ACCESSWRNAPR_____1549722",
-   "source": "fiscal.ai",
-   "symbols": [
-    "META"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T16:02:42Z",
-   "news_id": 140367328,
-   "headline": "Comcast Expands Fiber Internet Services to Five Missouri Communities",
-   "url": "https://ayondo.com/en/market-news/newswire?isin=US92823T1088",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CMCSA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T16:02:30Z",
-   "news_id": 140367327,
-   "headline": "KeyBanc Lifts Price Target on Entergy to $121 From $118",
-   "url": "https://www.marketscreener.com/news/keybanc-lifts-price-target-on-entergy-to-121-from-118-keeps-overweight-rating-ce7850dbd981ff25",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ETR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T16:02:30Z",
-   "news_id": 140367326,
-   "headline": "KeyBanc Lowers Price Target on Constellation Energy to $308",
-   "url": "https://www.marketscreener.com/news/keybanc-lowers-price-target-on-constellation-energy-to-308-from-321-keeps-overweight-rating-ce7850dbd980f722",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CEG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T16:02:29Z",
-   "news_id": 140367325,
-   "headline": "Afghanistan and Pakistan Trade Strikes Following Barrick Mine Attack",
-   "url": "https://www.mining.com/press-release?id=6b1963d079b9d040b02ddf43",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ABX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T16:02:23Z",
-   "news_id": 140367324,
-   "headline": "Google Integrates Anthropic and OpenAI Models into Gemini Enterprise AI Platform",
-   "url": "https://www.marketscreener.com/news/alphabet-s-google-adds-anthropic-openai-models-to-gemini-enterprise-ai-platform-ce7850dbd880ff27",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GOOG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T16:02:14Z",
-   "news_id": 140367323,
-   "headline": "Adobe Reports AI-Referral Conversion Performance for Black Friday",
-   "url": "https://everything-pr.com/agentic-ai-news-this-week",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ADBE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T16:02:09Z",
-   "news_id": 140367322,
-   "headline": "Check Point Software Technologies Appoints Guy Rosen to Board of Directors",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261209dc14089/check-point-software-announces-the-appointment-of-guy-rosen-to-its-board-of-directors",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CHKP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T16:02:03Z",
-   "news_id": 140367321,
-   "headline": "MetLife Leadership Discusses Strategic Growth in Asian Markets",
-   "url": "https://www.koreaherald.com/Business",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MET"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-09T16:02:02Z",
    "news_id": 140367320,
@@ -9453,6 +9270,193 @@
     "INMD"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-10T08:03:11Z",
+   "news_id": 141164674,
+   "headline": "Turbon AG Debuts on Frankfurt Stock Exchange's Scale Segment",
+   "url": "https://www.marketscreener.com/news/turbon-debuts-on-frankfurt-bourse-s-scale-segment-ce7850dad181fe22",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TUR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T08:02:48Z",
+   "news_id": 141164501,
+   "headline": "Gaming Corps Expands Partnership with Evoke plc",
+   "url": "https://g3newswire.com/gaming-corps-expands-evoke-partnership-with-rollout-across-six-new-markets/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GCOR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T08:02:30Z",
+   "news_id": 141164484,
+   "headline": "PAREF Appoints Stéphanie Zolesio as Chief Executive Officer",
+   "url": "https://www.actusnews.com/fr/amp/paref/cp/2026/12/09/paref-annonce-la-nomination-de-stephanie-zolesio-en-qualite-de-directrice-generale-et-entre-dans-une-nouvelle-phase-de-son",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PAR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T08:02:18Z",
+   "news_id": 141164474,
+   "headline": "Valtecne S.p.A. Equity Traded Cum Capital Adjustment",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70349759-xfra-capital-adjustment-information-10-12-2026-029.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VLT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T08:02:17Z",
+   "news_id": 141164473,
+   "headline": "Stillfront Divests North American Games Portfolio to Deca Games",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_4c7c7e80-2655-4c33-a773-94de3f1c490e",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SF"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T08:02:17Z",
+   "news_id": 141164472,
+   "headline": "Stillfront Initiates Share Buyback Program",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F1_178d984e-97ca-4983-86e4-b7b0a816d66e",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SF"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T08:02:13Z",
+   "news_id": 141164468,
+   "headline": "Mutares Completes EUR 165 Million Bond Tap Issue and Early Redemption",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-mutares-platziert-erfolgreich-die-aufstockung-der-anleihe-2024-2029-um-eur-165-mio-und-loest-die-anleihe-2023-2027-vorzeitig-ab-1036834474",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MUX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T08:02:09Z",
+   "news_id": 141164461,
+   "headline": "Atrem S.A. Joins Consortium to Sign EPC Contract with ORLEN S.A.",
+   "url": "https://pap-mediaroom.pl/biznes-i-finanse/atrem-sa-332026-zawarcie-przez-konsorcjum-z-udzialem-emitenta-umowy-z-orlen-spolka",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ATR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T08:02:00Z",
+   "news_id": 141164454,
+   "headline": "Jumia Technologies AG Announces Executive Leadership Transition",
+   "url": "https://www.moomoo.com/ja/news/notice/1007158525/report-of-foreign-private-issuer-rules-13a-16-and-15d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JMIA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T08:01:59Z",
+   "news_id": 141164344,
+   "headline": "SEALSQ Enters Long-Term Agreements with Texas Instruments",
+   "url": "https://www.globenewswire.com/news-release/2026/12/09/3418773/0/fr/sealsq-signe-des-accords-de-long-terme-d-achat-de-licence-et-de-d%C3%A9veloppement-avec-texas-instruments.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LAES"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T08:01:59Z",
+   "news_id": 141164343,
+   "headline": "SEALSQ's Wecan Group Selected for RegTech100 2027",
+   "url": "https://www.globenewswire.com/news-release/2026/12/09/3418711/0/en/sealsq-s-wecan-group-named-to-the-regtech100-for-2027-as-financial-institutions-face-new-urgency-to-migrate-to-post-quantum-cryptography.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LAES"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T08:01:54Z",
+   "news_id": 141164339,
+   "headline": "Baader Bank and Infront Partner for Retirement Provision Accounts",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-baader-bank-und-infront-kooperieren-beim-altersvorsorgedepot-1036835747",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BWB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T08:01:53Z",
+   "news_id": 141164335,
+   "headline": "Nanobiotix Discloses Monthly Voting Rights and Share Capital",
+   "url": "https://www.morningstar.com/news/globe-newswire/9892421/voting-rights-and-shares-capital-of-the-company",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NBTX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T08:01:50Z",
+   "news_id": 141164332,
+   "headline": "Bouygues, TF1, and RTL Group Sign Memorandum of Understanding for M6 Acquisition",
+   "url": "https://www.globenewswire.com/news-release/2026/12/09/3418760/0/en/the-bouygues-group-tf1-group-and-rtl-group-sign-a-memorandum-of-understanding-to-enter-into-exclusive-negotiations-to-create-a-leading-french-player-in-tv-broadcasting-and-free-str.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MMT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T08:01:49Z",
+   "news_id": 141164331,
+   "headline": "Webuild Completes Squeeze-Out and Delisting of Trevi - Finanziaria Industriale S.p.A.",
+   "url": "https://it.marketscreener.com/notizie/webuild-conclude-squeeze-out-e-acquisce-100-trevi-delisting-da-oggi-ce7850dbdb8df624",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TFIN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T08:01:48Z",
+   "news_id": 141164329,
+   "headline": "doValue Reported Among Top Financial Servicers in Greek Loan Restructuring Data",
+   "url": "https://www.euro2day.gr/news/economy/article/2384055/exodikastikos-rekor-examhnoy-me-2332-rythmiseis-to.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DOV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T08:01:40Z",
+   "news_id": 141164318,
+   "headline": "TF1 and RTL Group Sign Memorandum of Understanding for Potential M6 Acquisition",
+   "url": "https://www.globenewswire.com/news-release/2026/12/09/3418760/0/en/the-bouygues-group-tf1-group-and-rtl-group-sign-a-memorandum-of-understanding-to-enter-into-exclusive-negotiations-to-create-a-leading-french-player-in-tv-broadcasting-and-free-str.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TFI"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -10058,15 +10062,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-08T06:07:23Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-08T06:22:16Z",
    "fetched": 0,
@@ -11857,10 +11852,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-10T08:07:17Z",
+   "fetched": 94,
+   "news": 17,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1868
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-10T07:52:20Z",
+ "updated_at": "2026-12-10T08:07:17Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -11873,10 +11877,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102035.5,
+  "equity": 102045.17,
   "cash": 65892.7,
   "last_equity": 102191.7979283613,
-  "buying_power": 364770.65
+  "buying_power": 364797.72
  },
  "pending": 5,
  "positions": [
@@ -11940,10 +11944,10 @@
    "crypto": false,
    "qty": 6.904794705,
    "avg_entry_price": 740.4,
-   "current_price": 731.0,
-   "market_value": 5047.404929,
-   "unrealized_pl": -64.905071,
-   "unrealized_plpc": -0.0127,
+   "current_price": 732.4,
+   "market_value": 5057.071642,
+   "unrealized_pl": -55.238358,
+   "unrealized_plpc": -0.0108,
    "opened_at": "2026-12-09T14:37:15Z"
   },
   {
