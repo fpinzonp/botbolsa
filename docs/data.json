@@ -6119,20 +6119,13 @@
   {
    "t": "2026-12-10T10:22:19Z",
    "v": 102056.71
+  },
+  {
+   "t": "2026-12-10T10:37:18Z",
+   "v": 102102.91
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-09T16:32:42Z",
-   "news_id": 140407659,
-   "headline": "UBS Joins Morgan Stanley in Advocacy for Relaxed FX Trading Capital Requirements",
-   "url": "https://www.marketscreener.com/news/ubs-joins-morgan-stanley-in-push-for-relaxation-of-fx-trading-capital-requirements-ce7850dbdb8df724",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UBS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-09T16:32:39Z",
    "news_id": 140407657,
@@ -9493,6 +9486,17 @@
     "CB"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-10T10:31:23Z",
+   "news_id": 141196033,
+   "headline": "LATAM Airlines Group Reports November 2026 Operating Statistics",
+   "url": "https://www.quantisnow.com/insight/sec-form-6-k-filed-by-latam-airlines-group-sa-6822656",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LTM"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -10098,15 +10102,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-08T08:37:17Z",
-   "fetched": 22,
-   "news": 4,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 899
-  },
   {
    "t": "2026-12-08T08:52:27Z",
    "fetched": 0,
@@ -11897,10 +11892,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-10T10:37:18Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 633
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-10T10:22:19Z",
+ "updated_at": "2026-12-10T10:37:18Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -11913,10 +11917,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102056.71,
+  "equity": 102102.91,
   "cash": 65892.59,
   "last_equity": 102092.94315424967,
-  "buying_power": 364829.88
+  "buying_power": 364959.27
  },
  "pending": 5,
  "positions": [
@@ -11958,10 +11962,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 22.8,
-   "market_value": 5267.678912,
-   "unrealized_pl": 173.278912,
-   "unrealized_plpc": 0.03401,
+   "current_price": 23.0,
+   "market_value": 5313.886621,
+   "unrealized_pl": 219.486621,
+   "unrealized_plpc": 0.04308,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
