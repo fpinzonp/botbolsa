@@ -6299,6 +6299,10 @@
   {
    "t": "2026-12-10T21:37:27Z",
    "v": 99955.89
+  },
+  {
+   "t": "2026-12-10T21:52:22Z",
+   "v": 100040.38
   }
  ],
  "decisions": [
@@ -10314,15 +10318,6 @@
  ],
  "runs": [
   {
-   "t": "2026-12-08T19:52:17Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
-  {
    "t": "2026-12-08T20:07:16Z",
    "fetched": 11,
    "news": 11,
@@ -12112,10 +12107,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 2082
+  },
+  {
+   "t": "2026-12-10T21:52:22Z",
+   "fetched": 0,
+   "news": 0,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 0
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-10T21:37:27Z",
+ "updated_at": "2026-12-10T21:52:22Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -12128,10 +12132,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 99955.89,
+  "equity": 100040.38,
   "cash": 54706.35,
   "last_equity": 102092.94315424967,
-  "buying_power": 345524.12
+  "buying_power": 345760.67
  },
  "pending": 1,
  "positions": [
@@ -12140,10 +12144,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 291.2479,
-   "market_value": 5134.913659,
-   "unrealized_pl": 40.513659,
-   "unrealized_plpc": 0.00795,
+   "current_price": 292.25,
+   "market_value": 5152.581415,
+   "unrealized_pl": 58.181415,
+   "unrealized_plpc": 0.01142,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12173,10 +12177,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 23.85,
-   "market_value": 4552.974822,
-   "unrealized_pl": -545.975178,
-   "unrealized_plpc": -0.10708,
+   "current_price": 24.2,
+   "market_value": 4619.789966,
+   "unrealized_pl": -479.160034,
+   "unrealized_plpc": -0.09397,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
