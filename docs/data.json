@@ -6179,20 +6179,13 @@
   {
    "t": "2026-12-10T14:07:18Z",
    "v": 101765.77
+  },
+  {
+   "t": "2026-12-10T14:22:17Z",
+   "v": 101722.48
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-09T22:32:25Z",
-   "news_id": 140975430,
-   "headline": "Alumis Submits NDA for Envudeucitinib and Announces Strategic Reorganization",
-   "url": "https://www.globenewswire.com/news-release/2026/12/09/3418735/0/en/alumis-announces-u-s-nda-submission-for-envudeucitinib-in-moderate-to-severe-plaque-psoriasis-and-strategic-reorganization.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ALMS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-09T22:32:25Z",
    "news_id": 140975429,
@@ -9544,6 +9537,17 @@
     "JACK"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-10T14:07:02Z",
+   "news_id": 141276263,
+   "headline": "B. Riley and Wedbush Downgrade Immunic Following Clinical Trial Failure",
+   "url": "https://www.marketscreener.com/news/b-riley-downgrades-immunic-to-neutral-from-buy-slashes-price-target-to-2-from-26-ce7850dbd98ff724",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IMUX"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -10149,15 +10153,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-08T12:22:16Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-08T12:37:15Z",
    "fetched": 136,
@@ -11948,10 +11943,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 4534
+  },
+  {
+   "t": "2026-12-10T14:22:17Z",
+   "fetched": 3,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 678
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-10T14:07:18Z",
+ "updated_at": "2026-12-10T14:22:17Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -11964,10 +11968,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101765.77,
+  "equity": 101722.48,
   "cash": 65892.59,
   "last_equity": 102092.94315424967,
-  "buying_power": 360071.53
+  "buying_power": 359981.82
  },
  "pending": 6,
  "positions": [
@@ -11976,10 +11980,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 289.7434,
-   "market_value": 5108.388223,
-   "unrealized_pl": 13.988223,
-   "unrealized_plpc": 0.00275,
+   "current_price": 290.2,
+   "market_value": 5116.438415,
+   "unrealized_pl": 22.038415,
+   "unrealized_plpc": 0.00433,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11998,10 +12002,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 26.35,
-   "market_value": 5030.225852,
-   "unrealized_pl": -68.724148,
-   "unrealized_plpc": -0.01348,
+   "current_price": 26.64,
+   "market_value": 5085.586971,
+   "unrealized_pl": -13.363029,
+   "unrealized_plpc": -0.00262,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
@@ -12009,10 +12013,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 22.81,
-   "market_value": 5269.989297,
-   "unrealized_pl": 175.589297,
-   "unrealized_plpc": 0.03447,
+   "current_price": 22.69,
+   "market_value": 5242.264671,
+   "unrealized_pl": 147.864671,
+   "unrealized_plpc": 0.02902,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12020,10 +12024,10 @@
    "crypto": false,
    "qty": 6.919498546,
    "avg_entry_price": 736.238322,
-   "current_price": 749.21,
-   "market_value": 5184.157506,
-   "unrealized_pl": 89.757507,
-   "unrealized_plpc": 0.01762,
+   "current_price": 746.74,
+   "market_value": 5167.066344,
+   "unrealized_pl": 72.666345,
+   "unrealized_plpc": 0.01426,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12031,10 +12035,10 @@
    "crypto": false,
    "qty": 6.904794705,
    "avg_entry_price": 740.4,
-   "current_price": 721.0,
-   "market_value": 4978.356982,
-   "unrealized_pl": -133.953018,
-   "unrealized_plpc": -0.0262,
+   "current_price": 717.74,
+   "market_value": 4955.847352,
+   "unrealized_pl": -156.462648,
+   "unrealized_plpc": -0.03061,
    "opened_at": "2026-12-09T14:37:15Z"
   },
   {
@@ -12042,10 +12046,10 @@
    "crypto": false,
    "qty": 850.484140233,
    "avg_entry_price": 5.99,
-   "current_price": 5.7963,
-   "market_value": 4929.661222,
-   "unrealized_pl": -164.738778,
-   "unrealized_plpc": -0.03234,
+   "current_price": 5.75,
+   "market_value": 4890.283806,
+   "unrealized_pl": -204.116194,
+   "unrealized_plpc": -0.04007,
    "opened_at": "2026-12-08T14:37:25Z"
   }
  ]
