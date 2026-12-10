@@ -6087,20 +6087,13 @@
   {
    "t": "2026-12-10T08:22:18Z",
    "v": 102095.08
+  },
+  {
+   "t": "2026-12-10T08:37:28Z",
+   "v": 101937.38
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-09T16:02:02Z",
-   "news_id": 140367320,
-   "headline": "3i Infotech Achieves Select Tier in Snowflake Partner Network",
-   "url": "https://www.prlog.org/13188659-3i-infotech-inc-achieves-select-tier-in-snowflake-partner-networks-ai-data-cloud-services-program.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SNOW"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-09T16:02:02Z",
    "news_id": 140367319,
@@ -9461,6 +9454,17 @@
     "TFI"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-10T08:31:51Z",
+   "news_id": 141169391,
+   "headline": "AT&S Secures $400 Million IC Substrate Manufacturing Agreement",
+   "url": "https://www.marketscreener.com/news/at-s-austria-technologie-wins-ic-substrates-manufacturing-deal-ce7850dbde8af221",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ATS"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -10066,15 +10070,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-08T06:37:29Z",
-   "fetched": 3,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-08T06:52:17Z",
    "fetched": 0,
@@ -11865,10 +11860,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-10T08:37:28Z",
+   "fetched": 16,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 625
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-10T08:22:18Z",
+ "updated_at": "2026-12-10T08:37:28Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -11881,10 +11885,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102095.08,
+  "equity": 101937.38,
   "cash": 65892.59,
   "last_equity": 102092.94315424967,
-  "buying_power": 364937.32
+  "buying_power": 364495.76
  },
  "pending": 5,
  "positions": [
@@ -11893,10 +11897,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 290.8697,
-   "market_value": 5128.245716,
-   "unrealized_pl": 33.845716,
-   "unrealized_plpc": 0.00664,
+   "current_price": 291.76,
+   "market_value": 5143.942357,
+   "unrealized_pl": 49.542357,
+   "unrealized_plpc": 0.00972,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11915,10 +11919,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 26.47,
-   "market_value": 5053.133901,
-   "unrealized_pl": -45.816099,
-   "unrealized_plpc": -0.00899,
+   "current_price": 26.37,
+   "market_value": 5034.04386,
+   "unrealized_pl": -64.90614,
+   "unrealized_plpc": -0.01273,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
@@ -11926,10 +11930,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 22.7,
-   "market_value": 5244.575057,
-   "unrealized_pl": 150.175057,
-   "unrealized_plpc": 0.02948,
+   "current_price": 22.01,
+   "market_value": 5085.158458,
+   "unrealized_pl": -9.241542,
+   "unrealized_plpc": -0.00181,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11948,10 +11952,10 @@
    "crypto": false,
    "qty": 6.904794705,
    "avg_entry_price": 740.4,
-   "current_price": 732.4,
-   "market_value": 5057.071642,
-   "unrealized_pl": -55.238358,
-   "unrealized_plpc": -0.0108,
+   "current_price": 733.14,
+   "market_value": 5062.18119,
+   "unrealized_pl": -50.12881,
+   "unrealized_plpc": -0.00981,
    "opened_at": "2026-12-09T14:37:15Z"
   },
   {
