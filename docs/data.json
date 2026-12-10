@@ -6303,53 +6303,13 @@
   {
    "t": "2026-12-10T21:52:22Z",
    "v": 100040.38
+  },
+  {
+   "t": "2026-12-10T22:07:17Z",
+   "v": 100061.9
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-10T12:32:53Z",
-   "news_id": 141229548,
-   "headline": "Ladenburg Thalmann Downgrades CenterPoint Energy to Neutral",
-   "url": "https://www.marketscreener.com/news/ladenburg-thalmann-downgrades-centerpoint-energy-to-neutral-from-buy-41-price-target-ce7850dbd08cf220",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CNP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T12:32:52Z",
-   "news_id": 141229547,
-   "headline": "Power Integrations Launches 1SP0330V2M1R Gate Driver for Railway Applications",
-   "url": "https://timestech.in/power-integrations-launches-compact-gate-driver-for-railway-applications/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "POWI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T12:32:46Z",
-   "news_id": 141229546,
-   "headline": "Acadian Asset Management Disclosed as New Short Seller in Note AB",
-   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_6f2d1ec5-8ee2-41bb-a22f-0fa42d2650e9",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AAMI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T12:32:44Z",
-   "news_id": 141229545,
-   "headline": "HSBC Upgrades Biogen to Hold From Reduce",
-   "url": "https://www.marketscreener.com/news/hsbc-upgrades-biogen-to-hold-from-reduce-ce7850dbd18cf32d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BIIB"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-10T12:32:43Z",
    "news_id": 141229544,
@@ -9632,6 +9592,50 @@
     "MSFT"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-10T22:01:30Z",
+   "news_id": 141850628,
+   "headline": "Barclays Economists Update U.S. Interest Rate Forecast",
+   "url": "https://www.morningstar.com/news/marketwatch/20261210136/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BCS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T22:01:29Z",
+   "news_id": 141850627,
+   "headline": "TE Connectivity Declares Quarterly Cash Dividend",
+   "url": "https://www.prnewswire.com/news-releases/te-connectivity-declares-quarterly-dividend-302963915.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TEL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T22:01:29Z",
+   "news_id": 141850626,
+   "headline": "Diageo Chair Sir John Manzoni Purchases Shares",
+   "url": "https://www.investegate.co.uk/announcement/rns/diageo--dge/director-pdmr-shareholding/9920024",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DEO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T22:01:28Z",
+   "news_id": 141850625,
+   "headline": "Kazia Therapeutics Appoints Eleanor de Groot as Chief Technical Officer",
+   "url": "https://www.prnewswire.com/news-releases/kazia-therapeutics-appoints-eleanor-de-groot-as-chief-technical-officer-302962739.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "KZIA"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -10317,15 +10321,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-08T20:07:16Z",
-   "fetched": 11,
-   "news": 11,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 1343
-  },
   {
    "t": "2026-12-08T20:22:15Z",
    "fetched": 0,
@@ -12116,10 +12111,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-10T22:07:17Z",
+   "fetched": 7,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 835
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-10T21:52:22Z",
+ "updated_at": "2026-12-10T22:07:17Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -12132,10 +12136,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100040.38,
+  "equity": 100061.9,
   "cash": 54706.35,
   "last_equity": 102092.94315424967,
-  "buying_power": 345760.67
+  "buying_power": 345820.94
  },
  "pending": 1,
  "positions": [
@@ -12144,10 +12148,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 292.25,
-   "market_value": 5152.581415,
-   "unrealized_pl": 58.181415,
-   "unrealized_plpc": 0.01142,
+   "current_price": 292.64,
+   "market_value": 5159.457401,
+   "unrealized_pl": 65.057401,
+   "unrealized_plpc": 0.01277,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12166,10 +12170,10 @@
    "crypto": false,
    "qty": 81.339340305,
    "avg_entry_price": 62.15,
-   "current_price": 60.5,
-   "market_value": 4921.030088,
-   "unrealized_pl": -134.209912,
-   "unrealized_plpc": -0.02655,
+   "current_price": 60.8139,
+   "market_value": 4946.562507,
+   "unrealized_pl": -108.677493,
+   "unrealized_plpc": -0.0215,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -12177,10 +12181,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 24.2,
-   "market_value": 4619.789966,
-   "unrealized_pl": -479.160034,
-   "unrealized_plpc": -0.09397,
+   "current_price": 24.2499,
+   "market_value": 4629.315897,
+   "unrealized_pl": -469.634103,
+   "unrealized_plpc": -0.0921,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
@@ -12232,10 +12236,10 @@
    "crypto": false,
    "qty": 19.25438964,
    "avg_entry_price": 262.55,
-   "current_price": 265.06,
-   "market_value": 5103.568518,
-   "unrealized_pl": 48.328518,
-   "unrealized_plpc": 0.00956,
+   "current_price": 264.0,
+   "market_value": 5083.158865,
+   "unrealized_pl": 27.918865,
+   "unrealized_plpc": 0.00552,
    "opened_at": "2026-12-10T14:37:15Z"
   }
  ]
