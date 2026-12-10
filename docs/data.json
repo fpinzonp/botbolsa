@@ -6231,64 +6231,13 @@
   {
    "t": "2026-12-10T17:22:22Z",
    "v": 100527.83
+  },
+  {
+   "t": "2026-12-10T17:37:18Z",
+   "v": 100483.83
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-10T08:31:51Z",
-   "news_id": 141169391,
-   "headline": "AT&S Secures $400 Million IC Substrate Manufacturing Agreement",
-   "url": "https://www.marketscreener.com/news/at-s-austria-technologie-wins-ic-substrates-manufacturing-deal-ce7850dbde8af221",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ATS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T09:03:32Z",
-   "news_id": 141175369,
-   "headline": "Pets at Home Group Begins GBP25 Million Second Tranche of Share Buyback Program",
-   "url": "https://www.marketscreener.com/news/pets-at-home-group-begins-gbp25-million-second-tranche-of-share-buyback-program-ce7850dad18df425",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PETS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T09:03:24Z",
-   "news_id": 141175368,
-   "headline": "Guardian Metal Resources Renews Right of First Refusal with UCAM Limited",
-   "url": "https://stockhouse.com/news/newswire/2026/12/10/guardian-metal-resources-seeks-approval-to-renew-ucam-fundraise-rights",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GMTL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T09:01:59Z",
-   "news_id": 141174934,
-   "headline": "COMPASS Pathways Benchmarks COMP360 Pricing at $50,000–$60,000 per Patient",
-   "url": "https://beardbrospharms.com/weekly-psychedelic-policy-briefing-december-9-2026/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CMPS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T09:01:56Z",
-   "news_id": 141174929,
-   "headline": "BHP Updates Native Title Agreement with Nyiyaparli Aboriginal People",
-   "url": "https://www.marketscreener.com/news/bhp-nyiyaparli-aboriginal-update-native-title-deal-ce7850dbde8ff324",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BHP"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-10T09:01:51Z",
    "news_id": 141174927,
@@ -9560,6 +9509,61 @@
     "JBS"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-10T17:32:01Z",
+   "news_id": 141490923,
+   "headline": "KNOT Offshore Partners LP Files Proxy Materials for 2026 Annual Meeting",
+   "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas",
+   "source": "fiscal.ai",
+   "symbols": [
+    "KNOP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T17:31:42Z",
+   "news_id": 141489704,
+   "headline": "YouGov Survey on Election of Ulrich Siegmund as Minister-President",
+   "url": "https://www.finanzen.at/nachrichten/aktien/umfrage-jeder-dritte-findet-wahl-von-siegmund-gut-1036835637",
+   "source": "fiscal.ai",
+   "symbols": [
+    "YOU"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T17:31:38Z",
+   "news_id": 141489702,
+   "headline": "ECARX CEO Ziyu Shen Purchases 455,000 Shares",
+   "url": "https://bigstocks.com/filing/0001104659-26-136068",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ECX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T17:31:34Z",
+   "news_id": 141489699,
+   "headline": "Navigator Gas and Milaha Announce Proposed 50/50 Joint Venture for Ammonia Carriers",
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3418864/0/en/navigator-gas-and-milaha-announce-proposed-50-50-joint-venture-to-establish-world-s-first-mid-size-ammonia-shipping-pool.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVGS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T17:31:15Z",
+   "news_id": 141489690,
+   "headline": "newcleo Consolidates French Projects at Nogent Site",
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419047/0/en/newcleo-consolidates-proposed-french-projects-within-single-site-in-nogent-following-public-debate-process-and-site-assessment.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NWCL"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -10215,15 +10219,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-08T15:37:19Z",
-   "fetched": 18,
-   "news": 8,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 1186
-  },
   {
    "t": "2026-12-08T15:52:16Z",
    "fetched": 0,
@@ -12014,10 +12009,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-10T17:37:18Z",
+   "fetched": 22,
+   "news": 5,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 950
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-10T17:22:22Z",
+ "updated_at": "2026-12-10T17:37:18Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -12030,10 +12034,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100527.83,
+  "equity": 100483.83,
   "cash": 50102.65,
   "last_equity": 102092.94315424967,
-  "buying_power": 341601.1
+  "buying_power": 341477.92
  },
  "pending": 0,
  "positions": [
@@ -12042,10 +12046,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 290.17,
-   "market_value": 5115.909493,
-   "unrealized_pl": 21.509493,
-   "unrealized_plpc": 0.00422,
+   "current_price": 290.33,
+   "market_value": 5118.73041,
+   "unrealized_pl": 24.33041,
+   "unrealized_plpc": 0.00478,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12053,10 +12057,10 @@
    "crypto": false,
    "qty": 11.582779636,
    "avg_entry_price": 436.444459,
-   "current_price": 418.515,
-   "market_value": 4847.567019,
-   "unrealized_pl": -207.672973,
-   "unrealized_plpc": -0.04108,
+   "current_price": 418.5219,
+   "market_value": 4847.646941,
+   "unrealized_pl": -207.593051,
+   "unrealized_plpc": -0.04106,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -12064,10 +12068,10 @@
    "crypto": false,
    "qty": 170.552393706,
    "avg_entry_price": 29.87,
-   "current_price": 30.18,
-   "market_value": 5147.271242,
-   "unrealized_pl": 52.871242,
-   "unrealized_plpc": 0.01038,
+   "current_price": 30.13,
+   "market_value": 5138.743622,
+   "unrealized_pl": 44.343622,
+   "unrealized_plpc": 0.0087,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12075,10 +12079,10 @@
    "crypto": false,
    "qty": 81.339340305,
    "avg_entry_price": 62.15,
-   "current_price": 61.31,
-   "market_value": 4986.914954,
-   "unrealized_pl": -68.325046,
-   "unrealized_plpc": -0.01352,
+   "current_price": 61.66,
+   "market_value": 5015.383723,
+   "unrealized_pl": -39.856277,
+   "unrealized_plpc": -0.00788,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -12086,10 +12090,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 25.915,
-   "market_value": 4947.184173,
-   "unrealized_pl": -151.765827,
-   "unrealized_plpc": -0.02976,
+   "current_price": 25.615,
+   "market_value": 4889.914049,
+   "unrealized_pl": -209.035951,
+   "unrealized_plpc": -0.041,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
@@ -12097,10 +12101,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 22.3,
-   "market_value": 5152.159637,
-   "unrealized_pl": 57.759637,
-   "unrealized_plpc": 0.01134,
+   "current_price": 22.29,
+   "market_value": 5149.849252,
+   "unrealized_pl": 55.449252,
+   "unrealized_plpc": 0.01088,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12108,10 +12112,10 @@
    "crypto": false,
    "qty": 6.919498546,
    "avg_entry_price": 736.238322,
-   "current_price": 760.59,
-   "market_value": 5262.901399,
-   "unrealized_pl": 168.5014,
-   "unrealized_plpc": 0.03308,
+   "current_price": 759.975,
+   "market_value": 5258.645907,
+   "unrealized_pl": 164.245908,
+   "unrealized_plpc": 0.03224,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12119,10 +12123,10 @@
    "crypto": false,
    "qty": 13.397397503,
    "avg_entry_price": 377.33,
-   "current_price": 375.79,
-   "market_value": 5034.608008,
-   "unrealized_pl": -20.631992,
-   "unrealized_plpc": -0.00408,
+   "current_price": 375.525,
+   "market_value": 5031.057697,
+   "unrealized_pl": -24.182303,
+   "unrealized_plpc": -0.00478,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -12130,10 +12134,10 @@
    "crypto": false,
    "qty": 6.904794705,
    "avg_entry_price": 740.4,
-   "current_price": 704.28,
-   "market_value": 4862.908815,
-   "unrealized_pl": -249.401185,
-   "unrealized_plpc": -0.04878,
+   "current_price": 704.945,
+   "market_value": 4867.500503,
+   "unrealized_pl": -244.809497,
+   "unrealized_plpc": -0.04789,
    "opened_at": "2026-12-09T14:37:15Z"
   },
   {
@@ -12141,10 +12145,10 @@
    "crypto": false,
    "qty": 19.25438964,
    "avg_entry_price": 262.55,
-   "current_price": 263.2,
-   "market_value": 5067.755353,
-   "unrealized_pl": 12.515353,
-   "unrealized_plpc": 0.00248,
+   "current_price": 262.99,
+   "market_value": 5063.711931,
+   "unrealized_pl": 8.471931,
+   "unrealized_plpc": 0.00168,
    "opened_at": "2026-12-10T14:37:15Z"
   }
  ]
