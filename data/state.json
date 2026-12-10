@@ -1,15 +1,6 @@
 {
- "news_cursor": "2026-12-09T23:03:59Z",
+ "news_cursor": "2026-12-10T00:03:26Z",
  "seen_ids": [
-  139887432,
-  139887431,
-  139887430,
-  139887429,
-  139887428,
-  139887427,
-  139887426,
-  139887425,
-  139887424,
   139887423,
   139887422,
   139887421,
@@ -2000,7 +1991,16 @@
   141027830,
   141027829,
   141027828,
-  141027827
+  141027827,
+  141141575,
+  141141566,
+  141141565,
+  141141564,
+  141141558,
+  141141557,
+  141141556,
+  141141555,
+  141141554
  ],
  "opened_at": {
   "ABBV": "2026-12-08T14:37:25Z",
@@ -2075,6 +2075,38 @@
    },
    "t": "2026-12-09T23:07:15Z",
    "ref_price": 263.41
+  },
+  {
+   "news_id": 141141565,
+   "symbol": "GD",
+   "action": "buy",
+   "confidence": 0.92,
+   "impact": "high",
+   "rationale": "La adjudicación de un contrato militar de $5.35 bn es un catalizador material que probablemente impulse el precio de General Dynamics en el corto plazo.",
+   "asset": {
+    "id": "2430989b-3b12-4bff-9927-870040f8122a",
+    "class": "us_equity",
+    "exchange": "NYSE",
+    "symbol": "GD",
+    "name": "General Dynamics Corporation",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-10T00:07:16Z",
+   "ref_price": 379.185
   }
  ]
 }

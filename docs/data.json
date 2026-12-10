@@ -5951,97 +5951,13 @@
   {
    "t": "2026-12-09T23:52:19Z",
    "v": 102234.1
+  },
+  {
+   "t": "2026-12-10T00:07:16Z",
+   "v": 102215.29
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-09T14:34:05Z",
-   "news_id": 140253255,
-   "headline": "Bread Financial Reports November 2026 Performance Update",
-   "url": "https://www.marketscreener.com/news/bread-financial-sees-lower-loan-losses-delinquencies-in-november-ce7850dbd98cf323",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BFH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T14:33:58Z",
-   "news_id": 140251970,
-   "headline": "Stagwell Acquires Experiential Marketing Agency Envy Create",
-   "url": "https://www.newswire.com/newsroom/en/business-and-professional-services/stagwell-stgw-acquires-envy-create-expanding-its-experiential-marketin-1550687",
-   "source": "fiscal.ai",
-   "symbols": [
-    "STGW"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T14:33:52Z",
-   "news_id": 140251969,
-   "headline": "Bank of America Adjusts Price Target on KBR to $42",
-   "url": "https://www.marketscreener.com/news/bofa-adjusts-price-target-on-kbr-to-42-from-40-ce7850dbd88ff520",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KBR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T14:33:44Z",
-   "news_id": 140251968,
-   "headline": "Wells Fargo Initiates Coverage on Guardant Health With Overweight Rating",
-   "url": "https://www.marketscreener.com/news/wells-fargo-initiates-coverage-on-guardant-health-with-overweight-rating-230-price-target-ce7850dbd98df62c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T14:33:41Z",
-   "news_id": 140251967,
-   "headline": "Oppenheimer Adjusts Price Target on Oracle to $225",
-   "url": "https://www.marketscreener.com/news/oppenheimer-adjusts-price-target-on-oracle-to-225-from-275-maintains-outperform-rating-ce7850dbd88bf220",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ORCL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T14:33:40Z",
-   "news_id": 140251966,
-   "headline": "Morgan Stanley Upgrades Saia to Equal Weight",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-upgrades-saia-to-equal-weight-from-underweight-adjusts-price-target-to-300-from-28-ce7850dbd88ff62c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SAIA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T14:33:35Z",
-   "news_id": 140251963,
-   "headline": "AGCO Corporation Earns Record 14 AE50 Awards for 2027",
-   "url": "https://www.barchart.com/press-releases/9205464/agco-brands-win-record-14-ae50-awards-for-2027-most-of-any-manufacturer",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AGCO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-09T14:33:35Z",
-   "news_id": 140251962,
-   "headline": "Baird Adjusts Price Target on The Cigna Group to $354 From $362",
-   "url": "https://www.marketscreener.com/news/baird-adjusts-price-target-on-cigna-group-to-354-from-362-ce7850dbd980f42c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CI"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-09T14:33:33Z",
    "news_id": 140251961,
@@ -9298,6 +9214,103 @@
     "MC"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-10T00:03:26Z",
+   "news_id": 141141575,
+   "headline": "JPMorgan Chase Reduces Stake in Nextdc",
+   "url": "https://www.marketscreener.com/news/nextdc-says-jpmorgan-chase-reduces-stake-ce7850dbdd8ef022",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JPM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T00:02:26Z",
+   "news_id": 141141566,
+   "headline": "Deutsche Bank Maintains Buy Rating and Raises Mastercard Price Target",
+   "url": "https://www.moomoo.com/stock/MA-US?chain_id=Name1K9-3FXPhg.1lhj5p0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FMMM-US%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T00:02:21Z",
+   "news_id": 141141565,
+   "headline": "General Dynamics Awarded $5.35 Billion US Army Contract",
+   "url": "https://www.marketscreener.com/news/general-dynamics-awarded-5-35-billion-us-army-contract-ce7850dbdd80f722",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GD"
+   ],
+   "signals": [
+    {
+     "symbol": "GD",
+     "action": "buy",
+     "confidence": 0.92,
+     "impact": "high",
+     "rationale": "La adjudicación de un contrato militar de $5.35 bn es un catalizador material que probablemente impulse el precio de General Dynamics en el corto plazo.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-10T00:02:05Z",
+   "news_id": 141141564,
+   "headline": "Marsh Executives Confirmed as Speakers for ClimateTech Connect 2027",
+   "url": "https://www.globenewswire.com/news-release/2026/12/09/3418153/0/en/world-bank-group-munich-re-and-volkswagen-group-leaders-headline-first-speakers-for-climatetech-connect-2027.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MRSH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T00:01:58Z",
+   "news_id": 141141558,
+   "headline": "Lowe's Named Exclusive Mass-Retailer for New Lawn-Boy Mowers",
+   "url": "https://stocktwits.com/symbol/LOW/news",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LOW"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T00:01:55Z",
+   "news_id": 141141557,
+   "headline": "Qualcomm Incorporated Supports STEM Next AI Literacy Pilot Project",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70346605-qualcomm-three-lessons-from-the-field-as-afterschool-educators-bring-ai-literacy-to-life-200.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "QCOM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T00:01:42Z",
+   "news_id": 141141555,
+   "headline": "RTX's Next Generation Distributed Aperture System Faces Development Delays",
+   "url": "https://www.euro2day.gr/news/world/article/2384093/kathysterei-h-krisimh-anavathmish-logismikoy-ton-f.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RTX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-10T00:01:41Z",
+   "news_id": 141141554,
+   "headline": "Amphenol Sensors Named Platinum Partner for Sensors Converge 2027",
+   "url": "https://markets.businessinsider.com/news-release/2026/12/09/3418681/0/en/forge-s-sensors-converge-2027-opens-registration-amid-strong-industry-momentum-and-expanded-focus-on-intelligent-systems-j7ex29",
+   "source": "fiscal.ai",
+   "symbols": [
+    "APH"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -9903,15 +9916,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-07T22:07:18Z",
-   "fetched": 7,
-   "news": 4,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 881
-  },
   {
    "t": "2026-12-07T22:22:30Z",
    "fetched": 0,
@@ -11702,10 +11706,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-10T00:07:16Z",
+   "fetched": 9,
+   "news": 8,
+   "signals": 1,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1216
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-09T23:52:19Z",
+ "updated_at": "2026-12-10T00:07:16Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -11718,22 +11731,22 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102234.1,
+  "equity": 102215.29,
   "cash": 65892.7,
   "last_equity": 102191.7979283613,
-  "buying_power": 365326.72
+  "buying_power": 365274.05
  },
- "pending": 2,
+ "pending": 3,
  "positions": [
   {
    "symbol": "ABBV",
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 291.281,
-   "market_value": 5135.497236,
-   "unrealized_pl": 41.097236,
-   "unrealized_plpc": 0.00807,
+   "current_price": 291.54,
+   "market_value": 5140.063596,
+   "unrealized_pl": 45.663596,
+   "unrealized_plpc": 0.00896,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -11752,10 +11765,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 26.3334,
-   "market_value": 5027.056905,
-   "unrealized_pl": -71.893095,
-   "unrealized_plpc": -0.0141,
+   "current_price": 26.32,
+   "market_value": 5024.498839,
+   "unrealized_pl": -74.451161,
+   "unrealized_plpc": -0.0146,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
@@ -11785,10 +11798,10 @@
    "crypto": false,
    "qty": 6.904794705,
    "avg_entry_price": 740.4,
-   "current_price": 751.55,
-   "market_value": 5189.298461,
-   "unrealized_pl": 76.988461,
-   "unrealized_plpc": 0.01506,
+   "current_price": 750.998,
+   "market_value": 5185.487014,
+   "unrealized_pl": 73.177014,
+   "unrealized_plpc": 0.01431,
    "opened_at": "2026-12-09T14:37:15Z"
   },
   {
@@ -11796,10 +11809,10 @@
    "crypto": false,
    "qty": 850.484140233,
    "avg_entry_price": 5.99,
-   "current_price": 6.1,
-   "market_value": 5187.953255,
-   "unrealized_pl": 93.553255,
-   "unrealized_plpc": 0.01836,
+   "current_price": 6.08,
+   "market_value": 5170.943573,
+   "unrealized_pl": 76.543573,
+   "unrealized_plpc": 0.01503,
    "opened_at": "2026-12-08T14:37:25Z"
   }
  ]
