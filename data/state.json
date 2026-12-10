@@ -1,26 +1,6 @@
 {
- "news_cursor": "2026-12-10T21:01:45Z",
+ "news_cursor": "2026-12-10T21:32:54Z",
  "seen_ids": [
-  140326762,
-  140370014,
-  140370013,
-  140370012,
-  140368672,
-  140368671,
-  140367333,
-  140367332,
-  140367331,
-  140367330,
-  140367329,
-  140367328,
-  140367327,
-  140367326,
-  140367325,
-  140367324,
-  140367323,
-  140367322,
-  140367321,
-  140367320,
   140367319,
   140365996,
   140365995,
@@ -2000,7 +1980,27 @@
   141766090,
   141766089,
   141766088,
-  141766087
+  141766087,
+  141809502,
+  141808084,
+  141808083,
+  141808082,
+  141808081,
+  141808080,
+  141808079,
+  141808078,
+  141808077,
+  141808076,
+  141808075,
+  141808074,
+  141808073,
+  141808072,
+  141808071,
+  141808070,
+  141808069,
+  141808068,
+  141808067,
+  141808066
  ],
  "opened_at": {
   "ABBV": "2026-12-08T14:37:25Z",
@@ -2013,5 +2013,38 @@
   "BMY": "2026-12-10T14:37:15Z",
   "GKOS": "2026-12-10T19:07:18Z"
  },
- "pending": []
+ "pending": [
+  {
+   "news_id": 141808077,
+   "symbol": "JNJ",
+   "action": "buy",
+   "confidence": 0.85,
+   "impact": "medium",
+   "rationale": "Aprobación de la FDA de dos tratamientos contra el cáncer de sangre de Janssen representa un catalizador concreto y positivo que probablemente impulse el precio de JNJ en el corto plazo.",
+   "asset": {
+    "id": "ef9adcc6-6bce-452b-af5f-4a87e7f19131",
+    "class": "us_equity",
+    "exchange": "NYSE",
+    "symbol": "JNJ",
+    "name": "Johnson & Johnson",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-10T21:37:27Z",
+   "ref_price": 257.26
+  }
+ ]
 }
