@@ -6143,20 +6143,13 @@
   {
    "t": "2026-12-10T11:52:17Z",
    "v": 102283.19
+  },
+  {
+   "t": "2026-12-10T12:07:19Z",
+   "v": 102140.23
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-09T18:01:58Z",
-   "news_id": 140534997,
-   "headline": "Estella Eckart Appointed as Senior Market Director for Minnesota and North Dakota",
-   "url": "https://ayondo.com/en/market-news/newswire?isin=KYG0700S1049",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UBS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-09T18:01:49Z",
    "news_id": 140534992,
@@ -9544,6 +9537,17 @@
     "MSFT"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-10T12:02:02Z",
+   "news_id": 141220469,
+   "headline": "Brazil's CADE Approves Huaxin Acquisition of CSN Cimentos",
+   "url": "https://cwgrp.com/cemweeknew/news/mergers-acquisitions/brazil-clears-huaxin-acquisition-of-csn-cimentos",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SID"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -10149,15 +10153,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-08T10:07:30Z",
-   "fetched": 13,
-   "news": 7,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 1103
-  },
   {
    "t": "2026-12-08T10:22:18Z",
    "fetched": 0,
@@ -11948,10 +11943,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-10T12:07:19Z",
+   "fetched": 8,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 628
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-10T11:52:17Z",
+ "updated_at": "2026-12-10T12:07:19Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -11964,10 +11968,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102283.19,
+  "equity": 102140.23,
   "cash": 65892.59,
   "last_equity": 102092.94315424967,
-  "buying_power": 365464.03
+  "buying_power": 365063.75
  },
  "pending": 7,
  "positions": [
@@ -11998,10 +12002,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 26.52,
-   "market_value": 5062.678922,
-   "unrealized_pl": -36.271078,
-   "unrealized_plpc": -0.00711,
+   "current_price": 26.3619,
+   "market_value": 5032.497567,
+   "unrealized_pl": -66.452433,
+   "unrealized_plpc": -0.01303,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
@@ -12009,10 +12013,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 22.99,
-   "market_value": 5311.576236,
-   "unrealized_pl": 217.176236,
-   "unrealized_plpc": 0.04263,
+   "current_price": 22.85,
+   "market_value": 5279.230839,
+   "unrealized_pl": 184.830839,
+   "unrealized_plpc": 0.03628,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12031,10 +12035,10 @@
    "crypto": false,
    "qty": 6.904794705,
    "avg_entry_price": 740.4,
-   "current_price": 738.99,
-   "market_value": 5102.574239,
-   "unrealized_pl": -9.735761,
-   "unrealized_plpc": -0.0019,
+   "current_price": 733.5,
+   "market_value": 5064.666916,
+   "unrealized_pl": -47.643084,
+   "unrealized_plpc": -0.00932,
    "opened_at": "2026-12-09T14:37:15Z"
   },
   {
@@ -12042,10 +12046,10 @@
    "crypto": false,
    "qty": 850.484140233,
    "avg_entry_price": 5.99,
-   "current_price": 6.14,
-   "market_value": 5221.972621,
-   "unrealized_pl": 127.572621,
-   "unrealized_plpc": 0.02504,
+   "current_price": 6.09,
+   "market_value": 5179.448414,
+   "unrealized_pl": 85.048414,
+   "unrealized_plpc": 0.01669,
    "opened_at": "2026-12-08T14:37:25Z"
   }
  ]
