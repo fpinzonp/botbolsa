@@ -1,21 +1,6 @@
 {
- "news_cursor": "2026-12-11T21:02:04Z",
+ "news_cursor": "2026-12-11T21:32:21Z",
  "seen_ids": [
-  141455093,
-  141455092,
-  141455091,
-  141455090,
-  141455089,
-  141455088,
-  141455087,
-  141455086,
-  141455085,
-  141455084,
-  141455083,
-  141455082,
-  141455081,
-  141455080,
-  141455079,
   141455078,
   141455077,
   141455076,
@@ -2000,7 +1985,22 @@
   142751484,
   142750043,
   142750042,
-  142750041
+  142750041,
+  142794800,
+  142794799,
+  142794798,
+  142794797,
+  142794796,
+  142794795,
+  142793342,
+  142793341,
+  142793340,
+  142793339,
+  142793338,
+  142793337,
+  142793336,
+  142793335,
+  142793334
  ],
  "opened_at": {
   "ABBV": "2026-12-08T14:37:25Z",
@@ -2014,5 +2014,38 @@
   "GKOS": "2026-12-10T19:07:18Z",
   "REGN": "2026-12-11T14:37:15Z"
  },
- "pending": []
+ "pending": [
+  {
+   "news_id": 142793336,
+   "symbol": "LLY",
+   "action": "buy",
+   "confidence": 0.92,
+   "impact": "high",
+   "rationale": "La FDA aprobó Foundayo, un nuevo GLP‑1 oral para diabetes tipo 2, lo que representa un importante catalizador de crecimiento para Eli Lilly.",
+   "asset": {
+    "id": "87266a27-1b34-47bd-b236-bd3a9f59b138",
+    "class": "us_equity",
+    "exchange": "NYSE",
+    "symbol": "LLY",
+    "name": "Eli Lilly & Co.",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-11T21:37:15Z",
+   "ref_price": 1374.91
+  }
+ ]
 }
