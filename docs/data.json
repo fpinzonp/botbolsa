@@ -6687,42 +6687,13 @@
   {
    "t": "2026-12-11T21:52:28Z",
    "v": 101061.78
+  },
+  {
+   "t": "2026-12-11T22:07:25Z",
+   "v": 101058.59
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-11T12:33:32Z",
-   "news_id": 142176137,
-   "headline": "Citigroup Initiates Edgewise Therapeutics at Neutral With $50 Price Target",
-   "url": "https://www.marketscreener.com/news/citigroup-initiates-edgewise-therapeutics-at-neutral-with-50-price-target-ce7850d8de80f72c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EWTX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T12:33:26Z",
-   "news_id": 142176136,
-   "headline": "Canaccord Genuity Initiates Coverage on Samsara With Buy Rating",
-   "url": "https://www.marketscreener.com/news/canaccord-genuity-initiates-coverage-on-samsara-with-buy-rating-54-price-target-ce7850d8d18bf72d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IOT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T12:33:25Z",
-   "news_id": 142176135,
-   "headline": "Morgan Stanley Adjusts Price Target on The Walt Disney Company",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-walt-disney-to-153-from-138-ce7850d8d18bf52d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DIS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-11T12:33:23Z",
    "news_id": 142176134,
@@ -10034,6 +10005,39 @@
     "NFLX"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-11T22:02:01Z",
+   "news_id": 142838549,
+   "headline": "BNP Paribas Downgrades CRH to Neutral",
+   "url": "https://www.moomoo.com/hans/news/post/1007375032/bnp-paribas-downgrades-crh-public-to-neutral-from-outperform-price?futusource=news_newspage_recommend",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CRH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T22:01:40Z",
+   "news_id": 142837086,
+   "headline": "Regulatory Approval Granted for Tiwai Point Aluminium Smelter Restart",
+   "url": "https://newswire.co.nz/2026/12/electricity-authority-clears-contact-energy-tiwai-point-line-4-restart/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RIO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T22:01:23Z",
+   "news_id": 142837083,
+   "headline": "Barclays Private Bank Outlines 2027 Market Outlook and Scenario Planning",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/wie-geht-es-an-den-markten-2027-weiter-barclays-skizziert-drei-moegliche-szenarien-1036836184",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BCS"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -10729,15 +10733,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-09T20:07:23Z",
-   "fetched": 21,
-   "news": 20,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 2045
-  },
   {
    "t": "2026-12-09T20:22:27Z",
    "fetched": 0,
@@ -12528,10 +12523,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-11T22:07:25Z",
+   "fetched": 5,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 785
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-11T21:52:28Z",
+ "updated_at": "2026-12-11T22:07:25Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -12544,10 +12548,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101061.78,
+  "equity": 101058.59,
   "cash": 49695.85,
   "last_equity": 100396.29714379615,
-  "buying_power": 342608.01
+  "buying_power": 342599.08
  },
  "pending": 1,
  "positions": [
@@ -12556,10 +12560,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 290.78,
-   "market_value": 5126.664239,
-   "unrealized_pl": 32.264239,
-   "unrealized_plpc": 0.00633,
+   "current_price": 291.59,
+   "market_value": 5140.945132,
+   "unrealized_pl": 46.545132,
+   "unrealized_plpc": 0.00914,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12578,10 +12582,10 @@
    "crypto": false,
    "qty": 81.339340305,
    "avg_entry_price": 62.15,
-   "current_price": 60.0407,
-   "market_value": 4883.670929,
-   "unrealized_pl": -171.569071,
-   "unrealized_plpc": -0.03394,
+   "current_price": 60.53,
+   "market_value": 4923.470269,
+   "unrealized_pl": -131.769731,
+   "unrealized_plpc": -0.02607,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -12589,10 +12593,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 26.95,
-   "market_value": 5144.766099,
-   "unrealized_pl": 45.816099,
-   "unrealized_plpc": 0.00899,
+   "current_price": 26.65,
+   "market_value": 5087.495975,
+   "unrealized_pl": -11.454025,
+   "unrealized_plpc": -0.00225,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
