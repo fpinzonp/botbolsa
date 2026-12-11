@@ -6663,29 +6663,13 @@
   {
    "t": "2026-12-11T20:22:14Z",
    "v": 100583.34
+  },
+  {
+   "t": "2026-12-11T20:37:15Z",
+   "v": 100644.82
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-11T11:31:35Z",
-   "news_id": 142148872,
-   "headline": "Regeneron's Pasatru® (garetosmab) Receives Positive CHMP Opinion for FOP Treatment",
-   "url": "https://investor.regeneron.com/news-releases/news-release-details/pasatrur-garetosmab-recommended-eu-approval-chmp-prevent",
-   "source": "fiscal.ai",
-   "symbols": [
-    "REGN"
-   ],
-   "signals": [
-    {
-     "symbol": "REGN",
-     "action": "buy",
-     "confidence": 0.92,
-     "impact": "high",
-     "rationale": "La opinión positiva del CHMP para Pasatru® representa una aprobación regulatoria clave y potencialmente la primera terapia para FOP, generando fuerte impulso al precio.",
-     "outcome": "Compra $5,010 · enviada"
-    }
-   ]
-  },
   {
    "t": "2026-12-11T11:31:23Z",
    "news_id": 142148871,
@@ -10010,6 +9994,17 @@
     "JPM"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-11T20:31:27Z",
+   "news_id": 142706930,
+   "headline": "Afya Limited Announces New Share Repurchase Program",
+   "url": "https://www.businesswire.com/newsroom/subject/funding",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AFYA"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -10705,15 +10700,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-09T18:37:20Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-09T18:52:16Z",
    "fetched": 0,
@@ -12504,10 +12490,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-11T20:37:15Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 639
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-11T20:22:14Z",
+ "updated_at": "2026-12-11T20:37:15Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -12520,10 +12515,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100583.34,
+  "equity": 100644.82,
   "cash": 49695.85,
   "last_equity": 100396.29714379615,
-  "buying_power": 341268.38
+  "buying_power": 341440.51
  },
  "pending": 0,
  "positions": [
@@ -12532,10 +12527,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 291.46,
-   "market_value": 5138.653137,
-   "unrealized_pl": 44.253137,
-   "unrealized_plpc": 0.00869,
+   "current_price": 291.909,
+   "market_value": 5146.569336,
+   "unrealized_pl": 52.169336,
+   "unrealized_plpc": 0.01024,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12543,10 +12538,10 @@
    "crypto": false,
    "qty": 170.552393706,
    "avg_entry_price": 29.87,
-   "current_price": 31.7,
-   "market_value": 5406.51088,
-   "unrealized_pl": 312.11088,
-   "unrealized_plpc": 0.06127,
+   "current_price": 31.63,
+   "market_value": 5394.572213,
+   "unrealized_pl": 300.172213,
+   "unrealized_plpc": 0.05892,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12554,10 +12549,10 @@
    "crypto": false,
    "qty": 81.339340305,
    "avg_entry_price": 62.15,
-   "current_price": 59.94,
-   "market_value": 4875.480058,
-   "unrealized_pl": -179.759942,
-   "unrealized_plpc": -0.03556,
+   "current_price": 60.19,
+   "market_value": 4895.814893,
+   "unrealized_pl": -159.425107,
+   "unrealized_plpc": -0.03154,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -12565,10 +12560,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 26.63,
-   "market_value": 5083.677967,
-   "unrealized_pl": -15.272033,
-   "unrealized_plpc": -0.003,
+   "current_price": 26.71,
+   "market_value": 5098.95,
+   "unrealized_pl": 0.0,
+   "unrealized_plpc": 0.0,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
@@ -12576,10 +12571,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 21.63,
-   "market_value": 4997.36381,
-   "unrealized_pl": -97.03619,
-   "unrealized_plpc": -0.01905,
+   "current_price": 21.65,
+   "market_value": 5001.98458,
+   "unrealized_pl": -92.41542,
+   "unrealized_plpc": -0.01814,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12587,10 +12582,10 @@
    "crypto": false,
    "qty": 6.919498546,
    "avg_entry_price": 736.238322,
-   "current_price": 780.58,
-   "market_value": 5401.222175,
-   "unrealized_pl": 306.822176,
-   "unrealized_plpc": 0.06023,
+   "current_price": 782.92,
+   "market_value": 5417.413802,
+   "unrealized_pl": 323.013803,
+   "unrealized_plpc": 0.06341,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12598,10 +12593,10 @@
    "crypto": false,
    "qty": 13.397397503,
    "avg_entry_price": 377.33,
-   "current_price": 372.54,
-   "market_value": 4991.066466,
-   "unrealized_pl": -64.173534,
-   "unrealized_plpc": -0.01269,
+   "current_price": 373.14,
+   "market_value": 4999.104904,
+   "unrealized_pl": -56.135096,
+   "unrealized_plpc": -0.0111,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -12609,10 +12604,10 @@
    "crypto": false,
    "qty": 19.491593212,
    "avg_entry_price": 257.53,
-   "current_price": 251.115,
-   "market_value": 4894.631429,
-   "unrealized_pl": -125.038571,
-   "unrealized_plpc": -0.02491,
+   "current_price": 250.465,
+   "market_value": 4881.961894,
+   "unrealized_pl": -137.708106,
+   "unrealized_plpc": -0.02743,
    "opened_at": "2026-12-10T19:07:18Z"
   },
   {
@@ -12620,10 +12615,10 @@
    "crypto": false,
    "qty": 19.25438964,
    "avg_entry_price": 262.55,
-   "current_price": 262.93,
-   "market_value": 5062.556668,
-   "unrealized_pl": 7.316668,
-   "unrealized_plpc": 0.00145,
+   "current_price": 263.87,
+   "market_value": 5080.655794,
+   "unrealized_pl": 25.415794,
+   "unrealized_plpc": 0.00503,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -12631,10 +12626,10 @@
    "crypto": false,
    "qty": 4.825179876,
    "avg_entry_price": 1038.34471,
-   "current_price": 1043.76,
-   "market_value": 5036.329747,
-   "unrealized_pl": 26.129748,
-   "unrealized_plpc": 0.00522,
+   "current_price": 1042.85,
+   "market_value": 5031.938834,
+   "unrealized_pl": 21.738835,
+   "unrealized_plpc": 0.00434,
    "opened_at": "2026-12-11T14:37:15Z"
   }
  ]
