@@ -6591,381 +6591,13 @@
   {
    "t": "2026-12-11T15:52:17Z",
    "v": 100914.59
+  },
+  {
+   "t": "2026-12-11T16:07:17Z",
+   "v": 100871.68
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-11T01:01:51Z",
-   "news_id": 142041430,
-   "headline": "51Talk Authorizes New US$10 Million Share Repurchase Program",
-   "url": "https://www.prnewswire.com/news-releases/51talk-online-education-group-announces-new-share-repurchase-program-302963184.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "COE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T01:01:51Z",
-   "news_id": 142041429,
-   "headline": "51Talk Reports Third Quarter 2026 Financial Results",
-   "url": "https://www.prnewswire.com/news-releases/51talk-online-education-group-announces-third-quarter-2026-results-302963189.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "COE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T01:01:50Z",
-   "news_id": 142041428,
-   "headline": "MercadoLibre Director Purchases $5 Million in Company Stock",
-   "url": "https://www.bigstocks.com/filing/0001628280-26-078478",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MELI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T01:01:45Z",
-   "news_id": 142041424,
-   "headline": "Yuanbao Inc. to Announce Third Quarter 2026 Financial Results on December 17, 2026",
-   "url": "https://quantisnow.com/insight/yuanbao-inc-to-announce-third-quarter-2026-financial-results-on-6823287",
-   "source": "fiscal.ai",
-   "symbols": [
-    "YB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T01:01:43Z",
-   "news_id": 142041421,
-   "headline": "Baozun CEO Wenbin Qiu Purchases Company Shares",
-   "url": "https://bigstocks.com/filing/0001104659-26-136076",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BZUN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T01:01:41Z",
-   "news_id": 142041419,
-   "headline": "Tuya Global Participates in New Humanoid Robotics Showroom in New York City",
-   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419149/0/en/koid-hub-now-open-in-soho-nyc-where-humans-meet-robots.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TUYA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T01:01:41Z",
-   "news_id": 142041418,
-   "headline": "CEO Jensen Huang Testifies Before House Intelligence Committee",
-   "url": "https://www.moomoo.com/news/post/1007285737/nvidia-ceo-jensen-huang-scheduled-to-testify-before-house-intelligence",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NVDA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T01:01:38Z",
-   "news_id": 142041416,
-   "headline": "Mastercard Partners with Credit Card Association of the Philippines for Anti-Fraud Campaign",
-   "url": "https://www.pna.gov.ph/article/private-sector-heightens-drive-vs-fraud-awareness",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T01:01:36Z",
-   "news_id": 142041415,
-   "headline": "Broadcom Reports October-Quarter Financial Results and Raises AI Revenue Guidance",
-   "url": "https://www.morningstar.com/news/marketwatch/20261210126/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-as-analyst-says-spacex-is-mystery-client",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AVGO"
-   ],
-   "signals": [
-    {
-     "symbol": "AVGO",
-     "action": "buy",
-     "confidence": 0.93,
-     "impact": "high",
-     "rationale": "Broadcom supera expectativas de ingresos y eleva su guía de ingresos por IA para 2027, lo que indica un fuerte impulso de crecimiento a corto plazo.",
-     "outcome": "Ignorada: el precio ya subió 3.5% desde la señal ($322.19 → $333.36)"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-11T01:01:35Z",
-   "news_id": 142041414,
-   "headline": "Study Reports Increase in Microsoft 365 to Google Mail Switches During November Outage",
-   "url": "https://www.abnewswire.com/pressreleases/switches-from-microsoft-365-to-google-hit-nearly-25-times-a-typical-weekday-on-the-final-day-of-the-exchange-online-outage_854408.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MSFT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T01:01:31Z",
-   "news_id": 142041412,
-   "headline": "Lockheed Martin Demonstrates New Mission Operating System for Uncrewed Systems",
-   "url": "https://news.lockheedmartin.com/news-releases",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LMT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T01:01:26Z",
-   "news_id": 142041411,
-   "headline": "Evercore Maintains Outperform Rating on Shopify",
-   "url": "https://www.moomoo.com/ja/news/post/1007293909/evercore-maintains-shopify-shopus-with-buy-rating-maintains-target-price",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SHOP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T01:01:20Z",
-   "news_id": 142041410,
-   "headline": "Nüwa at City of Dreams Macau Named Forbes Travel Guide 2026 Hotel Icon",
-   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419073/0/en/melco-s-n%C3%BCwa-macau-recognized-among-forbes-travel-guide-s-2026-hotel-icons.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MLCO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T03:03:04Z",
-   "news_id": 142048426,
-   "headline": "Carvana Insider BHJCTrust Files Form 144 to Sell 110,000 Shares",
-   "url": "https://www.moomoo.com/hant/news/flash/1007295175/form-144-carvana-cvnaus-officer-proposes-to-sell-8-35",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CVNA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T03:03:04Z",
-   "news_id": 142048425,
-   "headline": "Carvana Insider Thomas Taira Sells Shares Worth $428,623",
-   "url": "https://www.marketscreener.com/news/carvana-insider-sold-shares-worth-428-623-according-to-a-recent-sec-filing-ce7850d8da80f62c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CVNA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T03:02:51Z",
-   "news_id": 142048353,
-   "headline": "Snowflake Insider Sold Shares Worth $815,971",
-   "url": "https://www.marketscreener.com/news/snowflake-insider-sold-shares-worth-815-971-according-to-a-recent-sec-filing-ce7850d8da80f021",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SNOW"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T03:02:51Z",
-   "news_id": 142048352,
-   "headline": "Snowflake Director Sold Shares Worth $880,680",
-   "url": "https://www.moomoo.com/stock/SNOW-US?chain_id=Name1K9-3FXPhg.1lhjqs0&global_content=%7B%22promote_id%22%3A%22%22%2C%22sub_promote_id%22%3A64%2C%22subpromote_id%22%3A%22%22%2C%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Fz-0-wang-618-72691297%2Fpost%2Fall%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SNOW"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T03:02:34Z",
-   "news_id": 142048351,
-   "headline": "Royal Caribbean Group Declares Dividend",
-   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F13_e3904c53-dddc-4608-8b25-2f5b4905004b",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RCL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T03:02:13Z",
-   "news_id": 142048350,
-   "headline": "J.P. Morgan Maintains Buy Rating on FedEx, Raises Price Target to $404",
-   "url": "https://www.moomoo.com/news/post/1007232542/jp-morgan-maintains-fedex-fdxus-with-buy-rating-raises-target",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FDX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T03:02:11Z",
-   "news_id": 142048349,
-   "headline": "Morgan Stanley Lowers Oracle Price Target",
-   "url": "https://www.barchart.com/story/news/9230993/another-analyst-just-cut-their-oracle-stock-price-target-this-time-by-15",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T03:02:11Z",
-   "news_id": 142048348,
-   "headline": "Morgan Stanley Adjusts Tencent Price Target",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-tencent-s-price-target-to-hk-450-ce7850d8dd8df42c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T03:02:11Z",
-   "news_id": 142048347,
-   "headline": "Morgan Stanley Adjusts Laopu Gold Price Target",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-laopu-gold-s-price-target-to-hk-320-ce7850d8dd8bfe2d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T03:02:09Z",
-   "news_id": 142048346,
-   "headline": "Manulife John Hancock Investments Announces ETF Platform Updates",
-   "url": "https://www.prnewswire.com/news-releases/manulife-john-hancock-investments-announces-updates-to-etf-platform-302963947.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MFC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T03:02:08Z",
-   "news_id": 142048345,
-   "headline": "Northrop Grumman Commemorates 75 Years on the New York Stock Exchange",
-   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419705/0/en/northrop-grumman-marks-75-years-on-the-new-york-stock-exchange.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NOC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T03:02:07Z",
-   "news_id": 142048344,
-   "headline": "TD Cowen Announces Price Target for Diamondback Energy",
-   "url": "https://www.moomoo.com/hans/news/post/1007270807/diamondback-energy-price-target-announced-at-230-00-share-by",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FANG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T03:02:05Z",
-   "news_id": 142048343,
-   "headline": "C.H.I. Overhead Doors Announces Expansion in Utah",
-   "url": "https://www.einnews.com/pr_news/961734035/c-h-i-overhead-doors-plans-west-coast-manufacturing-facility-in-grantsville",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NUE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T03:02:05Z",
-   "news_id": 142048342,
-   "headline": "Capital One Canada and JA Canada Launch Finance Park",
-   "url": "https://www.newswire.ca/news-releases/ja-canada-and-capital-one-launch-finance-park-in-canada-bringing-hands-on-financial-learning-to-more-youth-853396023.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "COF"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T03:01:56Z",
-   "news_id": 142048282,
-   "headline": "Starbucks CFO Cathy R. Smith to Retire from PPG Board",
-   "url": "https://ayondo.com/en/bwr/US6935061076/ppg-industries/beerman-joins-ppg-board-of-directors-smith-to-retire-from-the-ppg-board-20261210663226r1",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SBUX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T03:01:37Z",
-   "news_id": 142048281,
-   "headline": "Goldman Sachs Downgrades Target to Sell",
-   "url": "https://www.barchart.com/story/news/9232952/why-goldman-sachs-thinks-target-stock-is-set-to-fall-20-from-here",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TGT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T07:03:02Z",
-   "news_id": 142066162,
-   "headline": "Similarweb Insider Sold Shares Worth $4.7 Million",
-   "url": "https://www.marketscreener.com/news/similarweb-insider-sold-shares-worth-4-713-637-according-to-a-recent-sec-filing-ce7850dbd08eff26",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SMWB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T07:02:31Z",
-   "news_id": 142066053,
-   "headline": "Cognyte Announces Availability of Technology Spotlight Video Presentation",
-   "url": "https://ayondo.com/en/market-news/newswire?isin=DE000A1ML7J1",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CGNT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T07:01:46Z",
-   "news_id": 142065942,
-   "headline": "Rise Nano Optics Announces Strategic Partnership with AccuLab Optical",
-   "url": "https://www.newsfilecorp.com/release/328115/Rise-Nano-Optics-and-AccuLab-Optical-Announce-Strategic-Partnership-to-Produce-and-Further-Commercialize-SpectraGuardTM-Lenses-in-the-United-States",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EYE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T07:01:40Z",
-   "news_id": 142065928,
-   "headline": "SVRN, Inc. Announces Financial Statement Restatement and Withdrawal of 2026 Guidance",
-   "url": "https://www.prnewswire.com/news-releases/svrn-to-restate-prior-period-financial-statements-to-reclassify-warrants-and-preferred-shares-non-cash-corrections-have-no-effect-on-cash-revenue-or-cash-flows-302963891.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SVRN"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-11T07:01:38Z",
    "news_id": 142065925,
@@ -9965,6 +9597,369 @@
     "MC"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-11T16:03:52Z",
+   "news_id": 142358514,
+   "headline": "JPMorgan Adjusts Caterpillar Price Target to $880 From $1,000",
+   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-caterpillar-price-target-to-880-from-1-000-ce7850d8d18ef221",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CAT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:03:28Z",
+   "news_id": 142358513,
+   "headline": "Jefferies Adjusts Price Target on Public Storage",
+   "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-public-storage-to-380-from-392-ce7850d8d08ff021",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PSA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:03:23Z",
+   "news_id": 142358512,
+   "headline": "Morgan Stanley Adjusts Price Target on American Tower to $225 From $220",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-american-tower-to-225-from-220-ce7850d8d08ef52c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AMT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:03:12Z",
+   "news_id": 142358511,
+   "headline": "UBS Adjusts Price Target on Freeport-McMoRan to $75 From $85",
+   "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-freeport-mcmoran-to-75-from-85-maintains-buy-rating-ce7850d8d08ff022",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FCX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:03:10Z",
+   "news_id": 142358510,
+   "headline": "UBS Cuts Price Target on Southern Copper to $160 From $180",
+   "url": "https://www.marketscreener.com/news/ubs-cuts-price-target-on-southern-copper-to-160-from-180-keeps-neutral-rating-ce7850d8d08df622",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SCCO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:03:02Z",
+   "news_id": 142358509,
+   "headline": "Multiple Analysts Adjust Price Targets for Humana Inc.",
+   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-humana-price-target-to-621-from-602-ce7850d8d181ff20",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HUM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:02:51Z",
+   "news_id": 142357377,
+   "headline": "Jefferies Raises Price Target on Palo Alto Networks to $550",
+   "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-palo-alto-networks-to-550-from-450-ce7850d8d08fff25",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PANW"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:02:46Z",
+   "news_id": 142357376,
+   "headline": "CIBC Mellon Named Service Provider Firm of the Year at the 2026 Institutional Connect Awards",
+   "url": "https://www.newswire.ca/news-releases/cibc-mellon-named-service-provider-firm-of-the-year-at-the-2026-institutional-connect-awards-826754117.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:02:43Z",
+   "news_id": 142357375,
+   "headline": "General Electric Insider Sold Shares Worth $3.5 Million",
+   "url": "https://www.marketscreener.com/news/general-electric-insider-sold-shares-worth-3-519-306-according-to-a-recent-sec-filing-ce7850d8d188f127",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:02:41Z",
+   "news_id": 142357374,
+   "headline": "UBS Adjusts Marsh & McLennan Price Target to $247 From $222",
+   "url": "https://www.marketscreener.com/news/ubs-adjusts-marsh-mclennan-price-target-to-247-from-222-maintains-buy-rating-ce7850d8d08df621",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MRSH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:02:40Z",
+   "news_id": 142357373,
+   "headline": "JPMorgan Chase Identified as Potential Suitor for Auxmoney",
+   "url": "https://www.marketscreener.com/news/jpmorgan-among-potential-suitors-for-centerbridge-s-auxmoney-ce7850d8d08ff127",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JPM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:02:32Z",
+   "news_id": 142357372,
+   "headline": "Jefferies Adjusts Price Target on Simon Property Group to $269",
+   "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-simon-property-group-to-269-from-268-ce7850d8d08df726",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SPG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:02:29Z",
+   "news_id": 142357371,
+   "headline": "Jefferies Adjusts Welltower Price Target to $300 From $270",
+   "url": "https://www.marketscreener.com/news/jefferies-adjusts-welltower-price-target-to-300-from-270-ce7850d8d08af425",
+   "source": "fiscal.ai",
+   "symbols": [
+    "WELL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:02:23Z",
+   "news_id": 142357370,
+   "headline": "Lowe's Enters Partnership with Walmart for Appliance Sales",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fanalys%2Fstillfront-dyr-nota-for-gamla-synder-2026-12-11",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LOW"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:02:23Z",
+   "news_id": 142357369,
+   "headline": "Analyst Price Target Adjustments for Digital Realty",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-digital-realty-trust-to-205-from-215-ce7850d8d08ef420",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DLR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:02:18Z",
+   "news_id": 142357368,
+   "headline": "RTX Launches New Software Solution for Critical Communication",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fanalys%2Fstillfront-dyr-nota-for-gamla-synder-2026-12-11",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RTX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:02:09Z",
+   "news_id": 142357367,
+   "headline": "Sibanye-Stillwater Reaches Agreement on Avoidance Measures at Kwezi Shaft",
+   "url": "https://www.openpr.de/pr-agentur/handel/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SBSW"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:01:57Z",
+   "news_id": 142356246,
+   "headline": "Bridge Investment Group, an Apollo Affiliate, Acquires Fully Leased Florida Asset",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3419948/0/en/blp-acquires-long-term-fully-leased-acquisition-in-broward-county-fl.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "APO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:01:53Z",
+   "news_id": 142356245,
+   "headline": "Nokia Joins 6G Technology Leadership Coalition",
+   "url": "https://www.prnewswire.com/news-releases/next-g-alliance-launches-coalition-to-advance-north-american-6g-technology-leadership-302964617.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NOK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:01:50Z",
+   "news_id": 142356244,
+   "headline": "Abbott Increases Quarterly Dividend for 55th Consecutive Year",
+   "url": "https://www.prnewswire.com/news-releases/abbott-increases-quarterly-dividend-for-55th-consecutive-year-302964629.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ABT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:01:49Z",
+   "news_id": 142356243,
+   "headline": "AT&T Joins 6G Technology Leadership Coalition",
+   "url": "https://www.prnewswire.com/news-releases/next-g-alliance-launches-coalition-to-advance-north-american-6g-technology-leadership-302964617.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "T"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:01:48Z",
+   "news_id": 142356242,
+   "headline": "BofA Global Research Upgrades W.W. Grainger, Inc. to Neutral",
+   "url": "https://www.moomoo.com/hans/news/flash/1007379447/ww-grainger-inc-bofa-global-research-raises-to-neutral-from",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GWW"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:01:43Z",
+   "news_id": 142356241,
+   "headline": "OLEHENRIKSEN Skincare Launches on Amazon Beauty",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261211la17392/olehenriksen-makes-its-amazon-debut",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AMZN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:01:42Z",
+   "news_id": 142356240,
+   "headline": "BofA Securities Maintains Buy Rating on Union Pacific",
+   "url": "https://www.moomoo.com/hans/news/post/1007371507/bofa-securities-maintains-union-pacific-unpus-with-buy-rating-announces",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UNP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:01:42Z",
+   "news_id": 142356239,
+   "headline": "Bank of America Charlotte President Kieth Cockrell Elected UNCF Board Chair",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3419951/0/en/uncf-board-of-directors-elects-kieth-cockrell-president-bank-of-america-charlotte-as-new-board-chair.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BAC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:01:41Z",
+   "news_id": 142356238,
+   "headline": "UPS Announces 2027 Surcharge Adjustments",
+   "url": "https://middlegeorgiaceo.com/news/2026/12/us-businesses-will-see-increased-shipping-costs-2027-carriers-rely-profitability-driven-more-surcharges-and-less-gris/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UPS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:01:41Z",
+   "news_id": 142356237,
+   "headline": "Evolyra Therapeutics Submits IND for Gene Therapy EVO-001",
+   "url": "https://www.prnewswire.com/news-releases/evolyra-therapeutics-inc-submits-ind-to-fda-for-evo-r5-a-liver-sparing-muscle-targeted-gene-therapy-for-limb-girdle-muscular-dystrophy-type-r5-302964003.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TMO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:01:39Z",
+   "news_id": 142356236,
+   "headline": "Verizon Joins 6G Technology Leadership Coalition",
+   "url": "https://www.moomoo.com/news/post/1007397924/next-g-alliance-launches-coalition-to-advance-north-american-6g",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VZ"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:01:32Z",
+   "news_id": 142356234,
+   "headline": "Google Engineer Resigns Over AI Development Concerns",
+   "url": "https://stockanalysis.com/stocks/googl/history/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GOOG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:01:32Z",
+   "news_id": 142356233,
+   "headline": "Oracle Named a Leader in 2026 Gartner Magic Quadrant for CRM Customer Engagement Center",
+   "url": "https://www.prnewswire.com/news-releases/oracle-named-a-leader-in-the-2026-gartner-magic-quadrant-for-the-crm-customer-engagement-center-302964634.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ORCL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:01:31Z",
+   "news_id": 142356232,
+   "headline": "Meta Launches 'Edits Plus' Subscription for Video Editing App",
+   "url": "https://www.varindia.com/news/meta-launches-paid-subscription-for-edits-video-editing-app-with-enhanced-ai-features",
+   "source": "fiscal.ai",
+   "symbols": [
+    "META"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:01:31Z",
+   "news_id": 142356231,
+   "headline": "SpaceX Launches 'Cleared' Platform to Improve Flight Planning Around Launch Windows",
+   "url": "https://bigstocks.com/release/65249",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SPCX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T16:01:31Z",
+   "news_id": 142356230,
+   "headline": "Mastercard Economics Institute Releases Study on Brazilian Consumer Behavior During Black Friday",
+   "url": "https://www.prnewswire.com/br/comunicados-para-a-imprensa/comercio-eletronico-e-novos-setores-impulsionam-a-black-friday-no-brasil-e-consolidam-expansao-para-todo-o-mes-de-novembro-aponta-estudo-da-mastercard-302964644.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MA"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -10660,15 +10655,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-09T14:07:28Z",
-   "fetched": 439,
-   "news": 40,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 4401
-  },
   {
    "t": "2026-12-09T14:22:15Z",
    "fetched": 1,
@@ -12459,10 +12445,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-11T16:07:17Z",
+   "fetched": 36,
+   "news": 33,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 3534
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-11T15:52:17Z",
+ "updated_at": "2026-12-11T16:07:17Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -12475,10 +12470,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100914.59,
+  "equity": 100871.68,
   "cash": 49695.85,
   "last_equity": 100396.29714379615,
-  "buying_power": 342195.88
+  "buying_power": 342075.71
  },
  "pending": 0,
  "positions": [
@@ -12487,10 +12482,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 293.6075,
-   "market_value": 5176.515134,
-   "unrealized_pl": 82.115134,
-   "unrealized_plpc": 0.01612,
+   "current_price": 294.565,
+   "market_value": 5193.39656,
+   "unrealized_pl": 98.99656,
+   "unrealized_plpc": 0.01943,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12498,10 +12493,10 @@
    "crypto": false,
    "qty": 170.552393706,
    "avg_entry_price": 29.87,
-   "current_price": 31.375,
-   "market_value": 5351.081353,
-   "unrealized_pl": 256.681353,
-   "unrealized_plpc": 0.05039,
+   "current_price": 31.5,
+   "market_value": 5372.400402,
+   "unrealized_pl": 278.000402,
+   "unrealized_plpc": 0.05457,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12509,10 +12504,10 @@
    "crypto": false,
    "qty": 81.339340305,
    "avg_entry_price": 62.15,
-   "current_price": 61.15,
-   "market_value": 4973.90066,
-   "unrealized_pl": -81.33934,
-   "unrealized_plpc": -0.01609,
+   "current_price": 61.155,
+   "market_value": 4974.307356,
+   "unrealized_pl": -80.932644,
+   "unrealized_plpc": -0.01601,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -12520,10 +12515,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 26.575,
-   "market_value": 5073.178444,
-   "unrealized_pl": -25.771556,
-   "unrealized_plpc": -0.00505,
+   "current_price": 26.375,
+   "market_value": 5034.998362,
+   "unrealized_pl": -63.951638,
+   "unrealized_plpc": -0.01254,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
@@ -12531,10 +12526,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 21.451,
-   "market_value": 4956.007909,
-   "unrealized_pl": -138.392091,
-   "unrealized_plpc": -0.02717,
+   "current_price": 21.4518,
+   "market_value": 4956.19274,
+   "unrealized_pl": -138.20726,
+   "unrealized_plpc": -0.02713,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12542,10 +12537,10 @@
    "crypto": false,
    "qty": 6.919498546,
    "avg_entry_price": 736.238322,
-   "current_price": 773.155,
-   "market_value": 5349.844898,
-   "unrealized_pl": 255.444899,
-   "unrealized_plpc": 0.05014,
+   "current_price": 771.7,
+   "market_value": 5339.777028,
+   "unrealized_pl": 245.377029,
+   "unrealized_plpc": 0.04817,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12553,10 +12548,10 @@
    "crypto": false,
    "qty": 13.397397503,
    "avg_entry_price": 377.33,
-   "current_price": 375.895,
-   "market_value": 5036.014734,
-   "unrealized_pl": -19.225266,
-   "unrealized_plpc": -0.0038,
+   "current_price": 375.4,
+   "market_value": 5029.383023,
+   "unrealized_pl": -25.856977,
+   "unrealized_plpc": -0.00511,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -12564,10 +12559,10 @@
    "crypto": false,
    "qty": 19.491593212,
    "avg_entry_price": 257.53,
-   "current_price": 263.385,
-   "market_value": 5133.793278,
-   "unrealized_pl": 114.123278,
-   "unrealized_plpc": 0.02274,
+   "current_price": 262.82,
+   "market_value": 5122.780528,
+   "unrealized_pl": 103.110528,
+   "unrealized_plpc": 0.02054,
    "opened_at": "2026-12-10T19:07:18Z"
   },
   {
@@ -12575,10 +12570,10 @@
    "crypto": false,
    "qty": 19.25438964,
    "avg_entry_price": 262.55,
-   "current_price": 264.23,
-   "market_value": 5087.587375,
-   "unrealized_pl": 32.347375,
-   "unrealized_plpc": 0.0064,
+   "current_price": 263.47,
+   "market_value": 5072.954038,
+   "unrealized_pl": 17.714038,
+   "unrealized_plpc": 0.0035,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -12586,10 +12581,10 @@
    "crypto": false,
    "qty": 4.825179876,
    "avg_entry_price": 1038.34471,
-   "current_price": 1052.98,
-   "market_value": 5080.817906,
-   "unrealized_pl": 70.617907,
-   "unrealized_plpc": 0.01409,
+   "current_price": 1052.735,
+   "market_value": 5079.635737,
+   "unrealized_pl": 69.435738,
+   "unrealized_plpc": 0.01386,
    "opened_at": "2026-12-11T14:37:15Z"
   }
  ]
