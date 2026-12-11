@@ -6503,20 +6503,13 @@
   {
    "t": "2026-12-11T10:22:15Z",
    "v": 99995.89
+  },
+  {
+   "t": "2026-12-11T10:37:21Z",
+   "v": 100013.47
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-10T17:02:12Z",
-   "news_id": 141455081,
-   "headline": "Austrian Post Acquires 90% Stake in Seven Senders",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-adhoc-oesterreichische-post-ag-oesterreichische-post-uebernimmt-90-prozent-an-seven-senders-mehrheitsuebernahme-staerkt-europaeisches-cross-border-e-commerce-netzwerk-1036837011",
-   "source": "fiscal.ai",
-   "symbols": [
-    "POST"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-10T17:02:06Z",
    "news_id": 141455077,
@@ -9895,6 +9888,17 @@
     "SKHY"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-11T10:33:13Z",
+   "news_id": 142125764,
+   "headline": "Copel Hosts Technical Agenda with Aneel on Smart Metering and Grid Digitalization",
+   "url": "https://diariodonoroeste.com.br/wp-content/uploads/edicoes/2026/12/yhygs_ed20177.pdf",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ELPC"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -10580,15 +10584,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-09T08:37:18Z",
-   "fetched": 18,
-   "news": 4,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 853
-  },
   {
    "t": "2026-12-09T08:52:15Z",
    "fetched": 0,
@@ -12379,10 +12374,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-11T10:37:21Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 640
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-11T10:22:15Z",
+ "updated_at": "2026-12-11T10:37:21Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -12395,10 +12399,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 99995.89,
+  "equity": 100013.47,
   "cash": 54706.05,
   "last_equity": 100396.29714379615,
-  "buying_power": 345635.75
+  "buying_power": 345684.98
  },
  "pending": 5,
  "positions": [
@@ -12440,10 +12444,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 24.3,
-   "market_value": 4638.880007,
-   "unrealized_pl": -460.069993,
-   "unrealized_plpc": -0.09023,
+   "current_price": 24.38,
+   "market_value": 4654.15204,
+   "unrealized_pl": -444.79796,
+   "unrealized_plpc": -0.08723,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
@@ -12451,10 +12455,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 22.05,
-   "market_value": 5094.4,
-   "unrealized_pl": 0.0,
-   "unrealized_plpc": 0.0,
+   "current_price": 22.06,
+   "market_value": 5096.710385,
+   "unrealized_pl": 2.310385,
+   "unrealized_plpc": 0.00045,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
