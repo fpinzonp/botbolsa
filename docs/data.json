@@ -6527,20 +6527,13 @@
   {
    "t": "2026-12-11T11:52:15Z",
    "v": 99984.51
+  },
+  {
+   "t": "2026-12-11T12:07:16Z",
+   "v": 99942.92
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-10T19:04:34Z",
-   "news_id": 141603847,
-   "headline": "Truist Securities Adjusts Price Target on Glaukos to $322",
-   "url": "https://www.marketscreener.com/news/truist-adjusts-pt-on-glaukos-to-322-from-255-keeps-buy-rating-ce7850d8d88cf124",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GKOS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-10T19:04:27Z",
    "news_id": 141603846,
@@ -9937,6 +9930,17 @@
     "BAC"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-11T12:01:36Z",
+   "news_id": 142161867,
+   "headline": "Teva Pharmaceuticals Polska Announces Winners of 'Leczmy z troską!' Competition",
+   "url": "https://www.pap.pl/mediaroom/technologia-podtrzymujaca-bicie-serca-i-troska-ktora-pomaga-w-najtrudniejszych-chwilach",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TEVA"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -10622,15 +10626,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-09T10:07:18Z",
-   "fetched": 13,
-   "news": 8,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 1118
-  },
   {
    "t": "2026-12-09T10:22:19Z",
    "fetched": 0,
@@ -12421,10 +12416,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-11T12:07:16Z",
+   "fetched": 8,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 638
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-11T11:52:15Z",
+ "updated_at": "2026-12-11T12:07:16Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -12437,10 +12441,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 99984.51,
+  "equity": 99942.92,
   "cash": 54706.05,
   "last_equity": 100396.29714379615,
-  "buying_power": 345603.88
+  "buying_power": 345487.43
  },
  "pending": 8,
  "positions": [
@@ -12449,10 +12453,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 294.32,
-   "market_value": 5189.07703,
-   "unrealized_pl": 94.67703,
-   "unrealized_plpc": 0.01858,
+   "current_price": 294.43,
+   "market_value": 5191.016411,
+   "unrealized_pl": 96.616411,
+   "unrealized_plpc": 0.01897,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12471,10 +12475,10 @@
    "crypto": false,
    "qty": 81.339340305,
    "avg_entry_price": 62.15,
-   "current_price": 61.74,
-   "market_value": 5021.89087,
-   "unrealized_pl": -33.34913,
-   "unrealized_plpc": -0.0066,
+   "current_price": 61.21,
+   "market_value": 4978.78102,
+   "unrealized_pl": -76.45898,
+   "unrealized_plpc": -0.01512,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -12482,10 +12486,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 24.4,
-   "market_value": 4657.970049,
-   "unrealized_pl": -440.979951,
-   "unrealized_plpc": -0.08648,
+   "current_price": 24.42,
+   "market_value": 4661.788057,
+   "unrealized_pl": -437.161943,
+   "unrealized_plpc": -0.08574,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
@@ -12537,10 +12541,10 @@
    "crypto": false,
    "qty": 19.25438964,
    "avg_entry_price": 262.55,
-   "current_price": 264.93,
-   "market_value": 5101.065447,
-   "unrealized_pl": 45.825447,
-   "unrealized_plpc": 0.00906,
+   "current_price": 264.71,
+   "market_value": 5096.829482,
+   "unrealized_pl": 41.589482,
+   "unrealized_plpc": 0.00823,
    "opened_at": "2026-12-10T14:37:15Z"
   }
  ]
