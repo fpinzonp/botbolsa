@@ -6583,42 +6583,13 @@
   {
    "t": "2026-12-11T15:22:17Z",
    "v": 100546.24
+  },
+  {
+   "t": "2026-12-11T15:37:18Z",
+   "v": 100701.01
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-11T01:02:05Z",
-   "news_id": 142041490,
-   "headline": "Zhihu Inc. Reports Share Repurchase Activity",
-   "url": "https://www.moomoo.com/ja/news/post/1007246353/zhihu-02390-hk-repurchased-165000-class-a-ordinary-shares-on",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ZH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T01:01:55Z",
-   "news_id": 142041436,
-   "headline": "The Ritz-Carlton, Amelia Island Completes Multi-Year Property Transformation",
-   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419590/0/en/legacy-reimagined-the-ritz-carlton-amelia-island-ushers-in-a-new-era-of-coastal-luxury-following-multi-year-transformation.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MAR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T01:01:52Z",
-   "news_id": 142041432,
-   "headline": "JinkoSolar Participates in EPIC Solar Innovation Collaboration",
-   "url": "https://natlawreview.com/press-releases/independent-vde-americas-review-validates-enstalls-epic-technology-ironridge",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JKS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-11T01:01:51Z",
    "news_id": 142041430,
@@ -9957,6 +9928,39 @@
     "ACN"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-11T15:32:11Z",
+   "news_id": 142324295,
+   "headline": "Airbus Delivers First A330neo to Middle East Airlines",
+   "url": "https://www.marketscreener.com/news/airbus-delivers-first-a330neo-to-lebanon-s-middle-east-airlines-ce7850d8d08af020",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AIR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T15:31:35Z",
+   "news_id": 142323192,
+   "headline": "Schneider Electric Advisory Services Supports Royal Cosun Renewable Procurement",
+   "url": "https://news.europawire.eu/schneider-electric-supports-royal-cosun-and-cloetta-alongside-ontex-in-200-gwh-spanish-renewable-power-deal/2026/12/11/16/04/03/194081/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SU"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T15:31:25Z",
+   "news_id": 142323191,
+   "headline": "OLEHENRIKSEN Launches on Amazon Beauty in the U.S.",
+   "url": "https://www.prnewswire.com/news-releases/olehenriksen-makes-its-amazon-debut-302964007.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MC"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -10652,15 +10656,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-09T13:37:19Z",
-   "fetched": 1,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-09T13:52:19Z",
    "fetched": 0,
@@ -12451,10 +12446,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-11T15:37:18Z",
+   "fetched": 11,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 772
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-11T15:22:17Z",
+ "updated_at": "2026-12-11T15:37:18Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -12467,10 +12471,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100546.24,
+  "equity": 100701.01,
   "cash": 49695.85,
   "last_equity": 100396.29714379615,
-  "buying_power": 341164.51
+  "buying_power": 341597.84
  },
  "pending": 0,
  "positions": [
@@ -12479,10 +12483,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 292.81,
-   "market_value": 5162.454625,
-   "unrealized_pl": 68.054625,
-   "unrealized_plpc": 0.01336,
+   "current_price": 293.44,
+   "market_value": 5173.561986,
+   "unrealized_pl": 79.161986,
+   "unrealized_plpc": 0.01554,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12490,10 +12494,10 @@
    "crypto": false,
    "qty": 170.552393706,
    "avg_entry_price": 29.87,
-   "current_price": 30.685,
-   "market_value": 5233.400201,
-   "unrealized_pl": 139.000201,
-   "unrealized_plpc": 0.02728,
+   "current_price": 30.825,
+   "market_value": 5257.277536,
+   "unrealized_pl": 162.877536,
+   "unrealized_plpc": 0.03197,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12501,10 +12505,10 @@
    "crypto": false,
    "qty": 81.339340305,
    "avg_entry_price": 62.15,
-   "current_price": 60.93,
-   "market_value": 4956.006005,
-   "unrealized_pl": -99.233995,
-   "unrealized_plpc": -0.01963,
+   "current_price": 61.03,
+   "market_value": 4964.139939,
+   "unrealized_pl": -91.100061,
+   "unrealized_plpc": -0.01802,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -12512,10 +12516,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 25.99,
-   "market_value": 4961.501703,
-   "unrealized_pl": -137.448297,
-   "unrealized_plpc": -0.02696,
+   "current_price": 26.385,
+   "market_value": 5036.907366,
+   "unrealized_pl": -62.042634,
+   "unrealized_plpc": -0.01217,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
@@ -12523,10 +12527,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 21.46,
-   "market_value": 4958.087256,
-   "unrealized_pl": -136.312744,
-   "unrealized_plpc": -0.02676,
+   "current_price": 21.37,
+   "market_value": 4937.293787,
+   "unrealized_pl": -157.106213,
+   "unrealized_plpc": -0.03084,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12534,10 +12538,10 @@
    "crypto": false,
    "qty": 6.919498546,
    "avg_entry_price": 736.238322,
-   "current_price": 770.85,
-   "market_value": 5333.895454,
-   "unrealized_pl": 239.495455,
-   "unrealized_plpc": 0.04701,
+   "current_price": 771.85,
+   "market_value": 5340.814953,
+   "unrealized_pl": 246.414954,
+   "unrealized_plpc": 0.04837,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12545,10 +12549,10 @@
    "crypto": false,
    "qty": 13.397397503,
    "avg_entry_price": 377.33,
-   "current_price": 376.08,
-   "market_value": 5038.493253,
-   "unrealized_pl": -16.746747,
-   "unrealized_plpc": -0.00331,
+   "current_price": 375.605,
+   "market_value": 5032.129489,
+   "unrealized_pl": -23.110511,
+   "unrealized_plpc": -0.00457,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -12556,10 +12560,10 @@
    "crypto": false,
    "qty": 19.491593212,
    "avg_entry_price": 257.53,
-   "current_price": 260.49,
-   "market_value": 5077.365116,
-   "unrealized_pl": 57.695116,
-   "unrealized_plpc": 0.01149,
+   "current_price": 262.77,
+   "market_value": 5121.805948,
+   "unrealized_pl": 102.135948,
+   "unrealized_plpc": 0.02035,
    "opened_at": "2026-12-10T19:07:18Z"
   },
   {
@@ -12567,10 +12571,10 @@
    "crypto": false,
    "qty": 19.25438964,
    "avg_entry_price": 262.55,
-   "current_price": 264.14,
-   "market_value": 5085.85448,
-   "unrealized_pl": 30.61448,
-   "unrealized_plpc": 0.00606,
+   "current_price": 263.915,
+   "market_value": 5081.522242,
+   "unrealized_pl": 26.282242,
+   "unrealized_plpc": 0.0052,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -12578,10 +12582,10 @@
    "crypto": false,
    "qty": 4.825179876,
    "avg_entry_price": 1038.34471,
-   "current_price": 1045.41,
-   "market_value": 5044.291294,
-   "unrealized_pl": 34.091295,
-   "unrealized_plpc": 0.0068,
+   "current_price": 1048.9441,
+   "market_value": 5061.343962,
+   "unrealized_pl": 51.143963,
+   "unrealized_plpc": 0.01021,
    "opened_at": "2026-12-11T14:37:15Z"
   }
  ]
