@@ -6711,20 +6711,13 @@
   {
    "t": "2026-12-11T23:22:19Z",
    "v": 101005.06
+  },
+  {
+   "t": "2026-12-11T23:37:27Z",
+   "v": 100923.35
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-11T14:04:24Z",
-   "news_id": 142230826,
-   "headline": "Spartan Metals Corp. Featured in CEO.CA's 'Inside the Boardroom' Series",
-   "url": "https://www.newsfilecorp.com/news/mining-metals",
-   "source": "fiscal.ai",
-   "symbols": [
-    "W"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-11T14:04:21Z",
    "news_id": 142230814,
@@ -10049,6 +10042,17 @@
     "PNW"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-11T23:31:46Z",
+   "news_id": 142974233,
+   "headline": "HSBC Upgrades Volaris to Buy and Raises Price Target",
+   "url": "https://www.moomoo.com/hans/news/post/1007380346/volaris-raised-to-buy-from-hold-by-hsbc?futusource=news_newspage_recommend",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VLRS"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -10744,15 +10748,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-09T21:37:19Z",
-   "fetched": 33,
-   "news": 31,
-   "signals": 1,
-   "orders": 0,
-   "errors": [],
-   "tokens": 3587
-  },
   {
    "t": "2026-12-09T21:52:18Z",
    "fetched": 0,
@@ -12543,10 +12538,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-11T23:37:27Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 637
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-11T23:22:19Z",
+ "updated_at": "2026-12-11T23:37:27Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -12559,10 +12563,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101005.06,
+  "equity": 100923.35,
   "cash": 49695.85,
   "last_equity": 100396.29714379615,
-  "buying_power": 342449.19
+  "buying_power": 342220.41
  },
  "pending": 3,
  "positions": [
@@ -12571,10 +12575,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 289.95,
-   "market_value": 5112.030732,
-   "unrealized_pl": 17.630732,
-   "unrealized_plpc": 0.00346,
+   "current_price": 290.78,
+   "market_value": 5126.664239,
+   "unrealized_pl": 32.264239,
+   "unrealized_plpc": 0.00633,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12593,10 +12597,10 @@
    "crypto": false,
    "qty": 81.339340305,
    "avg_entry_price": 62.15,
-   "current_price": 60.11,
-   "market_value": 4889.307746,
-   "unrealized_pl": -165.932254,
-   "unrealized_plpc": -0.03282,
+   "current_price": 60.12,
+   "market_value": 4890.121139,
+   "unrealized_pl": -165.118861,
+   "unrealized_plpc": -0.03266,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -12604,10 +12608,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 26.7,
-   "market_value": 5097.040996,
-   "unrealized_pl": -1.909004,
-   "unrealized_plpc": -0.00037,
+   "current_price": 26.72,
+   "market_value": 5100.859004,
+   "unrealized_pl": 1.909004,
+   "unrealized_plpc": 0.00037,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
@@ -12615,10 +12619,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 21.64,
-   "market_value": 4999.674195,
-   "unrealized_pl": -94.725805,
-   "unrealized_plpc": -0.01859,
+   "current_price": 21.54,
+   "market_value": 4976.57034,
+   "unrealized_pl": -117.82966,
+   "unrealized_plpc": -0.02313,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12637,10 +12641,10 @@
    "crypto": false,
    "qty": 13.397397503,
    "avg_entry_price": 377.33,
-   "current_price": 378.0522,
-   "market_value": 5064.9156,
-   "unrealized_pl": 9.6756,
-   "unrealized_plpc": 0.00191,
+   "current_price": 372.24,
+   "market_value": 4987.047247,
+   "unrealized_pl": -68.192753,
+   "unrealized_plpc": -0.01349,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
