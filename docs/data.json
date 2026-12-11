@@ -6479,196 +6479,13 @@
   {
    "t": "2026-12-11T08:52:16Z",
    "v": 100018.13
+  },
+  {
+   "t": "2026-12-11T09:07:19Z",
+   "v": 99978.33
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-10T16:01:45Z",
-   "news_id": 141388220,
-   "headline": "Pomerantz LLP Investigates Securities Claims Against Harmony Gold Mining Company Limited",
-   "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-harmony-gold-mining-company-limited---hmy-302963028.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HMY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T16:01:44Z",
-   "news_id": 141388219,
-   "headline": "KKR Releases 2027 Global Macro Outlook",
-   "url": "https://insurancenewsnet.com/oarticle/kkr-releases-2027-global-macro-outlook",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KKR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T16:01:43Z",
-   "news_id": 141388218,
-   "headline": "Raytheon Completes $53 Million Expansion of Andover Radar Facility",
-   "url": "https://www.prnewswire.com/news-releases/rtxs-raytheon-completes-53-million-expansion-of-massachusetts-radar-manufacturing-facility-302961467.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RTX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T16:01:42Z",
-   "news_id": 141388217,
-   "headline": "BlackRock, Inc. Discloses Voting Rights in Brenntag SE",
-   "url": "https://www.eqs-news.com/news/voting-rights/blackrock-inc-wilmington-delaware-united-states-of-america-usa/fe67944e-d5e2-4e9c-aeaa-be8aa5a272b9_en",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BLK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T16:01:35Z",
-   "news_id": 141388216,
-   "headline": "Apple Pay Support Returns to Walmart App and Website",
-   "url": "https://appleosophy.com/2026/12/10/apple-pay-support-returns-to-walmart-app-website/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AAPL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T16:01:35Z",
-   "news_id": 141388215,
-   "headline": "Chevron Announces Refreshed Delo® Heavy-Duty Engine Oil Lineup",
-   "url": "https://www.businesswire.com/newsroom/industry/energy",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CVX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T16:01:33Z",
-   "news_id": 141388214,
-   "headline": "TD Cowen Names Analog Devices a Top Idea for 2027",
-   "url": "https://marketchameleon.com/Reports/PreMarketTrading",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ADI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T16:01:31Z",
-   "news_id": 141388213,
-   "headline": "BillingPlatform Launches AI-Native Billing Solution on AWS Marketplace",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261210la16120/the-hybrid-economy-runs-on-billingplatform-now-on-aws-marketplace",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AMZN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T16:01:30Z",
-   "news_id": 141388212,
-   "headline": "Lockheed Martin Partners with OpenAI to Deploy ChatGPT Desktop for Employees",
-   "url": "https://www.moomoo.com/hans/news/post/1007270625/lockheed-martin-rolls-out-chatgpt-to-employees-in-openai-deal",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LMT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T16:01:27Z",
-   "news_id": 141388211,
-   "headline": "Microsoft Issues Urgent Security Alert for Critical IIS Vulnerability",
-   "url": "https://www.varindia.com/news/microsoft-nemesiis-flaw-sparks-urgent-cybersecurity-alert",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MSFT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T16:01:23Z",
-   "news_id": 141388210,
-   "headline": "Matthews International and Tesla Resolve Legal Dispute Over Battery Technology",
-   "url": "https://www.marketscreener.com/news/matthews-international-shares-gain-on-agreement-with-tesla-to-resolve-legal-fight-ce7850d8d980f02d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TSLA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T16:32:38Z",
-   "news_id": 141421465,
-   "headline": "BMO Capital Upgrades Lithium Argentina AG to Buy",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/lithium-argentina-ag-von-bmo-capital-zum-kaufen-aufgeruestet-ce7850dbd18ef026",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LAR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T16:32:19Z",
-   "news_id": 141421458,
-   "headline": "Opera Integrates WebMCP to Enable AI Interaction with Website Tools",
-   "url": "https://www.prnewswire.com/news-releases/opera-is-the-first-browser-company-to-let-its-built-in-ai-work-with-websites-ai-tools-through-webmcp-302963470.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "OPRA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T16:32:13Z",
-   "news_id": 141421456,
-   "headline": "Atos Joins OSPO Alliance to Advance Open Source Governance",
-   "url": "https://www.globenewswire.com/news-release/2026/12/10/3418867/0/fr/atos-rejoint-l-ospo-alliance-pour-faire-de-la-gouvernance-open-source-un-levier-d-ind%C3%A9pendance-num%C3%A9rique.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ATO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T16:31:41Z",
-   "news_id": 141420343,
-   "headline": "Bernstein Research Adjusts Siemens Energy Price Target",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/siemens-energy-aktie-analyse-bernstein-research-bewertet-mit-outperform-1036836926",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ENR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T16:31:41Z",
-   "news_id": 141420342,
-   "headline": "NXP Semiconductors Pledges Support to Brainport Eindhoven Fund",
-   "url": "https://sciencebusiness.net/news/semiconductors/how-brainport-eindhoven-bounced-back",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NXPI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T16:31:40Z",
-   "news_id": 141420339,
-   "headline": "RBI Issues Responsible Adoption of Artificial Intelligence Guidance for Financial Sector",
-   "url": "https://www.livemint.com/news/rbi-asks-banks-to-put-boards-in-charge-of-ai-adoption-tighten-cyber-safeguards/amp-11796901245037.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IBN"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-10T16:31:37Z",
    "news_id": 141420337,
@@ -9871,6 +9688,193 @@
     "UBS"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-11T09:03:24Z",
+   "news_id": 142091241,
+   "headline": "Shinhan Financial Group to Set FY2026 Year-End Dividend Record Date in 2027",
+   "url": "https://www.marketscreener.com/news/shinhan-financial-group-to-set-fy2026-year-end-dividend-record-date-in-2027-ce7850d8df8df521",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T09:02:57Z",
+   "news_id": 142090869,
+   "headline": "Oriole Resources Partner Commences Auger Drilling at Senala Project",
+   "url": "https://ch.marketscreener.com/boerse-nachrichten/partner-managem-von-oriole-resources-beginnt-mit-auger-bohrprogramm-auf-dem-senala-projekt-im-senega-ce7850dbd18ff525",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ORR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T09:02:57Z",
+   "news_id": 142090868,
+   "headline": "Oriole Resources Updates on Mbe and Bibemi Gold Projects",
+   "url": "https://www.voxmarkets.com/media/mining-matters",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ORR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T09:02:51Z",
+   "news_id": 142090867,
+   "headline": "Europa Oil & Gas to Apply for Full-field Development of Cloughton Gas Field",
+   "url": "https://www.marketscreener.com/news/europa-oil-gas-to-apply-for-full-field-development-of-cloughton-gas-field-in-uk-ce7850dbd189f420",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EOG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T09:02:32Z",
+   "news_id": 142090859,
+   "headline": "Atlas Metals Group PLC Issues New Ordinary Shares",
+   "url": "https://www.investegate.co.uk/announcement/rns/atlas-metals-group-plc--amg/issue-of-new-ordinary-shares-total-voting-rights/9917652",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AMG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T09:02:32Z",
+   "news_id": 142090857,
+   "headline": "Red Rock Resources plc Announces £350,000 Share Placing",
+   "url": "https://www.investegate.co.uk/announcement/rns/red-rock-resources--rrr/placing-and-total-voting-rights/9917384",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RRR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T09:02:23Z",
+   "news_id": 142090851,
+   "headline": "Cloudbreak Discovery Reports High-Grade Gold and Silver Results at Crofton Project",
+   "url": "https://juniorgoldstocks.ca/gold-news/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CDL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T09:02:16Z",
+   "news_id": 142090846,
+   "headline": "Edison Research: IntelliAM AI Footprint Expands",
+   "url": "https://www.voxmarkets.com/articles/edison-intelliam-aifootprint-expands-targeting-an-acceleration",
+   "source": "fiscal.ai",
+   "symbols": [
+    "INT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T09:02:09Z",
+   "news_id": 142090843,
+   "headline": "Endava Expands Partnership with Cognition to Scale Governed Agentic Coding",
+   "url": "https://stockanalysis.com/private/cognition/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DAVA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T09:02:08Z",
+   "news_id": 142090839,
+   "headline": "Cadeler A/S Submits Application for Delisting from Euronext Oslo Børs",
+   "url": "https://www.marketscreener.com/news/cadeler-a-s-submits-euronext-oslo-bors-delisting-application-ce7850d8d880ff24",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CDLR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T09:02:06Z",
+   "news_id": 142090837,
+   "headline": "Caledonia Mining Corporation Plc Reports Director Transaction",
+   "url": "https://www.valuethemarkets.com/news/press-releases/caledonia-mining-corporation-plc-director-shareholding-not",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CMCL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T09:02:01Z",
+   "news_id": 142090836,
+   "headline": "Savannah Resources CEO Provides Update on Barroso Lithium Project",
+   "url": "https://www.voxmarkets.com/media/mining-matters",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SAV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T09:02:00Z",
+   "news_id": 142090835,
+   "headline": "Wonderloom Media Launches Dr. Insanity on The Roku Channel",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261210ny16431/wonderloom-media-and-roku-strike-deal-to-bring-dr-insanity-to-the-roku-channel",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BOOM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T09:01:58Z",
+   "news_id": 142090500,
+   "headline": "Trifast plc Announces Appointment of Non-Executive Chair Serena Lang to NCC Group plc Board",
+   "url": "https://www.investegate.co.uk/announcement/rns/trifast--tri/director-declaration/9919008",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TRI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T09:01:46Z",
+   "news_id": 142090492,
+   "headline": "YouGov Collaborates on Cigna Healthcare International Health Study 2026",
+   "url": "https://www.media-outreach.com/news/singapore/2026/12/10/507516/singaporeans-motivated-to-take-charge-of-their-health-but-confidence-in-insurance-decisions-remains-low-cigna-healthcare-study-finds/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "YOU"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T09:01:46Z",
+   "news_id": 142090491,
+   "headline": "YouGov and Mando-Connect Publish 5th Edition of UK Loyalty Research",
+   "url": "https://thewisemarketer.com/what-brits-want-from-loyalty-programmes-2026/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "YOU"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T09:01:39Z",
+   "news_id": 142090489,
+   "headline": "Jefferies Financial Group Inc. Increases Stake in IP Group plc",
+   "url": "https://www.investegate.co.uk/announcement/rns/ip-group--ipo/holding-s-in-company/9920119",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IPO"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -10556,15 +10560,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-09T07:07:15Z",
-   "fetched": 45,
-   "news": 7,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 1097
-  },
   {
    "t": "2026-12-09T07:22:15Z",
    "fetched": 0,
@@ -12355,10 +12350,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-11T09:07:19Z",
+   "fetched": 60,
+   "news": 17,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1847
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-11T08:52:16Z",
+ "updated_at": "2026-12-11T09:07:19Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -12371,10 +12375,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100018.13,
+  "equity": 99978.33,
   "cash": 54706.05,
   "last_equity": 100396.29714379615,
-  "buying_power": 345698.03
+  "buying_power": 345586.59
  },
  "pending": 5,
  "positions": [
@@ -12383,10 +12387,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 294.75,
-   "market_value": 5196.658245,
-   "unrealized_pl": 102.258245,
-   "unrealized_plpc": 0.02007,
+   "current_price": 294.8,
+   "market_value": 5197.539782,
+   "unrealized_pl": 103.139782,
+   "unrealized_plpc": 0.02025,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12416,10 +12420,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 24.58,
-   "market_value": 4692.332123,
-   "unrealized_pl": -406.617877,
-   "unrealized_plpc": -0.07975,
+   "current_price": 24.38,
+   "market_value": 4654.15204,
+   "unrealized_pl": -444.79796,
+   "unrealized_plpc": -0.08723,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
@@ -12471,10 +12475,10 @@
    "crypto": false,
    "qty": 19.25438964,
    "avg_entry_price": 262.55,
-   "current_price": 265.06,
-   "market_value": 5103.568518,
-   "unrealized_pl": 48.328518,
-   "unrealized_plpc": 0.00956,
+   "current_price": 264.93,
+   "market_value": 5101.065447,
+   "unrealized_pl": 45.825447,
+   "unrealized_plpc": 0.00906,
    "opened_at": "2026-12-10T14:37:15Z"
   }
  ]
