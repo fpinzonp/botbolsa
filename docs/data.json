@@ -6551,20 +6551,13 @@
   {
    "t": "2026-12-11T13:22:15Z",
    "v": 100169.17
+  },
+  {
+   "t": "2026-12-11T13:37:17Z",
+   "v": 100149.87
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-10T22:33:04Z",
-   "news_id": 141896540,
-   "headline": "Keefe, Bruyette & Woods Maintains Market Perform Rating on Chimera Investment Corporation",
-   "url": "https://www.moomoo.com/t/news/post/1007263312/InzzVJZvyb",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CIM"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-10T22:33:04Z",
    "news_id": 141896539,
@@ -9970,6 +9963,17 @@
      "outcome": "Ignorada: confianza 73% < 75%"
     }
    ]
+  },
+  {
+   "t": "2026-12-11T13:32:07Z",
+   "news_id": 142210263,
+   "headline": "Keefe, Bruyette & Woods Downgrades Everest Group to Market Perform",
+   "url": "https://www.marketscreener.com/news/keefe-bruyette-woods-downgrades-everest-to-market-perform-from-outperform-price-target-is-450-ce7850d8d18af223",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EG"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -10655,15 +10659,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-09T11:37:21Z",
-   "fetched": 34,
-   "news": 34,
-   "signals": 2,
-   "orders": 0,
-   "errors": [],
-   "tokens": 3814
-  },
   {
    "t": "2026-12-09T11:52:19Z",
    "fetched": 0,
@@ -12454,10 +12449,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-11T13:37:17Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 642
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-11T13:22:15Z",
+ "updated_at": "2026-12-11T13:37:17Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -12470,10 +12474,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100169.17,
+  "equity": 100149.87,
   "cash": 54706.05,
   "last_equity": 100396.29714379615,
-  "buying_power": 346120.93
+  "buying_power": 346066.9
  },
  "pending": 9,
  "positions": [
@@ -12482,10 +12486,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 294.5,
-   "market_value": 5192.250562,
-   "unrealized_pl": 97.850562,
-   "unrealized_plpc": 0.01921,
+   "current_price": 293.32,
+   "market_value": 5171.446299,
+   "unrealized_pl": 77.046299,
+   "unrealized_plpc": 0.01512,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12504,10 +12508,10 @@
    "crypto": false,
    "qty": 81.339340305,
    "avg_entry_price": 62.15,
-   "current_price": 61.22,
-   "market_value": 4979.594413,
-   "unrealized_pl": -75.645587,
-   "unrealized_plpc": -0.01496,
+   "current_price": 61.3,
+   "market_value": 4986.101561,
+   "unrealized_pl": -69.138439,
+   "unrealized_plpc": -0.01368,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -12515,10 +12519,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 25.0,
-   "market_value": 4772.510296,
-   "unrealized_pl": -326.439704,
-   "unrealized_plpc": -0.06402,
+   "current_price": 25.13,
+   "market_value": 4797.327349,
+   "unrealized_pl": -301.622651,
+   "unrealized_plpc": -0.05915,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
@@ -12526,10 +12530,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 21.79,
-   "market_value": 5034.329977,
-   "unrealized_pl": -60.070023,
-   "unrealized_plpc": -0.01179,
+   "current_price": 21.69,
+   "market_value": 5011.226122,
+   "unrealized_pl": -83.173878,
+   "unrealized_plpc": -0.01633,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12570,10 +12574,10 @@
    "crypto": false,
    "qty": 19.25438964,
    "avg_entry_price": 262.55,
-   "current_price": 264.3485,
-   "market_value": 5089.86902,
-   "unrealized_pl": 34.62902,
-   "unrealized_plpc": 0.00685,
+   "current_price": 264.0,
+   "market_value": 5083.158865,
+   "unrealized_pl": 27.918865,
+   "unrealized_plpc": 0.00552,
    "opened_at": "2026-12-10T14:37:15Z"
   }
  ]
