@@ -6623,64 +6623,13 @@
   {
    "t": "2026-12-11T17:52:19Z",
    "v": 100847.98
+  },
+  {
+   "t": "2026-12-11T18:07:19Z",
+   "v": 100816.65
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-11T09:03:24Z",
-   "news_id": 142091241,
-   "headline": "Shinhan Financial Group to Set FY2026 Year-End Dividend Record Date in 2027",
-   "url": "https://www.marketscreener.com/news/shinhan-financial-group-to-set-fy2026-year-end-dividend-record-date-in-2027-ce7850d8df8df521",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SHG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T09:02:57Z",
-   "news_id": 142090869,
-   "headline": "Oriole Resources Partner Commences Auger Drilling at Senala Project",
-   "url": "https://ch.marketscreener.com/boerse-nachrichten/partner-managem-von-oriole-resources-beginnt-mit-auger-bohrprogramm-auf-dem-senala-projekt-im-senega-ce7850dbd18ff525",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ORR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T09:02:57Z",
-   "news_id": 142090868,
-   "headline": "Oriole Resources Updates on Mbe and Bibemi Gold Projects",
-   "url": "https://www.voxmarkets.com/media/mining-matters",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ORR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T09:02:51Z",
-   "news_id": 142090867,
-   "headline": "Europa Oil & Gas to Apply for Full-field Development of Cloughton Gas Field",
-   "url": "https://www.marketscreener.com/news/europa-oil-gas-to-apply-for-full-field-development-of-cloughton-gas-field-in-uk-ce7850dbd189f420",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EOG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T09:02:32Z",
-   "news_id": 142090859,
-   "headline": "Atlas Metals Group PLC Issues New Ordinary Shares",
-   "url": "https://www.investegate.co.uk/announcement/rns/atlas-metals-group-plc--amg/issue-of-new-ordinary-shares-total-voting-rights/9917652",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AMG"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-11T09:02:32Z",
    "news_id": 142090857,
@@ -9988,6 +9937,61 @@
     "KNOP"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-11T18:03:06Z",
+   "news_id": 142504067,
+   "headline": "UBS Adjusts Willis Towers Watson Price Target to $415",
+   "url": "https://www.marketscreener.com/news/ubs-adjusts-willis-towers-watson-price-target-to-415-from-395-maintains-buy-rating-ce7850d8d08df42d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "WTW"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T18:02:02Z",
+   "news_id": 142502777,
+   "headline": "TD Cowen Adjusts Arch Capital Group Price Target to $119 From $114",
+   "url": "https://www.marketscreener.com/news/td-cowen-adjusts-arch-capital-group-price-target-to-119-from-114-ce7850d8d181f024",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ACGL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T18:01:51Z",
+   "news_id": 142501503,
+   "headline": "H.C. Wainwright Maintains Buy Rating and Raises Price Target for Roivant Sciences",
+   "url": "https://www.moomoo.com/ja/news/post/1007378136/hc-wainwright-maintains-roivant-sciences-roivus-with-buy-rating-raises",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ROIV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T18:01:40Z",
+   "news_id": 142501501,
+   "headline": "Morgan Stanley Maintains Bullish Rating and Raises Spotify Price Target",
+   "url": "https://www.moomoo.com/ja/news/post/1007389303/morgan-stanley-maintains-spotify-technology-spotus-with-buy-rating-raises",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SPOT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T18:01:32Z",
+   "news_id": 142501500,
+   "headline": "Jan Hofmeyr, Member of the Managing Body, Discloses Share Purchase",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-dd-deutsche-telekom-ag-jan-hofmeyr-kauf-im-rahmen-einer-vertraglichen-investitionsverpflichtung-1036838649",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DTE"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -10683,15 +10687,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-09T16:07:18Z",
-   "fetched": 37,
-   "news": 34,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 3615
-  },
   {
    "t": "2026-12-09T16:22:18Z",
    "fetched": 0,
@@ -12482,10 +12477,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-11T18:07:19Z",
+   "fetched": 18,
+   "news": 5,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 940
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-11T17:52:19Z",
+ "updated_at": "2026-12-11T18:07:19Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -12498,10 +12502,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100847.98,
+  "equity": 100816.65,
   "cash": 49695.85,
   "last_equity": 100396.29714379615,
-  "buying_power": 342009.36
+  "buying_power": 341921.64
  },
  "pending": 0,
  "positions": [
@@ -12510,10 +12514,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 293.01,
-   "market_value": 5165.980772,
-   "unrealized_pl": 71.580772,
-   "unrealized_plpc": 0.01405,
+   "current_price": 292.87,
+   "market_value": 5163.512469,
+   "unrealized_pl": 69.112469,
+   "unrealized_plpc": 0.01357,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12521,10 +12525,10 @@
    "crypto": false,
    "qty": 170.552393706,
    "avg_entry_price": 29.87,
-   "current_price": 31.48,
-   "market_value": 5368.989354,
-   "unrealized_pl": 274.589354,
-   "unrealized_plpc": 0.0539,
+   "current_price": 31.49,
+   "market_value": 5370.694878,
+   "unrealized_pl": 276.294878,
+   "unrealized_plpc": 0.05424,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12532,10 +12536,10 @@
    "crypto": false,
    "qty": 81.339340305,
    "avg_entry_price": 62.15,
-   "current_price": 61.2,
-   "market_value": 4977.967627,
-   "unrealized_pl": -77.272373,
-   "unrealized_plpc": -0.01529,
+   "current_price": 61.13,
+   "market_value": 4972.273873,
+   "unrealized_pl": -82.966127,
+   "unrealized_plpc": -0.01641,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -12543,10 +12547,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 26.905,
-   "market_value": 5136.17558,
-   "unrealized_pl": 37.22558,
-   "unrealized_plpc": 0.0073,
+   "current_price": 26.89,
+   "market_value": 5133.312074,
+   "unrealized_pl": 34.362074,
+   "unrealized_plpc": 0.00674,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
@@ -12554,10 +12558,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 21.425,
-   "market_value": 4950.000907,
-   "unrealized_pl": -144.399093,
-   "unrealized_plpc": -0.02834,
+   "current_price": 21.38,
+   "market_value": 4939.604172,
+   "unrealized_pl": -154.795828,
+   "unrealized_plpc": -0.03039,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12565,10 +12569,10 @@
    "crypto": false,
    "qty": 6.919498546,
    "avg_entry_price": 736.238322,
-   "current_price": 772.35,
-   "market_value": 5344.274702,
-   "unrealized_pl": 249.874703,
-   "unrealized_plpc": 0.04905,
+   "current_price": 772.845,
+   "market_value": 5347.699854,
+   "unrealized_pl": 253.299855,
+   "unrealized_plpc": 0.04972,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12576,10 +12580,10 @@
    "crypto": false,
    "qty": 13.397397503,
    "avg_entry_price": 377.33,
-   "current_price": 376.29,
-   "market_value": 5041.306706,
-   "unrealized_pl": -13.933294,
-   "unrealized_plpc": -0.00276,
+   "current_price": 375.95,
+   "market_value": 5036.751591,
+   "unrealized_pl": -18.488409,
+   "unrealized_plpc": -0.00366,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -12587,10 +12591,10 @@
    "crypto": false,
    "qty": 19.491593212,
    "avg_entry_price": 257.53,
-   "current_price": 256.21,
-   "market_value": 4993.941097,
-   "unrealized_pl": -25.728903,
-   "unrealized_plpc": -0.00513,
+   "current_price": 256.05,
+   "market_value": 4990.822442,
+   "unrealized_pl": -28.847558,
+   "unrealized_plpc": -0.00575,
    "opened_at": "2026-12-10T19:07:18Z"
   },
   {
@@ -12598,10 +12602,10 @@
    "crypto": false,
    "qty": 19.25438964,
    "avg_entry_price": 262.55,
-   "current_price": 265.9,
-   "market_value": 5119.742205,
-   "unrealized_pl": 64.502205,
-   "unrealized_plpc": 0.01276,
+   "current_price": 265.465,
+   "market_value": 5111.366546,
+   "unrealized_pl": 56.126546,
+   "unrealized_plpc": 0.0111,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -12609,10 +12613,10 @@
    "crypto": false,
    "qty": 4.825179876,
    "avg_entry_price": 1038.34471,
-   "current_price": 1047.37,
-   "market_value": 5053.748647,
-   "unrealized_pl": 43.548648,
-   "unrealized_plpc": 0.00869,
+   "current_price": 1047.58,
+   "market_value": 5054.761935,
+   "unrealized_pl": 44.561936,
+   "unrealized_plpc": 0.00889,
    "opened_at": "2026-12-11T14:37:15Z"
   }
  ]
