@@ -2015,38 +2015,6 @@
  },
  "pending": [
   {
-   "news_id": 141808077,
-   "symbol": "JNJ",
-   "action": "buy",
-   "confidence": 0.85,
-   "impact": "medium",
-   "rationale": "Aprobación de la FDA de dos tratamientos contra el cáncer de sangre de Janssen representa un catalizador concreto y positivo que probablemente impulse el precio de JNJ en el corto plazo.",
-   "asset": {
-    "id": "ef9adcc6-6bce-452b-af5f-4a87e7f19131",
-    "class": "us_equity",
-    "exchange": "NYSE",
-    "symbol": "JNJ",
-    "name": "Johnson & Johnson",
-    "status": "active",
-    "tradable": true,
-    "marginable": true,
-    "maintenance_margin_requirement": 30,
-    "margin_requirement_long": "30",
-    "margin_requirement_short": "30",
-    "shortable": true,
-    "easy_to_borrow": true,
-    "borrow_status": "easy_to_borrow",
-    "fractionable": true,
-    "attributes": [
-     "fractional_eh_enabled",
-     "has_options",
-     "overnight_tradable"
-    ]
-   },
-   "t": "2026-12-10T21:37:27Z",
-   "ref_price": 257.26
-  },
-  {
    "news_id": 141894960,
    "symbol": "GTM",
    "action": "buy",
