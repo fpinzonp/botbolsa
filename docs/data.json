@@ -6703,467 +6703,13 @@
   {
    "t": "2026-12-11T22:52:27Z",
    "v": 101037.71
+  },
+  {
+   "t": "2026-12-11T23:07:15Z",
+   "v": 101037.71
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-11T13:02:32Z",
-   "news_id": 142191467,
-   "headline": "Deutsche Bank Initiates Coverage of Mettler-Toledo International with Buy Rating",
-   "url": "https://www.marketscreener.com/news/deutsche-bank-initiates-mettler-toledo-international-at-buy-with-1-950-price-target-ce7850d8d188f523",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MTD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T13:02:29Z",
-   "news_id": 142191464,
-   "headline": "BMO Capital Adjusts Automatic Data Processing Price Target",
-   "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-automatic-data-processing-pt-to-352-from-312-ce7850d8d18bfe23",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ADP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T13:02:29Z",
-   "news_id": 142191463,
-   "headline": "Morgan Stanley Adjusts Price Target on Occidental Petroleum to $69 From $71",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-occidental-petroleum-to-69-from-71-ce7850d8d18df723",
-   "source": "fiscal.ai",
-   "symbols": [
-    "OXY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T13:02:29Z",
-   "news_id": 142191462,
-   "headline": "Swiss Lawmakers Postpone Debate on UBS Capital Rules Until 2027",
-   "url": "https://www.marketscreener.com/news/reuters-swiss-lawmakers-postpone-debate-on-ubs-capital-rules-until-2027-ce7850d8d18bfe27",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UBS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T13:02:28Z",
-   "news_id": 142191460,
-   "headline": "Wells Fargo Adjusts Apollo Global Management Price Target",
-   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-apollo-global-management-price-target-to-126-from-127-ce7850d8d18df624",
-   "source": "fiscal.ai",
-   "symbols": [
-    "APO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T13:02:26Z",
-   "news_id": 142191458,
-   "headline": "Goldman Sachs Adjusts Sempra Price Target to $98",
-   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-sempra-to-98-from-104-ce7850d8d18bf323",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SRE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T13:02:24Z",
-   "news_id": 142191453,
-   "headline": "Wells Fargo Adjusts Robinhood Markets Price Target to $78 From $100",
-   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-robinhood-markets-price-target-to-78-from-100-ce7850d8d18aff2d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HOOD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T13:02:21Z",
-   "news_id": 142191451,
-   "headline": "JPMorgan Chase Upgrades Roblox Corporation to Buy",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/roblox-corporation-von-jpmorgan-chase-zum-kaufen-aufgeruestet-ce7850d8de8df522",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JPM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T13:02:13Z",
-   "news_id": 142191443,
-   "headline": "BofA Securities Downgrades Illinois Tool Works to Underperform",
-   "url": "https://www.marketscreener.com/news/bofa-securities-downgrades-illinois-tool-works-to-underperform-from-neutral-ce7850d8de80f120",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ITW"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T13:02:06Z",
-   "news_id": 142191434,
-   "headline": "BAWAG Group Supports PTSB's Appeal Against Irish High Court Takeover Ruling",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70364568-pta-news-bawag-group-ag-bawag-unterstuetzt-die-entscheidung-der-ptsb-gegen-das-urteil-des-irischen-high-court-zu-berufen-015.htm",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T13:02:06Z",
-   "news_id": 142191433,
-   "headline": "Morgan Stanley Adjusts Price Target on ConocoPhillips to $159 From $160",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-conocophillips-to-159-from-160-ce7850d8d18df625",
-   "source": "fiscal.ai",
-   "symbols": [
-    "COP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T13:02:06Z",
-   "news_id": 142191432,
-   "headline": "Wells Fargo Adjusts Price Target on Charles Schwab to $101 From $103",
-   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-charles-schwab-to-101-from-103-ce7850d8d18df722",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SCHW"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T13:02:04Z",
-   "news_id": 142191430,
-   "headline": "DA Davidson Adjusts Fastenal Price Target to $53 From $51",
-   "url": "https://www.marketscreener.com/news/da-davidson-adjusts-fastenal-price-target-to-53-from-51-ce7850d8d18af726",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FAST"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T13:02:04Z",
-   "news_id": 142191429,
-   "headline": "Goldman Sachs Adjusts Price Target on American Electric Power",
-   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-american-electric-power-to-145-from-149-ce7850d8d18bf522",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AEP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T13:02:04Z",
-   "news_id": 142191428,
-   "headline": "Wells Fargo Adjusts Price Target on CME Group to $361",
-   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-cme-to-361-from-333-ce7850d8d18df125",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CME"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T13:02:01Z",
-   "news_id": 142191427,
-   "headline": "Fraport Reports November 2026 Passenger and Cargo Traffic Data",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/fraport-aktie-in-rot-ruecklaufige-passagierzahlen-zum-jahresende-1036837518",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FRA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T13:02:01Z",
-   "news_id": 142191426,
-   "headline": "Wells Fargo Upgrades Howmet Aerospace to Overweight",
-   "url": "https://www.marketscreener.com/news/wells-fargo-upgrades-howmet-aerospace-to-overweight-from-equalweight-price-target-is-275-ce7850d8de80f627",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HWM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T13:01:59Z",
-   "news_id": 142191424,
-   "headline": "Lowe's and Walmart Announce Partnership for Appliance Sales",
-   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fanalys%2Fstillfront-dyr-nota-for-gamla-synder-2026-12-11",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WMT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T13:01:59Z",
-   "news_id": 142191423,
-   "headline": "Morgan Stanley Acts as Joint Book-Running Manager for MBX Biosciences Public Offering",
-   "url": "https://www.biospace.com/press-releases/mbx-biosciences-announces-pricing-of-public-offering",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T13:01:59Z",
-   "news_id": 142191422,
-   "headline": "Morgan Stanley Adjusts Price Target on TKO Group",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-tko-group-to-255-from-230-ce7850d8d18bf422",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T13:01:57Z",
-   "news_id": 142190866,
-   "headline": "Constellium Announces Partial Redemption of Senior Notes",
-   "url": "https://www.globenewswire.com/news-release/2026/12/11/3419796/0/en/constellium-announces-additional-partial-redemption-of-5-625-senior-notes-due-june-2028.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CSTM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T13:01:57Z",
-   "news_id": 142190864,
-   "headline": "Synopsys CEO Reports $1 Billion Amazon Agreement and Backlog Growth",
-   "url": "https://finance.biggo.com/news/016829c39a58e51c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SNPS"
-   ],
-   "signals": [
-    {
-     "symbol": "SNPS",
-     "action": "buy",
-     "confidence": 0.82,
-     "impact": "medium",
-     "rationale": "El acuerdo de $1 billion con Amazon y el crecimiento significativo del backlog representan un catalizador concreto que probablemente impulse el precio de Synopsys en el corto plazo.",
-     "outcome": "Ignorada: máximo de 10 posiciones"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-11T13:01:56Z",
-   "news_id": 142191415,
-   "headline": "Barclays Maintains Buy Rating on SanDisk",
-   "url": "https://www.moomoo.com/hans/news/post/1007371734/barclays-maintains-sandisk-sndkus-with-buy-rating-maintains-target-price",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SNDK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T13:01:56Z",
-   "news_id": 142190863,
-   "headline": "EMA Committee Recommends Approval of Moderna's Influenza Vaccine mFlusiva",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/expertenausschuss-der-eu-arzneimittelagentur-befuerwortet-zulassung-von-modernas-grippeimpfstoff-mflu-ce7850d8d18bf224",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MRNA"
-   ],
-   "signals": [
-    {
-     "symbol": "MRNA",
-     "action": "buy",
-     "confidence": 0.73,
-     "impact": "medium",
-     "rationale": "La opinión positiva de la EMA sobre la vacuna contra la influenza mFlusiva es un hito regulatorio que podría generar un repunte moderado en el valor de Moderna.",
-     "outcome": "Ignorada: confianza 73% < 75%"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-11T13:32:07Z",
-   "news_id": 142210263,
-   "headline": "Keefe, Bruyette & Woods Downgrades Everest Group to Market Perform",
-   "url": "https://www.marketscreener.com/news/keefe-bruyette-woods-downgrades-everest-to-market-perform-from-outperform-price-target-is-450-ce7850d8d18af223",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:05:23Z",
-   "news_id": 142231917,
-   "headline": "Wedbush Downgrades Voyager Therapeutics Following Clinical Trial Discontinuation",
-   "url": "https://www.marketscreener.com/news/wedbush-cuts-price-target-on-voyager-therapeutics-to-3-from-8-keeps-outperform-rating-ce7850d8de80f023",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VYGR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:05:23Z",
-   "news_id": 142231916,
-   "headline": "Voyager Therapeutics Discontinues Development of VY7523 After Alzheimer's Trial Results",
-   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419053/0/en/voyager-reports-topline-data-from-vy7523-multiple-ascending-dose-trial-in-alzheimer-s-disease.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VYGR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:05:22Z",
-   "news_id": 142231915,
-   "headline": "Valdor Technology International Inc. Announces Non-Brokered Private Placement",
-   "url": "https://www.thenewswire.com/press-releases/1BR1Fl7EE-valdor-announces-non-brokered-private-placement.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VTI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:05:15Z",
-   "news_id": 142231908,
-   "headline": "Adamas Trust Appoints Adam Howse as Chief Operating Officer",
-   "url": "https://www.marketscreener.com/news/adamas-trust-names-adam-howse-coo-ce7850d8da80f027",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ADAM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:05:15Z",
-   "news_id": 142231906,
-   "headline": "BTIG Initiates Coverage of Profound Medical Corp. with Buy Rating",
-   "url": "https://www.marketscreener.com/news/btig-initiates-profound-medical-at-buy-with-12-price-target-ce7850dbd180f723",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PRN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:05:14Z",
-   "news_id": 142231903,
-   "headline": "Santander Acts as Intermediary for Flō Networks' Tender Offer for Axtel",
-   "url": "https://www.newswire.ca/fr/news-releases/flo-networks-launches-public-tender-offers-for-axtel-at-mxn-4-00-per-cpo-814404691.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SNUS.PRH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:05:09Z",
-   "news_id": 142231899,
-   "headline": "Sabio Holdings Inc. Provides Closing Update on Debenture Transactions",
-   "url": "https://www.newswire.ca/news-releases/sabio-provides-closing-update-on-previously-announced-debenture-transactions-866466252.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SBIO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:05:06Z",
-   "news_id": 142231894,
-   "headline": "Anteros Metals Inc. Closes First Tranche of Private Placement and Advances Winter Drilling Plans",
-   "url": "https://www.newsfilecorp.com/release/327964/Anteros-Closes-First-Tranche-of-Private-Placement-and-Advances-Plans-for-Winter-Drilling-at-Havens-Steady",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ANT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:05:05Z",
-   "news_id": 142231891,
-   "headline": "Murchison Minerals Announces Oversubscribed Private Placement for Gross Proceeds of $1,174,986",
-   "url": "https://www.newswire.com/newsroom/en/oil-gas-and-energy/murchison-minerals-announces-oversubscribed-private-placement-for-gross-proceeds-of-1-1552061",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MUR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:05:01Z",
-   "news_id": 142231880,
-   "headline": "ImagineAR Inc. Announces Non-Brokered Private Placement Financing",
-   "url": "https://www.newsfilecorp.com/release/328199/ImagineAR-Inc.-Announces-NonBrokered-Private-Placement-Financing",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:04:52Z",
-   "news_id": 142230911,
-   "headline": "Upland Software Introduces Qvidian MCP Server for AI Integration",
-   "url": "https://natlawreview.com/press-releases/upland-qvidian-introduces-mcp-server-bringing-trusted-proposal-content-key",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UPLD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:04:48Z",
-   "news_id": 142230901,
-   "headline": "Q/C Technologies Expands Legal Engagement for Intellectual Property Strategy",
-   "url": "https://www.globenewswire.com/news-release/2026/12/09/3418311/0/en/q-c-technologies-expands-engagement-of-haynes-boone-to-advance-intellectual-property-strategy-for-next-generation-optical-computing-technologies.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "QCLS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:04:46Z",
-   "news_id": 142230895,
-   "headline": "UBS Adjusts Stem Price Target to $1.60 From $7, Maintains Buy Rating",
-   "url": "https://www.marketscreener.com/news/ubs-adjusts-stem-price-target-to-1-60-from-7-maintains-buy-rating-ce7850d8d888f226",
-   "source": "fiscal.ai",
-   "symbols": [
-    "STEM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:04:40Z",
-   "news_id": 142230878,
-   "headline": "Boreal Gold Announces Acquisition of Cameco's 15% Net-Profits Interest on Mike 6 Claim",
-   "url": "https://investingnews.com/boreal-gold-announces-the-acquisition-of-cameco-s-15-net-profits-interest-on-the-mike-6-claim-east-of-flin-flon-manitoba/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BGLD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:04:35Z",
-   "news_id": 142230866,
-   "headline": "Signature Resources Reports High-Grade Gold Assay Results from Area 5",
-   "url": "https://www.newsfilecorp.com/release/328076/Signature-Resources-Reports-HighGrade-Gold-Results-Including-256-gt-Au-Across-Multiple-Exploration-Targets-West-of-Lingman-Lake-Deposit",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SGU"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-11T14:04:24Z",
    "news_id": 142230826,
@@ -10041,6 +9587,464 @@
     "EROC"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-11T23:03:56Z",
+   "news_id": 142929992,
+   "headline": "Oppenheimer Reports Investor Concerns Regarding GoDaddy's Growth and Pricing",
+   "url": "https://www.marketscreener.com/news/godaddy-faces-investor-concerns-over-growth-pricing-despite-margin-opportunities-oppenheimer-says-ce7850d9d98bf12d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GDDY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:03:03Z",
+   "news_id": 142929991,
+   "headline": "Roth Capital Adjusts Uranium Energy Corp. Price Target",
+   "url": "https://www.moomoo.com/hans/news/post/1007407805/uranium-energy-price-target-cut-to-14-00-share-from?futusource=news_newspage_recommend",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UEC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:02:57Z",
+   "news_id": 142928412,
+   "headline": "PTC Inc. Insider Executes Stock Sale",
+   "url": "https://www.marketscreener.com/news/ptc-insider-sold-shares-worth-666-159-according-to-a-recent-sec-filing-ce7850d9d88af621",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PTC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:02:42Z",
+   "news_id": 142928411,
+   "headline": "Autonomous Research Adjusts Price Target on Raymond James Financial",
+   "url": "https://www.marketscreener.com/news/autonomous-research-adjusts-price-target-on-raymond-james-financial-to-181-from-168-ce7850d8d08bf426",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RJF"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:02:42Z",
+   "news_id": 142928410,
+   "headline": "Casey's General Stores Announces Retirement Plan Blackout Period Due to Principal Financial Systems Outage",
+   "url": "https://www.barchart.com/story/news/9248656/major-401-k-outage-forces-american-express-mccormick-to-issue-warnings-as-principal-financial-systems-remain-down-for-10th-day",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CASY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:02:41Z",
+   "news_id": 142928409,
+   "headline": "UBS Adjusts Price Target on Hudbay Minerals to CA$40 From CA$43, Keeps Buy Rating",
+   "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-hudbay-minerals-to-ca-40-from-ca-43-keeps-buy-rating-ce7850d8d08cf72d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HBM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:02:35Z",
+   "news_id": 142928408,
+   "headline": "US Appeals Court Upholds Freeze on Nexstar-Tegna Merger",
+   "url": "https://www.marketscreener.com/news/nexstar-shares-fall-after-tegna-acquisition-reportedly-stays-frozen-after-court-ruling-ce7850d9d889ff27",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NXST"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:02:22Z",
+   "news_id": 142928407,
+   "headline": "UBS Adjusts Price Target on Century Aluminum to $48 From $50, Maintains Buy Rating",
+   "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-century-aluminum-to-48-from-50-maintains-buy-rating-ce7850d8d08ff627",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CENX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:02:18Z",
+   "news_id": 142928406,
+   "headline": "Ralph Lauren Corporation Declares Quarterly Dividend",
+   "url": "https://www.marketscreener.com/news/ralph-lauren-keeps-quarterly-dividend-at-1-a-share-payable-jan-8-to-holders-of-record-dec-23-ce7850d9d88af62c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:02:18Z",
+   "news_id": 142928405,
+   "headline": "Coinbase Reports Potential Service Delays for Wire Transfers and Direct Deposits",
+   "url": "https://www.moomoo.com/stock/COIN-US?chain_id=Name1K9-3FXPhg.1lho7g0&global_content=%7B%22promote_id%22%3A%22%22%2C%22sub_promote_id%22%3A64%2C%22subpromote_id%22%3A%22%22%2C%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Fwychen-104762706%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "COIN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:02:16Z",
+   "news_id": 142928404,
+   "headline": "Ameris Bancorp Reports Blackout Period at Retirement Plan Following Third-Party Security Incident",
+   "url": "https://www.marketscreener.com/news/ameris-bancorp-reports-blackout-period-at-retirement-plan-after-security-incident-at-third-party-rec-ce7850d9d88ff525",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ABCB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:02:16Z",
+   "news_id": 142928403,
+   "headline": "McCormick Issues Warning to Employees Regarding Retirement Plan Access During Principal Financial Outage",
+   "url": "https://www.barchart.com/story/news/9248656/major-401-k-outage-forces-american-express-mccormick-to-issue-warnings-as-principal-financial-systems-remain-down-for-10th-day",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MKC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:02:14Z",
+   "news_id": 142928402,
+   "headline": "Jefferies Adjusts Price Target on Invitation Homes",
+   "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-invitation-homes-to-27-from-26-ce7850d8d08ff526",
+   "source": "fiscal.ai",
+   "symbols": [
+    "INVH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:02:09Z",
+   "news_id": 142928400,
+   "headline": "Reports Emerge of Potential Data Breach at Markel Group",
+   "url": "https://www.classaction.org/data-breach-lawsuits/markel-december-2026",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MKL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:02:07Z",
+   "news_id": 142928399,
+   "headline": "Best Buy Nominates Starbucks CTO Anand Varadarajan for Board Seat",
+   "url": "https://www.marketscreener.com/news/best-buy-nominates-starbucks-cto-anand-varadarajan-for-board-seat-ce7850d9d88cf726",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BBY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:02:05Z",
+   "news_id": 142928398,
+   "headline": "Marine Corps Awards Oshkosh Defense Contract for JLTV Non-Developmental Item Variant",
+   "url": "https://www.dvidshub.net/news/581280/marine-corps-awards-second-source-contract-non-developmental-item-jltv",
+   "source": "fiscal.ai",
+   "symbols": [
+    "OSK"
+   ],
+   "signals": [
+    {
+     "symbol": "OSK",
+     "action": "buy",
+     "confidence": 0.78,
+     "impact": "medium",
+     "rationale": "El contrato del Cuerpo de Marines para hasta 300 JLTV es un catalizador positivo que debería impulsar el precio de Oshkosh Defense en el corto plazo.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-11T23:02:04Z",
+   "news_id": 142928397,
+   "headline": "FirstEnergy Corp. Added to Tortoise Electrification Infrastructure Index",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70369553-tortoise-capital-announces-index-updates-for-fourth-quarter-2026-and-name-ticker-and-methodology-changes-for-the-tortoise-decarbonization-infrastruct-200.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:02:04Z",
+   "news_id": 142928396,
+   "headline": "TOMS Capital Investment Management Comments on Voya Financial's By-law Amendment",
+   "url": "https://natlawreview.com/press-releases/tcim-comments-voyas-law-amendment-allow-shareholders-call-special-meeting",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VOYA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:02:04Z",
+   "news_id": 142928395,
+   "headline": "Ingredion Incorporated Declares Quarterly Dividend of $0.83 Per Share",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3420249/0/en/ingredion-incorporated-declares-quarterly-dividend-of-0-83-per-share.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "INGR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:02:03Z",
+   "news_id": 142928394,
+   "headline": "Cerebras Systems Launches Limited Preview of Thinking Machines Lab's Inkling 2 Small",
+   "url": "https://www.moomoo.com/news/flash/1007405683/cerebras-systems-inc-today-we-re-bringing-thinking-machines-lab",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CBRS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:02:02Z",
+   "news_id": 142928393,
+   "headline": "Jefferies Maintains Buy Rating on Taseko Mines, Adjusts Price Target",
+   "url": "https://www.moomoo.com/hans/news/post/1007383756/jefferies-maintains-taseko-mines-tgbus-with-buy-rating-cuts-target",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TKO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:02:02Z",
+   "news_id": 142928392,
+   "headline": "Oruka Therapeutics Announces Upcoming Release of Week 52 Data for ORKA-001",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3420245/0/en/oruka-therapeutics-to-host-conference-call-to-report-week-52-data-for-orka-001-from-the-everlast-a-trial-on-december-14-2026.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ORKA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:02:02Z",
+   "news_id": 142928391,
+   "headline": "IDACORP Inc. Added to Tortoise Electrification Infrastructure Index",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70369553-tortoise-capital-announces-index-updates-for-fourth-quarter-2026-and-name-ticker-and-methodology-changes-for-the-tortoise-decarbonization-infrastruct-200.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IDA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:02:02Z",
+   "news_id": 142928390,
+   "headline": "Flex Board of Directors Approves Spin-Off of Axiom Solutions International",
+   "url": "https://www.prnewswire.com/news-releases/flex-board-of-directors-approves-spin-off-of-axiom-302964144.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FLEX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:02:01Z",
+   "news_id": 142928389,
+   "headline": "Stifel Maintains Buy Rating and Price Target on Datadog",
+   "url": "https://www.moomoo.com/news/post/1007400863/stifel-maintains-datadog-ddogus-with-buy-rating-maintains-target-price",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SF"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:01:58Z",
+   "news_id": 142926834,
+   "headline": "Piper Sandler Serves as Financial Advisor to Thoma Bravo",
+   "url": "https://www.prnewswire.com/news-releases/thoma-bravo-completes-strategic-growth-investment-in-tanda-302964485.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PIPR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:01:58Z",
+   "news_id": 142926833,
+   "headline": "Piper Sandler Downgrades Netflix to Hold",
+   "url": "https://www.moomoo.com/news/post/1007364601/piper-sandler-downgrades-netflix-nflxus-to-hold-rating-cuts-target",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PIPR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:01:58Z",
+   "news_id": 142926832,
+   "headline": "Elastic Executives Report Insider Stock Sales",
+   "url": "https://www.moomoo.com/news/post/1007359421/elastic-insider-sold-shares-worth-1255803-according-to-a-recent",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ESTC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:01:58Z",
+   "news_id": 142926831,
+   "headline": "Avista Corp. Added to Tortoise Electrification Infrastructure Index",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70369553-tortoise-capital-announces-index-updates-for-fourth-quarter-2026-and-name-ticker-and-methodology-changes-for-the-tortoise-decarbonization-infrastruct-200.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AVA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:01:55Z",
+   "news_id": 142926830,
+   "headline": "Broadstone Net Lease Declares Quarterly Dividend",
+   "url": "https://www.moomoo.com/hans/news/post/1007420412/recent-dividend-declarations",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BNL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:01:55Z",
+   "news_id": 142926829,
+   "headline": "HC Wainwright & Co. Lowers Price Target for Cogent Biosciences",
+   "url": "https://www.moomoo.com/hans/news/post/1007378412/cogent-biosciences-price-target-cut-to-47-00-share-from",
+   "source": "fiscal.ai",
+   "symbols": [
+    "COGT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:01:54Z",
+   "news_id": 142926828,
+   "headline": "BioMarin Receives FDA Approval for Expanded Use of Pombiliti and Opfolda",
+   "url": "https://www.marketscreener.com/news/biomarin-gets-fda-approval-for-expanded-use-of-genetic-disorder-treatment-ce7850d9d881ff22",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BMRN"
+   ],
+   "signals": [
+    {
+     "symbol": "BMRN",
+     "action": "buy",
+     "confidence": 0.84,
+     "impact": "medium",
+     "rationale": "La FDA aprobó la ampliación del uso de Pombiliti y Opfolda, lo que genera un catalizador positivo y material para BioMarin.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-11T23:01:53Z",
+   "news_id": 142926827,
+   "headline": "Fidelity National Financial Restricts Retirement Account Services Following Principal Financial Group Outage",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/principal-financial-groups-system-outage-halts-retirement-plan-access-in-many-companies-1036838797",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FNF"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:01:53Z",
+   "news_id": 142926826,
+   "headline": "Casa Del Mar Reopens Under Hilton Grand Vacations Umbrella",
+   "url": "https://www.prnewswire.com/news-releases/whats-new-in-daytona-beach-for-2027-hotels-events-and-experiences-302964754.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HGV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:01:53Z",
+   "news_id": 142926825,
+   "headline": "J.P. Morgan Maintains Hold Rating on Oklo Inc. and Adjusts Price Target",
+   "url": "https://www.moomoo.com/news/post/1007394476/jp-morgan-maintains-oklo-inc-oklous-with-hold-rating-cuts",
+   "source": "fiscal.ai",
+   "symbols": [
+    "OKLO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:01:52Z",
+   "news_id": 142926824,
+   "headline": "Bentley Systems Technology Powers Medina's Manarah Urban Data Platform",
+   "url": "https://medina.today/digital-twin/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BSY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:01:52Z",
+   "news_id": 142926823,
+   "headline": "CNA Financial Appoints Lance Lonergan to Board of Directors",
+   "url": "https://www.prnewswire.com/news-releases/cna-appoints-lance-lonergan-to-its-board-of-directors-302964842.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CNA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:01:51Z",
+   "news_id": 142926822,
+   "headline": "Liz Hall Appointed as Global VP, Insights & Analytics at Levi Strauss & Co.",
+   "url": "https://retailtechinnovationhub.com/category/appointments",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LEVI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:01:50Z",
+   "news_id": 142926821,
+   "headline": "TFS Financial Director Receives Shares via Non-Market Transaction",
+   "url": "https://bigstocks.com/filing/0001388249-26-000002",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TFSL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T23:01:50Z",
+   "news_id": 142926820,
+   "headline": "Former Utility Executive Mark F. Mulhern Elected to Pinnacle West Board of Directors",
+   "url": "https://www.businesswire.com/newsroom",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PNW"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -10736,15 +10740,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-09T21:07:15Z",
-   "fetched": 9,
-   "news": 2,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 713
-  },
   {
    "t": "2026-12-09T21:22:18Z",
    "fetched": 0,
@@ -12535,10 +12530,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-11T23:07:15Z",
+   "fetched": 54,
+   "news": 40,
+   "signals": 2,
+   "orders": 0,
+   "errors": [],
+   "tokens": 4724
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-11T22:52:27Z",
+ "updated_at": "2026-12-11T23:07:15Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -12556,7 +12560,7 @@
   "last_equity": 100396.29714379615,
   "buying_power": 342540.62
  },
- "pending": 1,
+ "pending": 3,
  "positions": [
   {
    "symbol": "ABBV",
