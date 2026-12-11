@@ -6351,196 +6351,13 @@
   {
    "t": "2026-12-11T00:52:21Z",
    "v": 100079.68
+  },
+  {
+   "t": "2026-12-11T01:07:18Z",
+   "v": 100086.7
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-10T14:34:25Z",
-   "news_id": 141299973,
-   "headline": "Jefferies Adjusts Chipotle Mexican Grill Price Target to $38 From $32",
-   "url": "https://www.marketscreener.com/news/jefferies-adjusts-chipotle-mexican-grill-price-target-to-38-from-32-ce7850d8d988f22d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CMG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T14:34:12Z",
-   "news_id": 141299972,
-   "headline": "Jefferies Adjusts Domino's Pizza Price Target to $360 From $320",
-   "url": "https://www.marketscreener.com/news/jefferies-adjusts-domino-s-pizza-price-target-to-360-from-320-ce7850d8d988f220",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DPZ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T14:33:56Z",
-   "news_id": 141298971,
-   "headline": "Victory Capital Reports November 2026 Total Client Assets",
-   "url": "https://www.marketscreener.com/news/victory-capital-posts-lower-assets-under-management-in-november-ce7850d8d98bf122",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VCTR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T14:33:50Z",
-   "news_id": 141298970,
-   "headline": "Barclays Downgrades The Hartford to Equalweight",
-   "url": "https://www.marketscreener.com/news/barclays-downgrades-hartford-insurance-to-equalweight-from-overweight-price-target-is-147-ce7850dbd08bf02c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HIG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T14:33:45Z",
-   "news_id": 141298969,
-   "headline": "Morningstar Adds Take-Two Interactive to December 'Sell' List",
-   "url": "https://www.moomoo.com/news/post/1007246515/morningstar-releases-its-december-sell-list-apple-aaplus-and-take",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TTWO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T14:33:45Z",
-   "news_id": 141298968,
-   "headline": "Roth Capital Adjusts Take-Two Interactive Software Price Target to $296 From $272",
-   "url": "https://www.marketscreener.com/news/roth-capital-adjusts-take-two-interactive-software-price-target-to-296-from-272-ce7850d8d988f026",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TTWO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T14:33:43Z",
-   "news_id": 141298967,
-   "headline": "Jefferies & Co. Adjusts Darden Restaurants Price Target to $220 From $200",
-   "url": "https://www.marketscreener.com/news/jefferies-co-adjusts-darden-restaurants-price-target-to-220-from-200-ce7850d8d988f223",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DRI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T14:33:39Z",
-   "news_id": 141298966,
-   "headline": "Autonomous Adjusts Price Target on Moody's to $545 From $523",
-   "url": "https://www.marketscreener.com/news/autonomous-adjusts-price-target-on-moody-s-to-545-from-523-ce7850d8d98df220",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MCO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T14:33:37Z",
-   "news_id": 141298965,
-   "headline": "Analyst Action: Dianthus Therapeutics Price Target Adjusted",
-   "url": "https://www.moomoo.com/hans/news/post/1007262322",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DNTH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T14:33:23Z",
-   "news_id": 141298964,
-   "headline": "William Blair Initiates Coverage on Rocket Companies With Outperform Rating",
-   "url": "https://www.marketscreener.com/news/william-blair-initiates-coverage-on-rocket-companies-with-outperform-rating-ce7850dbd08eff25",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RKT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T14:33:22Z",
-   "news_id": 141298963,
-   "headline": "Autonomous Research Adjusts Price Target on Cboe Global Markets to $352 From $327",
-   "url": "https://www.marketscreener.com/news/autonomous-research-adjusts-price-target-on-cboe-global-markets-to-352-from-327-ce7850d8d98df321",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CBOE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T14:33:17Z",
-   "news_id": 141298962,
-   "headline": "Autonomous Research Adjusts Price Target for Intercontinental Exchange",
-   "url": "https://www.marketscreener.com/news/autonomous-adjusts-price-target-on-intercontinental-exchange-to-205-from-181-ce7850d8d98df327",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ICE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T14:33:16Z",
-   "news_id": 141298961,
-   "headline": "HSBC Adjusts Price Target on Thermo Fisher Scientific to $780",
-   "url": "https://www.marketscreener.com/news/hsbc-adjusts-price-target-on-thermo-fisher-scientific-to-780-from-740-ce7850d8d988f02c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TMO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T14:33:14Z",
-   "news_id": 141298960,
-   "headline": "BofA Securities Adjusts FactSet Research Systems Price Target to $250 From $212",
-   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-factset-research-systems-price-target-to-250-from-212-ce7850dbd081f424",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FDS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T14:33:14Z",
-   "news_id": 141298959,
-   "headline": "Deutsche Bank Raises Price Target on Marriott Vacations Worldwide",
-   "url": "https://www.marketscreener.com/news/deutsche-bank-lifts-price-target-on-marriott-vacations-worldwide-to-142-from-134-keeps-buy-rating-ce7850dbd081f22d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VAC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T14:33:13Z",
-   "news_id": 141298958,
-   "headline": "International Seaways President Lois Zabrocky Sells Shares",
-   "url": "https://www.moomoo.com/stock/INSW-US?chain_id=Name1K9-3FXPhg.1lhkn00&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FPBF-US%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "INSW"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T14:33:11Z",
-   "news_id": 141298957,
-   "headline": "BWXT Announces Board Leadership Appointments",
-   "url": "https://www.businesswire.com/newsroom",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BWXT"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-10T14:33:11Z",
    "news_id": 141298956,
@@ -9734,6 +9551,202 @@
     "WMT"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-11T01:02:10Z",
+   "news_id": 142041495,
+   "headline": "SunCar Technology Group Inc. Reports Financial Results for the Nine Months Ended September 30, 2026",
+   "url": "https://news.futunn.com/post/1007042386/press-release-suncar-technology-reports-nine-month-2026-financial-results",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SDA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T01:02:05Z",
+   "news_id": 142041490,
+   "headline": "Zhihu Inc. Reports Share Repurchase Activity",
+   "url": "https://www.moomoo.com/ja/news/post/1007246353/zhihu-02390-hk-repurchased-165000-class-a-ordinary-shares-on",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ZH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T01:01:55Z",
+   "news_id": 142041436,
+   "headline": "The Ritz-Carlton, Amelia Island Completes Multi-Year Property Transformation",
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419590/0/en/legacy-reimagined-the-ritz-carlton-amelia-island-ushers-in-a-new-era-of-coastal-luxury-following-multi-year-transformation.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MAR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T01:01:52Z",
+   "news_id": 142041432,
+   "headline": "JinkoSolar Participates in EPIC Solar Innovation Collaboration",
+   "url": "https://natlawreview.com/press-releases/independent-vde-americas-review-validates-enstalls-epic-technology-ironridge",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JKS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T01:01:51Z",
+   "news_id": 142041430,
+   "headline": "51Talk Authorizes New US$10 Million Share Repurchase Program",
+   "url": "https://www.prnewswire.com/news-releases/51talk-online-education-group-announces-new-share-repurchase-program-302963184.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "COE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T01:01:51Z",
+   "news_id": 142041429,
+   "headline": "51Talk Reports Third Quarter 2026 Financial Results",
+   "url": "https://www.prnewswire.com/news-releases/51talk-online-education-group-announces-third-quarter-2026-results-302963189.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "COE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T01:01:50Z",
+   "news_id": 142041428,
+   "headline": "MercadoLibre Director Purchases $5 Million in Company Stock",
+   "url": "https://www.bigstocks.com/filing/0001628280-26-078478",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MELI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T01:01:45Z",
+   "news_id": 142041424,
+   "headline": "Yuanbao Inc. to Announce Third Quarter 2026 Financial Results on December 17, 2026",
+   "url": "https://quantisnow.com/insight/yuanbao-inc-to-announce-third-quarter-2026-financial-results-on-6823287",
+   "source": "fiscal.ai",
+   "symbols": [
+    "YB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T01:01:43Z",
+   "news_id": 142041421,
+   "headline": "Baozun CEO Wenbin Qiu Purchases Company Shares",
+   "url": "https://bigstocks.com/filing/0001104659-26-136076",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BZUN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T01:01:41Z",
+   "news_id": 142041419,
+   "headline": "Tuya Global Participates in New Humanoid Robotics Showroom in New York City",
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419149/0/en/koid-hub-now-open-in-soho-nyc-where-humans-meet-robots.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TUYA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T01:01:41Z",
+   "news_id": 142041418,
+   "headline": "CEO Jensen Huang Testifies Before House Intelligence Committee",
+   "url": "https://www.moomoo.com/news/post/1007285737/nvidia-ceo-jensen-huang-scheduled-to-testify-before-house-intelligence",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVDA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T01:01:38Z",
+   "news_id": 142041416,
+   "headline": "Mastercard Partners with Credit Card Association of the Philippines for Anti-Fraud Campaign",
+   "url": "https://www.pna.gov.ph/article/private-sector-heightens-drive-vs-fraud-awareness",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T01:01:36Z",
+   "news_id": 142041415,
+   "headline": "Broadcom Reports October-Quarter Financial Results and Raises AI Revenue Guidance",
+   "url": "https://www.morningstar.com/news/marketwatch/20261210126/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-as-analyst-says-spacex-is-mystery-client",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AVGO"
+   ],
+   "signals": [
+    {
+     "symbol": "AVGO",
+     "action": "buy",
+     "confidence": 0.93,
+     "impact": "high",
+     "rationale": "Broadcom supera expectativas de ingresos y eleva su guía de ingresos por IA para 2027, lo que indica un fuerte impulso de crecimiento a corto plazo.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-11T01:01:35Z",
+   "news_id": 142041414,
+   "headline": "Study Reports Increase in Microsoft 365 to Google Mail Switches During November Outage",
+   "url": "https://www.abnewswire.com/pressreleases/switches-from-microsoft-365-to-google-hit-nearly-25-times-a-typical-weekday-on-the-final-day-of-the-exchange-online-outage_854408.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MSFT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T01:01:31Z",
+   "news_id": 142041412,
+   "headline": "Lockheed Martin Demonstrates New Mission Operating System for Uncrewed Systems",
+   "url": "https://news.lockheedmartin.com/news-releases",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LMT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T01:01:26Z",
+   "news_id": 142041411,
+   "headline": "Evercore Maintains Outperform Rating on Shopify",
+   "url": "https://www.moomoo.com/ja/news/post/1007293909/evercore-maintains-shopify-shopus-with-buy-rating-maintains-target-price",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHOP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T01:01:20Z",
+   "news_id": 142041410,
+   "headline": "Nüwa at City of Dreams Macau Named Forbes Travel Guide 2026 Hotel Icon",
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419073/0/en/melco-s-n%C3%BCwa-macau-recognized-among-forbes-travel-guide-s-2026-hotel-icons.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MLCO"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -10419,15 +10432,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-08T23:07:20Z",
-   "fetched": 128,
-   "news": 40,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 4069
-  },
   {
    "t": "2026-12-08T23:22:18Z",
    "fetched": 0,
@@ -12218,10 +12222,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-11T01:07:18Z",
+   "fetched": 42,
+   "news": 17,
+   "signals": 1,
+   "orders": 0,
+   "errors": [],
+   "tokens": 2007
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-11T00:52:21Z",
+ "updated_at": "2026-12-11T01:07:18Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -12234,22 +12247,22 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100079.68,
+  "equity": 100086.7,
   "cash": 54706.35,
   "last_equity": 102092.94315424967,
-  "buying_power": 345870.72
+  "buying_power": 345890.38
  },
- "pending": 4,
+ "pending": 5,
  "positions": [
   {
    "symbol": "ABBV",
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 293.8765,
-   "market_value": 5181.257801,
-   "unrealized_pl": 86.857801,
-   "unrealized_plpc": 0.01705,
+   "current_price": 293.95,
+   "market_value": 5182.55366,
+   "unrealized_pl": 88.15366,
+   "unrealized_plpc": 0.0173,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12279,10 +12292,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 24.57,
-   "market_value": 4690.423119,
-   "unrealized_pl": -408.526881,
-   "unrealized_plpc": -0.08012,
+   "current_price": 24.6,
+   "market_value": 4696.150131,
+   "unrealized_pl": -402.799869,
+   "unrealized_plpc": -0.079,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
