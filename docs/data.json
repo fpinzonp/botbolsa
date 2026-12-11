@@ -6511,53 +6511,13 @@
   {
    "t": "2026-12-11T10:52:16Z",
    "v": 99994.19
+  },
+  {
+   "t": "2026-12-11T11:07:23Z",
+   "v": 99978.78
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-10T17:02:06Z",
-   "news_id": 141455077,
-   "headline": "STMicroelectronics Reveals Advanced Digital MEMS Vibration Sensor",
-   "url": "https://www.einnews.com/pr_news/961609362/stmicroelectronics-reveals-advanced-digital-mems-vibration-sensor-for-early-fault-signature-detection",
-   "source": "fiscal.ai",
-   "symbols": [
-    "STM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T17:02:03Z",
-   "news_id": 141455075,
-   "headline": "JP Morgan maintains neutral rating on Terna",
-   "url": "https://www.milanofinanza.it/news/enel-tra-le-utility-da-comprare-nel-2027-un-anno-a-due-facce-secondo-jp-morgan-tutti-i-nuovi-target-202612101426264511",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TRN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T17:01:59Z",
-   "news_id": 141455069,
-   "headline": "Klarna Global Membership Program Surpasses 4 Million Members",
-   "url": "https://investingnews.com/klarna-s-global-membership-program-reaches-4-million-members/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KLAR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-10T17:01:58Z",
-   "news_id": 141455068,
-   "headline": "UBS Adjusts Ambev SA Price Target to $2.67 From $2.85, Maintains Sell Rating",
-   "url": "https://www.marketscreener.com/news/ubs-adjusts-ambev-sa-price-target-to-2-67-from-2-85-maintains-sell-rating-ce7850d8d889f320",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ABEV"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-10T17:01:55Z",
    "news_id": 141455065,
@@ -9903,6 +9863,50 @@
     "ELPC"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-11T11:01:54Z",
+   "news_id": 142136776,
+   "headline": "BP Continues Negotiations Regarding Gas Migration Claims in India",
+   "url": "https://www.rigzone.com/news/wire/reliance_agrees_177b_gas_dispute_settlement-11-dec-2026-185289-article/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T11:01:49Z",
+   "news_id": 142136773,
+   "headline": "Alibaba International Station Launches Three Major Initiatives for SME Global Expansion",
+   "url": "https://www.moomoo.com/hans/stock/63041-HK/news",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BABA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T11:01:36Z",
+   "news_id": 142136771,
+   "headline": "Unilever Collaborates on Regenerative-Agriculture Private Equity Strategy",
+   "url": "https://news.europawire.eu/tikehau-invests-in-spains-matholding-as-netafim-deal-puts-irrigation-at-centre-of-growth-strategy/2026/12/11/11/20/06/193710/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-11T11:01:31Z",
+   "news_id": 142136770,
+   "headline": "Shell's $1.45 Billion Australian Exit Clears Legal Hurdle",
+   "url": "https://royaldutchshellplc.com/2026/12/11/shells-1-45-billion-australian-exit-clears-major-legal-hurdle-as-federal-court-rejects-environmental-challenges-to-gas-operations-until-2070/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHEL"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -10588,15 +10592,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-09T09:07:20Z",
-   "fetched": 54,
-   "news": 14,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 1604
-  },
   {
    "t": "2026-12-09T09:22:18Z",
    "fetched": 0,
@@ -12387,10 +12382,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-11T11:07:23Z",
+   "fetched": 10,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 876
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-11T10:52:16Z",
+ "updated_at": "2026-12-11T11:07:23Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -12403,10 +12407,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 99994.19,
+  "equity": 99978.78,
   "cash": 54706.05,
   "last_equity": 100396.29714379615,
-  "buying_power": 345630.98
+  "buying_power": 345587.85
  },
  "pending": 5,
  "positions": [
@@ -12415,10 +12419,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 295.0,
-   "market_value": 5201.065928,
-   "unrealized_pl": 106.665928,
-   "unrealized_plpc": 0.02094,
+   "current_price": 294.32,
+   "market_value": 5189.07703,
+   "unrealized_pl": 94.67703,
+   "unrealized_plpc": 0.01858,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12448,10 +12452,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 24.4,
-   "market_value": 4657.970049,
-   "unrealized_pl": -440.979951,
-   "unrealized_plpc": -0.08648,
+   "current_price": 24.37,
+   "market_value": 4652.243036,
+   "unrealized_pl": -446.706964,
+   "unrealized_plpc": -0.08761,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
@@ -12459,10 +12463,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 21.96,
-   "market_value": 5073.606531,
-   "unrealized_pl": -20.793469,
-   "unrealized_plpc": -0.00408,
+   "current_price": 21.97,
+   "market_value": 5075.916916,
+   "unrealized_pl": -18.483084,
+   "unrealized_plpc": -0.00363,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
