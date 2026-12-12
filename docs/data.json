@@ -6927,31 +6927,13 @@
   {
    "t": "2026-12-12T12:52:13Z",
    "v": 100849.29
+  },
+  {
+   "t": "2026-12-12T13:07:14Z",
+   "v": 100849.29
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-11T14:32:21Z",
-   "news_id": 142258920,
-   "headline": "Jefferies LLC Acts as Financial Advisor to Sun Pharma",
-   "url": "https://www.prnewswire.com/news-releases/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company-302964592.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JEF"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:32:21Z",
-   "news_id": 142258919,
-   "headline": "HyProMag USA Advances Rare Earth Magnet Recycling Infrastructure",
-   "url": "https://investingnews.com/btv-explores-gold-silver-critical-minerals-8-companies-to-watch/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "USAR"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-11T14:32:20Z",
    "news_id": 142258918,
@@ -10256,6 +10238,28 @@
     "BRSL"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-12T13:01:51Z",
+   "news_id": 143094629,
+   "headline": "Agora Integrates with Gemini Transcribe Live for Real-Time Voice AI",
+   "url": "https://af.net/zh/realtime/google-launches-gemini-transcribe-1-with-2-2-error-rate-and-93-languages/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "API"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-12T13:01:27Z",
+   "news_id": 143094628,
+   "headline": "Bitget Wallet and Noah Release Joint Report on Virtual Account Usage",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3420234/0/en/bitget-wallet-s-virtual-account-deposits-near-2m-amid-cross-border-payment-demand.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NOAH"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -10951,15 +10955,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-10T11:07:19Z",
-   "fetched": 13,
-   "news": 7,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 1044
-  },
   {
    "t": "2026-12-10T11:22:23Z",
    "fetched": 0,
@@ -12750,10 +12745,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-12T13:07:14Z",
+   "fetched": 2,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 713
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-12T12:52:13Z",
+ "updated_at": "2026-12-12T13:07:14Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
