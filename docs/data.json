@@ -6975,20 +6975,13 @@
   {
    "t": "2026-12-12T15:52:27Z",
    "v": 100849.29
+  },
+  {
+   "t": "2026-12-12T16:07:17Z",
+   "v": 100849.29
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-11T16:01:31Z",
-   "news_id": 142356230,
-   "headline": "Mastercard Economics Institute Releases Study on Brazilian Consumer Behavior During Black Friday",
-   "url": "https://www.prnewswire.com/br/comunicados-para-a-imprensa/comercio-eletronico-e-novos-setores-impulsionam-a-black-friday-no-brasil-e-consolidam-expansao-para-todo-o-mes-de-novembro-aponta-estudo-da-mastercard-302964644.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MA"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-11T16:33:08Z",
    "news_id": 142392759,
@@ -10304,6 +10297,17 @@
     "CSTL"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-12T16:01:28Z",
+   "news_id": 143146267,
+   "headline": "Freedom Holding Corp. CEO Confirms Business Continuity and Readiness for SEC Settlement Discussions",
+   "url": "https://www.globenewswire.com/news-release/2026/12/12/3420296/0/en/freedom-finance-europe-operates-as-usual-freedom-holding-corp-ceo-says.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FRHC"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -10999,15 +11003,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-10T14:07:18Z",
-   "fetched": 353,
-   "news": 40,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 4534
-  },
   {
    "t": "2026-12-10T14:22:17Z",
    "fetched": 3,
@@ -12798,10 +12793,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-12T16:07:17Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 672
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-12T15:52:27Z",
+ "updated_at": "2026-12-12T16:07:17Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
