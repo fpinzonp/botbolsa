@@ -7023,31 +7023,13 @@
   {
    "t": "2026-12-12T18:52:14Z",
    "v": 100849.29
+  },
+  {
+   "t": "2026-12-12T19:07:16Z",
+   "v": 100849.29
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-11T16:33:08Z",
-   "news_id": 142392759,
-   "headline": "Polestar Enters AI Collaboration with Meta in Four European Markets",
-   "url": "https://www.avanza.se/nyheter.html?a=%2Fnyheter%2Fuppgifter-volvo-cars-kallar-till-krismote-2026-12-11",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PSNY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T16:32:25Z",
-   "news_id": 142391559,
-   "headline": "UK Exploring Potential Reduction in NHS Drug Rebates to Boost Investment",
-   "url": "https://www.marketscreener.com/news/uk-exploring-potential-reduction-in-nhs-drug-rebates-to-boost-investment-ce7850d8d081f62d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GSK"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-11T16:32:17Z",
    "news_id": 142391554,
@@ -10352,6 +10334,28 @@
     "FRHC"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-12T19:01:29Z",
+   "news_id": 143207710,
+   "headline": "Amer Sports Chief Strategy Officer Wen-Chang Chen Executes Significant Share Sale",
+   "url": "https://www.moomoo.com/news/post/1007451704/this-insider-has-just-sold-shares-in-amer-sports",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-12T19:01:22Z",
+   "news_id": 143207709,
+   "headline": "Check Point AI Security Research Identifies New Failure Modes in Multi-Agent AI Systems",
+   "url": "https://www.varindia.com/news/check-point-identifies-10-ways-ai-agents-can-trigger-security-failures",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CHKP"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -11047,15 +11051,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-10T17:07:19Z",
-   "fetched": 76,
-   "news": 23,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 2280
-  },
   {
    "t": "2026-12-10T17:22:22Z",
    "fetched": 0,
@@ -12846,10 +12841,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-12T19:07:16Z",
+   "fetched": 2,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 701
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-12T18:52:14Z",
+ "updated_at": "2026-12-12T19:07:16Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
