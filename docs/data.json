@@ -6767,183 +6767,13 @@
   {
    "t": "2026-12-12T02:52:15Z",
    "v": 100960.42
+  },
+  {
+   "t": "2026-12-12T03:07:20Z",
+   "v": 100849.3
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-11T14:03:50Z",
-   "news_id": 142229961,
-   "headline": "CervoMed Announces Positive Topline Results from Phase 2a RESTORE Clinical Trial",
-   "url": "https://www.morningstar.com/news/globe-newswire/9893355/cervomed-announces-positive-topline-results-from-an-exploratory-phase-2a-clinical-trial-of-neflamapimod-in-recovery-from-acute-ischemic-stroke",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CRVO"
-   ],
-   "signals": [
-    {
-     "symbol": "CRVO",
-     "action": "buy",
-     "confidence": 0.78,
-     "impact": "medium",
-     "rationale": "Resultados positivos de fase 2a en un ensayo de stroke son un catalizador clínico que puede impulsar el precio en el corto plazo.",
-     "outcome": "Ignorada: máximo de 10 posiciones"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-11T14:03:42Z",
-   "news_id": 142229946,
-   "headline": "BTC Inc. Appoints Jacob Tarnow as Chief Technology Officer",
-   "url": "https://www.businesswire.com/newsroom/industry/professional-services/cryptocurrency",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NAKA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:03:42Z",
-   "news_id": 142229945,
-   "headline": "Maxim Group Analyst Adjusts Nakamoto Inc. Price Target",
-   "url": "https://www.moomoo.com/ja/news/post/1007258913/maxim-group-maintains-nakamoto-nakaus-with-buy-rating-cuts-target",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NAKA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:03:40Z",
-   "news_id": 142229944,
-   "headline": "Coherus Oncology Announces First Patient Dosed in TREGCHECK™ 103 Clinical Trial",
-   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419608/33333/en/first-patient-dosed-with-tagmokitug-an-anti-ccr8-cytolytic-antibody-and-pasritamig-a-t-cell-engaging-bispecific-antibody-in-metastatic-castration-resistant-prostate-cancer-mcrpc.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CHRS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:03:39Z",
-   "news_id": 142229942,
-   "headline": "PhenixFIN Corporation Announces Fiscal Year and Fourth Quarter 2026 Financial Results",
-   "url": "https://www.morningstar.com/news/globe-newswire/9894305/phenixfin-corporation-announces-fiscal-year-and-fourth-quarter-2026-financial-results",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PFX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:34:03Z",
-   "news_id": 142261115,
-   "headline": "Mizuho Adjusts Price Target on Realty Income to $62 From $59",
-   "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-realty-income-to-62-from-59-ce7850d8d18ef02d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "O"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:33:56Z",
-   "news_id": 142260027,
-   "headline": "Morgan Stanley Adjusts Price Target on Expand Energy to $111 From $120",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-expand-energy-to-111-from-120-ce7850d8d18af724",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EXE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:33:53Z",
-   "news_id": 142260026,
-   "headline": "Goldman Sachs Initiates Coverage on Columbia Sportswear With Neutral Rating",
-   "url": "https://www.marketscreener.com/news/goldman-sachs-initiates-coverage-on-columbia-sportswear-with-neutral-rating-71-price-target-ce7850d8d18ef620",
-   "source": "fiscal.ai",
-   "symbols": [
-    "COLM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:33:48Z",
-   "news_id": 142260025,
-   "headline": "Keefe, Bruyette & Woods Upgrades Neptune Insurance to Outperform",
-   "url": "https://www.marketscreener.com/news/keefe-bruyette-woods-upgrades-neptune-insurance-to-outperform-from-market-perform-price-target-i-ce7850d8d18afe26",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:33:42Z",
-   "news_id": 142260024,
-   "headline": "BofA Securities Downgrades Atmus Filtration Technologies to Neutral",
-   "url": "https://www.marketscreener.com/news/bofa-securities-downgrades-atmus-filtration-technologies-to-neutral-from-buy-64-price-target-ce7850d8d18ff027",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ATMU"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:33:30Z",
-   "news_id": 142260022,
-   "headline": "Keefe, Bruyette & Woods Upgrades Lemonade to Outperform",
-   "url": "https://www.marketscreener.com/news/keefe-bruyette-woods-upgrades-lemonade-to-outperform-from-market-perform-price-target-is-48-ce7850d8d18af526",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LMND"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:33:29Z",
-   "news_id": 142260021,
-   "headline": "Goldman Sachs Adjusts Price Target on Constellation Energy to $313 From $318",
-   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-constellation-energy-to-313-from-318-ce7850d8d18bf42d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CEG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:33:19Z",
-   "news_id": 142260020,
-   "headline": "Leerink Partners Adjusts Price Target on Viatris to $25 From $24",
-   "url": "https://www.marketscreener.com/news/leerink-partners-adjusts-price-target-on-viatris-to-25-from-24-ce7850d8d18dff22",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VTRS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:33:19Z",
-   "news_id": 142260019,
-   "headline": "Wells Fargo Adjusts Coinbase Global Price Target to $105 From $174",
-   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-coinbase-global-price-target-to-105-from-174-ce7850d8d18af127",
-   "source": "fiscal.ai",
-   "symbols": [
-    "COIN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T14:33:06Z",
-   "news_id": 142260018,
-   "headline": "Goldman Sachs Adjusts Price Target on Consolidated Edison to $109 From $107",
-   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-consolidated-edison-to-109-from-107-ce7850d8d18bfe2d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ED"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-11T14:33:03Z",
    "news_id": 142260017,
@@ -10105,6 +9935,171 @@
     "TSLA"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-12T03:02:16Z",
+   "news_id": 143025578,
+   "headline": "Morgan Stanley Adjusts Price Target on American Tower",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-american-tower-to-225-from-220-ce7850d8d08ef52c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-12T03:02:08Z",
+   "news_id": 143025577,
+   "headline": "General Motors to Join Nasdaq-100 Index",
+   "url": "https://www.morningstar.com/news/globe-newswire/9894784/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-12T03:02:05Z",
+   "news_id": 143025576,
+   "headline": "Enbridge Inc. and Westcoast Energy Inc. Announce Noteholder Approval for Debt Exchange Transaction",
+   "url": "https://www.prnewswire.com/news-releases/enbridge-inc-and-westcoast-energy-inc-announce-noteholder-approval-of-proposed-debt-exchange-transaction-302964917.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ENB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-12T03:02:05Z",
+   "news_id": 143025575,
+   "headline": "Enbridge Inc. Removed from Tortoise Decarbonization Infrastructure Index",
+   "url": "https://www.morningstar.com/news/accesswire/1552689msn/tortoise-capital-announces-index-updates-for-fourth-quarter-2026-and-name-ticker-and-methodology-changes-for-the-tortoise-decarbonization-infrastructure-indexsm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ENB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-12T03:02:03Z",
+   "news_id": 143025574,
+   "headline": "FedEx Continues Partnership with Trees for Troops Initiative",
+   "url": "https://www.dvidshub.net/news/581299/trees-troops-brings-holiday-cheer-fort-bragg-soldiers-and-families",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FDX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-12T03:02:00Z",
+   "news_id": 143025573,
+   "headline": "Nasdaq Announces Annual Reconstitution of the Nasdaq-100 Index",
+   "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NDAQ"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-12T03:01:59Z",
+   "news_id": 143025571,
+   "headline": "Constellation Energy Corporation Appoints Roger Crandall to Board Committees",
+   "url": "https://www.bigstocks.com/filing/0001868275-26-000130",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CEG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-12T03:01:59Z",
+   "news_id": 143025535,
+   "headline": "Tortoise Capital Announces Quarterly Rebalancing of Indices Including Addition of American Electric Power",
+   "url": "https://www.morningstar.com/news/accesswire/1552689msn/tortoise-capital-announces-index-updates-for-fourth-quarter-2026-and-name-ticker-and-methodology-changes-for-the-tortoise-decarbonization-infrastructure-indexsm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AEP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-12T03:01:57Z",
+   "news_id": 143025534,
+   "headline": "Hilton Worldwide Holdings Inc. to Join Nasdaq-100 Index",
+   "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HLT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-12T03:01:56Z",
+   "news_id": 143025533,
+   "headline": "Moody's Ratings Changes Finland's Outlook to Negative",
+   "url": "https://www.marketscreener.com/news/moody-s-lowers-finland-outlook-to-negative-as-debt-burden-threatens-strength-ce7850d9d88ef122",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MCO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-12T03:01:54Z",
+   "news_id": 143025532,
+   "headline": "CVS Health Marks One Year of Collaboration with Ronald McDonald House Global",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261211ne18189/cvs-health-marks-one-year-of-collaboration-with-ronald-mcdonald-house-with-holiday-celebration-for-dallas-families",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CVS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-12T03:01:50Z",
+   "news_id": 143025531,
+   "headline": "Humana Provides Updated Long-Term Earnings and Growth Outlook",
+   "url": "https://www.moomoo.com/th/news/post/1007405116/humana-clearly-righted-the-ship-set-to-exceed-earnings-goals",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HUM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-12T03:01:49Z",
+   "news_id": 143025530,
+   "headline": "UPS Announces 2027 General Rate Increase",
+   "url": "https://middlegeorgiaceo.com/news/2026/12/us-businesses-will-see-increased-shipping-costs-2027-carriers-rely-profitability-driven-more-surcharges-and-less-gris/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UPS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-12T03:01:45Z",
+   "news_id": 143025529,
+   "headline": "Raymond James Recruits Financial Advisor Team from RBC Capital Markets",
+   "url": "https://www.moomoo.com/news/post/1007410736/raymond-james-recruits-1-billion-financial-advisor-team-from-rbc",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-12T03:01:43Z",
+   "news_id": 143025528,
+   "headline": "Civitas Capital Group Repays $550 Million Loan on Brookfield Place Property",
+   "url": "https://www.prnewswire.com/news-releases/civitas-repays-in-full-550-million-senior-loan-on-200-liberty-street-302964751.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BN"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -10800,15 +10795,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-10T01:07:22Z",
-   "fetched": 23,
-   "news": 10,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 1337
-  },
   {
    "t": "2026-12-10T01:22:18Z",
    "fetched": 0,
@@ -12599,10 +12585,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-12T03:07:20Z",
+   "fetched": 15,
+   "news": 15,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1710
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-12T02:52:15Z",
+ "updated_at": "2026-12-12T03:07:20Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -12615,10 +12610,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100960.42,
+  "equity": 100849.3,
   "cash": 49695.85,
   "last_equity": 100396.29714379615,
-  "buying_power": 342324.19
+  "buying_power": 342013.05
  },
  "pending": 3,
  "positions": [
@@ -12627,10 +12622,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 291.0,
-   "market_value": 5130.543,
-   "unrealized_pl": 36.143,
-   "unrealized_plpc": 0.00709,
+   "current_price": 290.78,
+   "market_value": 5126.664239,
+   "unrealized_pl": 32.264239,
+   "unrealized_plpc": 0.00633,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12638,10 +12633,10 @@
    "crypto": false,
    "qty": 170.552393706,
    "avg_entry_price": 29.87,
-   "current_price": 32.62,
-   "market_value": 5563.419083,
-   "unrealized_pl": 469.019083,
-   "unrealized_plpc": 0.09207,
+   "current_price": 32.15,
+   "market_value": 5483.259458,
+   "unrealized_pl": 388.859458,
+   "unrealized_plpc": 0.07633,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12649,10 +12644,10 @@
    "crypto": false,
    "qty": 81.339340305,
    "avg_entry_price": 62.15,
-   "current_price": 60.11,
-   "market_value": 4889.307746,
-   "unrealized_pl": -165.932254,
-   "unrealized_plpc": -0.03282,
+   "current_price": 59.9,
+   "market_value": 4872.226484,
+   "unrealized_pl": -183.013516,
+   "unrealized_plpc": -0.0362,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -12660,10 +12655,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 26.61,
-   "market_value": 5079.859959,
-   "unrealized_pl": -19.090041,
-   "unrealized_plpc": -0.00374,
+   "current_price": 26.72,
+   "market_value": 5100.859004,
+   "unrealized_pl": 1.909004,
+   "unrealized_plpc": 0.00037,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
@@ -12671,10 +12666,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 21.69,
-   "market_value": 5011.226122,
-   "unrealized_pl": -83.173878,
-   "unrealized_plpc": -0.01633,
+   "current_price": 21.54,
+   "market_value": 4976.57034,
+   "unrealized_pl": -117.82966,
+   "unrealized_plpc": -0.02313,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12682,10 +12677,10 @@
    "crypto": false,
    "qty": 6.919498546,
    "avg_entry_price": 736.238322,
-   "current_price": 790.94,
-   "market_value": 5472.90818,
-   "unrealized_pl": 378.508181,
-   "unrealized_plpc": 0.0743,
+   "current_price": 791.51,
+   "market_value": 5476.852294,
+   "unrealized_pl": 382.452295,
+   "unrealized_plpc": 0.07507,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -12726,10 +12721,10 @@
    "crypto": false,
    "qty": 4.825179876,
    "avg_entry_price": 1038.34471,
-   "current_price": 1041.16,
-   "market_value": 5023.78428,
-   "unrealized_pl": 13.584281,
-   "unrealized_plpc": 0.00271,
+   "current_price": 1041.1,
+   "market_value": 5023.494769,
+   "unrealized_pl": 13.29477,
+   "unrealized_plpc": 0.00265,
    "opened_at": "2026-12-11T14:37:15Z"
   }
  ]
