@@ -7211,31 +7211,13 @@
   {
    "t": "2026-12-13T08:52:17Z",
    "v": 100849.29
+  },
+  {
+   "t": "2026-12-13T09:07:27Z",
+   "v": 100849.29
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-11T19:03:45Z",
-   "news_id": 142581303,
-   "headline": "Morgan Stanley Adjusts Price Target on Darden Restaurants to $257 From $255",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-darden-restaurants-to-257-from-255-ce7850d9d98bf221",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DRI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T19:03:42Z",
-   "news_id": 142581302,
-   "headline": "CICC Research Adjusts lululemon athletica Price Target to $94 From $108",
-   "url": "https://www.marketscreener.com/news/cicc-research-adjusts-lululemon-athletica-price-target-to-94-from-108-ce7850d8d08ef522",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LULU"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-11T19:03:39Z",
    "news_id": 142581301,
@@ -10585,6 +10567,28 @@
     "BINV"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-13T09:02:26Z",
+   "news_id": 143319494,
+   "headline": "Petards Group Subsidiary QRO Solutions Secures £0.57 Million Police Contract",
+   "url": "https://www.investegate.co.uk/announcement/rns/petards-group--peg/contract-win-/9920469",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PEG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-13T09:02:05Z",
+   "news_id": 143319488,
+   "headline": "Birkenstock Shares Decline Following Annual Results and Weak Christmas Outlook",
+   "url": "https://www.finanznachrichten.de/nachrichten-medien/boersennews-de.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BIRK"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -11280,15 +11284,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-11T04:52:30Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-11T05:07:19Z",
    "fetched": 1,
@@ -13079,10 +13074,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-13T09:07:27Z",
+   "fetched": 9,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 734
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-13T08:52:17Z",
+ "updated_at": "2026-12-13T09:07:27Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
