@@ -7083,31 +7083,13 @@
   {
    "t": "2026-12-13T00:52:16Z",
    "v": 100849.29
+  },
+  {
+   "t": "2026-12-13T01:07:14Z",
+   "v": 100849.29
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-11T17:04:03Z",
-   "news_id": 142429918,
-   "headline": "Evolution AB Updates Capital Allocation Policy to Prioritize Share Buybacks",
-   "url": "https://www.marketscreener.com/news/evolution-ab-to-continue-share-buybacks-indefinitely-ce7850d8d080f42c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EVO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T17:02:33Z",
-   "news_id": 142427429,
-   "headline": "UBS Adjusts Gerdau S.A. Price Target to $6.50 From $6.40, Maintains Buy Rating",
-   "url": "https://www.marketscreener.com/news/ubs-adjusts-gerdau-s-a-price-target-to-6-50-from-6-40-maintains-buy-rating-ce7850d8d08df72c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GGB"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-11T17:02:23Z",
    "news_id": 142427427,
@@ -10412,6 +10394,28 @@
     "ROP"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-13T01:02:08Z",
+   "news_id": 143279093,
+   "headline": "Bitdeer Weekly Bitcoin Holdings Update",
+   "url": "https://www.techub.news/articles/006b4be6-38b9-4e6b-ba31-7b9448cd9a7e",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BTDR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-13T01:02:01Z",
+   "news_id": 143279089,
+   "headline": "FinVolution Group's JuanScore Launches Financial Literacy Platform \"Wagi\"",
+   "url": "https://www.manilatimes.net/2026/12/13/the-sunday-times/filipino-champions/juanscore-launches-wagi-app-to-promote-financial-literacy-through-play/2488929",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FINV"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -11107,15 +11111,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-10T20:52:19Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-10T21:07:14Z",
    "fetched": 10,
@@ -12906,10 +12901,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-13T01:07:14Z",
+   "fetched": 12,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 710
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-13T00:52:16Z",
+ "updated_at": "2026-12-13T01:07:14Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
