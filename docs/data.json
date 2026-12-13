@@ -7387,117 +7387,13 @@
   {
    "t": "2026-12-13T19:52:16Z",
    "v": 100849.29
+  },
+  {
+   "t": "2026-12-13T20:07:24Z",
+   "v": 100849.29
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-11T21:31:55Z",
-   "news_id": 142793341,
-   "headline": "Wells Fargo Initiates Coverage of Canadian Imperial Bank of Commerce with Overweight Rating",
-   "url": "https://www.moomoo.com/news/post/1007377359/wells-fargo-initiates-canadian-imperial-bank-of-commerce-at-overweight",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T21:31:50Z",
-   "news_id": 142793340,
-   "headline": "Stifel Maintains Buy Rating and $245 Price Target for Datadog",
-   "url": "https://www.moomoo.com/news/post/1007400863/stifel-maintains-datadog-ddogus-with-buy-rating-maintains-target-price",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DDOG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T21:31:47Z",
-   "news_id": 142793339,
-   "headline": "Disneyland Hotel Workers Authorize Strike",
-   "url": "https://www.barchart.com/story/news/9241571/labor-noise-but-strong-fundamentals-why-disneys-strike-threat-doesnt-derail-the-bull-case-for-dis-stock",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DIS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T21:31:47Z",
-   "news_id": 142793338,
-   "headline": "BJC HealthCare Accuses Anthem of Improperly Communicating Medicaid Plan Split",
-   "url": "https://insurancenewsnet.com/oarticle/bjc-accuses-anthem-of-blindsiding-missouri-medicaid-patients-over-planned-split",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ELV"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T21:31:42Z",
-   "news_id": 142793337,
-   "headline": "Qualcomm Joins New 6G Technology Leadership Coalition",
-   "url": "https://www.prnewswire.com/news-releases/next-g-alliance-launches-coalition-to-advance-north-american-6g-technology-leadership-302964617.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "QCOM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T21:31:40Z",
-   "news_id": 142793336,
-   "headline": "FDA Approves Lilly's Foundayo (orforglipron) for Type 2 Diabetes",
-   "url": "https://www.prnewswire.com/news-releases/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes-302964861.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LLY"
-   ],
-   "signals": [
-    {
-     "symbol": "LLY",
-     "action": "buy",
-     "confidence": 0.92,
-     "impact": "high",
-     "rationale": "La FDA aprobó Foundayo, un nuevo GLP‑1 oral para diabetes tipo 2, lo que representa un importante catalizador de crecimiento para Eli Lilly.",
-     "outcome": "En cola: mercado cerrado"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-11T21:31:38Z",
-   "news_id": 142793335,
-   "headline": "Oppenheimer Analyzes IBM's Quantum Computing Growth Potential",
-   "url": "https://www.moomoo.com/news/post/1007405648/ibm-seen-positioned-for-long-term-quantum-computing-growth-oppenheimer",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IBM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T21:31:38Z",
-   "news_id": 142793334,
-   "headline": "Netflix Secures US Broadcasting Rights for 2030 and 2034 FIFA World Cups",
-   "url": "https://www.manilatimes.net/2026/12/12/world/netflix-wins-us-broadcasting-rights-for-world-cup/2488759",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NFLX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T22:02:01Z",
-   "news_id": 142838549,
-   "headline": "BNP Paribas Downgrades CRH to Neutral",
-   "url": "https://www.moomoo.com/hans/news/post/1007375032/bnp-paribas-downgrades-crh-public-to-neutral-from-outperform-price?futusource=news_newspage_recommend",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CRH"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-11T22:01:40Z",
    "news_id": 142837086,
@@ -10761,6 +10657,105 @@
     "PERI"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-13T20:02:38Z",
+   "news_id": 143447780,
+   "headline": "Moody's Affirms Commerzbank Ratings",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/moody-s-bestaetigt-ratings-der-commerzbank-dank-verbesserter-profitabilitaet-und-fundamentaler-widerst-ce7850d9da8afe25",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CBK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-13T20:02:26Z",
+   "news_id": 143447778,
+   "headline": "ABG Sundal Collier CEO Outlines Growth Ambitions in Sweden",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_395d3d0f-b5d7-401d-a398-92bf521de0bd",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ABG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-13T20:02:12Z",
+   "news_id": 143447776,
+   "headline": "Market Concerns Rise Following Nscale Data Center Project Halt",
+   "url": "https://www.rava.com/noticias?ticker=NBIS",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NBIS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-13T20:01:43Z",
+   "news_id": 143447509,
+   "headline": "Ahold Delhaize's READi Program Completes First Supplier Virtual Power Purchase Agreement",
+   "url": "https://news.europawire.eu/three-european-suppliers-agree-200-gwh-annual-solar-procurement-through-spanish-vppa/2026/12/13/11/29/04/194329/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-13T20:01:42Z",
+   "news_id": 143447507,
+   "headline": "BBVA Participates in European Investment Bank's Space TechEU Lending Initiative",
+   "url": "https://news.europawire.eu/spanish-lenders-explore-new-financing-routes-for-europes-space-supply-chain/2026/12/13/11/48/04/194350/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BBVA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-13T20:01:34Z",
+   "news_id": 143447502,
+   "headline": "BeOne Medicines Announces Positive Phase 3 MANGROVE Trial Results for BRUKINSA in Mantle Cell Lymphoma",
+   "url": "https://www.businesswire.com/newsroom",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ONC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-13T20:01:28Z",
+   "news_id": 143447498,
+   "headline": "Roche CEO Discusses AI Productivity Gains and Production Strategy",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/roche-ceo-erwartet-grossartige-fortschritte-in-medikamentenentwicklung-1036839050",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ROP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-13T20:01:24Z",
+   "news_id": 143447497,
+   "headline": "Santander Participates in EIB Space Sector Financing Initiative",
+   "url": "https://news.europawire.eu/spanish-lenders-explore-new-financing-routes-for-europes-space-supply-chain/2026/12/13/11/48/04/194350/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SAN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-13T20:01:23Z",
+   "news_id": 143447496,
+   "headline": "Novartis Reports Long-Term Phase III Results for Pelabresib in Myelofibrosis",
+   "url": "https://www.globenewswire.com/news-release/2026/12/13/3420366/0/en/novartis-pelabresib-shows-sustained-clinical-benefit-at-nearly-3-years-in-phase-iii-manifest-2-study-of-first-line-myelofibrosis.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVS"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -11456,15 +11451,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-11T15:52:17Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-11T16:07:17Z",
    "fetched": 36,
@@ -13255,10 +13241,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-13T20:07:24Z",
+   "fetched": 26,
+   "news": 9,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1276
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-13T19:52:16Z",
+ "updated_at": "2026-12-13T20:07:24Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
