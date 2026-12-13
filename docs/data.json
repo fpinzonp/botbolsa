@@ -7403,53 +7403,13 @@
   {
    "t": "2026-12-13T20:52:23Z",
    "v": 100849.29
+  },
+  {
+   "t": "2026-12-13T21:07:14Z",
+   "v": 100849.29
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-11T22:01:40Z",
-   "news_id": 142837086,
-   "headline": "Regulatory Approval Granted for Tiwai Point Aluminium Smelter Restart",
-   "url": "https://newswire.co.nz/2026/12/electricity-authority-clears-contact-energy-tiwai-point-line-4-restart/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RIO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T22:01:23Z",
-   "news_id": 142837083,
-   "headline": "Barclays Private Bank Outlines 2027 Market Outlook and Scenario Planning",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/wie-geht-es-an-den-markten-2027-weiter-barclays-skizziert-drei-moegliche-szenarien-1036836184",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BCS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T22:33:01Z",
-   "news_id": 142884050,
-   "headline": "Analysts Adjust Price Targets for Jack in the Box",
-   "url": "https://www.marketscreener.com/news/oppenheimer-adjusts-jack-in-the-box-price-target-to-19-from-22-maintains-outperform-rating-ce7850d8d98bf323",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JACK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T22:33:00Z",
-   "news_id": 142884048,
-   "headline": "Analysts Adjust Price Targets for Oxford Industries",
-   "url": "https://www.marketscreener.com/news/ubs-adjusts-oxford-industries-price-target-to-18-from-26-maintains-neutral-rating-ce7850d8d888f422",
-   "source": "fiscal.ai",
-   "symbols": [
-    "OXM"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-11T22:33:00Z",
    "news_id": 142882523,
@@ -10768,6 +10728,50 @@
     "NVS"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-13T21:01:50Z",
+   "news_id": 143463540,
+   "headline": "Glazer family reportedly considers Manchester United sale amid sporting crisis",
+   "url": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-13/manchester-united-deve-ser-vendido-em-caso-de-rebaixamento.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MANU"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-13T21:01:39Z",
+   "news_id": 143463537,
+   "headline": "Diageo Adopts SecureTrace Digital Identification Technology in Brazil",
+   "url": "https://gente.ig.com.br/colunas/james-akel/2026-12-13/mais-de-1-bilhao-de-produtos-devem-ganhar--rg--digital-no-brasil.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DEO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-13T21:01:37Z",
+   "news_id": 143463536,
+   "headline": "BP's bpx energy and SOCAR reach agreements for US natural gas development",
+   "url": "https://www.prnewswire.com/news-releases/bpx-energy-and-socar-reach-agreements-for-us-natural-gas-development-302966135.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-13T21:01:31Z",
+   "news_id": 143463535,
+   "headline": "AstraZeneca Presents New Clinical Data for CALQUENCE at ASH 2026",
+   "url": "https://www.fidelity.com/news/article/default/202612131030BIZWIRE_USPR_____20261213_BW189175",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AZN"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -11463,15 +11467,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-11T16:52:18Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-11T17:07:22Z",
    "fetched": 52,
@@ -13262,10 +13257,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-13T21:07:14Z",
+   "fetched": 6,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 882
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-13T20:52:23Z",
+ "updated_at": "2026-12-13T21:07:14Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
