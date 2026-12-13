@@ -7195,31 +7195,13 @@
   {
    "t": "2026-12-13T07:52:16Z",
    "v": 100849.29
+  },
+  {
+   "t": "2026-12-13T08:07:15Z",
+   "v": 100849.29
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-11T19:03:48Z",
-   "news_id": 142581305,
-   "headline": "Jefferies Adjusts Price Target on UDR to $42 From $41",
-   "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-udr-to-42-from-41-ce7850d8d08ff527",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UDR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T19:03:46Z",
-   "news_id": 142581304,
-   "headline": "Warby Parker Begins Retail Sales of Google-Samsung AI Smart Glasses",
-   "url": "https://www.moomoo.com/stock/GOOGL-US?chain_id=Name1K9-3FXPhg.1lhjqs0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A59%2C%22f%22%3A%22www.moomoo.com%2Fstock%2F0143-BMS%2Fcommunity%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WRBY"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-11T19:03:45Z",
    "news_id": 142581303,
@@ -10560,6 +10542,37 @@
     "GM"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-13T08:04:36Z",
+   "news_id": 143311881,
+   "headline": "Safe at Sea Receives Significant Additional Order from NATO Country Armed Forces",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F1_19c30ca8-af56-413f-8cc0-37da045daaa3",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SAFE"
+   ],
+   "signals": [
+    {
+     "symbol": "SAFE",
+     "action": "buy",
+     "confidence": 0.85,
+     "impact": "medium",
+     "rationale": "Orden adicional significativa de un país NATO indica demanda sostenida y potencial de ingresos, lo que suele impulsar el precio a corto plazo.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-13T08:04:03Z",
+   "news_id": 143311863,
+   "headline": "Millennium Management Discloses Short Position in BioInvent",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F1_19c30ca8-af56-413f-8cc0-37da045daaa3",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BINV"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -11255,15 +11268,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-11T03:52:22Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-11T04:07:15Z",
    "fetched": 0,
@@ -13054,10 +13058,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-13T08:07:15Z",
+   "fetched": 40,
+   "news": 2,
+   "signals": 1,
+   "orders": 0,
+   "errors": [],
+   "tokens": 832
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-13T07:52:16Z",
+ "updated_at": "2026-12-13T08:07:15Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -13075,7 +13088,7 @@
   "last_equity": 100849.28761969646,
   "buying_power": 342013.01
  },
- "pending": 2,
+ "pending": 3,
  "positions": [
   {
    "symbol": "ABBV",
