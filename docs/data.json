@@ -7371,31 +7371,13 @@
   {
    "t": "2026-12-13T18:52:16Z",
    "v": 100849.29
+  },
+  {
+   "t": "2026-12-13T19:07:18Z",
+   "v": 100849.29
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-11T21:32:06Z",
-   "news_id": 142794795,
-   "headline": "2027 Schedule Announced for Monster Energy AMA Amateur National Motocross Championship",
-   "url": "https://motorsportsnewswire.com/2026/12/11/mx-sports-announces-2027-loretta-lynns-area-qualifier-and-regional-championship-schedule/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MNST"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T21:31:57Z",
-   "news_id": 142793342,
-   "headline": "Frasers House, a Luxury Collection Hotel, Singapore Highlights Corporate Event Capabilities",
-   "url": "https://iharare.com/media-outreach/2026/12/11/506725/frasers-house-a-luxury-collection-hotel-singapore-elevates-corporate-gatherings-with-versatile-mice-and-event-spaces-in-bugis/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MAR"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-11T21:31:55Z",
    "news_id": 142793341,
@@ -10745,6 +10727,28 @@
     "HDB"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-13T19:02:14Z",
+   "news_id": 143433276,
+   "headline": "JP Morgan Maintains Underweight Rating on ZIM Integrated Shipping and Lowers Price Target",
+   "url": "https://www.moomoo.com/stock/ZIM-US?chain_id=Name1K9-3FXPhg.1lhsr50&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FNTR-CA%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ZIM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-13T19:01:31Z",
+   "news_id": 143433035,
+   "headline": "Perion Announces Expiration of “Go-Shop” Period Under Merger Agreement with Affle",
+   "url": "https://www.businesswire.com/newsroom",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PERI"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -11440,15 +11444,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-11T14:52:17Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-11T15:07:16Z",
    "fetched": 2,
@@ -13239,10 +13234,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-13T19:07:18Z",
+   "fetched": 3,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 737
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-13T18:52:16Z",
+ "updated_at": "2026-12-13T19:07:18Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
