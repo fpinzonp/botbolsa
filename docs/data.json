@@ -7259,31 +7259,13 @@
   {
    "t": "2026-12-13T11:52:14Z",
    "v": 100849.29
+  },
+  {
+   "t": "2026-12-13T12:07:17Z",
+   "v": 100849.29
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-11T19:03:39Z",
-   "news_id": 142581301,
-   "headline": "UBS Adjusts Price Target on SM Energy to $47",
-   "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-sm-energy-to-47-from-50-keeps-buy-rating-ce7850d8d08df324",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T19:03:29Z",
-   "news_id": 142581300,
-   "headline": "UBS Adjusts Price Target on Weatherford International to $106 From $111",
-   "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-weatherford-international-to-106-from-111-keeps-buy-rating-ce7850d8d08cf721",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WFRD"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-11T19:03:26Z",
    "news_id": 142581299,
@@ -10633,6 +10615,28 @@
     "BIRK"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-13T12:02:07Z",
+   "news_id": 143344705,
+   "headline": "KB Financial Group Retains Card and Life Insurance Chiefs, Appoints New Non-Life CEO",
+   "url": "https://www.koreaherald.com/article/10967964",
+   "source": "fiscal.ai",
+   "symbols": [
+    "KB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-13T12:01:42Z",
+   "news_id": 143344559,
+   "headline": "Toyota and Maruti Suzuki Expand SUV Lineup for Indian Market",
+   "url": "https://htsyndication.com/hindustan-delhi/article/%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%81%E0%A4%A4%E0%A4%BF-%E0%A4%B8%E0%A5%81%E0%A4%9C%E0%A5%81%E0%A4%95%E0%A5%80-%E0%A4%94%E0%A4%B0-%E0%A4%9F%E0%A5%8B%E0%A4%AF%E0%A5%8B%E0%A4%9F%E0%A4%BE-%E0%A4%95%E0%A5%80-%E0%A4%9F%E0%A5%89%E0%A4%AA-5-%E0%A4%85%E0%A4%AA%E0%A4%95%E0%A4%AE%E0%A4%BF%E0%A4%82%E0%A4%97-suv%2C-%E0%A4%8F%E0%A4%95-%E0%A4%A6%E0%A5%87%E0%A4%97%E0%A5%80-%E0%A4%9F%E0%A4%BE%E0%A4%9F%E0%A4%BE-%E0%A4%AA%E0%A4%82%E0%A4%9A-%E0%A4%94%E0%A4%B0-%E0%A4%B9%E0%A5%81%E0%A4%82%E0%A4%A1%E0%A4%88-%E0%A4%8F%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A4%9F%E0%A4%B0-%E0%A4%95%E0%A5%8B-%E0%A4%9F%E0%A4%95%E0%A5%8D%E0%A4%95%E0%A4%B0%2C-%E0%A4%B2%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%B2%E0%A5%88%E0%A4%82%E0%A4%A1-%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A5%82%E0%A4%9C%E0%A4%B0-fj-%E0%A4%AD%E0%A5%80/107006952",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TM"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -11328,15 +11332,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-11T07:52:17Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-11T08:07:22Z",
    "fetched": 186,
@@ -13127,10 +13122,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-13T12:07:17Z",
+   "fetched": 5,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 729
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-13T11:52:14Z",
+ "updated_at": "2026-12-13T12:07:17Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
