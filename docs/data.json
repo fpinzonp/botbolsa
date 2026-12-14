@@ -7579,42 +7579,13 @@
   {
    "t": "2026-12-14T07:52:21Z",
    "v": 101064.33
+  },
+  {
+   "t": "2026-12-14T08:07:15Z",
+   "v": 101020.44
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-11T23:02:41Z",
-   "news_id": 142928409,
-   "headline": "UBS Adjusts Price Target on Hudbay Minerals to CA$40 From CA$43, Keeps Buy Rating",
-   "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-hudbay-minerals-to-ca-40-from-ca-43-keeps-buy-rating-ce7850d8d08cf72d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HBM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T23:02:35Z",
-   "news_id": 142928408,
-   "headline": "US Appeals Court Upholds Freeze on Nexstar-Tegna Merger",
-   "url": "https://www.marketscreener.com/news/nexstar-shares-fall-after-tegna-acquisition-reportedly-stays-frozen-after-court-ruling-ce7850d9d889ff27",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NXST"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T23:02:22Z",
-   "news_id": 142928407,
-   "headline": "UBS Adjusts Price Target on Century Aluminum to $48 From $50, Maintains Buy Rating",
-   "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-century-aluminum-to-48-from-50-maintains-buy-rating-ce7850d8d08ff627",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CENX"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-11T23:02:18Z",
    "news_id": 142928406,
@@ -10971,6 +10942,39 @@
     "SLX"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-14T08:02:38Z",
+   "news_id": 143558049,
+   "headline": "StrongPoint Closes First Tranche of Investment for CashGuard Connect Project",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Fnyheter%2Fhalften-av-bostadsagarna-tror-pa-rantehojning-2026-12-14",
+   "source": "fiscal.ai",
+   "symbols": [
+    "STRO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-14T08:02:10Z",
+   "news_id": 143558039,
+   "headline": "Adtran Holdings, Inc. Issues Regulatory Disclosure Under German Securities Trading Act",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F1_587193a2-8ff1-4292-bd4b-af944c87b7e2",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ADV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-14T08:02:05Z",
+   "news_id": 143558035,
+   "headline": "Baader Bank Donates €300,000 to 'Ein Herz für Kinder' Charity",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-baader-bank-donates-300-000-to-bild-hilft-e-v-%E2%80%9Eein-herz-fuer-kinder%E2%80%9C-as-part-of-the-baader-trading-charity-weeks-1036839366",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BWB"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -11666,15 +11670,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-12T03:52:15Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-12T04:07:17Z",
    "fetched": 0,
@@ -13465,10 +13460,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-14T08:07:15Z",
+   "fetched": 22,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 807
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-14T07:52:21Z",
+ "updated_at": "2026-12-14T08:07:15Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -13481,10 +13485,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101064.33,
+  "equity": 101020.44,
   "cash": 49695.84,
   "last_equity": 100849.28761969646,
-  "buying_power": 342615.14
+  "buying_power": 342492.23
  },
  "pending": 2,
  "positions": [
@@ -13537,10 +13541,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 21.75,
-   "market_value": 5025.088435,
-   "unrealized_pl": -69.311565,
-   "unrealized_plpc": -0.01361,
+   "current_price": 21.56,
+   "market_value": 4981.191111,
+   "unrealized_pl": -113.208889,
+   "unrealized_plpc": -0.02222,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
