@@ -5,6 +5,18 @@ import requests
 
 from .config import DATA_BASE_URL, PAPER_BASE_URL
 
+GET_RETRIES = 2
+RETRY_WAIT_S = 3
+RETRY_STATUS = {429, 500, 502, 503, 504}
+
+
+def is_transient(error: requests.RequestException) -> bool:
+    """Caída o mantenimiento de Alpaca (no un problema del bot, como una clave inválida)."""
+    if isinstance(error, (requests.ConnectionError, requests.Timeout)):
+        return True
+    resp = getattr(error, "response", None)
+    return resp is not None and resp.status_code in RETRY_STATUS
+
 
 def norm(symbol: str) -> str:
     """Alpaca escribe cripto como 'BTC/USD' en órdenes y 'BTCUSD' en posiciones y noticias."""
@@ -18,9 +30,18 @@ class Alpaca:
         self._assets: dict[str, dict] | None = None
 
     def _req(self, method: str, url: str, **kwargs):
-        resp = self.http.request(method, url, timeout=30, **kwargs)
-        resp.raise_for_status()
-        return resp.json() if resp.content else None
+        # Solo las lecturas (GET) se reintentan: repetir un POST/DELETE podría duplicar una orden.
+        attempts = GET_RETRIES + 1 if method == "GET" else 1
+        for attempt in range(attempts):
+            try:
+                resp = self.http.request(method, url, timeout=30, **kwargs)
+                if resp.status_code not in RETRY_STATUS or attempt == attempts - 1:
+                    resp.raise_for_status()
+                    return resp.json() if resp.content else None
+            except (requests.ConnectionError, requests.Timeout):
+                if attempt == attempts - 1:
+                    raise
+            time.sleep(RETRY_WAIT_S * (attempt + 1))
 
     # --- Cuenta ---------------------------------------------------------
     def account(self) -> dict:

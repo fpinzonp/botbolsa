@@ -9,7 +9,7 @@ from pathlib import Path
 import requests
 
 from . import analyzer, config, strategy
-from .alpaca import Alpaca, norm
+from .alpaca import Alpaca, is_transient, norm
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE_FILE = ROOT / "data" / "state.json"
@@ -244,5 +244,16 @@ def run() -> None:
     print(json.dumps(run_log, ensure_ascii=False))
 
 
+def main() -> None:
+    try:
+        run()
+    except requests.RequestException as e:
+        if not is_transient(e):
+            raise
+        # Alpaca no responde (p. ej. mantenimiento programado): no se guarda nada y la
+        # próxima ejecución retoma desde el mismo estado. Queda como aviso, no como fallo.
+        print(f"::warning::Alpaca no disponible, se omite esta ejecución: {e}")
+
+
 if __name__ == "__main__":
-    run()
+    main()
