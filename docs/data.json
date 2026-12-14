@@ -7667,31 +7667,13 @@
   {
    "t": "2026-12-14T13:22:21Z",
    "v": 100735.97
+  },
+  {
+   "t": "2026-12-14T13:37:16Z",
+   "v": 100706.46
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-13T02:02:56Z",
-   "news_id": 143280089,
-   "headline": "Janux Therapeutics CEO David Alan Campbell Receives 7,000 Shares",
-   "url": "https://bigstocks.com/filing/0001864158-26-000008",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JANX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-13T02:02:54Z",
-   "news_id": 143280087,
-   "headline": "Kura Oncology and Kyowa Kirin Announce Initial Clinical Results from KOMET-008 Trial",
-   "url": "https://www.globenewswire.com/news-release/2026/12/12/3420310/35186/en/kura-oncology-and-kyowa-kirin-advance-ziftomenib-as-a-potential-cornerstone-of-combination-therapy-in-aml-at-ash-2026.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KURA"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-13T02:02:53Z",
    "news_id": 143280086,
@@ -11086,6 +11068,28 @@
     "FLS"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-14T13:31:55Z",
+   "news_id": 143623372,
+   "headline": "Morgan Stanley Adjusts Price Target on Everest Group, Ltd.",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-everest-to-435-from-425-ce7850ded88df424",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-14T13:31:32Z",
+   "news_id": 143623370,
+   "headline": "Dar Global Appoints Main Contractors for Trump Plaza Jeddah",
+   "url": "https://www.prnewswire.com/news-releases/dar-global-appoints-main-contractors-for-trump-plaza-jeddah-302966417.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DAR"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -11781,15 +11785,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-12T09:22:19Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-12T09:37:15Z",
    "fetched": 0,
@@ -13580,10 +13575,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-14T13:37:16Z",
+   "fetched": 3,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 706
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-14T13:22:21Z",
+ "updated_at": "2026-12-14T13:37:16Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -13596,10 +13600,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100735.97,
+  "equity": 100706.46,
   "cash": 49695.84,
   "last_equity": 100849.28761969646,
-  "buying_power": 341695.72
+  "buying_power": 341613.09
  },
  "pending": 6,
  "positions": [
@@ -13608,10 +13612,10 @@
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 289.94,
-   "market_value": 5111.854424,
-   "unrealized_pl": 17.454424,
-   "unrealized_plpc": 0.00343,
+   "current_price": 289.89,
+   "market_value": 5110.972888,
+   "unrealized_pl": 16.572888,
+   "unrealized_plpc": 0.00325,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -13630,10 +13634,10 @@
    "crypto": false,
    "qty": 81.339340305,
    "avg_entry_price": 62.15,
-   "current_price": 55.41,
-   "market_value": 4507.012846,
-   "unrealized_pl": -548.227154,
-   "unrealized_plpc": -0.10845,
+   "current_price": 55.58,
+   "market_value": 4520.840534,
+   "unrealized_pl": -534.399466,
+   "unrealized_plpc": -0.10571,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -13641,10 +13645,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 26.85,
-   "market_value": 5125.676058,
-   "unrealized_pl": 26.726058,
-   "unrealized_plpc": 0.00524,
+   "current_price": 26.8,
+   "market_value": 5116.131037,
+   "unrealized_pl": 17.181037,
+   "unrealized_plpc": 0.00337,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
@@ -13663,10 +13667,10 @@
    "crypto": false,
    "qty": 6.919498546,
    "avg_entry_price": 736.238322,
-   "current_price": 809.95,
-   "market_value": 5604.447847,
-   "unrealized_pl": 510.047848,
-   "unrealized_plpc": 0.10012,
+   "current_price": 808.68,
+   "market_value": 5595.660084,
+   "unrealized_pl": 501.260085,
+   "unrealized_plpc": 0.09839,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -13707,10 +13711,10 @@
    "crypto": false,
    "qty": 4.825179876,
    "avg_entry_price": 1038.34471,
-   "current_price": 1046.0,
-   "market_value": 5047.13815,
-   "unrealized_pl": 36.938151,
-   "unrealized_plpc": 0.00737,
+   "current_price": 1041.0,
+   "market_value": 5023.012251,
+   "unrealized_pl": 12.812252,
+   "unrealized_plpc": 0.00256,
    "opened_at": "2026-12-11T14:37:15Z"
   }
  ]
