@@ -7787,106 +7787,13 @@
   {
    "t": "2026-12-14T20:52:16Z",
    "v": 100783.31
+  },
+  {
+   "t": "2026-12-14T21:07:14Z",
+   "v": 100712.92
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-14T11:31:33Z",
-   "news_id": 143587403,
-   "headline": "Bank of America Releases 'Global Macro Watch' Report with Economic Forecasts",
-   "url": "https://www.euro2day.gr/news/world/article/2384655/bofa-anevazei-ta-epitokia-h-ekt-anoihto-endehomeno.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BAC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T11:31:29Z",
-   "news_id": 143587402,
-   "headline": "Nscale Pauses Monarch Compute Campus Construction",
-   "url": "https://www.monitordaily.com/equipment-finance-weekly-stalled-ai-campus-puts-project-funding-in-the-spotlight/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CAT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T11:31:29Z",
-   "news_id": 143587401,
-   "headline": "Broadcom-Backed Venture Plans Glass Substrate Pilot Line in Singapore",
-   "url": "https://www.koreaherald.com/article/10969134",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AVGO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T11:31:29Z",
-   "news_id": 143587400,
-   "headline": "AWS and Singapore Economic Development Board Sign MOU for Data Center Capacity",
-   "url": "https://themalaysianreserve.com/2026/12/14/aws-and-edb-sign-memorandum-of-understanding-on-proposed-100mw-of-new-data-centre-capacity-in-singapore/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AMZN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T11:31:26Z",
-   "news_id": 143587399,
-   "headline": "The Coca-Cola Foundation Partners with UNDP in Sri Lanka for Plastic Waste Management",
-   "url": "https://www.newswire.lk/2026/12/14/sri-lanka-partners-with-undp-and-coca-cola-foundation-to-tackle-plastic-pollution/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T11:31:25Z",
-   "news_id": 143587398,
-   "headline": "Gilead Sciences Declares Ex-Dividend Date for December 15, 2026",
-   "url": "https://www.moomoo.com/news/post/1007471491/gilead-sciences-to-go-ex-dividend-on-december-15th-2026",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GILD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T11:31:23Z",
-   "news_id": 143587397,
-   "headline": "Qualcomm Commits €125 Million to Cork Operations",
-   "url": "https://businessnewsthisweek.com/business/irelands-big-tech-boom-and-housing-crisis-can-infrastructure-keep-up/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "QCOM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T12:01:31Z",
-   "news_id": 143593742,
-   "headline": "Elbit Systems Awarded Approximately $500 Million Contract by the Israel Ministry of Defense",
-   "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/contracts-list/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ESLT"
-   ],
-   "signals": [
-    {
-     "symbol": "ESLT",
-     "action": "buy",
-     "confidence": 0.91,
-     "impact": "high",
-     "rationale": "El contrato de $500 M con el Ministerio de Defensa de Israel es un catalizador concreto que incrementará los ingresos de ESLT en los próximos años.",
-     "outcome": "Ignorada: el precio ya subió 3.3% desde la señal ($790.98 → $817.11)"
-    }
-   ]
-  },
   {
    "t": "2026-12-14T12:01:27Z",
    "news_id": 143593741,
@@ -11161,6 +11068,94 @@
     "AGRO"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-14T21:02:19Z",
+   "news_id": 144016802,
+   "headline": "BofA Securities Maintains Hold Rating and Raises NXP Semiconductors Price Target",
+   "url": "https://www.moomoo.com/stock/NXPI-US?chain_id=Name1K9-3FXPhg.1lhp3k0&global_content=%7B%22promote_id%22%3A13764,%22sub_promote_id%22%3A109,%22f%22%3A%22www.moomoo.com%2Fsectors%2FMobile-Gaming-BK1208%2Fnews%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NXPI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-14T21:01:58Z",
+   "news_id": 144015704,
+   "headline": "UBS Adjusts Mastercard Price Target to $800",
+   "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-mastercard-to-800-from-750-keeps-buy-rating-ce7850dedb80f227",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UBS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-14T21:01:47Z",
+   "news_id": 144015703,
+   "headline": "Vale Screens Suppliers for Potential Links to Brazilian Gangs",
+   "url": "https://www.mining.com/press-release?id=6b2033ac3b4f208a47a105b1",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VALE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-14T21:01:38Z",
+   "news_id": 144015700,
+   "headline": "Amazon and Santander Launch Buy Now, Pay Later Partnership in Ireland",
+   "url": "https://www.pymnts.com/bnpl/2026/amazon-santander-bring-bnpl-partnership-ireland/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SAN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-14T21:01:30Z",
+   "news_id": 144015698,
+   "headline": "Novo Nordisk Presents New Clinical Data for Denecimig at ASH Annual Meeting",
+   "url": "https://www.prnewswire.com/news-releases/novos-investigational-denecimig-for-hemophilia-a-demonstrates-positive-long-term-phase-3-results-at-ash-2026-302966914.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-14T21:01:29Z",
+   "news_id": 144015697,
+   "headline": "VINCI Wins Contract for Paris-Charles de Gaulle Airport Infrastructure",
+   "url": "https://www.globenewswire.com/news-release/2026/12/14/3421037/0/en/vinci-wins-contract-to-build-key-infrastructure-at-paris-charles-de-gaulle-airport.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-14T21:01:25Z",
+   "news_id": 144015696,
+   "headline": "Roche Reports Strong Initial US Market Launch for Breast Cancer Drug Wilserdly",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/roche-sieht-starken-marktstart-fuer-brustkrebsmittel-wilserdly-1036841233",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ROP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-14T21:01:18Z",
+   "news_id": 144015694,
+   "headline": "Barclays downgrades Schneider Electric to Equal Weight",
+   "url": "https://www.finanzen.ch/analyse/schneider-electric-equal-weight-1125407",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SU"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -11976,15 +11971,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-12T16:52:17Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-12T17:07:18Z",
    "fetched": 0,
@@ -13777,11 +13763,20 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-14T21:07:14Z",
+   "fetched": 13,
+   "news": 8,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1170
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-14T20:52:16Z",
- "market_open": true,
+ "updated_at": "2026-12-14T21:07:14Z",
+ "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
  "rules": {
@@ -13793,10 +13788,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100783.31,
+  "equity": 100712.92,
   "cash": 70681.11,
   "last_equity": 100849.28761969646,
-  "buying_power": 367010.6
+  "buying_power": 366813.5
  },
  "pending": 0,
  "positions": [
@@ -13805,10 +13800,10 @@
    "crypto": false,
    "qty": 68.552131414,
    "avg_entry_price": 73.66,
-   "current_price": 72.835,
-   "market_value": 4992.994492,
-   "unrealized_pl": -56.555508,
-   "unrealized_plpc": -0.0112,
+   "current_price": 72.82,
+   "market_value": 4991.96621,
+   "unrealized_pl": -57.58379,
+   "unrealized_plpc": -0.0114,
    "opened_at": "2026-12-14T17:07:18Z"
   },
   {
@@ -13816,10 +13811,10 @@
    "crypto": false,
    "qty": 105.618797308,
    "avg_entry_price": 47.56,
-   "current_price": 46.13,
-   "market_value": 4872.19512,
-   "unrealized_pl": -151.03488,
-   "unrealized_plpc": -0.03007,
+   "current_price": 45.81,
+   "market_value": 4838.397105,
+   "unrealized_pl": -184.832895,
+   "unrealized_plpc": -0.0368,
    "opened_at": "2026-12-14T14:37:16Z"
   },
   {
@@ -13827,10 +13822,10 @@
    "crypto": false,
    "qty": 13.397397503,
    "avg_entry_price": 377.33,
-   "current_price": 373.705,
-   "market_value": 5006.674434,
-   "unrealized_pl": -48.565566,
-   "unrealized_plpc": -0.00961,
+   "current_price": 372.88,
+   "market_value": 4995.621581,
+   "unrealized_pl": -59.618419,
+   "unrealized_plpc": -0.01179,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -13838,10 +13833,10 @@
    "crypto": false,
    "qty": 19.491593212,
    "avg_entry_price": 257.53,
-   "current_price": 262.075,
-   "market_value": 5108.259291,
-   "unrealized_pl": 88.589291,
-   "unrealized_plpc": 0.01765,
+   "current_price": 261.46,
+   "market_value": 5096.271961,
+   "unrealized_pl": 76.601961,
+   "unrealized_plpc": 0.01526,
    "opened_at": "2026-12-10T19:07:18Z"
   },
   {
@@ -13849,10 +13844,10 @@
    "crypto": false,
    "qty": 19.25438964,
    "avg_entry_price": 262.55,
-   "current_price": 266.43,
-   "market_value": 5129.947032,
-   "unrealized_pl": 74.707032,
-   "unrealized_plpc": 0.01478,
+   "current_price": 266.07,
+   "market_value": 5123.015452,
+   "unrealized_pl": 67.775452,
+   "unrealized_plpc": 0.01341,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -13860,10 +13855,10 @@
    "crypto": false,
    "qty": 4.825179876,
    "avg_entry_price": 1038.34471,
-   "current_price": 1034.6,
-   "market_value": 4992.1311,
-   "unrealized_pl": -18.068899,
-   "unrealized_plpc": -0.00361,
+   "current_price": 1033.44,
+   "market_value": 4986.533891,
+   "unrealized_pl": -23.666108,
+   "unrealized_plpc": -0.00472,
    "opened_at": "2026-12-11T14:37:15Z"
   }
  ]
