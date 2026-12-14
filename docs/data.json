@@ -7555,31 +7555,13 @@
   {
    "t": "2026-12-14T06:22:20Z",
    "v": 101036.59
+  },
+  {
+   "t": "2026-12-14T06:37:18Z",
+   "v": 101036.59
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-11T23:02:42Z",
-   "news_id": 142928411,
-   "headline": "Autonomous Research Adjusts Price Target on Raymond James Financial",
-   "url": "https://www.marketscreener.com/news/autonomous-research-adjusts-price-target-on-raymond-james-financial-to-181-from-168-ce7850d8d08bf426",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RJF"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T23:02:42Z",
-   "news_id": 142928410,
-   "headline": "Casey's General Stores Announces Retirement Plan Blackout Period Due to Principal Financial Systems Outage",
-   "url": "https://www.barchart.com/story/news/9248656/major-401-k-outage-forces-american-express-mccormick-to-issue-warnings-as-principal-financial-systems-remain-down-for-10th-day",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CASY"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-11T23:02:41Z",
    "news_id": 142928409,
@@ -10947,6 +10929,28 @@
     "AIR"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-14T06:32:26Z",
+   "news_id": 143550681,
+   "headline": "Tamboran Resources Appoints New Chair",
+   "url": "https://www.marketscreener.com/news/tamboran-resources-appoints-chair-ce7850d9da81f42d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TBN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-14T06:32:24Z",
+   "news_id": 143550680,
+   "headline": "Silex Systems Enters Final Commissioning Stage at Silicon Enrichment Plant",
+   "url": "https://www.marketscreener.com/news/silex-systems-enters-final-commissioning-stage-at-silicon-enrichment-plant-shares-up-8-ce7850d9dd8ff222",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SLX"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -11642,15 +11646,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-12T02:22:17Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-12T02:37:16Z",
    "fetched": 0,
@@ -13441,10 +13436,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-14T06:37:18Z",
+   "fetched": 3,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 695
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-14T06:22:20Z",
+ "updated_at": "2026-12-14T06:37:18Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
