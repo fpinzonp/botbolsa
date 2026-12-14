@@ -7771,75 +7771,13 @@
   {
    "t": "2026-12-14T19:52:15Z",
    "v": 100912.58
+  },
+  {
+   "t": "2026-12-14T20:07:19Z",
+   "v": 100922.11
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-14T11:31:45Z",
-   "news_id": 143587410,
-   "headline": "GE Aerospace Engine Fix Fails Validation for Boeing 777X",
-   "url": "https://www.bigstocks.com/release/71036",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T11:31:45Z",
-   "news_id": 143587409,
-   "headline": "Stifel Upgrades Vertex Pharmaceuticals to Buy",
-   "url": "https://www.marketscreener.com/news/stifel-upgrades-vertex-pharmaceuticals-to-buy-from-hold-price-target-is-625-ce7850d9d08ef424",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VRTX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T11:31:40Z",
-   "news_id": 143587408,
-   "headline": "Apple Reportedly Planning Extensive 2027 Product Lineup",
-   "url": "https://www.bigstocks.com/release/70991",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AAPL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T11:31:40Z",
-   "news_id": 143587407,
-   "headline": "Moody's Upgrades Bank of Cyprus to A2",
-   "url": "https://www.euro2day.gr/news/enterprises/122/list.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MCO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T11:31:39Z",
-   "news_id": 143587406,
-   "headline": "New Analysis Quantifies Economic Impact of Starbucks College Achievement Plan",
-   "url": "https://www.moomoo.com/news/post/1007496739/a-dozen-years-of-true-value-asu-and-starbucks-college",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SBUX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T11:31:39Z",
-   "news_id": 143587405,
-   "headline": "Mondelēz International Announces Leadership Transition in Southern Africa",
-   "url": "https://africa-newsroom.com/press/source/mondelez-international",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MDLZ"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-14T11:31:33Z",
    "news_id": 143587404,
@@ -11145,6 +11083,72 @@
     "XMTR"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-14T20:02:24Z",
+   "news_id": 143951647,
+   "headline": "Wells Fargo Adjusts Eli Lilly Price Target",
+   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-eli-lilly-price-target-to-1-700-from-1-500-ce7850dedb80f52c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LLY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-14T20:02:03Z",
+   "news_id": 143951646,
+   "headline": "TD Bank Revises Canadian Provincial Growth Forecasts Higher",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/td-revidiert-prognosen-fuer-das-wachstum-der-kanadischen-provinzen-nach-oben-trotz-gegenwind-durch-ce7850deda8ffe27",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-14T20:01:49Z",
+   "news_id": 143950562,
+   "headline": "MoffettNathanson Adjusts Verizon Price Target",
+   "url": "https://www.marketscreener.com/news/moffettnathanson-adjusts-price-target-on-verizon-communications-to-48-from-50-ce7850deda89f121",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VZ"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-14T20:01:31Z",
+   "news_id": 143950561,
+   "headline": "HSBC Adjusts Price Target on Lam Research to $204 From $309",
+   "url": "https://www.moomoo.com/hans/news/post/1007522647/hsbc-adjusts-price-target-on-lam-research-to-204-from",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HSBC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-14T20:01:30Z",
+   "news_id": 143950560,
+   "headline": "Boeing Reports 777X Program Setback Following Engine Component Test Failure",
+   "url": "https://www.marketscreener.com/news/boeing-s-777x-faces-another-setback-update-ce7850deda89ff22",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-14T20:01:27Z",
+   "news_id": 143950559,
+   "headline": "Anthropic Added to NYSE MANGoS+ Index",
+   "url": "https://www.prnewswire.com/news-releases/mngu-update-anthropic-exposure-added-to-the-first-us-mangos-themed-exchange-traded-product-302966683.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ANT"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -11960,15 +11964,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-12T15:52:27Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-12T16:07:17Z",
    "fetched": 1,
@@ -13761,10 +13756,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-14T20:07:19Z",
+   "fetched": 7,
+   "news": 6,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 972
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-14T19:52:15Z",
+ "updated_at": "2026-12-14T20:07:19Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -13777,10 +13781,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100912.58,
+  "equity": 100922.11,
   "cash": 70681.11,
   "last_equity": 100849.28761969646,
-  "buying_power": 367372.54
+  "buying_power": 367399.24
  },
  "pending": 0,
  "positions": [
@@ -13789,10 +13793,10 @@
    "crypto": false,
    "qty": 68.552131414,
    "avg_entry_price": 73.66,
-   "current_price": 72.88,
-   "market_value": 4996.079337,
-   "unrealized_pl": -53.470663,
-   "unrealized_plpc": -0.01059,
+   "current_price": 72.98,
+   "market_value": 5002.934551,
+   "unrealized_pl": -46.615449,
+   "unrealized_plpc": -0.00923,
    "opened_at": "2026-12-14T17:07:18Z"
   },
   {
@@ -13800,10 +13804,10 @@
    "crypto": false,
    "qty": 105.618797308,
    "avg_entry_price": 47.56,
-   "current_price": 46.15,
-   "market_value": 4874.307496,
-   "unrealized_pl": -148.922504,
-   "unrealized_plpc": -0.02965,
+   "current_price": 46.11,
+   "market_value": 4870.082744,
+   "unrealized_pl": -153.147256,
+   "unrealized_plpc": -0.03049,
    "opened_at": "2026-12-14T14:37:16Z"
   },
   {
@@ -13811,10 +13815,10 @@
    "crypto": false,
    "qty": 13.397397503,
    "avg_entry_price": 377.33,
-   "current_price": 374.25,
-   "market_value": 5013.976015,
-   "unrealized_pl": -41.263985,
-   "unrealized_plpc": -0.00816,
+   "current_price": 374.37,
+   "market_value": 5015.583703,
+   "unrealized_pl": -39.656297,
+   "unrealized_plpc": -0.00784,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -13822,10 +13826,10 @@
    "crypto": false,
    "qty": 19.491593212,
    "avg_entry_price": 257.53,
-   "current_price": 267.34,
-   "market_value": 5210.882529,
-   "unrealized_pl": 191.212529,
-   "unrealized_plpc": 0.03809,
+   "current_price": 267.0625,
+   "market_value": 5205.473612,
+   "unrealized_pl": 185.803612,
+   "unrealized_plpc": 0.03702,
    "opened_at": "2026-12-10T19:07:18Z"
   },
   {
@@ -13833,10 +13837,10 @@
    "crypto": false,
    "qty": 19.25438964,
    "avg_entry_price": 262.55,
-   "current_price": 267.39,
-   "market_value": 5148.431246,
-   "unrealized_pl": 93.191246,
-   "unrealized_plpc": 0.01843,
+   "current_price": 267.51,
+   "market_value": 5150.741773,
+   "unrealized_pl": 95.501773,
+   "unrealized_plpc": 0.01889,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -13844,10 +13848,10 @@
    "crypto": false,
    "qty": 4.825179876,
    "avg_entry_price": 1038.34471,
-   "current_price": 1033.7,
-   "market_value": 4987.788438,
-   "unrealized_pl": -22.411561,
-   "unrealized_plpc": -0.00447,
+   "current_price": 1035.44,
+   "market_value": 4996.184251,
+   "unrealized_pl": -14.015748,
+   "unrealized_plpc": -0.0028,
    "opened_at": "2026-12-11T14:37:15Z"
   }
  ]
