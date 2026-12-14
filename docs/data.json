@@ -7779,20 +7779,13 @@
   {
    "t": "2026-12-14T20:22:17Z",
    "v": 100830.6
+  },
+  {
+   "t": "2026-12-14T20:37:15Z",
+   "v": 100842.44
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-14T11:31:33Z",
-   "news_id": 143587404,
-   "headline": "Aflac Incorporated Announces Departure of CFO Max K. Brodén",
-   "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/insurance-list/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AFL"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-14T11:31:33Z",
    "news_id": 143587403,
@@ -11153,6 +11146,17 @@
     "ANT"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-14T20:31:29Z",
+   "news_id": 143983113,
+   "headline": "Adecoagro Expands Use of Biomethane-Powered Technology at Brazilian Mill",
+   "url": "https://www.globenewswire.com/news-release/2026/12/14/3420984/0/en/how-adecoagro-is-closing-the-energy-loop-with-new-holland-technology.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AGRO"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -11968,15 +11972,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-12T16:22:21Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-12T16:37:20Z",
    "fetched": 0,
@@ -13769,10 +13764,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-14T20:37:15Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 640
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-14T20:22:17Z",
+ "updated_at": "2026-12-14T20:37:15Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -13785,10 +13789,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100830.6,
+  "equity": 100842.44,
   "cash": 70681.11,
   "last_equity": 100849.28761969646,
-  "buying_power": 367143.02
+  "buying_power": 367176.15
  },
  "pending": 0,
  "positions": [
@@ -13797,10 +13801,10 @@
    "crypto": false,
    "qty": 68.552131414,
    "avg_entry_price": 73.66,
-   "current_price": 72.91,
-   "market_value": 4998.135901,
-   "unrealized_pl": -51.414099,
-   "unrealized_plpc": -0.01018,
+   "current_price": 72.95,
+   "market_value": 5000.877987,
+   "unrealized_pl": -48.672013,
+   "unrealized_plpc": -0.00964,
    "opened_at": "2026-12-14T17:07:18Z"
   },
   {
@@ -13819,10 +13823,10 @@
    "crypto": false,
    "qty": 13.397397503,
    "avg_entry_price": 377.33,
-   "current_price": 373.94,
-   "market_value": 5009.822822,
-   "unrealized_pl": -45.417178,
-   "unrealized_plpc": -0.00898,
+   "current_price": 373.9118,
+   "market_value": 5009.445016,
+   "unrealized_pl": -45.794984,
+   "unrealized_plpc": -0.00906,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -13830,10 +13834,10 @@
    "crypto": false,
    "qty": 19.491593212,
    "avg_entry_price": 257.53,
-   "current_price": 263.63,
-   "market_value": 5138.568718,
-   "unrealized_pl": 118.898718,
-   "unrealized_plpc": 0.02369,
+   "current_price": 264.52,
+   "market_value": 5155.916236,
+   "unrealized_pl": 136.246236,
+   "unrealized_plpc": 0.02714,
    "opened_at": "2026-12-10T19:07:18Z"
   },
   {
@@ -13841,10 +13845,10 @@
    "crypto": false,
    "qty": 19.25438964,
    "avg_entry_price": 262.55,
-   "current_price": 266.78,
-   "market_value": 5136.686068,
-   "unrealized_pl": 81.446068,
-   "unrealized_plpc": 0.01611,
+   "current_price": 266.59,
+   "market_value": 5133.027734,
+   "unrealized_pl": 77.787734,
+   "unrealized_plpc": 0.01539,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -13852,10 +13856,10 @@
    "crypto": false,
    "qty": 4.825179876,
    "avg_entry_price": 1038.34471,
-   "current_price": 1035.005,
-   "market_value": 4994.085298,
-   "unrealized_pl": -16.114701,
-   "unrealized_plpc": -0.00322,
+   "current_price": 1034.13,
+   "market_value": 4989.863265,
+   "unrealized_pl": -20.336734,
+   "unrealized_plpc": -0.00406,
    "opened_at": "2026-12-11T14:37:15Z"
   }
  ]
