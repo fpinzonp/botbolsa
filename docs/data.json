@@ -7739,64 +7739,13 @@
   {
    "t": "2026-12-14T17:52:16Z",
    "v": 100899.69
+  },
+  {
+   "t": "2026-12-14T18:07:20Z",
+   "v": 100866.78
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-14T09:31:42Z",
-   "news_id": 143568616,
-   "headline": "BP Agrees to Sell North Sea Oil and Gas Business to Serica Energy",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/european-shares-edge-higher-in-cautious-trade;-puma-shares-plunge-12percent-1036839852",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T09:31:41Z",
-   "news_id": 143568615,
-   "headline": "Tuya Smart Awarded a 2026 AWS Partner Award",
-   "url": "https://www.prnewswire.com/news-releases/tuya-smart-awarded-a-2026-aws-partner-award-302966449.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TUYA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T09:31:38Z",
-   "news_id": 143568612,
-   "headline": "Manchester United Relegation Risk Updated Following Crystal Palace Defeat",
-   "url": "https://www.einpresswire.com/article/962359393/willmanunitedgetrelegated-com-tracks-manchester-united-s-38-relegation-risk-after-2-1-crystal-palace-defeat",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MANU"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T10:01:49Z",
-   "news_id": 143573010,
-   "headline": "BeOne Medicines Announces New Clinical Data at 68th ASH Annual Meeting",
-   "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ONC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T10:01:47Z",
-   "news_id": 143573009,
-   "headline": "Resignation of Frederic Vasseur as Team Principal and General Manager of Scuderia Ferrari HP",
-   "url": "https://it.marketscreener.com/notizie/ferrari-vasseur-si-e-dimesso-da-team-principal-della-scuderia-di-formula-1-ce7850d9d18ff127",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RACE"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-14T10:01:44Z",
    "news_id": 143573008,
@@ -11122,6 +11071,61 @@
     "YOU"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-14T18:02:10Z",
+   "news_id": 143830049,
+   "headline": "UBS Adjusts Price Target on Legend Biotech to $21",
+   "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-legend-biotech-to-21-from-24-keeps-neutral-rating-ce7850dedb80f223",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UBS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-14T18:01:57Z",
+   "news_id": 143829107,
+   "headline": "InterContinental Phuket Resort Awarded Three Stars in 2026 Food Made Good Standard",
+   "url": "https://www.einpresswire.com/article/962472238/intercontinental-phuket-resort-achieves-three-stars-in-the-2026-food-made-good-standard",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IHG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-14T18:01:51Z",
+   "news_id": 143829106,
+   "headline": "Arch Capital Group Ltd. Announces Retirement of Donald Watson",
+   "url": "https://www.businesswire.com/newsroom/industry/professional-services/insurance",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ACGL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-14T18:01:45Z",
+   "news_id": 143829100,
+   "headline": "Airbus Reports Share Buyback Transactions for December 7-11, 2026",
+   "url": "https://www.finanzen.at/nachrichten/aktien/eqs-adhoc-airbus-reports-share-buyback-transactions-7-11-december-2026-1036841061",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AIR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-14T18:01:44Z",
+   "news_id": 143829099,
+   "headline": "New Holland Showcases Biomethane Technology with Adecoagro",
+   "url": "https://www.globenewswire.com/news-release/2026/12/14/3420984/0/en/how-adecoagro-is-closing-the-energy-loop-with-new-holland-technology.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CNH"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -11927,15 +11931,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-12T13:52:17Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-12T14:07:21Z",
    "fetched": 142,
@@ -13728,10 +13723,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-14T18:07:20Z",
+   "fetched": 15,
+   "news": 5,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 960
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-14T17:52:16Z",
+ "updated_at": "2026-12-14T18:07:20Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -13744,10 +13748,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100899.69,
+  "equity": 100866.78,
   "cash": 65377.9,
   "last_equity": 100849.28761969646,
-  "buying_power": 360972.62
+  "buying_power": 360880.45
  },
  "pending": 0,
  "positions": [
@@ -13756,10 +13760,10 @@
    "crypto": false,
    "qty": 68.552131414,
    "avg_entry_price": 73.66,
-   "current_price": 73.58,
-   "market_value": 5044.065829,
-   "unrealized_pl": -5.484171,
-   "unrealized_plpc": -0.00109,
+   "current_price": 73.43,
+   "market_value": 5033.78301,
+   "unrealized_pl": -15.76699,
+   "unrealized_plpc": -0.00312,
    "opened_at": "2026-12-14T17:07:18Z"
   },
   {
@@ -13767,10 +13771,10 @@
    "crypto": false,
    "qty": 105.618797308,
    "avg_entry_price": 47.56,
-   "current_price": 46.5145,
-   "market_value": 4912.805547,
-   "unrealized_pl": -110.424453,
-   "unrealized_plpc": -0.02198,
+   "current_price": 46.225,
+   "market_value": 4882.228906,
+   "unrealized_pl": -141.001094,
+   "unrealized_plpc": -0.02807,
    "opened_at": "2026-12-14T14:37:16Z"
   },
   {
@@ -13778,10 +13782,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 27.645,
-   "market_value": 5277.441885,
-   "unrealized_pl": 178.491885,
-   "unrealized_plpc": 0.03501,
+   "current_price": 27.7,
+   "market_value": 5287.941408,
+   "unrealized_pl": 188.991408,
+   "unrealized_plpc": 0.03706,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
@@ -13789,10 +13793,10 @@
    "crypto": false,
    "qty": 13.397397503,
    "avg_entry_price": 377.33,
-   "current_price": 373.84,
-   "market_value": 5008.483083,
-   "unrealized_pl": -46.756917,
-   "unrealized_plpc": -0.00925,
+   "current_price": 373.68,
+   "market_value": 5006.339499,
+   "unrealized_pl": -48.900501,
+   "unrealized_plpc": -0.00967,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -13800,10 +13804,10 @@
    "crypto": false,
    "qty": 19.491593212,
    "avg_entry_price": 257.53,
-   "current_price": 264.96,
-   "market_value": 5164.492537,
-   "unrealized_pl": 144.822537,
-   "unrealized_plpc": 0.02885,
+   "current_price": 265.16,
+   "market_value": 5168.390856,
+   "unrealized_pl": 148.720856,
+   "unrealized_plpc": 0.02963,
    "opened_at": "2026-12-10T19:07:18Z"
   },
   {
@@ -13811,10 +13815,10 @@
    "crypto": false,
    "qty": 19.25438964,
    "avg_entry_price": 262.55,
-   "current_price": 266.37,
-   "market_value": 5128.791768,
-   "unrealized_pl": 73.551768,
-   "unrealized_plpc": 0.01455,
+   "current_price": 266.25,
+   "market_value": 5126.481242,
+   "unrealized_pl": 71.241242,
+   "unrealized_plpc": 0.01409,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -13822,10 +13826,10 @@
    "crypto": false,
    "qty": 4.825179876,
    "avg_entry_price": 1038.34471,
-   "current_price": 1033.27,
-   "market_value": 4985.71361,
-   "unrealized_pl": -24.486389,
-   "unrealized_plpc": -0.00489,
+   "current_price": 1032.855,
+   "market_value": 4983.711161,
+   "unrealized_pl": -26.488838,
+   "unrealized_plpc": -0.00529,
    "opened_at": "2026-12-11T14:37:15Z"
   }
  ]
