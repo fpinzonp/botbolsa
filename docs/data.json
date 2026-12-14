@@ -7691,31 +7691,13 @@
   {
    "t": "2026-12-14T14:52:17Z",
    "v": 100087.58
+  },
+  {
+   "t": "2026-12-14T15:07:25Z",
+   "v": 100196.03
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-13T15:31:30Z",
-   "news_id": 143383053,
-   "headline": "HDFC Bank Customers Report Panic Following Midnight SMS Glitch",
-   "url": "https://htsyndication.com/herald-goa/article/midnight-sms-glitch-sparks-panic-among-hdfc-bank-customers-over-old-transaction-alerts/107002697",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HDB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-13T19:02:14Z",
-   "news_id": 143433276,
-   "headline": "JP Morgan Maintains Underweight Rating on ZIM Integrated Shipping and Lowers Price Target",
-   "url": "https://www.moomoo.com/stock/ZIM-US?chain_id=Name1K9-3FXPhg.1lhsr50&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FNTR-CA%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ZIM"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-13T19:01:31Z",
    "news_id": 143433035,
@@ -11083,6 +11065,28 @@
     "HNI"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-14T15:01:36Z",
+   "news_id": 143678000,
+   "headline": "Shell plc Announces Share Buyback Transactions",
+   "url": "https://www.globenewswire.com/news-release/2026/12/14/3420603/0/en/transaction-in-own-shares.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHEL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-14T15:01:35Z",
+   "news_id": 143677999,
+   "headline": "HSBC Holdings plc Repurchases 800,000 Shares",
+   "url": "https://www.moomoo.com/news/flash/1007510385/hsbc-bought-back-800000-shares-for-gbp-10-1-mln",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HSBC"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -11868,15 +11872,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-12T10:52:24Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-12T11:07:15Z",
    "fetched": 0,
@@ -13669,10 +13664,19 @@
    "orders": 1,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-14T15:07:25Z",
+   "fetched": 2,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 681
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-14T14:52:17Z",
+ "updated_at": "2026-12-14T15:07:25Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -13685,10 +13689,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100087.58,
+  "equity": 100196.03,
   "cash": 64613.53,
   "last_equity": 100849.28761969646,
-  "buying_power": 357781.45
+  "buying_power": 358085.12
  },
  "pending": 0,
  "positions": [
@@ -13697,10 +13701,10 @@
    "crypto": false,
    "qty": 105.618797308,
    "avg_entry_price": 47.56,
-   "current_price": 48.17,
-   "market_value": 5087.657466,
-   "unrealized_pl": 64.427466,
-   "unrealized_plpc": 0.01283,
+   "current_price": 47.935,
+   "market_value": 5062.837049,
+   "unrealized_pl": 39.607049,
+   "unrealized_plpc": 0.00788,
    "opened_at": "2026-12-14T14:37:16Z"
   },
   {
@@ -13708,10 +13712,10 @@
    "crypto": false,
    "qty": 190.90041183,
    "avg_entry_price": 26.71,
-   "current_price": 26.9136,
-   "market_value": 5137.817324,
-   "unrealized_pl": 38.867324,
-   "unrealized_plpc": 0.00762,
+   "current_price": 27.055,
+   "market_value": 5164.810642,
+   "unrealized_pl": 65.860642,
+   "unrealized_plpc": 0.01292,
    "opened_at": "2026-12-09T19:07:19Z"
   },
   {
@@ -13719,10 +13723,10 @@
    "crypto": false,
    "qty": 13.397397503,
    "avg_entry_price": 377.33,
-   "current_price": 372.315,
-   "market_value": 4988.052051,
-   "unrealized_pl": -67.187949,
-   "unrealized_plpc": -0.01329,
+   "current_price": 373.745,
+   "market_value": 5007.21033,
+   "unrealized_pl": -48.02967,
+   "unrealized_plpc": -0.0095,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -13730,10 +13734,10 @@
    "crypto": false,
    "qty": 19.491593212,
    "avg_entry_price": 257.53,
-   "current_price": 259.89,
-   "market_value": 5065.67016,
-   "unrealized_pl": 46.00016,
-   "unrealized_plpc": 0.00916,
+   "current_price": 258.8,
+   "market_value": 5044.424323,
+   "unrealized_pl": 24.754323,
+   "unrealized_plpc": 0.00493,
    "opened_at": "2026-12-10T19:07:18Z"
   },
   {
@@ -13741,10 +13745,10 @@
    "crypto": false,
    "qty": 19.25438964,
    "avg_entry_price": 262.55,
-   "current_price": 264.3199,
-   "market_value": 5089.318344,
-   "unrealized_pl": 34.078344,
-   "unrealized_plpc": 0.00674,
+   "current_price": 264.6,
+   "market_value": 5094.711499,
+   "unrealized_pl": 39.471499,
+   "unrealized_plpc": 0.00781,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -13752,10 +13756,10 @@
    "crypto": false,
    "qty": 516.793209876,
    "avg_entry_price": 9.72,
-   "current_price": 9.89,
-   "market_value": 5111.084846,
-   "unrealized_pl": 87.854846,
-   "unrealized_plpc": 0.01749,
+   "current_price": 10.09,
+   "market_value": 5214.443488,
+   "unrealized_pl": 191.213488,
+   "unrealized_plpc": 0.03807,
    "opened_at": "2026-12-14T14:37:16Z"
   },
   {
@@ -13763,10 +13767,10 @@
    "crypto": false,
    "qty": 4.825179876,
    "avg_entry_price": 1038.34471,
-   "current_price": 1035.08,
-   "market_value": 4994.447186,
-   "unrealized_pl": -15.752813,
-   "unrealized_plpc": -0.00314,
+   "current_price": 1035.0,
+   "market_value": 4994.061172,
+   "unrealized_pl": -16.138827,
+   "unrealized_plpc": -0.00322,
    "opened_at": "2026-12-11T14:37:15Z"
   }
  ]
