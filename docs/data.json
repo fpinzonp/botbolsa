@@ -7803,42 +7803,13 @@
   {
    "t": "2026-12-14T21:52:24Z",
    "v": 100712.92
+  },
+  {
+   "t": "2026-12-14T22:07:19Z",
+   "v": 100712.92
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-14T12:32:33Z",
-   "news_id": 143600658,
-   "headline": "UK Regulator Blocks Nexfibre's Proposed Acquisition of Substantial Group",
-   "url": "https://www.marketscreener.com/news/nexfibre-s-proposed-acquisition-of-substantial-group-blocked-by-uk-regulator-ce7850d9d08df02c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LBTYA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T12:32:32Z",
-   "news_id": 143600657,
-   "headline": "BMO Capital Upgrades Celanese to Outperform",
-   "url": "https://www.marketscreener.com/news/bmo-capital-upgrades-celanese-to-outperform-from-market-perform-price-target-is-60-ce7850ded98bf123",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T12:32:29Z",
-   "news_id": 143600656,
-   "headline": "BofA Securities Adjusts Price Target on Liquidia to $71 From $54",
-   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-liquidia-to-71-from-54-maintains-neutral-rating-ce7850d9d08ef426",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LQDA"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-14T12:32:28Z",
    "news_id": 143600655,
@@ -11177,6 +11148,39 @@
      "outcome": "En cola: mercado cerrado"
     }
    ]
+  },
+  {
+   "t": "2026-12-14T22:02:37Z",
+   "news_id": 144083509,
+   "headline": "Empyrean Energy Lowers Convertible Note Interest Rate and Plans GBP1 Million Repayment",
+   "url": "https://www.marketscreener.com/news/empyrean-energy-lowers-convertible-note-interest-rate-plans-to-repay-gbp1-million-ce7850ded98ff422",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EME"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-14T22:02:33Z",
+   "news_id": 144083508,
+   "headline": "Alien Metals Halts Trading on London Bourse Amid Equity Capital Raise",
+   "url": "https://www.marketscreener.com/news/alien-metals-halts-trading-on-london-bourse-amid-equity-capital-raise-ce7850d9d181f221",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UFO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-14T22:02:13Z",
+   "news_id": 144083507,
+   "headline": "Barclays Downgrades Aston Martin Lagonda Global to Equalweight",
+   "url": "https://www.marketscreener.com/news/barclays-downgrades-aston-martin-lagonda-global-to-equalweight-cuts-pt-ce7850ded88ff625",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BCS"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -11992,15 +11996,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-12T17:52:14Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-12T18:07:17Z",
    "fetched": 1,
@@ -13793,10 +13788,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-14T22:07:19Z",
+   "fetched": 6,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 762
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-14T21:52:24Z",
+ "updated_at": "2026-12-14T22:07:19Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
