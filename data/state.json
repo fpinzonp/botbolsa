@@ -1,14 +1,6 @@
 {
- "news_cursor": "2026-12-14T11:35:28Z",
+ "news_cursor": "2026-12-14T12:02:14Z",
  "seen_ids": [
-  142176133,
-  142176132,
-  142176131,
-  142176130,
-  142176129,
-  142175625,
-  142175624,
-  142175623,
   142175622,
   142175621,
   142175620,
@@ -2000,7 +1992,15 @@
   143587398,
   143587397,
   143587396,
-  143587395
+  143587395,
+  143593963,
+  143593962,
+  143593961,
+  143593744,
+  143593743,
+  143593742,
+  143593741,
+  143593740
  ],
  "opened_at": {
   "ABBV": "2026-12-08T14:37:25Z",
@@ -2142,6 +2142,38 @@
    },
    "t": "2026-12-14T11:37:16Z",
    "ref_price": 290.695
+  },
+  {
+   "news_id": 143593742,
+   "symbol": "ESLT",
+   "action": "buy",
+   "confidence": 0.91,
+   "impact": "high",
+   "rationale": "El contrato de $500 M con el Ministerio de Defensa de Israel es un catalizador concreto que incrementará los ingresos de ESLT en los próximos años.",
+   "asset": {
+    "id": "1b0cfd63-32bc-4e81-931d-bf3c1b9ebd48",
+    "class": "us_equity",
+    "exchange": "NASDAQ",
+    "symbol": "ESLT",
+    "name": "Elbit Systems Ltd. Ordinary Shares",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-14T12:07:19Z",
+   "ref_price": 790.975
   }
  ]
 }

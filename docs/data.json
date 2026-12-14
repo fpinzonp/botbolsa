@@ -7643,31 +7643,13 @@
   {
    "t": "2026-12-14T11:52:18Z",
    "v": 101266.53
+  },
+  {
+   "t": "2026-12-14T12:07:19Z",
+   "v": 100699.56
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-12T08:03:38Z",
-   "news_id": 143039823,
-   "headline": "GAM Holding AG Announces Board of Directors Changes",
-   "url": "https://www.globenewswire.com/news-release/2026/12/11/3420206/0/en/gam-holding-ag-streamlines-its-board-of-directors.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GAM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-12T08:03:33Z",
-   "news_id": 143039816,
-   "headline": "Abitare In S.p.A. Reports Full Year Earnings Results for the Period Ended September 30, 2026",
-   "url": "https://www.marketscreener.com/news/companies/positive/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ABT"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-12T08:03:32Z",
    "news_id": 143039815,
@@ -11044,6 +11026,37 @@
     "QCOM"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-14T12:01:31Z",
+   "news_id": 143593742,
+   "headline": "Elbit Systems Awarded Approximately $500 Million Contract by the Israel Ministry of Defense",
+   "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/contracts-list/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ESLT"
+   ],
+   "signals": [
+    {
+     "symbol": "ESLT",
+     "action": "buy",
+     "confidence": 0.91,
+     "impact": "high",
+     "rationale": "El contrato de $500 M con el Ministerio de Defensa de Israel es un catalizador concreto que incrementará los ingresos de ESLT en los próximos años.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-14T12:01:27Z",
+   "news_id": 143593741,
+   "headline": "BofA Adjusts Price Target on Teva Pharmaceutical Industries to $49 From $48",
+   "url": "https://www.moomoo.com/news/post/1007514555/bofa-adjusts-price-target-on-teva-pharmaceutical-industries-to-49",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TEVA"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -11739,15 +11752,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-12T07:52:17Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-12T08:07:16Z",
    "fetched": 98,
@@ -13538,10 +13542,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-14T12:07:19Z",
+   "fetched": 8,
+   "news": 2,
+   "signals": 1,
+   "orders": 0,
+   "errors": [],
+   "tokens": 859
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-14T11:52:18Z",
+ "updated_at": "2026-12-14T12:07:19Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -13554,22 +13567,22 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101266.53,
+  "equity": 100699.56,
   "cash": 49695.84,
   "last_equity": 100849.28761969646,
-  "buying_power": 343181.28
+  "buying_power": 341593.77
  },
- "pending": 4,
+ "pending": 5,
  "positions": [
   {
    "symbol": "ABBV",
    "crypto": false,
    "qty": 17.63073196,
    "avg_entry_price": 288.95,
-   "current_price": 292.0,
-   "market_value": 5148.173732,
-   "unrealized_pl": 53.773732,
-   "unrealized_plpc": 0.01056,
+   "current_price": 290.96,
+   "market_value": 5129.837771,
+   "unrealized_pl": 35.437771,
+   "unrealized_plpc": 0.00696,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -13588,10 +13601,10 @@
    "crypto": false,
    "qty": 81.339340305,
    "avg_entry_price": 62.15,
-   "current_price": 60.4,
-   "market_value": 4912.896154,
-   "unrealized_pl": -142.343846,
-   "unrealized_plpc": -0.02816,
+   "current_price": 54.54,
+   "market_value": 4436.24762,
+   "unrealized_pl": -618.99238,
+   "unrealized_plpc": -0.12245,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
@@ -13610,10 +13623,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 21.32,
-   "market_value": 4925.741859,
-   "unrealized_pl": -168.658141,
-   "unrealized_plpc": -0.03311,
+   "current_price": 21.4175,
+   "market_value": 4948.268118,
+   "unrealized_pl": -146.131882,
+   "unrealized_plpc": -0.02868,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -13621,10 +13634,10 @@
    "crypto": false,
    "qty": 6.919498546,
    "avg_entry_price": 736.238322,
-   "current_price": 826.5,
-   "market_value": 5718.965548,
-   "unrealized_pl": 624.565549,
-   "unrealized_plpc": 0.1226,
+   "current_price": 812.8417,
+   "market_value": 5624.456961,
+   "unrealized_pl": 530.056962,
+   "unrealized_plpc": 0.10405,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
