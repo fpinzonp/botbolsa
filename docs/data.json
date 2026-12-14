@@ -7611,64 +7611,13 @@
   {
    "t": "2026-12-14T09:52:17Z",
    "v": 101217.98
+  },
+  {
+   "t": "2026-12-14T10:07:24Z",
+   "v": 101372.5
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-11T23:01:58Z",
-   "news_id": 142926833,
-   "headline": "Piper Sandler Downgrades Netflix to Hold",
-   "url": "https://www.moomoo.com/news/post/1007364601/piper-sandler-downgrades-netflix-nflxus-to-hold-rating-cuts-target",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PIPR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T23:01:58Z",
-   "news_id": 142926832,
-   "headline": "Elastic Executives Report Insider Stock Sales",
-   "url": "https://www.moomoo.com/news/post/1007359421/elastic-insider-sold-shares-worth-1255803-according-to-a-recent",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ESTC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T23:01:58Z",
-   "news_id": 142926831,
-   "headline": "Avista Corp. Added to Tortoise Electrification Infrastructure Index",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70369553-tortoise-capital-announces-index-updates-for-fourth-quarter-2026-and-name-ticker-and-methodology-changes-for-the-tortoise-decarbonization-infrastruct-200.htm",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AVA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T23:01:55Z",
-   "news_id": 142926830,
-   "headline": "Broadstone Net Lease Declares Quarterly Dividend",
-   "url": "https://www.moomoo.com/hans/news/post/1007420412/recent-dividend-declarations",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BNL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-11T23:01:55Z",
-   "news_id": 142926829,
-   "headline": "HC Wainwright & Co. Lowers Price Target for Cogent Biosciences",
-   "url": "https://www.moomoo.com/hans/news/post/1007378412/cogent-biosciences-price-target-cut-to-47-00-share-from",
-   "source": "fiscal.ai",
-   "symbols": [
-    "COGT"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-11T23:01:54Z",
    "news_id": 142926828,
@@ -10994,6 +10943,61 @@
     "MANU"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-14T10:01:49Z",
+   "news_id": 143573010,
+   "headline": "BeOne Medicines Announces New Clinical Data at 68th ASH Annual Meeting",
+   "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ONC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-14T10:01:47Z",
+   "news_id": 143573009,
+   "headline": "Resignation of Frederic Vasseur as Team Principal and General Manager of Scuderia Ferrari HP",
+   "url": "https://it.marketscreener.com/notizie/ferrari-vasseur-si-e-dimesso-da-team-principal-della-scuderia-di-formula-1-ce7850d9d18ff127",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RACE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-14T10:01:44Z",
+   "news_id": 143573008,
+   "headline": "Deutsche Bank analysts issue research updates on Buzzi, Micron, and Nestlé",
+   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-buzzi-db-abbassa-rating-a-hold-202612140948020246",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-14T10:01:35Z",
+   "news_id": 143573007,
+   "headline": "SK hynix Wins Outstanding Asia Pacific Semiconductor Company Award at GSA Awards 2026",
+   "url": "https://vir.com.vn/sk-hynix-wins-gsa-semiconductor-award-for-second-year-167179.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SKHY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-14T10:01:28Z",
+   "news_id": 143573004,
+   "headline": "Deutsche Bank Research upgrades L'Oréal to 'Hold' and raises price target",
+   "url": "https://www.finanzen.ch/analyse/lor%C3%A9al-hold-1125343",
+   "source": "fiscal.ai",
+   "symbols": [
+    "OR"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -11689,15 +11693,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-12T05:52:14Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-12T06:07:12Z",
    "fetched": 0,
@@ -13488,10 +13483,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-14T10:07:24Z",
+   "fetched": 10,
+   "news": 5,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1038
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-14T09:52:17Z",
+ "updated_at": "2026-12-14T10:07:24Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -13504,10 +13508,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101217.98,
+  "equity": 101372.5,
   "cash": 49695.84,
   "last_equity": 100849.28761969646,
-  "buying_power": 343045.34
+  "buying_power": 343478.0
  },
  "pending": 2,
  "positions": [
@@ -13560,10 +13564,10 @@
    "crypto": false,
    "qty": 231.038548752,
    "avg_entry_price": 22.05,
-   "current_price": 21.35,
-   "market_value": 4932.673016,
-   "unrealized_pl": -161.726984,
-   "unrealized_plpc": -0.03175,
+   "current_price": 21.33,
+   "market_value": 4928.052245,
+   "unrealized_pl": -166.347755,
+   "unrealized_plpc": -0.03265,
    "opened_at": "2026-12-08T14:37:25Z"
   },
   {
@@ -13582,10 +13586,10 @@
    "crypto": false,
    "qty": 13.397397503,
    "avg_entry_price": 377.33,
-   "current_price": 372.24,
-   "market_value": 4987.047247,
-   "unrealized_pl": -68.192753,
-   "unrealized_plpc": -0.01349,
+   "current_price": 384.1186,
+   "market_value": 5146.189572,
+   "unrealized_pl": 90.949572,
+   "unrealized_plpc": 0.01799,
    "opened_at": "2026-12-10T14:37:15Z"
   },
   {
