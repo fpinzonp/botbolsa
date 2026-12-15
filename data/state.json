@@ -1,17 +1,6 @@
 {
- "news_cursor": "2026-12-15T11:33:59Z",
+ "news_cursor": "2026-12-15T12:02:42Z",
  "seen_ids": [
-  143208067,
-  143208066,
-  143208065,
-  143208064,
-  143208063,
-  143208062,
-  143208061,
-  143208060,
-  143208059,
-  143208058,
-  143208057,
   143208056,
   143208055,
   143232961,
@@ -2000,7 +1989,18 @@
   144320745,
   144320744,
   144320743,
-  144320742
+  144320742,
+  144333202,
+  144333201,
+  144333200,
+  144333199,
+  144333198,
+  144333197,
+  144332790,
+  144332789,
+  144332788,
+  144332787,
+  144332786
  ],
  "opened_at": {
   "LHX": "2026-12-10T14:37:15Z",
@@ -2140,6 +2140,38 @@
    },
    "t": "2026-12-15T09:37:19Z",
    "ref_price": 85.37
+  },
+  {
+   "news_id": 144333199,
+   "symbol": "ZIM",
+   "action": "buy",
+   "confidence": 0.78,
+   "impact": "medium",
+   "rationale": "La propuesta mejorada de adquisición de ZIM por parte de FIMI y Hapag‑Lloyd es un catalizador concreto que podría impulsar el precio si se aprueba, aunque aún depende de la decisión del gobierno israelí.",
+   "asset": {
+    "id": "2315d972-1110-454f-bc7f-82b36f3861d2",
+    "class": "us_equity",
+    "exchange": "NYSE",
+    "symbol": "ZIM",
+    "name": "ZIM Integrated Shipping Services Ltd.",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-15T12:07:27Z",
+   "ref_price": 31.92
   }
  ]
 }

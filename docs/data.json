@@ -8027,42 +8027,13 @@
   {
    "t": "2026-12-15T11:52:19Z",
    "v": 100822.55
+  },
+  {
+   "t": "2026-12-15T12:07:27Z",
+   "v": 100813.64
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-14T17:31:47Z",
-   "news_id": 143801196,
-   "headline": "Director Share Purchase Notification: Sir James Fuller",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/fuller-smith-&-turner-plc-director-pdmr-shareholding-1036841030",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FSTA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T17:31:47Z",
-   "news_id": 143801195,
-   "headline": "Cadeler Secures Vessel Reservation Agreement for Berwick Bank B Offshore Wind Farm",
-   "url": "https://www.businesswire.com/newsroom/industry/energy/utilities",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CDLR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T17:31:40Z",
-   "news_id": 143801191,
-   "headline": "Wells Fargo Maintains Neutral Rating on Shell",
-   "url": "https://www.moomoo.com/ja/news/post/1007522271/wells-fargo-maintains-shell-shelus-with-hold-rating-maintains-target",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SHEL"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-14T17:31:40Z",
    "news_id": 143801190,
@@ -11419,6 +11390,48 @@
     "GE"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-15T12:02:05Z",
+   "news_id": 144333199,
+   "headline": "FIMI and Hapag-Lloyd Submit Improved Acquisition Proposal for ZIM",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F44_210ba621-1f1d-4eb6-8cee-4e46b2c8faa4",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ZIM"
+   ],
+   "signals": [
+    {
+     "symbol": "ZIM",
+     "action": "buy",
+     "confidence": 0.78,
+     "impact": "medium",
+     "rationale": "La propuesta mejorada de adquisición de ZIM por parte de FIMI y Hapag‑Lloyd es un catalizador concreto que podría impulsar el precio si se aprueba, aunque aún depende de la decisión del gobierno israelí.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-15T12:01:53Z",
+   "news_id": 144332789,
+   "headline": "Arete Research Downgrades Alibaba to Neutral",
+   "url": "https://www.marketscreener.com/news/arete-downgrades-alibaba-group-to-neutral-from-buy-price-target-96-ce7850ded08df523",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BABA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T12:01:33Z",
+   "news_id": 144332786,
+   "headline": "Nokia and BT Expand Strategic Partnership Through 2034",
+   "url": "https://www.investegate.co.uk/announcement/gnw/nokia-oyj--0haf/bt-and-nokia-expand-strategic-partnership-to-/9925167",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NOK"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -12234,15 +12247,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-13T10:07:25Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-13T10:22:16Z",
    "fetched": 0,
@@ -14035,10 +14039,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-15T12:07:27Z",
+   "fetched": 11,
+   "news": 3,
+   "signals": 1,
+   "orders": 0,
+   "errors": [],
+   "tokens": 903
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-15T11:52:19Z",
+ "updated_at": "2026-12-15T12:07:27Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -14051,22 +14064,22 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100822.55,
+  "equity": 100813.64,
   "cash": 70680.25,
   "last_equity": 100717.02613421564,
-  "buying_power": 367119.44
+  "buying_power": 367094.48
  },
- "pending": 4,
+ "pending": 5,
  "positions": [
   {
    "symbol": "ALC",
    "crypto": false,
    "qty": 68.552131414,
    "avg_entry_price": 73.66,
-   "current_price": 73.83,
-   "market_value": 5061.203862,
-   "unrealized_pl": 11.653862,
-   "unrealized_plpc": 0.00231,
+   "current_price": 73.7,
+   "market_value": 5052.292085,
+   "unrealized_pl": 2.742085,
+   "unrealized_plpc": 0.00054,
    "opened_at": "2026-12-14T17:07:18Z"
   },
   {
