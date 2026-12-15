@@ -8187,42 +8187,13 @@
   {
    "t": "2026-12-15T21:52:19Z",
    "v": 100130.49
+  },
+  {
+   "t": "2026-12-15T22:07:17Z",
+   "v": 100130.49
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-15T12:32:39Z",
-   "news_id": 144345686,
-   "headline": "PENN Entertainment Reports Positive Performance Trends and Strategic Updates",
-   "url": "https://cdcgaming.com/gaming-companies-remain-optimistic-at-boston-conference/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PENN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T12:32:38Z",
-   "news_id": 144345685,
-   "headline": "Pebblebrook Hotel Trust Declares Dividends for Fourth Quarter 2026",
-   "url": "https://www.businesswire.com/newsroom/industry/construction-property/reit",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PEB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T12:32:37Z",
-   "news_id": 144345684,
-   "headline": "Anthropic Agrees to Support TeraWulf Financing for Kentucky Data Center",
-   "url": "https://www.moomoo.com/hans/news/post/1007640740/zhitong-hk-stock-analysis-overseas-giants-inject-liquidity-into-the",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WULF"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-15T12:32:36Z",
    "news_id": 144345683,
@@ -11516,6 +11487,39 @@
     "INTC"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-15T22:01:44Z",
+   "news_id": 145127721,
+   "headline": "National Grid Releases Report on Strategic Interregional Transmission Benefits",
+   "url": "https://goldenislesceo.com/news/2026/12/new-study-building-transmission-along-highways-could-cut-costs-26/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NGG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T22:01:38Z",
+   "news_id": 145127718,
+   "headline": "RBC Capital Markets Maintains Sector Perform Rating on GSK",
+   "url": "https://www.finanzen.at/analyse/gsk-sector-perform-1125447",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GSK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T22:01:33Z",
+   "news_id": 145127717,
+   "headline": "HSBC Holdings plc Increases Stake in Mobico Group",
+   "url": "https://www.investegate.co.uk/announcement/rns/hsbc-holdings--hsba/holding-s-in-company/9927442",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HSBC"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -12431,15 +12435,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-13T20:07:24Z",
-   "fetched": 26,
-   "news": 9,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 1276
-  },
   {
    "t": "2026-12-13T20:22:18Z",
    "fetched": 0,
@@ -14232,10 +14227,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-15T22:07:17Z",
+   "fetched": 5,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 789
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-15T21:52:19Z",
+ "updated_at": "2026-12-15T22:07:17Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
