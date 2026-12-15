@@ -2,7 +2,7 @@
 
 Cada 15 minutos, GitHub Actions ejecuta el bot en la nube (no necesita tu PC):
 
-1. **Salidas por riesgo:** cierra posiciones con stop loss (-5 %), toma de ganancia (+10 %) o más de 5 días abiertas.
+1. **Salidas por riesgo:** cierra posiciones con stop loss (-4 %), toma de ganancia (+10 %) o más de 5 días abiertas.
 2. **Noticias:** descarga las noticias nuevas de acciones y cripto desde Alpaca (fuente: Benzinga).
 3. **Análisis:** un modelo de lenguaje (por defecto `gpt-oss-120b` en el plan gratis de Groq; opcionalmente Claude) lee las noticias y devuelve señales `buy`/`sell` con confianza, impacto y justificación.
 4. **Órdenes:** compra el 5 % del portafolio si la confianza es ≥ 75 % y el impacto no es bajo; vende si hay una noticia negativa sobre algo que ya tienes. Solo opera en largo (nunca en corto).
@@ -63,7 +63,7 @@ En **Settings → Secrets and variables → Actions → Variables**:
 | `MIN_CONFIDENCE` | `0.75` | Confianza mínima del modelo para operar |
 | `POSITION_PCT` | `0.05` | Porcentaje del portafolio por operación |
 | `MAX_POSITIONS` | `10` | Máximo de posiciones abiertas |
-| `STOP_LOSS_PCT` | `0.05` | Cierra si la posición pierde un 5 % |
+| `STOP_LOSS_PCT` | `0.04` | Cierra si la posición pierde un 4 % |
 | `TAKE_PROFIT_PCT` | `0.10` | Cierra si la posición gana un 10 % |
 | `MAX_HOLD_DAYS` | `5` | Cierra posiciones con más días abiertas |
 | `PENDING_MAX_HOURS` | `16` | Horas que una señal de acciones espera en cola con el mercado cerrado (`0` desactiva la cola) |
@@ -93,7 +93,7 @@ Para correrlo una vez en local, exporta las tres llaves como variables de entorn
 ## Limitaciones conocidas
 
 - El cron de GitHub no es exacto: en horas de mucha carga puede retrasarse entre 5 y 15 minutos. Para reaccionar en segundos a una noticia haría falta un servidor siempre encendido.
-- El stop loss y la toma de ganancia se revisan en cada ejecución, no en tiempo real, así que una pérdida puede pasar del -5 % entre dos revisiones.
+- El stop loss y la toma de ganancia se revisan en cada ejecución, no en tiempo real, así que una pérdida puede pasar del -4 % entre dos revisiones.
 - Algunas cuentas de Alpaca (según el país) no tienen cripto habilitado. Si es tu caso, las órdenes fallan y el error aparece en el dashboard. Pon `TRADE_CRYPTO=false`.
 - Esto es un experimento. Que gane en paper trading no garantiza nada con dinero real: en paper no hay deslizamiento real ni problemas de liquidez.
 

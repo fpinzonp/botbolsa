@@ -62,7 +62,7 @@ def load() -> Settings:
         min_confidence=_float("MIN_CONFIDENCE", 0.75),
         position_pct=_float("POSITION_PCT", 0.05),
         max_positions=int(_float("MAX_POSITIONS", 10)),
-        stop_loss_pct=_float("STOP_LOSS_PCT", 0.05),
+        stop_loss_pct=_float("STOP_LOSS_PCT", 0.04),
         take_profit_pct=_float("TAKE_PROFIT_PCT", 0.10),
         max_hold_days=_float("MAX_HOLD_DAYS", 5),
         pending_max_hours=_float("PENDING_MAX_HOURS", 16),

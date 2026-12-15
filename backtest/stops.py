@@ -37,7 +37,7 @@ STEP_DAYS = 5          # una compra simulada cada 5 días hábiles por acción
 # (nombre, horizonte en días hábiles, tipo, parámetros)
 RULES = [
     ("Sin stop", 5, "none", {}),
-    ("Bot actual: stop −5 % / ganancia +10 %", 5, "fixed", {"sl": 0.05, "tp": 0.10}),
+    ("Bot actual: stop −4 % / ganancia +10 %", 5, "fixed", {"sl": 0.04, "tp": 0.10}),
     ("Sin stop", 252, "none", {}),
     ("Stop −5 %", 252, "fixed", {"sl": 0.05}),
     ("Stop −15 %", 252, "fixed", {"sl": 0.15}),
