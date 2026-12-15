@@ -7963,194 +7963,13 @@
   {
    "t": "2026-12-15T07:52:15Z",
    "v": 100744.44
+  },
+  {
+   "t": "2026-12-15T08:07:16Z",
+   "v": 100769.8
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-14T14:33:16Z",
-   "news_id": 143656868,
-   "headline": "Apollo Global Management's Athene Subsidiary Discloses Cyber Incident",
-   "url": "https://www.marketscreener.com/news/apollo-global-s-athene-discloses-cyber-incident-says-operations-not-materially-affected-ce7850ded88df223",
-   "source": "fiscal.ai",
-   "symbols": [
-    "APO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:33:13Z",
-   "news_id": 143656867,
-   "headline": "JPMorgan Adjusts Price Target on CBRE Group to $190 From $186",
-   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-cbre-group-to-190-from-186-ce7850ded889f126",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CBRE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:33:12Z",
-   "news_id": 143656866,
-   "headline": "Goldman Sachs Adjusts J.B. Hunt Transport Services Price Target to $248 From $252",
-   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-j-b-hunt-transport-services-price-target-to-248-from-252-ce7850ded889f72d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JBHT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:33:11Z",
-   "news_id": 143656865,
-   "headline": "Bausch Health Considers Sale of European Pharmaceutical Portfolio",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/bausch-health-prueft-verkauf-des-europaeischen-arzneimittelportfolios-fuer-bis-zu-1-5-mrd-usd-ce7850ded98bf125",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BHC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:33:09Z",
-   "news_id": 143656864,
-   "headline": "Arrowhead Pharmaceuticals to Sell FDA Priority Review Voucher for $210 Million",
-   "url": "https://www.marketscreener.com/news/arrowhead-pharmaceuticals-to-sell-fda-priority-review-voucher-for-210-million-ce7850ded88df623",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ARWR"
-   ],
-   "signals": [
-    {
-     "symbol": "ARWR",
-     "action": "buy",
-     "confidence": 0.75,
-     "impact": "medium",
-     "rationale": "La venta del voucher de revisión FDA por $210 M genera una inyección de efectivo significativa y elimina incertidumbre sobre el activo, lo que suele impulsar el precio a corto plazo.",
-     "outcome": "Compra $5,023 · enviada"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-14T14:33:08Z",
-   "news_id": 143656863,
-   "headline": "HEICO's Electronic Technologies Unit Acquires Parker Medical",
-   "url": "https://www.marketscreener.com/news/heico-s-electronic-technologies-unit-acquires-parker-medical-ce7850ded880f521",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HEI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:33:08Z",
-   "news_id": 143656862,
-   "headline": "Oppenheimer Adjusts Karman Price Target to $50 From $40, Maintains Outperform Rating",
-   "url": "https://www.marketscreener.com/news/oppenheimer-adjusts-karman-price-target-to-50-from-40-maintains-outperform-rating-ce7850ded88cf42c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KRMN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:33:07Z",
-   "news_id": 143656861,
-   "headline": "Citigroup Adjusts Ingersoll Rand Price Target to $103 From $109",
-   "url": "https://www.marketscreener.com/news/citigroup-adjusts-ingersoll-rand-price-target-to-103-from-109-ce7850ded889f122",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:33:06Z",
-   "news_id": 143656860,
-   "headline": "Citigroup Adjusts Parker-Hannifin Price Target",
-   "url": "https://www.marketscreener.com/news/citigroup-adjusts-parker-hannifin-price-target-to-1-205-from-1-234-ce7850ded88df325",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:33:01Z",
-   "news_id": 143656858,
-   "headline": "Wells Fargo Adjusts Price Target on Yum! Brands to $185 From $175",
-   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-yum-brands-to-185-from-175-ce7850ded889fe24",
-   "source": "fiscal.ai",
-   "symbols": [
-    "YUM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:33:01Z",
-   "news_id": 143656857,
-   "headline": "FedEx Signs Memorandum of Understanding with Vietnam Airlines",
-   "url": "https://cxp.asia/2026/12/14/fedex-and-vietnam-airlines-sign-mou-to-explore-logistics-and-cargo-collaboration/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FDX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:32:59Z",
-   "news_id": 143656133,
-   "headline": "AGCO Highlights Fendt IDEAL Combine Performance on 2026 Harvest Tour",
-   "url": "https://www.prnewswire.com/news-releases/fendt-ideal-combine-puts-more-grain-in-the-tank-in-farmers-own-fields-on-2026-fendt-harvest-tour-302962473.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AGCO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:32:59Z",
-   "news_id": 143656132,
-   "headline": "Truist Securities Raises Price Target on AGCO Corporation",
-   "url": "https://www.marketscreener.com/news/truist-raises-price-target-on-agco-to-144-from-136-keeps-buy-rating-ce7850ded889fe27",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AGCO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:32:56Z",
-   "news_id": 143656131,
-   "headline": "Wells Fargo Adjusts Price Target on Domino's Pizza to $360 From $320",
-   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-domino-s-pizza-to-360-from-320-ce7850ded88df524",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DPZ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:32:49Z",
-   "news_id": 143656130,
-   "headline": "Oppenheimer Adjusts Price Target on Planet Labs PBC to $26 From $18, Maintains Outperform Rating",
-   "url": "https://www.marketscreener.com/news/oppenheimer-adjusts-price-target-on-planet-labs-pbc-to-26-from-18-maintains-outperform-rating-ce7850ded88cf325",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:32:48Z",
-   "news_id": 143656129,
-   "headline": "Charles Schwab Reports Increase in November Client Assets and Core Net New Assets",
-   "url": "https://www.marketscreener.com/news/charles-schwab-november-client-assets-core-net-new-assets-increase-ce7850ded880f622",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SCHW"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-14T14:32:48Z",
    "news_id": 143656128,
@@ -11364,6 +11183,182 @@
     "BOIL"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-15T08:04:12Z",
+   "news_id": 144255352,
+   "headline": "Gentian Diagnostics Launches Tender Offer to Repurchase Shares",
+   "url": "https://www.marketscreener.com/news/gentian-diagnostics-launches-tender-offer-to-repurchase-shares-ce7850d9d08df426",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GENT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T08:02:51Z",
+   "news_id": 144254881,
+   "headline": "Gateway Real Estate AG Revises Fiscal Year 2026 Forecast",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-adhoc-gateway-real-estate-ag-is-revising-its-forecast-for-fiscal-year-2026-1036841131",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GTY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T08:02:50Z",
+   "news_id": 144254880,
+   "headline": "FoodHub S.A. Secures Funding for Production Infrastructure Project",
+   "url": "https://pap-mediaroom.pl/biznes-i-finanse/foodhub-sa-302026-podpisanie-umowy-o-dofinansowanie-projektu-realizowanego-przez",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FHB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T08:02:36Z",
+   "news_id": 144254861,
+   "headline": "ABL Texcell Diagnostics Reports Preliminary Results for HybridChek-TB Solution",
+   "url": "https://at.marketscreener.com/boerse-nachrichten/themen/technologie/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ABLD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T08:02:34Z",
+   "news_id": 144254860,
+   "headline": "ABG Sundal Collier Lowers Price Target for Systemair",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_5ca331cc-ad6f-4565-9a1b-718f6ba078ca",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ABG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T08:02:28Z",
+   "news_id": 144254851,
+   "headline": "ADC Therapeutics Reports Updated LOTIS-7 Clinical Trial Results at ASH Annual Meeting",
+   "url": "https://www.prnewswire.com/news-releases/adc-therapeutics-highlights-updated-lotis-7-results-in-relapsed-or-refractory-large-b-cell-lymphoma-and-zynlonta-monotherapy-data-in-marginal-zone-lymphoma-at-ash-302966161.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ADCT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T08:02:22Z",
+   "news_id": 144254845,
+   "headline": "Stabilus SE Advances Industrial Growth Strategy with New Product Series and 'Power Family' Umbrella",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-stabilus-se-advances-its-industrial-growth-strategy-with-two-new-series-and-unites-the-electromechanical-linear-actuators-of-its-brands-under-the-power-family-1036841566",
+   "source": "fiscal.ai",
+   "symbols": [
+    "STM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T08:02:21Z",
+   "news_id": 144254844,
+   "headline": "Stalexport Autostrady S.A. Announces Registration of Statute Amendments",
+   "url": "https://pap-mediaroom.pl/biznes-i-finanse/stalexport-autostrady-sa-422026-rejestracja-zmian-statutu-stalexport-autostrady-sa",
+   "source": "fiscal.ai",
+   "symbols": [
+    "STX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T08:02:14Z",
+   "news_id": 144254834,
+   "headline": "CI Games Announces Lords of the Fallen II Expansion for 2028",
+   "url": "https://www.cgmagonline.com/news/lord-of-the-fallen-ii-expansion-2028/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CIG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T08:02:03Z",
+   "news_id": 144254822,
+   "headline": "InstallatørGruppen A/S Concludes Share Buyback Program",
+   "url": "https://www.globenewswire.com/news-release/2026/12/14/3421028/0/en/regulatory-announcement-no-32-share-buyback.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T08:01:56Z",
+   "news_id": 144254698,
+   "headline": "TeamViewer Releases Security Updates for Critical CVSS 10.0 Vulnerability",
+   "url": "https://malwaretips.com/newswire/?category=updates&view=sources&source=5",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TMV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T08:01:52Z",
+   "news_id": 144254692,
+   "headline": "doValue Management Addresses Parliamentary Inquiry",
+   "url": "https://www.euro2day.gr/news/enterprises/article/2384816/dovalue-kalodehoymenh-h-exetastikh-epitroph.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DOV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T08:01:50Z",
+   "news_id": 144254690,
+   "headline": "Cantor Fitzgerald Adjusts SEALSQ Corp Price Target to $3.75",
+   "url": "https://www.moomoo.com/news/post/1007562156/cantor-fitzgerald-maintains-sealsq-corp-laesus-with-buy-rating-cuts",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LAES"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T08:01:44Z",
+   "news_id": 144254682,
+   "headline": "Shareholder Proposals Regarding Polenergia S.A. Statute Amendments",
+   "url": "https://pap-mediaroom.pl/biznes-i-finanse/polenergia-sa-392026-zgloszenie-przez-akcjonariusza-projektu-zmian-do-projektow",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PEP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T08:01:41Z",
+   "news_id": 144254680,
+   "headline": "NEWAG S.A. Enters Consortium for Quantum Technology Research",
+   "url": "https://pap-mediaroom.pl/biznes-i-finanse/newag-sa-312026-zawarcie-umowy-konsorcjum-dotyczacej-badan-i-prac-rozwojowych-w",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NWG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T08:01:30Z",
+   "news_id": 144254670,
+   "headline": "Globant Announces Results of AI-Native Modernization Project with Autodesk",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261214sp19938/globant-demonstrates-the-impact-of-its-ai-pods-through-autodesk-assemble-modernization-project",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GLOB"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -12179,15 +12174,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-13T06:07:18Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-13T06:22:16Z",
    "fetched": 0,
@@ -13980,10 +13966,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-15T08:07:16Z",
+   "fetched": 151,
+   "news": 16,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1762
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-15T07:52:15Z",
+ "updated_at": "2026-12-15T08:07:16Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -13996,10 +13991,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100744.44,
+  "equity": 100769.8,
   "cash": 70681.11,
   "last_equity": 100849.28761969646,
-  "buying_power": 366901.75
+  "buying_power": 366972.77
  },
  "pending": 3,
  "positions": [
@@ -14008,10 +14003,10 @@
    "crypto": false,
    "qty": 68.552131414,
    "avg_entry_price": 73.66,
-   "current_price": 73.17,
-   "market_value": 5015.959456,
-   "unrealized_pl": -33.590544,
-   "unrealized_plpc": -0.00665,
+   "current_price": 73.54,
+   "market_value": 5041.323744,
+   "unrealized_pl": -8.226256,
+   "unrealized_plpc": -0.00163,
    "opened_at": "2026-12-14T17:07:18Z"
   },
   {
