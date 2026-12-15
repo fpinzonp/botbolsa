@@ -8083,73 +8083,13 @@
   {
    "t": "2026-12-15T15:22:19Z",
    "v": 100770.92
+  },
+  {
+   "t": "2026-12-15T15:37:18Z",
+   "v": 100762.88
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-14T23:02:00Z",
-   "news_id": 144154350,
-   "headline": "Payoneer Secures New UK Regulatory License",
-   "url": "https://www.pymnts.com/newsroom/payoneer/page/4/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PAYO"
-   ],
-   "signals": [
-    {
-     "symbol": "PAYO",
-     "action": "buy",
-     "confidence": 0.65,
-     "impact": "low",
-     "rationale": "Obtención de una licencia regulatoria en Reino Unido amplía el mercado disponible y mejora la perspectiva de crecimiento, aunque el efecto inmediato es limitado.",
-     "outcome": "Ignorada: confianza 65% < 75%"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-14T23:01:59Z",
-   "news_id": 144154349,
-   "headline": "Amdocs Expands Collaboration with NVIDIA for Agentic AI in Telecom",
-   "url": "https://www.newswire.com/newsroom/en/computers-technology-and-internet/amdocs-accelerates-the-path-to-autonomous-network-engineering-powered-b-1553296",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DOX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T23:01:59Z",
-   "news_id": 144154347,
-   "headline": "Wells Fargo Adjusts Price Target on Biogen to $365 From $310",
-   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-biogen-to-365-from-310-ce7850ded888f321",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BIIB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T23:01:59Z",
-   "news_id": 144153083,
-   "headline": "U-Haul CEO Joe Shoen Named 2026 Executive of the Year by Best in Biz Awards",
-   "url": "https://www.businesswire.com/newsroom/industry/automotive",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UHAL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T23:01:59Z",
-   "news_id": 144153082,
-   "headline": "Aecon Group Inc. Consolidates Credit Facilities and Declares Quarterly Dividend",
-   "url": "https://www.globenewswire.com/news-release/2026/12/14/3421126/0/en/aecon-consolidates-and-extends-credit-facilities-into-1-billion-syndicated-revolving-credit-facility-and-announces-next-quarterly-dividend.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ARE"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-14T23:01:58Z",
    "news_id": 144153081,
@@ -11439,6 +11379,70 @@
     "CGNX"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-15T15:31:55Z",
+   "news_id": 144512518,
+   "headline": "InMode Ltd. and BTL Industries Settle Patent Infringement Litigation",
+   "url": "https://www.prnewswire.com/il/news-releases/inmode-ltd-and-btl-industries-inc-dba-btl-aesthetics-settle-patent-infringement-litigation-with-btl-agreeing-to-permanent-injunction-302964827.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "INMD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T15:31:52Z",
+   "news_id": 144512516,
+   "headline": "Vinci Concessions CEO Proposes Contract Extensions to Offset Tax Impacts",
+   "url": "https://www.abcbourse.com/marches/autoroutes-vinci-reclame-une-compensation-face-au-durcissement-fiscal_707666",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T15:31:50Z",
+   "news_id": 144512515,
+   "headline": "Alpha Tau Medical to Present at the J.P. Morgan 2027 Healthcare Conference",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421561/0/en/alpha-tau-to-present-at-the-j-p-morgan-2027-healthcare-conference.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DRTS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T15:31:45Z",
+   "news_id": 144511226,
+   "headline": "DZ Bank Adjusts Fair Value for Generali",
+   "url": "https://www.finanzen.ch/analyse/assicurazioni-generali-verkaufen-1125462",
+   "source": "fiscal.ai",
+   "symbols": [
+    "G"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T15:31:36Z",
+   "news_id": 144511224,
+   "headline": "Novo Nordisk Receives ANVISA Approval for FREHEMGO in Brazil",
+   "url": "https://www.prnewswire.com/br/comunicados-para-a-imprensa/anvisa-aprova-frehemgotmdenecimigue-medicamento-da-novo-para-tratamento-de-pessoas-com-hemofilia-a-302967023.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVO"
+   ],
+   "signals": [
+    {
+     "symbol": "NVO",
+     "action": "buy",
+     "confidence": 0.68,
+     "impact": "medium",
+     "rationale": "Aprobación regulatoria de ANVISA para FREHEMGO abre un nuevo mercado en Brasil, lo que podría impulsar ingresos de Novo Nordisk en el corto plazo.",
+     "outcome": "Ignorada: confianza 68% < 75%"
+    }
+   ]
   }
  ],
  "trades": [
@@ -12304,15 +12308,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-13T13:37:13Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-13T13:52:18Z",
    "fetched": 0,
@@ -14105,10 +14100,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-15T15:37:18Z",
+   "fetched": 13,
+   "news": 5,
+   "signals": 1,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1133
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-15T15:22:19Z",
+ "updated_at": "2026-12-15T15:37:18Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -14121,10 +14125,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100770.92,
+  "equity": 100762.88,
   "cash": 65682.29,
   "last_equity": 100717.02613421564,
-  "buying_power": 360977.31
+  "buying_power": 360954.8
  },
  "pending": 0,
  "positions": [
@@ -14133,10 +14137,10 @@
    "crypto": false,
    "qty": 68.552131414,
    "avg_entry_price": 73.66,
-   "current_price": 72.61,
-   "market_value": 4977.570262,
-   "unrealized_pl": -71.979738,
-   "unrealized_plpc": -0.01425,
+   "current_price": 72.6099,
+   "market_value": 4977.563407,
+   "unrealized_pl": -71.986593,
+   "unrealized_plpc": -0.01426,
    "opened_at": "2026-12-14T17:07:18Z"
   },
   {
@@ -14144,10 +14148,10 @@
    "crypto": false,
    "qty": 105.618797308,
    "avg_entry_price": 47.56,
-   "current_price": 46.515,
-   "market_value": 4912.858357,
-   "unrealized_pl": -110.371643,
-   "unrealized_plpc": -0.02197,
+   "current_price": 46.39,
+   "market_value": 4899.656007,
+   "unrealized_pl": -123.573993,
+   "unrealized_plpc": -0.0246,
    "opened_at": "2026-12-14T14:37:16Z"
   },
   {
@@ -14155,10 +14159,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 84.31,
-   "market_value": 4981.403934,
-   "unrealized_pl": -60.266066,
-   "unrealized_plpc": -0.01195,
+   "current_price": 84.08,
+   "market_value": 4967.814527,
+   "unrealized_pl": -73.855473,
+   "unrealized_plpc": -0.01465,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -14166,10 +14170,10 @@
    "crypto": false,
    "qty": 19.491593212,
    "avg_entry_price": 257.53,
-   "current_price": 266.34,
-   "market_value": 5191.390936,
-   "unrealized_pl": 171.720936,
-   "unrealized_plpc": 0.03421,
+   "current_price": 266.84,
+   "market_value": 5201.136733,
+   "unrealized_pl": 181.466733,
+   "unrealized_plpc": 0.03615,
    "opened_at": "2026-12-10T19:07:18Z"
   },
   {
@@ -14188,10 +14192,10 @@
    "crypto": false,
    "qty": 4.825179876,
    "avg_entry_price": 1038.34471,
-   "current_price": 1026.67,
-   "market_value": 4953.867423,
-   "unrealized_pl": -56.332576,
-   "unrealized_plpc": -0.01124,
+   "current_price": 1028.7,
+   "market_value": 4963.662538,
+   "unrealized_pl": -46.537461,
+   "unrealized_plpc": -0.00929,
    "opened_at": "2026-12-11T14:37:15Z"
   },
   {
@@ -14199,10 +14203,10 @@
    "crypto": false,
    "qty": 156.573602484,
    "avg_entry_price": 32.2,
-   "current_price": 32.445,
-   "market_value": 5080.030533,
-   "unrealized_pl": 38.360533,
-   "unrealized_plpc": 0.00761,
+   "current_price": 32.44,
+   "market_value": 5079.247665,
+   "unrealized_pl": 37.577665,
+   "unrealized_plpc": 0.00745,
    "opened_at": "2026-12-15T14:37:20Z"
   }
  ]
