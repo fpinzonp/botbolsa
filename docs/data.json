@@ -7835,84 +7835,13 @@
   {
    "t": "2026-12-14T23:52:25Z",
    "v": 100712.92
+  },
+  {
+   "t": "2026-12-15T00:07:15Z",
+   "v": 100712.92
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-14T14:03:12Z",
-   "news_id": 143637791,
-   "headline": "Motorcar Parts of America Receives Impact Award From Aftermarket Auto Parts Alliance",
-   "url": "https://www.businesswire.com/newsroom/industry/automotive",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MPAA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:03:09Z",
-   "news_id": 143637789,
-   "headline": "Forrester Consulting Releases Total Economic Impact™ Study on EQS Compliance Cockpit",
-   "url": "https://www.eqs.com/resources/webinars/webinar-the-total-economic-impact-of-eqs-compliance-cockpit",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FORR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:03:09Z",
-   "news_id": 143637788,
-   "headline": "Niagen Bioscience Joins the University of Bergen Innovation Centre for Neuroresilience",
-   "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NAGE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:03:07Z",
-   "news_id": 143637787,
-   "headline": "QuickLogic Announces New Contract for Signal Processing IP Supporting its eFPGA on Intel 18A-P",
-   "url": "https://www.prnewswire.com/news-releases/quicklogic-announces-new-contract-for-signal-processing-ip-supporting-its-efpga-on-intel-18a-p-302966352.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "QUIK"
-   ],
-   "signals": [
-    {
-     "symbol": "QUIK",
-     "action": "buy",
-     "confidence": 0.78,
-     "impact": "medium",
-     "rationale": "Nuevo contrato de IP para su eFPGA con Intel puede generar ingresos inmediatos y mejorar la percepción del mercado.",
-     "outcome": "Compra $5,023 · enviada"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-14T14:03:05Z",
-   "news_id": 143637786,
-   "headline": "BofA Securities Upgrades TPG RE Finance Trust to Buy",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/tpg-re-finance-trust-inc-von-neutral-zu-kaufen-bei-bofa-securities-ce7850ded98ff326",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TRTX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:03:03Z",
-   "news_id": 143637785,
-   "headline": "BofA Adjusts Price Target on Mineralys Therapeutics to $47 From $48, Keeps Buy Rating",
-   "url": "https://www.marketscreener.com/news/bofa-adjusts-price-target-on-mineralys-therapeutics-to-47-from-48-keeps-buy-rating-ce7850d9d080ff22",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MLYS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-14T14:03:01Z",
    "news_id": 143637782,
@@ -11245,6 +11174,72 @@
      "outcome": "Ignorada: confianza 71% < 75%"
     }
    ]
+  },
+  {
+   "t": "2026-12-15T00:02:16Z",
+   "news_id": 144230795,
+   "headline": "UK CMA Orders Meta to Maintain WhatsApp Interoperability with Rival AI Agents",
+   "url": "https://www.marketscreener.com/news/meta-platforms-must-keep-whatsapp-open-to-rival-ai-agents-pending-uk-investigation-cma-says-ce7850dedd88f425",
+   "source": "fiscal.ai",
+   "symbols": [
+    "META"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T00:01:58Z",
+   "news_id": 144230788,
+   "headline": "JPMorgan Global Head of M&A Shares Outlook on AI Infrastructure and Dealmaking",
+   "url": "https://www.milanofinanza.it/news/ai-la-corsa-agli-investimenti-puo-fermarsi-nel-2027-l-allarme-di-jpmorgan-202612141708525411",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JPM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T00:01:49Z",
+   "news_id": 144230787,
+   "headline": "Google Included in Oracle's $42 Billion Cloud Infrastructure Expansion",
+   "url": "https://www.moomoo.com/stock/GOOG-US?chain_id=Name1K9-3FXPhg.1li0pn0&global_content=%7B%22promote_id%22%3A%22%22%2C%22sub_promote_id%22%3A64%2C%22subpromote_id%22%3A%22%22%2C%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2F10-xstockpicks-71015631%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GOOG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T00:01:44Z",
+   "news_id": 144230785,
+   "headline": "BMO Capital Markets Acts as Advisor for Hydro-Québec's First Green Bond Issuance",
+   "url": "https://www.newswire.ca/news-releases/hydro-quebec-announces-its-first-issue-of-green-bonds-on-the-canadian-market-856473131.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BMO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T00:01:29Z",
+   "news_id": 144230784,
+   "headline": "Johnson & Johnson Announces Phase 1 Data for JNJ-9968 in Essential Thrombocythemia",
+   "url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-promising-first-data-for-novel-investigational-calrmutOcd3-t-cell-engaging-antibody-in-essential-thrombocythemia-302966988.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JNJ"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T00:01:27Z",
+   "news_id": 144230783,
+   "headline": "Tesla Expands Charging Infrastructure in the Philippines",
+   "url": "https://www.manilatimes.net/2026/12/15/business/top-business/festival-mall-to-host-tesla-charging-hub/2490050",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TSLA"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -12060,15 +12055,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-12T22:07:16Z",
-   "fetched": 3,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-12T22:22:17Z",
    "fetched": 0,
@@ -13861,10 +13847,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-15T00:07:15Z",
+   "fetched": 7,
+   "news": 6,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1041
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-14T23:52:25Z",
+ "updated_at": "2026-12-15T00:07:15Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
