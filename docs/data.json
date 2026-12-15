@@ -7883,163 +7883,13 @@
   {
    "t": "2026-12-15T02:52:18Z",
    "v": 100696.32
+  },
+  {
+   "t": "2026-12-15T03:07:16Z",
+   "v": 100696.32
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-14T14:33:55Z",
-   "news_id": 143656886,
-   "headline": "Wall Street Analysts Initiate Coverage on Anthropic",
-   "url": "https://www.marketscreener.com/news/jpmorgan-initiates-anthropic-at-overweight-with-175-price-target-ce7850d9d08cf021",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ANT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:33:50Z",
-   "news_id": 143656885,
-   "headline": "Morgan Stanley Adjusts Price Target on Marsh & McLennan Companies to $220 From $215",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-marsh-mclennan-companies-to-220-from-215-ce7850ded88df526",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MRSH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:33:47Z",
-   "news_id": 143656884,
-   "headline": "Seaport Global Securities Downgrades MSG Rangers Corp. to Neutral",
-   "url": "https://www.marketscreener.com/news/seaport-downgrades-msg-rangers-to-neutral-from-buy-removes-270-price-target-ce7850ded888f224",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MSGR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:33:45Z",
-   "news_id": 143656883,
-   "headline": "BMO Capital Adjusts Gartner Price Target to $202 From $231",
-   "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-gartner-price-target-to-202-from-231-ce7850ded888f526",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:33:39Z",
-   "news_id": 143656882,
-   "headline": "Citigroup Adjusts Quanta Services Price Target to $851 From $882",
-   "url": "https://www.marketscreener.com/news/citigroup-adjusts-quanta-services-price-target-to-851-from-882-ce7850ded88df224",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PWR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:33:39Z",
-   "news_id": 143656881,
-   "headline": "Deutsche Bank Upgrades Graphic Packaging to Buy From Hold",
-   "url": "https://www.marketscreener.com/news/deutsche-bank-upgrades-graphic-packaging-to-buy-from-hold-ce7850ded980f124",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GPK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:33:36Z",
-   "news_id": 143656880,
-   "headline": "Evercore ISI Upgrades Clorox to Outperform",
-   "url": "https://www.marketscreener.com/news/evercore-isi-upgrades-clorox-to-outperform-130-price-target-ce7850ded980ff2c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EVR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:33:35Z",
-   "news_id": 143656879,
-   "headline": "BNP Paribas Adjusts General Mills Price Target to $32 From $36",
-   "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-general-mills-price-target-to-32-from-36-ce7850ded88ef026",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GIS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:33:35Z",
-   "news_id": 143656878,
-   "headline": "Citigroup Adjusts Price Target on NRG Energy",
-   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-nrg-energy-to-149-from-180-ce7850ded889f323",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NRG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:33:35Z",
-   "news_id": 143656877,
-   "headline": "Goldman Sachs Adjusts HP Price Target",
-   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-hp-price-target-to-24-from-22-ce7850ded889f620",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HPQ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:33:35Z",
-   "news_id": 143656876,
-   "headline": "JPMorgan Downgrades HP to Underweight",
-   "url": "https://www.marketscreener.com/news/jpmorgan-downgrades-hp-to-underweight-from-neutral-maintains-price-target-at-30-ce7850ded98ef025",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HPQ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:33:26Z",
-   "news_id": 143656875,
-   "headline": "Citigroup Adjusts Price Target on Xylem to $123 From $130",
-   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-xylem-to-123-from-130-ce7850ded88df42d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "XYL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:33:24Z",
-   "news_id": 143656874,
-   "headline": "Quest Diagnostics Collaborates With Delve Bio to Expand Access to Delve Detect Testing Platform",
-   "url": "https://www.marketscreener.com/news/quest-diagnostics-collaborates-with-delve-bio-further-access-to-delve-detect-testing-platform-ce7850ded88ef423",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DGX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:33:23Z",
-   "news_id": 143656873,
-   "headline": "Piper Sandler Acts as Financial Advisor to Civista Bancshares",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70381463-civista-bancshares-inc-and-farmers-financial-corporation-announce-agreement-for-civista-to-acquire-the-farmers-bank-of-milton-008.htm",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PIPR"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-14T14:33:23Z",
    "news_id": 143656872,
@@ -11284,6 +11134,160 @@
     "COST"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-15T03:02:14Z",
+   "news_id": 144236164,
+   "headline": "Canaccord Genuity Cuts Salesforce Price Target to $225",
+   "url": "https://www.moomoo.com/stock/CRM-US?chain_id=Name1K9-3FXPhg.1li0f5g&global_content=%7B%22promote_id%22%3A%22%22%2C%22sub_promote_id%22%3A64%2C%22subpromote_id%22%3A%22%22%2C%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Flim-gordon-102492997%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CRM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T03:02:06Z",
+   "news_id": 144236163,
+   "headline": "Roblox Partners with Coda for Robux Distribution in Southeast Asia",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261214cn17768/coda-partners-with-roblox-to-expand-access-to-robux-across-southeast-asia",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RBLX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T03:02:06Z",
+   "news_id": 144236162,
+   "headline": "BofA Securities Maintains Buy Rating on Lam Research",
+   "url": "https://www.moomoo.com/stock/LRCX-US?chain_id=Name1K9-3FXPhg.1li0t7g&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FAMAT-US%2Fcommunity%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LRCX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T03:02:05Z",
+   "news_id": 144236161,
+   "headline": "Piper Sandler Downgrades Marsh & McLennan Companies to Neutral",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/marsh-mclennan-companies-vom-kauf-zur-neutralen-bewertung-von-piper-sandler-ce7850ded880f42d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MRSH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T03:01:58Z",
+   "news_id": 144236109,
+   "headline": "FedEx Targets AI Integration in Over 50% of Operational Workflows by 2028",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/fedexs-ai-sees-holiday-storms-coming-72-hours-out/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FDX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T03:01:57Z",
+   "news_id": 144236108,
+   "headline": "LG Electronics and T-Mobile Validate Software-Defined Smart Telematics",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261214cn19587/lg-electronics-t-mobile-validate-software-defined-smart-telematics-in-worlds-first-driving-test",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TMUS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T03:01:43Z",
+   "news_id": 144236107,
+   "headline": "Goldman Sachs Issues Bullish Long-Term Outlook on Gold Prices",
+   "url": "https://www.moomoo.com/news/post/1007504326/goldman-sachs-bullish-on-medium-to-long-term-gold-outlook",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T03:01:43Z",
+   "news_id": 144236106,
+   "headline": "Delta Air Lines to Resume Nonstop Service Between Atlanta and Tel Aviv",
+   "url": "https://metroatlantaceo.com/news/2026/12/delta-resume-nonstop-flights-between-atlanta-and-tel-aviv-december-19/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DAL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T03:01:42Z",
+   "news_id": 144236105,
+   "headline": "WM Announces Planned 9.3% Dividend Increase and $3 Billion Share Repurchase Authorization",
+   "url": "https://finviz.com/news/433389/wm-announces-planned-93-dividend-increase-and-3-billion-share-repurchase-authorization",
+   "source": "fiscal.ai",
+   "symbols": [
+    "WM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T03:01:40Z",
+   "news_id": 144236104,
+   "headline": "HPE Executive Vice President Neil B. MacDonald Sells 165,000 Shares",
+   "url": "https://www.moomoo.com/hans/news/post/1007553794/hewlett-packard-enterprise-insider-sold-shares-worth-7047107-according-to",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HPE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T03:01:39Z",
+   "news_id": 144236103,
+   "headline": "Visa Announces Sponsorship of Rawayana's Venezuela Concert Series",
+   "url": "https://www.fidelity.com/news/article/default/202612141838BIZWIRE_USPR_____20261214_BW495864",
+   "source": "fiscal.ai",
+   "symbols": [
+    "V"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T03:01:32Z",
+   "news_id": 144236102,
+   "headline": "Intuit Added to Alger Russell Innovation Index",
+   "url": "https://www.prnewswire.com/news-releases/alger-russell-innovation-index-updates-for-fourth-quarter-2026-302966716.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "INTU"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T03:01:31Z",
+   "news_id": 144236101,
+   "headline": "TJX Companies Allocates Portion of Tariff Refunds to Employee Bonuses",
+   "url": "https://poole.ncsu.edu/thought-leadership/article/andrew-greenland-explains-why-tariff-refunds-fund-corporate-bonuses-for-fortune/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TJX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T03:01:28Z",
+   "news_id": 144236100,
+   "headline": "Tesla Ranked First in Consumer Reports 10-Year Maintenance Cost Study",
+   "url": "https://www.basenor.com/blogs/news/tesla-ranks-1-for-10-year-maintenance-costs-at-5-655-consumer-reports-finds",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TSLA"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -12099,15 +12103,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-13T01:07:14Z",
-   "fetched": 12,
-   "news": 2,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 710
-  },
   {
    "t": "2026-12-13T01:22:16Z",
    "fetched": 0,
@@ -13900,10 +13895,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-15T03:07:16Z",
+   "fetched": 14,
+   "news": 14,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1614
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-15T02:52:18Z",
+ "updated_at": "2026-12-15T03:07:16Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
