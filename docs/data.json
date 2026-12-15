@@ -8155,117 +8155,13 @@
   {
    "t": "2026-12-15T19:52:14Z",
    "v": 100269.09
+  },
+  {
+   "t": "2026-12-15T20:07:15Z",
+   "v": 100208.48
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-15T11:31:32Z",
-   "news_id": 144320744,
-   "headline": "Dragonpass Launches Visa Padel Program in Asia-Pacific",
-   "url": "https://www.prnewswire.com/apac/news-releases/dragonpass-expands-lifestyle-ecosystem-with-visa-padel-program-launch-across-asia-pacific-302967693.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "V"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T11:31:31Z",
-   "news_id": 144320743,
-   "headline": "Apple Launches Apple Intelligence in China with Alibaba Integration",
-   "url": "https://www.moomoo.com/hans/news/post/1007611294/what-can-alibaba-gain-from-integrating-qwen-into-the-iphone",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AAPL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T11:31:31Z",
-   "news_id": 144320742,
-   "headline": "GE Aerospace Foundation Announces $1 Million Investment in Malaysia Workforce Training",
-   "url": "https://www.manilatimes.net/2026/12/15/tmt-newswire/media-outreach-newswire/ge-aerospace-foundations-lifting-futures-invests-us1m-in-malaysia-workforce-training/2490338",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T12:02:05Z",
-   "news_id": 144333199,
-   "headline": "FIMI and Hapag-Lloyd Submit Improved Acquisition Proposal for ZIM",
-   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F44_210ba621-1f1d-4eb6-8cee-4e46b2c8faa4",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ZIM"
-   ],
-   "signals": [
-    {
-     "symbol": "ZIM",
-     "action": "buy",
-     "confidence": 0.78,
-     "impact": "medium",
-     "rationale": "La propuesta mejorada de adquisición de ZIM por parte de FIMI y Hapag‑Lloyd es un catalizador concreto que podría impulsar el precio si se aprueba, aunque aún depende de la decisión del gobierno israelí.",
-     "outcome": "Compra $5,042 · enviada"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-15T12:01:53Z",
-   "news_id": 144332789,
-   "headline": "Arete Research Downgrades Alibaba to Neutral",
-   "url": "https://www.marketscreener.com/news/arete-downgrades-alibaba-group-to-neutral-from-buy-price-target-96-ce7850ded08df523",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BABA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T12:01:33Z",
-   "news_id": 144332786,
-   "headline": "Nokia and BT Expand Strategic Partnership Through 2034",
-   "url": "https://www.investegate.co.uk/announcement/gnw/nokia-oyj--0haf/bt-and-nokia-expand-strategic-partnership-to-/9925167",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NOK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T12:34:56Z",
-   "news_id": 144346775,
-   "headline": "Piper Sandler Downgrades Helmerich & Payne to Neutral From Overweight",
-   "url": "https://www.marketscreener.com/news/piper-sandler-downgrades-helmerich-payne-to-neutral-from-overweight-price-target-40-ce7850ded181fe2d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T12:34:34Z",
-   "news_id": 144346774,
-   "headline": "Piper Sandler Upgrades Tenaris S.A. to Overweight",
-   "url": "https://www.marketscreener.com/news/piper-sandler-upgrades-tenaris-s-a-to-overweight-from-neutral-price-target-is-73-ce7850ded08df520",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PIPR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T12:34:34Z",
-   "news_id": 144346773,
-   "headline": "Piper Sandler Initiates Coverage of Coherent with Buy Rating",
-   "url": "https://www.moomoo.com/hans/news/post/1007631202/piper-sandler-initiates-coherent-cohrus-with-buy-rating-announces-target",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PIPR"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-15T12:34:34Z",
    "news_id": 144346772,
@@ -11493,6 +11389,105 @@
     "LION"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-15T20:02:07Z",
+   "news_id": 144920778,
+   "headline": "S&P Global Ratings Maintains Canada's AAA Credit Rating",
+   "url": "https://unpublished.ca/news-feed-item/2026-12-15/sp-global-maintains-canada%E2%80%99s-aaa-credit-rating",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SPGI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T20:02:03Z",
+   "news_id": 144920777,
+   "headline": "Blackstone-Affiliated Portfolio Companies MacLean Power Systems and SEDIVER Group to Combine",
+   "url": "https://www.prnewswire.com/news-releases/maclean-power-systems-and-sediver-join-forces-to-expand-global-presence-and-strengthen-transmission-grid-solutions-offering-302968155.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T20:02:00Z",
+   "news_id": 144920776,
+   "headline": "Current and Former Roseville Rail Workers File FELA Lawsuits Against Union Pacific",
+   "url": "https://www.einpresswire.com/article/962719603/current-and-former-roseville-rail-workers-file-fela-lawsuits-against-union-pacific",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UNP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T20:02:00Z",
+   "news_id": 144920775,
+   "headline": "JPMorgan Maintains Hold Rating on Union Pacific",
+   "url": "https://www.moomoo.com/hans/news/post/1007643108/jp-morgan-maintains-union-pacific-unpus-with-hold-rating-maintains",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UNP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T20:01:57Z",
+   "news_id": 144919050,
+   "headline": "Teva Launches Interchangeable Biosimilars for Amgen's Prolia and Xgeva",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421476/0/en/teva-broadens-u-s-access-to-denosumab-with-launch-of-interchangeable-biosimilars-ponlimsi-and-degevma.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AMGN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T20:01:44Z",
+   "news_id": 144919049,
+   "headline": "Mastercard Comments on Rising Debit Card Costs in the Netherlands",
+   "url": "https://glenbrook.com/payments-news/all-payments-news/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T20:01:43Z",
+   "news_id": 144919048,
+   "headline": "Dimensional Fund Advisors Files Form 8.3 Regarding Prologis, Inc.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421360/0/en/dimensional-fund-advisors-ltd-form-8-3-prologis-inc-ordinary-shares.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PLD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T20:01:38Z",
+   "news_id": 144919047,
+   "headline": "PEI-Genesis Opens New Production Facility in Pune, India, Featuring Amphenol Socapex Assembly",
+   "url": "https://www.prnewswire.com/apac/news-releases/pei-genesis-celebrates-grand-opening-of-pune-india-production-facility-302968040.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "APH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T20:01:32Z",
+   "news_id": 144919046,
+   "headline": "JPMorgan Chase Reports November 2026 Credit Card Charge-off Rate",
+   "url": "https://www.moomoo.com/news/flash/1007637126/jpmorgan-chase-co-credit-card-charge-off-rate-1-47",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JPM"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -12408,15 +12403,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-13T18:07:17Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-13T18:22:14Z",
    "fetched": 0,
@@ -14209,10 +14195,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-15T20:07:15Z",
+   "fetched": 9,
+   "news": 9,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1226
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-15T19:52:14Z",
+ "updated_at": "2026-12-15T20:07:15Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -14225,10 +14220,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100269.09,
+  "equity": 100208.48,
   "cash": 70390.28,
   "last_equity": 100717.02613421564,
-  "buying_power": 365221.79
+  "buying_power": 365052.08
  },
  "pending": 0,
  "positions": [
@@ -14237,10 +14232,10 @@
    "crypto": false,
    "qty": 68.552131414,
    "avg_entry_price": 73.66,
-   "current_price": 72.82,
-   "market_value": 4991.96621,
-   "unrealized_pl": -57.58379,
-   "unrealized_plpc": -0.0114,
+   "current_price": 72.75,
+   "market_value": 4987.16756,
+   "unrealized_pl": -62.38244,
+   "unrealized_plpc": -0.01235,
    "opened_at": "2026-12-14T17:07:18Z"
   },
   {
@@ -14248,10 +14243,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 83.36,
-   "market_value": 4925.273775,
-   "unrealized_pl": -116.396225,
-   "unrealized_plpc": -0.02309,
+   "current_price": 83.55,
+   "market_value": 4936.499807,
+   "unrealized_pl": -105.170193,
+   "unrealized_plpc": -0.02086,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -14259,10 +14254,10 @@
    "crypto": false,
    "qty": 313.536691542,
    "avg_entry_price": 16.08,
-   "current_price": 15.92,
-   "market_value": 4991.504129,
-   "unrealized_pl": -50.165871,
-   "unrealized_plpc": -0.00995,
+   "current_price": 15.73,
+   "market_value": 4931.932158,
+   "unrealized_pl": -109.737842,
+   "unrealized_plpc": -0.02177,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -14270,10 +14265,10 @@
    "crypto": false,
    "qty": 4.825179876,
    "avg_entry_price": 1038.34471,
-   "current_price": 1012.56,
-   "market_value": 4885.784135,
-   "unrealized_pl": -124.415864,
-   "unrealized_plpc": -0.02483,
+   "current_price": 1013.83,
+   "market_value": 4891.912114,
+   "unrealized_pl": -118.287885,
+   "unrealized_plpc": -0.02361,
    "opened_at": "2026-12-11T14:37:15Z"
   },
   {
@@ -14281,10 +14276,10 @@
    "crypto": false,
    "qty": 11.132898518,
    "avg_entry_price": 452.3,
-   "current_price": 451.4,
-   "market_value": 5025.390391,
-   "unrealized_pl": -10.019609,
-   "unrealized_plpc": -0.00199,
+   "current_price": 450.46,
+   "market_value": 5014.925466,
+   "unrealized_pl": -20.484534,
+   "unrealized_plpc": -0.00407,
    "opened_at": "2026-12-15T16:37:18Z"
   },
   {
@@ -14292,10 +14287,10 @@
    "crypto": false,
    "qty": 156.573602484,
    "avg_entry_price": 32.2,
-   "current_price": 32.31,
-   "market_value": 5058.893096,
-   "unrealized_pl": 17.223096,
-   "unrealized_plpc": 0.00342,
+   "current_price": 32.29,
+   "market_value": 5055.761624,
+   "unrealized_pl": 14.091624,
+   "unrealized_plpc": 0.0028,
    "opened_at": "2026-12-15T14:37:20Z"
   }
  ]
