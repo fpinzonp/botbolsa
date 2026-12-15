@@ -7947,31 +7947,13 @@
   {
    "t": "2026-12-15T06:52:16Z",
    "v": 100720.44
+  },
+  {
+   "t": "2026-12-15T07:07:18Z",
+   "v": 100720.44
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-14T14:33:23Z",
-   "news_id": 143656872,
-   "headline": "Piper Sandler Adjusts Marsh & McLennan Price Target",
-   "url": "https://www.marketscreener.com/news/piper-sandler-adjusts-marsh-mclennan-price-target-to-225-from-195-ce7850ded88ef020",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PIPR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T14:33:17Z",
-   "news_id": 143656871,
-   "headline": "Citigroup Adjusts Honeywell International Price Target",
-   "url": "https://www.marketscreener.com/news/citigroup-adjusts-honeywell-international-price-target-to-273-from-271-ce7850ded88df226",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HON"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-14T14:33:16Z",
    "news_id": 143656868,
@@ -11348,6 +11330,28 @@
     "TSLA"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-15T07:01:46Z",
+   "news_id": 144249557,
+   "headline": "SuperCom Secures New Electronic Monitoring Contract in Georgia and South Carolina",
+   "url": "https://www.prnewswire.com/news-releases/supercom-secures-new-electronic-monitoring-contract-with-service-provider-in-georgia-and-south-carolina-302966592.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SPCB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T07:01:37Z",
+   "news_id": 144249551,
+   "headline": "Beyond Oil Ltd. Updates Terms of Non-Brokered Private Placement",
+   "url": "https://www.morningstar.com/news/globe-newswire/9895630/beyond-oil-provides-update-on-non-brokered-private-placement",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BOIL"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -12163,15 +12167,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-13T05:07:15Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-13T05:22:19Z",
    "fetched": 0,
@@ -13964,10 +13959,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-15T07:07:18Z",
+   "fetched": 28,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 707
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-15T06:52:16Z",
+ "updated_at": "2026-12-15T07:07:18Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
