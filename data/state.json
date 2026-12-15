@@ -1,15 +1,6 @@
 {
- "news_cursor": "2026-12-15T09:03:10Z",
+ "news_cursor": "2026-12-15T09:31:51Z",
  "seen_ids": [
-  143106683,
-  143106682,
-  143106681,
-  143106680,
-  143106679,
-  143106678,
-  143106677,
-  143106676,
-  143106675,
   143106449,
   143106448,
   143106447,
@@ -2000,7 +1991,16 @@
   144269208,
   144269207,
   144269206,
-  144269205
+  144269205,
+  144278932,
+  144278931,
+  144278930,
+  144278929,
+  144278928,
+  144278927,
+  144278926,
+  144278925,
+  144278924
  ],
  "opened_at": {
   "LHX": "2026-12-10T14:37:15Z",
@@ -2107,6 +2107,39 @@
    },
    "t": "2026-12-14T23:07:17Z",
    "ref_price": 16.03
+  },
+  {
+   "news_id": 144278932,
+   "symbol": "BABA",
+   "action": "buy",
+   "confidence": 0.78,
+   "impact": "medium",
+   "rationale": "La integración del modelo Qwen de Alibaba en Apple Intelligence en China es un catalizador nuevo que puede impulsar la adopción de servicios de IA y reforzar la percepción de crecimiento de BABA en el mercado chino.",
+   "asset": {
+    "id": "fc9ab435-44e7-45f5-ad53-92d3d76a2962",
+    "class": "us_equity",
+    "exchange": "NYSE",
+    "symbol": "BABA",
+    "name": "Alibaba Group Holding Limited American Depositary Shares, each represents eight Ordinary Shares",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "has_options_extended_hours",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-15T09:37:19Z",
+   "ref_price": 85.37
   }
  ]
 }

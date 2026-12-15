@@ -7987,64 +7987,13 @@
   {
    "t": "2026-12-15T09:22:18Z",
    "v": 100778.62
+  },
+  {
+   "t": "2026-12-15T09:37:19Z",
+   "v": 100801.34
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-14T15:31:44Z",
-   "news_id": 143700684,
-   "headline": "Deutsche Telekom Launches Magenta AI Assistant",
-   "url": "https://news.europawire.eu/deutsche-telekom-brings-live-ai-translation-and-call-assistance-to-mobile-networks-with-magenta-ai-assistant/2026/12/14/13/56/05/194485/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DTE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T15:31:39Z",
-   "news_id": 143700682,
-   "headline": "Chubb Life Thailand Announces Strategic Expansion of Agent Channels",
-   "url": "https://brickinfotv.com/news/344056",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T15:31:32Z",
-   "news_id": 143700680,
-   "headline": "NetBox Labs Secures $85 Million in Series C Funding with Strategic Investment from SE Ventures",
-   "url": "https://www.globenewswire.com/news-release/2026/12/14/3420671/0/ja/%E3%83%8D%E3%83%83%E3%83%88%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9-%E3%83%A9%E3%83%96%E3%82%BA-ai%E3%81%AB%E3%82%88%E3%82%8B%E8%B2%A0%E8%8D%B7%E5%A2%97%E5%A4%A7%E3%81%AB%E7%9B%B4%E9%9D%A2%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%81%AE%E7%AE%A1%E7%90%86%E3%81%A7%E4%BC%81%E6%A5%AD%E3%82%92%E6%94%AF%E6%8F%B4%E3%81%99%E3%82%8B%E3%81%9F%E3%82%81-%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BAc%E3%81%A78500%E4%B8%87%E3%83%89%E3%83%AB-%E7%B4%84137%E5%84%84%E5%86%86-%E3%82%92%E8%AA%BF%E9%81%94-%E3%83%AA%E3%83%BC%E3%83%89-%E3%82%A8%E3%83%83%E3%82%B8-%E3%82%AD%E3%83%A3%E3%83%94%E3%82%BF%E3%83%AB%E3%82%92%E3%81%AF%E3%81%98%E3%82%81%E3%81%A8%E3%81%99%E3%82%8B%E5%A4%9A%E6%95%B0%E3%81%AE%E6%88%A6%E7%95%A5%E7%9A%84%E6%8A%95%E8%B3%87%E5%AE%B6%E3%81%8B%E3%82%89%E5%87%BA%E8%B3%87%E3%82%92%E7%8D%B2%E5%BE%97.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SU"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T15:31:31Z",
-   "news_id": 143700679,
-   "headline": "Blueprint Medicines Presents Long-Term Data on AYVAKIT and Elenestinib at 2026 ASH Annual Meeting",
-   "url": "https://www.prnewswire.com/news-releases/blueprint-medicines-a-sanofi-company-presents-long-term-data-on-ayvakit-avapritinib-and-elenestinib-in-indolent-systemic-mastocytosis-at-2026-ash-annual-meeting-302966112.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SNY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-14T16:03:39Z",
-   "news_id": 143725592,
-   "headline": "Goldman Sachs Fund Leads ClickHouse's $500 Million Series E Funding Round",
-   "url": "https://www.marketscreener.com/news/goldman-sachs-fund-leads-clickhouse-s-500-million-series-e-funding-round-ce7850dedb88f322",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-14T16:02:58Z",
    "news_id": 143724788,
@@ -11379,6 +11328,70 @@
     "HMC"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-15T09:31:51Z",
+   "news_id": 144278932,
+   "headline": "Alibaba's Qwen Model Integrated into Apple Intelligence in China",
+   "url": "https://www.moomoo.com/ja/news/post/1007611294/what-can-alibaba-gain-from-integrating-qwen-into-the-iphone",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BABA"
+   ],
+   "signals": [
+    {
+     "symbol": "BABA",
+     "action": "buy",
+     "confidence": 0.78,
+     "impact": "medium",
+     "rationale": "La integración del modelo Qwen de Alibaba en Apple Intelligence en China es un catalizador nuevo que puede impulsar la adopción de servicios de IA y reforzar la percepción de crecimiento de BABA en el mercado chino.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-15T09:31:46Z",
+   "news_id": 144278930,
+   "headline": "AstraZeneca to Acquire Rhythm Pharmaceuticals for Up to $11.2 Billion",
+   "url": "https://www.marketscreener.com/news/astrazeneca-to-buy-obesity-drugmaker-rhythm-pharmaceuticals-for-up-to-11-2-billion-ce7850dede81f320",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AZN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T09:31:34Z",
+   "news_id": 144278927,
+   "headline": "Endeavour Mining Announces 1.3 Moz Maiden Resource at Vindaloo Deeps Discovery",
+   "url": "https://www.globenewswire.com/news/industrials-utilities",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EDV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T09:31:30Z",
+   "news_id": 144278925,
+   "headline": "Unilever Announces Strategic Pivot to Prestige Beauty",
+   "url": "https://www.milanofinanza.it/fashion/unilever-punta-sul-beauty-prestige-obiettivo-3-miliardi-entro-il-2030-202612141921192744",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-15T09:31:27Z",
+   "news_id": 144278924,
+   "headline": "Shell plc Announces Share Buy-back Transaction",
+   "url": "https://www.morningstar.com/news/globe-newswire/1001318246/transaction-in-own-shares",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHEL"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -12194,15 +12207,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-13T07:37:17Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-13T07:52:16Z",
    "fetched": 0,
@@ -13995,10 +13999,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-15T09:37:19Z",
+   "fetched": 9,
+   "news": 5,
+   "signals": 1,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1103
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-15T09:22:18Z",
+ "updated_at": "2026-12-15T09:37:19Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -14011,22 +14024,22 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100778.62,
+  "equity": 100801.34,
   "cash": 70680.25,
   "last_equity": 100717.02613421564,
-  "buying_power": 366996.43
+  "buying_power": 367060.06
  },
- "pending": 3,
+ "pending": 4,
  "positions": [
   {
    "symbol": "ALC",
    "crypto": false,
    "qty": 68.552131414,
    "avg_entry_price": 73.66,
-   "current_price": 73.47,
-   "market_value": 5036.525095,
-   "unrealized_pl": -13.024905,
-   "unrealized_plpc": -0.00258,
+   "current_price": 73.66,
+   "market_value": 5049.55,
+   "unrealized_pl": 0.0,
+   "unrealized_plpc": 0.0,
    "opened_at": "2026-12-14T17:07:18Z"
   },
   {
@@ -14078,10 +14091,10 @@
    "crypto": false,
    "qty": 4.825179876,
    "avg_entry_price": 1038.34471,
-   "current_price": 1038.0,
-   "market_value": 5008.536711,
-   "unrealized_pl": -1.663288,
-   "unrealized_plpc": -0.00033,
+   "current_price": 1040.01,
+   "market_value": 5018.235323,
+   "unrealized_pl": 8.035324,
+   "unrealized_plpc": 0.0016,
    "opened_at": "2026-12-11T14:37:15Z"
   }
  ]
