@@ -2012,39 +2012,6 @@
  },
  "pending": [
   {
-   "news_id": 144048676,
-   "symbol": "ORCL",
-   "action": "buy",
-   "confidence": 0.93,
-   "impact": "high",
-   "rationale": "Oracle reportó resultados del Q2 FY2027 con ingresos +38% y fuerte crecimiento en la nube, superando expectativas y funcionando como catalizador claro para alza a corto plazo.",
-   "asset": {
-    "id": "27982558-2464-4daf-bb2f-b3b728659884",
-    "class": "us_equity",
-    "exchange": "NYSE",
-    "symbol": "ORCL",
-    "name": "Oracle Corp",
-    "status": "active",
-    "tradable": true,
-    "marginable": true,
-    "maintenance_margin_requirement": 30,
-    "margin_requirement_long": "30",
-    "margin_requirement_short": "30",
-    "shortable": true,
-    "easy_to_borrow": true,
-    "borrow_status": "easy_to_borrow",
-    "fractionable": true,
-    "attributes": [
-     "fractional_eh_enabled",
-     "has_options",
-     "has_options_extended_hours",
-     "overnight_tradable"
-    ]
-   },
-   "t": "2026-12-14T21:37:18Z",
-   "ref_price": 101.7
-  },
-  {
    "news_id": 144117541,
    "symbol": "NET",
    "action": "buy",

@@ -8055,6 +8055,10 @@
   {
    "t": "2026-12-15T13:37:14Z",
    "v": 100928.85
+  },
+  {
+   "t": "2026-12-15T13:52:19Z",
+   "v": 100928.85
   }
  ],
  "decisions": [
@@ -12254,15 +12258,6 @@
  ],
  "runs": [
   {
-   "t": "2026-12-13T11:52:14Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
-  {
    "t": "2026-12-13T12:07:17Z",
    "fetched": 5,
    "news": 2,
@@ -14054,10 +14049,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-15T13:52:19Z",
+   "fetched": 0,
+   "news": 0,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 0
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-15T13:37:14Z",
+ "updated_at": "2026-12-15T13:52:19Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -14075,7 +14079,7 @@
   "last_equity": 100717.02613421564,
   "buying_power": 367417.09
  },
- "pending": 5,
+ "pending": 4,
  "positions": [
   {
    "symbol": "ALC",
