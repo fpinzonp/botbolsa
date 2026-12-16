@@ -8387,20 +8387,13 @@
   {
    "t": "2026-12-16T10:22:17Z",
    "v": 100114.75
+  },
+  {
+   "t": "2026-12-16T10:37:16Z",
+   "v": 100105.29
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-15T16:32:23Z",
-   "news_id": 144592113,
-   "headline": "Eisen- und Hüttenwerke AG Announces Preliminary Financial Reporting Schedule",
-   "url": "https://www.finanzen.at/nachrichten/aktien/eqs-afr-eisen-und-huettenwerke-ag-vorabbekanntmachung-ueber-die-veroeffentlichung-von-finanzberichten-gemass-%C2%A7%C2%A7-114-115-117-wphg-1036842239",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EIS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-15T16:32:21Z",
    "news_id": 144592112,
@@ -11761,6 +11754,17 @@
     "UBS"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-16T10:31:27Z",
+   "news_id": 145411562,
+   "headline": "XP Inc. to Adopt Nasdaq Calypso Platform",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422372/6948/en/xp-adopts-nasdaq-calypso-to-support-international-growth-strategy.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "XP"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -12676,15 +12680,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-14T08:37:24Z",
-   "fetched": 15,
-   "news": 6,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 1045
-  },
   {
    "t": "2026-12-14T08:52:21Z",
    "fetched": 0,
@@ -14477,10 +14472,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-16T10:37:16Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 617
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-16T10:22:17Z",
+ "updated_at": "2026-12-16T10:37:16Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -14493,10 +14497,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100114.75,
+  "equity": 100105.29,
   "cash": 70389.75,
   "last_equity": 100072.82732559698,
-  "buying_power": 364788.99
+  "buying_power": 364762.52
  },
  "pending": 4,
  "positions": [
@@ -14516,10 +14520,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 83.51,
-   "market_value": 4934.136431,
-   "unrealized_pl": -107.533569,
-   "unrealized_plpc": -0.02133,
+   "current_price": 83.35,
+   "market_value": 4924.682931,
+   "unrealized_pl": -116.987069,
+   "unrealized_plpc": -0.0232,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
