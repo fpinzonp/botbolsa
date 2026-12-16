@@ -8235,108 +8235,13 @@
   {
    "t": "2026-12-16T00:52:19Z",
    "v": 100097.41
+  },
+  {
+   "t": "2026-12-16T01:07:15Z",
+   "v": 100115.42
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-15T14:33:58Z",
-   "news_id": 144436804,
-   "headline": "BofA Securities Adjusts Price Target on Beam Therapeutics to $38",
-   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-beam-therapeutics-to-38-from-41-maintains-buy-rating-ce7850dfd98df023",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BEAM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T14:33:55Z",
-   "news_id": 144436803,
-   "headline": "Deutsche Bank Cuts Price Target on LyondellBasell Industries to $55 From $60",
-   "url": "https://www.marketscreener.com/news/deutsche-bank-cuts-price-target-on-lyondellbasell-industries-to-55-from-60-keeps-hold-rating-ce7850dfd988f622",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LYB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T14:33:53Z",
-   "news_id": 144436802,
-   "headline": "Morgan Stanley Adjusts Duke Energy Price Target to $133 From $138",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-duke-energy-price-target-to-133-from-138-maintains-equal-weight-rating-ce7850dfd88bf026",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DUK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T14:33:46Z",
-   "news_id": 144436801,
-   "headline": "Morgan Stanley Adjusts PPL Corporation Price Target",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-ppl-price-target-to-41-from-43-maintains-overweight-rating-ce7850dfd88cf42c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PPL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T14:33:46Z",
-   "news_id": 144436800,
-   "headline": "PPL Corporation and Camus Energy Expand Partnership",
-   "url": "https://www.manilatimes.net/author/herbert-bactong",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PPL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T14:33:45Z",
-   "news_id": 144436799,
-   "headline": "Ladenburg Thalmann Initiates Coverage of Callaway Golf with Buy Rating",
-   "url": "https://www.marketscreener.com/news/ladenburg-thalmann-initiates-callaway-golf-at-buy-with-25-price-target-ce7850dfd988fe25",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CALY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T14:33:44Z",
-   "news_id": 144436798,
-   "headline": "B. Riley Lowers Price Target on Applied Optoelectronics",
-   "url": "https://www.marketscreener.com/news/b-riley-lowers-price-target-on-applied-optoelectronics-to-37-from-45-keeps-neutral-rating-ce7850dfd988f32d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AAOI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T14:33:42Z",
-   "news_id": 144436797,
-   "headline": "BofA Securities Adjusts Xencor Price Target to $46 From $26",
-   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-xencor-price-target-to-46-from-26-maintains-neutral-rating-ce7850dfd98cf627",
-   "source": "fiscal.ai",
-   "symbols": [
-    "XNCR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T14:33:35Z",
-   "news_id": 144436796,
-   "headline": "AtriCure Insider Sold Shares Worth $348,000",
-   "url": "https://www.marketscreener.com/news/atricure-insider-sold-shares-worth-348-000-according-to-a-recent-sec-filing-ce7850dfd980f72d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ATRC"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-15T14:33:35Z",
    "news_id": 144436795,
@@ -11600,6 +11505,114 @@
     "AMZN"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-16T01:02:05Z",
+   "news_id": 145355869,
+   "headline": "EHang Reports Third Quarter 2026 Financial Results",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421323/0/en/ehang-reports-third-quarter-2026-unaudited-financial-results.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T01:02:05Z",
+   "news_id": 145355868,
+   "headline": "EHang Enters RMB 1.17 Billion Capital Injection Agreement for Subsidiary",
+   "url": "https://www.streetinsider.com/Globe+Newswire//Globe+Newswire?before_id=27474648",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EH"
+   ],
+   "signals": [
+    {
+     "symbol": "EH",
+     "action": "buy",
+     "confidence": 0.73,
+     "impact": "medium",
+     "rationale": "El acuerdo de inyección de capital de 1.17 mil millones de RMB brinda liquidez y respaldo financiero a la subsidiaria operativa, lo que podría mejorar la ejecución de proyectos y generar una revaloración del título en el corto plazo.",
+     "outcome": "Ignorada: confianza 73% < 75%"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-16T01:02:02Z",
+   "news_id": 145355866,
+   "headline": "Potential Re-entry of Turkey into F-35 Program",
+   "url": "https://www.finanzen.at/nachrichten/aktien/lockheed-martin-aktie-niedriger-trump-erklart-tuerkei-bereit-zur-abgabe-von-russen-system-1036841275",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LMT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T01:01:51Z",
+   "news_id": 145355844,
+   "headline": "Sabi Collaborates with Qualcomm Technologies on Brain-Computer Interface Wearable",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3422214/0/en/sabi-is-building-consumer-bci-in-a-cap-leveraging-qualcomm-s-snapdragon-start.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "QCOM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T01:01:45Z",
+   "news_id": 145355840,
+   "headline": "TD Cowen Maintains Buy Rating and $531 Price Target for Amgen",
+   "url": "https://www.moomoo.com/news/post/1007671571/td-cowen-maintains-amgen-amgnus-with-buy-rating-maintains-target",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AMGN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T01:01:42Z",
+   "news_id": 145355839,
+   "headline": "GE Vernova Doubles Quarterly Dividend and Appoints CEO Scott Strazik as Chair of the Board",
+   "url": "https://www.marketscreener.com/news/ge-vernova-doubles-quarterly-dividend-ce7850dfdd80fe2d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GEV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T01:01:40Z",
+   "news_id": 145355837,
+   "headline": "Bank of America Names Savannah Technical College 2026 Neighborhood Builders Awardee",
+   "url": "https://savannahceo.com/news/2026/12/bank-america-invests-workforce-development-savannah-tech-2026-neighborhood-builders-award/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BAC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T01:01:37Z",
+   "news_id": 145355835,
+   "headline": "Trio-Tech International Announces Discontinuation of Operations at Tianjin Facility",
+   "url": "https://businessnewsthisweek.com/business/trio-tech-streamlines-global-operating-footprint/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TRT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T01:01:31Z",
+   "news_id": 145355833,
+   "headline": "Microsoft Releases Security Update for Internet Information Services (IIS)",
+   "url": "https://www.barchart.com/story/news/9297266/microsoft-releases-update-to-address-its-second-security-flaw-in-a-week-what-all-the-issues-mean-for-msft-stock",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MSFT"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -12515,15 +12528,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-13T23:07:18Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-13T23:22:15Z",
    "fetched": 0,
@@ -14316,10 +14320,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-16T01:07:15Z",
+   "fetched": 19,
+   "news": 9,
+   "signals": 1,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1460
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-16T00:52:19Z",
+ "updated_at": "2026-12-16T01:07:15Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -14332,10 +14345,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100097.41,
+  "equity": 100115.42,
   "cash": 70390.28,
   "last_equity": 100717.02613421564,
-  "buying_power": 364741.08
+  "buying_power": 364791.52
  },
  "pending": 3,
  "positions": [
@@ -14355,10 +14368,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 82.6951,
-   "market_value": 4885.988572,
-   "unrealized_pl": -155.681428,
-   "unrealized_plpc": -0.03088,
+   "current_price": 83.0,
+   "market_value": 4904.003399,
+   "unrealized_pl": -137.666601,
+   "unrealized_plpc": -0.02731,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
