@@ -8347,161 +8347,13 @@
   {
    "t": "2026-12-16T07:52:18Z",
    "v": 100112.46
+  },
+  {
+   "t": "2026-12-16T08:07:24Z",
+   "v": 100076.29
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-15T15:31:55Z",
-   "news_id": 144512518,
-   "headline": "InMode Ltd. and BTL Industries Settle Patent Infringement Litigation",
-   "url": "https://www.prnewswire.com/il/news-releases/inmode-ltd-and-btl-industries-inc-dba-btl-aesthetics-settle-patent-infringement-litigation-with-btl-agreeing-to-permanent-injunction-302964827.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "INMD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T15:31:52Z",
-   "news_id": 144512516,
-   "headline": "Vinci Concessions CEO Proposes Contract Extensions to Offset Tax Impacts",
-   "url": "https://www.abcbourse.com/marches/autoroutes-vinci-reclame-une-compensation-face-au-durcissement-fiscal_707666",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T15:31:50Z",
-   "news_id": 144512515,
-   "headline": "Alpha Tau Medical to Present at the J.P. Morgan 2027 Healthcare Conference",
-   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421561/0/en/alpha-tau-to-present-at-the-j-p-morgan-2027-healthcare-conference.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DRTS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T15:31:45Z",
-   "news_id": 144511226,
-   "headline": "DZ Bank Adjusts Fair Value for Generali",
-   "url": "https://www.finanzen.ch/analyse/assicurazioni-generali-verkaufen-1125462",
-   "source": "fiscal.ai",
-   "symbols": [
-    "G"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T15:31:36Z",
-   "news_id": 144511224,
-   "headline": "Novo Nordisk Receives ANVISA Approval for FREHEMGO in Brazil",
-   "url": "https://www.prnewswire.com/br/comunicados-para-a-imprensa/anvisa-aprova-frehemgotmdenecimigue-medicamento-da-novo-para-tratamento-de-pessoas-com-hemofilia-a-302967023.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NVO"
-   ],
-   "signals": [
-    {
-     "symbol": "NVO",
-     "action": "buy",
-     "confidence": 0.68,
-     "impact": "medium",
-     "rationale": "Aprobación regulatoria de ANVISA para FREHEMGO abre un nuevo mercado en Brasil, lo que podría impulsar ingresos de Novo Nordisk en el corto plazo.",
-     "outcome": "Ignorada: confianza 68% < 75%"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-15T16:03:25Z",
-   "news_id": 144552828,
-   "headline": "Morgan Stanley Adjusts Sempra Price Target to $104 From $107",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-sempra-price-target-to-104-from-107-maintains-overweight-rating-ce7850dfd88dff24",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SRE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T16:03:13Z",
-   "news_id": 144552827,
-   "headline": "Nokia Announces New Energy Efficiency Initiatives for Network Solutions",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70392279-nokia-is-helping-customers-improve-energy-efficiency-through-more-efficient-networks-200.htm",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NOK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T16:03:13Z",
-   "news_id": 144552826,
-   "headline": "Nokia Reportedly Plans 205 Job Cuts in Finland",
-   "url": "https://www.marketscreener.com/news/nokia-reportedly-plans-205-job-cuts-in-finland-ce7850ded18bf521",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NOK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T16:03:12Z",
-   "news_id": 144552825,
-   "headline": "BofA Securities Raises Price Target on The Walt Disney Company",
-   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-walt-disney-to-195-from-135-maintains-buy-rating-ce7850dfdb8bff21",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DIS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T16:03:00Z",
-   "news_id": 144552824,
-   "headline": "Goldman Sachs Adjusts Price Target on Parker-Hannifin to $1,103 From $1,114",
-   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-parker-hannifin-to-1-103-from-1-114-ce7850dfdb88f523",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T16:02:59Z",
-   "news_id": 144551475,
-   "headline": "Morgan Stanley Adjusts Price Target on Southern Company",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-southern-company-to-87-from-90-keeps-underweight-rating-ce7850dfd88cf622",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T16:02:59Z",
-   "news_id": 144551474,
-   "headline": "Morgan Stanley Adjusts Price Target on Phillips 66",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-phillips-66-to-270-from-290-ce7850dfd881f621",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PSX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T16:02:56Z",
-   "news_id": 144551473,
-   "headline": "DoorDash and American Airlines Announce Partnership for AAdvantage Miles",
-   "url": "https://www.marketscreener.com/news/doordash-american-airlines-sign-deal-allowing-aadvantage-members-to-earn-miles-on-deliveries-ce7850dfd881f624",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DASH"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-15T16:02:52Z",
    "news_id": 144551472,
@@ -11730,6 +11582,149 @@
     "BOIL"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-16T08:03:09Z",
+   "news_id": 145374616,
+   "headline": "StrongPoint ASA Announces Private Placement and Repair Offering",
+   "url": "https://live.euronext.com/nb/markets/oslo/equities/company-news",
+   "source": "fiscal.ai",
+   "symbols": [
+    "STRO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T08:03:09Z",
+   "news_id": 145374615,
+   "headline": "StrongPoint Awarded AutoStore Facility Contract in the UK",
+   "url": "https://www.retailtechinnovationhub.com/home/2026/12/16/strongpoint-set-to-deliver-an-autostore-facility-worth-nok-23-million-for-uk-equestrian-retailer",
+   "source": "fiscal.ai",
+   "symbols": [
+    "STRO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T08:02:47Z",
+   "news_id": 145374419,
+   "headline": "Cavotec signs EUR 3–5 million shore power order for a major European container port",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F10_c73ac966-35c6-4e22-be3d-19d4859c62f6",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CCC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T08:02:45Z",
+   "news_id": 145374416,
+   "headline": "SECO S.p.A. Announces 2027 Revenue Guidance and Buyback Expansion",
+   "url": "https://www.milanofinanza.it/news/seco-vede-i-ricavi-a-300-milioni-nel-2027-oltre-le-attese-ordini-record-a-novembre-202612160850303795",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IOT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T08:02:42Z",
+   "news_id": 145374412,
+   "headline": "Grodno S.A. Reports Financial Results for the Recent Quarter",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/grodno-legte-die-bilanz-zum-abgelaufenen-quartal-vor-1036843201",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GRN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T08:02:36Z",
+   "news_id": 145374402,
+   "headline": "Lea Bank AB Announces Interest Rate Adjustment",
+   "url": "https://live.euronext.com/en/markets/oslo/equities/company-news",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LEA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T08:02:31Z",
+   "news_id": 145374397,
+   "headline": "Basler AG: Preliminary Announcement of Financial Report Publication",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_f596e07e-cff5-4078-996e-eaafbd9f9595",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BSL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T08:02:17Z",
+   "news_id": 145374381,
+   "headline": "Sensirion Expands Collaboration with Network Thermostat",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/sensirion-and-network-thermostat-expand-collaboration-to-advance-commercial-hvac-control-and-indoor-air-quality-monitoring-1036843304",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SENS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T08:02:11Z",
+   "news_id": 145374372,
+   "headline": "Goldbach Media Extends Advertising Partnership with Groupe M6 in Switzerland",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/tx-group-goldbach-media-verlangert-zusammenarbeit-mit-groupe-m6-1036843335",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MMT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T08:02:08Z",
+   "news_id": 145374366,
+   "headline": "doValue Executive Comments on Greek Mortgage Market Trends",
+   "url": "https://www.euro2day.gr/strathgikos-analyths/article-blog-strathgikos-analyths/2385011/to-paradoxo-ton-stegastikon-daneion.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DOV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T08:02:07Z",
+   "news_id": 145374365,
+   "headline": "Ramsay Santé Launches Share Buyback Program and Increases Liquidity Agreement",
+   "url": "https://www.globenewswire.com/news/healthcare/providers",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GDS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T08:02:04Z",
+   "news_id": 145374364,
+   "headline": "Polestar Awards Global Media Assignment to Omnicom Media Group",
+   "url": "https://www.newswire.ca/news-releases/new-comvergence-report-projects-omnicom-media-will-top-2026-global-media-group-ranking-with-close-to-77-billion-in-billings-leading-its-nearest-competitor-by-7-4-billion-821081416.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PSNY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T08:02:00Z",
+   "news_id": 145374357,
+   "headline": "SEALSQ Corp Announces $150 Million Securities Purchase Agreement",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422310/0/en/sealsq-announces-150-0-million-registered-direct-offering.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LAES"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -12645,15 +12640,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-14T06:07:14Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-14T06:22:20Z",
    "fetched": 0,
@@ -14446,10 +14432,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-16T08:07:24Z",
+   "fetched": 138,
+   "news": 13,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1560
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-16T07:52:18Z",
+ "updated_at": "2026-12-16T08:07:24Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -14462,10 +14457,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100112.46,
+  "equity": 100076.29,
   "cash": 70390.28,
   "last_equity": 100717.02613421564,
-  "buying_power": 364783.22
+  "buying_power": 364681.96
  },
  "pending": 4,
  "positions": [
@@ -14474,10 +14469,10 @@
    "crypto": false,
    "qty": 68.552131414,
    "avg_entry_price": 73.66,
-   "current_price": 72.43,
-   "market_value": 4965.230878,
-   "unrealized_pl": -84.319122,
-   "unrealized_plpc": -0.0167,
+   "current_price": 71.98,
+   "market_value": 4934.382419,
+   "unrealized_pl": -115.167581,
+   "unrealized_plpc": -0.02281,
    "opened_at": "2026-12-14T17:07:18Z"
   },
   {
@@ -14485,10 +14480,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 83.87,
-   "market_value": 4955.406808,
-   "unrealized_pl": -86.263192,
-   "unrealized_plpc": -0.01711,
+   "current_price": 83.78,
+   "market_value": 4950.089214,
+   "unrealized_pl": -91.580786,
+   "unrealized_plpc": -0.01816,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
