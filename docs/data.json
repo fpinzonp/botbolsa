@@ -8443,458 +8443,13 @@
   {
    "t": "2026-12-16T13:52:15Z",
    "v": 100115.43
+  },
+  {
+   "t": "2026-12-16T14:07:18Z",
+   "v": 100106.82
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-15T21:31:33Z",
-   "news_id": 145075030,
-   "headline": "Intel Faces Expanded Securities Class Action Lawsuit",
-   "url": "https://www.prnewswire.com/news-releases/intel-intc-faces-expanded-class-period-in-pending-securities-lawsuit-302967446.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "INTC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:01:44Z",
-   "news_id": 145127721,
-   "headline": "National Grid Releases Report on Strategic Interregional Transmission Benefits",
-   "url": "https://goldenislesceo.com/news/2026/12/new-study-building-transmission-along-highways-could-cut-costs-26/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NGG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:01:38Z",
-   "news_id": 145127718,
-   "headline": "RBC Capital Markets Maintains Sector Perform Rating on GSK",
-   "url": "https://www.finanzen.at/analyse/gsk-sector-perform-1125447",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GSK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:01:33Z",
-   "news_id": 145127717,
-   "headline": "HSBC Holdings plc Increases Stake in Mobico Group",
-   "url": "https://www.investegate.co.uk/announcement/rns/hsbc-holdings--hsba/holding-s-in-company/9927442",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HSBC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:33:45Z",
-   "news_id": 145184327,
-   "headline": "European Commission Approves Olin-Huntsman Merger",
-   "url": "https://www.marketscreener.com/news/european-commission-approves-olin-huntsman-merger-ce7850dfdb8cfe24",
-   "source": "fiscal.ai",
-   "symbols": [
-    "OLN"
-   ],
-   "signals": [
-    {
-     "symbol": "OLN",
-     "action": "buy",
-     "confidence": 0.92,
-     "impact": "medium",
-     "rationale": "La aprobación de la Comisión Europea del merger Olin-Huntsman es un catalizador concreto que probablemente aumente el valor de OLN en el corto plazo.",
-     "outcome": "En cola: mercado cerrado"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-15T22:33:14Z",
-   "news_id": 145184326,
-   "headline": "Alico Insider Sells Shares Worth $805,578",
-   "url": "https://www.marketscreener.com/news/alico-insider-sold-shares-worth-805-578-according-to-a-recent-sec-filing-ce7850dfdd8df427",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ALCO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:33:06Z",
-   "news_id": 145184325,
-   "headline": "Clearfield Expands FiberFlex® 3000 Active Cabinet Capacity with New High-Density Fiber Expansion Module",
-   "url": "https://ayondo.com/en/bwr/US18482P1030/clearfield/clearfield-expands-fiberflex-3000-active-cabinet-capacity-with-new-high-density-fiber-expansion-module-20261215569103r1",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CLFD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:33:05Z",
-   "news_id": 145184324,
-   "headline": "Chemung Financial Insider Purchases Shares Worth $423,132",
-   "url": "https://www.marketscreener.com/news/chemung-financial-insider-bought-shares-worth-423-132-according-to-a-recent-sec-filing-ce7850dfdb8ef62d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CHMG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:33:02Z",
-   "news_id": 145184323,
-   "headline": "LSI Industries Introduces Category of One Strategic Plan and Long-Term Financial Targets",
-   "url": "https://ceo.ca/newsroom?id=068654deb26f",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LYTS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:59Z",
-   "news_id": 145182454,
-   "headline": "BSR Real Estate Investment Trust Announces December 2026 Cash Distribution",
-   "url": "https://www.newswire.ca/news-releases/bsr-reit-announces-december-2026-cash-distribution-895150900.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BSRT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:58Z",
-   "news_id": 145182453,
-   "headline": "Amalgamated Financial Insider Sold Shares Worth $353,040",
-   "url": "https://www.marketscreener.com/news/amalgamated-financial-insider-sold-shares-worth-353-040-according-to-a-recent-sec-filing-ce7850dedd81f124",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AMAL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:56Z",
-   "news_id": 145182452,
-   "headline": "Energy Fuels Signs MoU to Explore Rare Earth Magnet Production in Germany",
-   "url": "https://www.marketscreener.com/news/energy-fuels-signs-mou-to-explore-boosting-rare-earth-magnet-production-capacity-in-germany-ce7850dfdd8bf725",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UUUU"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:55Z",
-   "news_id": 145182451,
-   "headline": "Recursion Pharmaceuticals Announces Inducement Equity Awards for New Employees",
-   "url": "https://www.morningstar.com/news/globe-newswire/9895773/recursion-reports-grant-of-inducement-awards-as-permitted-by-the-nasdaq-listing-rules",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RXRX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:55Z",
-   "news_id": 145182450,
-   "headline": "BofA Adjusts Price Target on Recursion Pharmaceuticals",
-   "url": "https://www.marketscreener.com/news/bofa-adjusts-price-target-on-recursion-pharmaceuticals-to-7-from-6-keeps-neutral-rating-ce7850dfd98dff2c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RXRX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:45Z",
-   "news_id": 145182449,
-   "headline": "Sharplink CEO Comments on Crypto Market Sentiment",
-   "url": "https://www.marketscreener.com/news/top-cryptocurrencies-fall-bitcoin-drops-below-46-000-level-ce7850dfda8efe27",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SBET"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:42Z",
-   "news_id": 145182448,
-   "headline": "BofA Securities Adjusts Price Target on Agios Pharmaceuticals to $46",
-   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-agios-pharmaceuticals-to-46-from-48-maintains-buy-rating-ce7850dfd98bf32d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AGIO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:38Z",
-   "news_id": 145182447,
-   "headline": "4DMT to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-   "url": "https://www.morningstar.com/news/globe-newswire/9896576/4dmt-to-present-at-the-45th-annual-jp-morgan-healthcare-conference",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FDMT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:35Z",
-   "news_id": 145182446,
-   "headline": "Backblaze Publishes Q3 2026 Drive Stats Report",
-   "url": "https://ayondo.com/en/bwr/US05637B1052/backblaze/backblaze-q3-drive-stats-96-of-new-drives-are-20tb-moving-the-storage-challenge-from-hardware-to-software-20261215041321r1",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BLZE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:35Z",
-   "news_id": 145182445,
-   "headline": "Annexon Announces Phase 3 ARCHER II Trial of Vonaprument to Continue to Month 24",
-   "url": "https://www.globenewswire.com/news-release/2026/12/15/3422135/0/en/annexon-announces-vonaprument-phase-3-archer-ii-trial-in-geographic-atrophy-continues-to-month-24-primary-endpoint.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ANNX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:35Z",
-   "news_id": 145182444,
-   "headline": "High Liner Foods Shareholders Approve Acquisition by Umios",
-   "url": "https://www.newswire.ca/news-releases/high-liner-foods-shareholders-approve-acquisition-by-umios-864093774.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HLF"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:34Z",
-   "news_id": 145182443,
-   "headline": "Evercore ISI Maintains In-Line Rating on Douglas Emmett, Adjusts Price Target",
-   "url": "https://www.moomoo.com/news/post/1007599772?futusource=nnq_personal_guest",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DEI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:34Z",
-   "news_id": 145182442,
-   "headline": "C3.ai CEO Thomas Siebel Discusses Generative AI and Social Media",
-   "url": "https://www.provokemedia.com/article/youre-going-too-fast-ai-obsessed-davos-grapples-with-fear-of-innovation/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:34Z",
-   "news_id": 145182441,
-   "headline": "Enbridge and Westcoast Energy Complete Debt Exchange Transaction",
-   "url": "https://www.newswire.ca/news-releases/enbridge-inc-and-westcoast-energy-inc-announce-completion-of-debt-exchange-transaction-863627685.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ENB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:30Z",
-   "news_id": 145182439,
-   "headline": "Labrador Iron Ore Royalty Corporation Declares Quarterly Dividend",
-   "url": "https://www.newswire.ca/news-releases/labrador-iron-ore-royalty-corporation-cash-dividend-for-the-fourth-quarter-of-2026-0-30-per-common-share-818766670.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LIF"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:29Z",
-   "news_id": 145182438,
-   "headline": "Cresco Labs Named in Federal Class Action Litigation",
-   "url": "https://www.morningstar.com/news/accesswire/1554015msn/marijuanas-federal-reckoning-this-is-where-the-rubber-hits-the-road",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:29Z",
-   "news_id": 145182437,
-   "headline": "Eagle Bancorp Executive Vice President and Chief Legal Officer Sells Shares",
-   "url": "https://www.moomoo.com/hans/news/post/1007677314/eagle-bancorp-insider-sold-shares-worth-348544-according-to-a?futusource=news_newspage_recommend",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EGBN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:29Z",
-   "news_id": 145182436,
-   "headline": "Strive, Inc. Increases Annual Dividend Rate on SATA Preferred Shares",
-   "url": "https://www.tapbit.com/it/news/articles/strive-asst-raises-sata-dividend-4272",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ASST"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:28Z",
-   "news_id": 145182435,
-   "headline": "Greenbrier Continues Defense Against Tank Car Import Petition",
-   "url": "https://www.trains.com/pro/mechanical/freight-cars/investigation-continues-into-charges-tank-cars-built-in-mexico-are-being-dumped-in-u-s/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GBX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:28Z",
-   "news_id": 145182434,
-   "headline": "Wedbush Initiates Coverage of Avere Therapeutics with Outperform Rating",
-   "url": "https://www.moomoo.com/hans/news/post/1007656392/wedbush-initiates-avere-therapeutics-avrxus-with-buy-rating-announces-target",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AVRX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:27Z",
-   "news_id": 145182433,
-   "headline": "HomeTrust Bancshares and Blue Ridge Bankshares Receive Merger Approvals",
-   "url": "https://www.marketscreener.com/news/hometrust-bancshares-blue-ridge-bankshares-receive-approvals-for-merger-ce7850dfdd8aff25",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HTB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:27Z",
-   "news_id": 145182432,
-   "headline": "Datadog Insider Executes Stock Sale",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/datadog-insider-verkaufte-aktien-im-wert-von-2-031-521-usd-wie-aus-einer-aktuellen-sec-meldung-herv-ce7850dfdd8df622",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DDOG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:23Z",
-   "news_id": 145182428,
-   "headline": "Holzer & Holzer, LLC Initiates Investigation into Vanda Pharmaceuticals",
-   "url": "https://www.globenewswire.com/news-release/2026/12/14/3421027/0/en/vnda-investor-alert-investigation-of-vanda-pharmaceuticals-inc-announced-by-holzer-holzer-llc.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VNDA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:22Z",
-   "news_id": 145182427,
-   "headline": "Intellivisa Integrates Agentic Clearance Engine into Sabre Mosaic",
-   "url": "https://www.einpresswire.com/article/962359991/intellivisa-brings-its-agentic-clearance-engine-to-travel-networks-worldwide-through-sabre",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SABR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:21Z",
-   "news_id": 145182426,
-   "headline": "LightPath Technologies Receives $19.9 Million Follow-On Optical Assembly Order",
-   "url": "https://www.morningstar.com/news/accesswire/1554225msn/lightpath-technologies-receives-199-million-follow-on-optical-assembly-order-from-leading-c-uas-defense-systems-supplier",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LPTH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:21Z",
-   "news_id": 145182424,
-   "headline": "Stifel Initiates Coverage of Avalyn Pharma with Buy Rating",
-   "url": "https://www.marketscreener.com/news/stifel-initiates-avalyn-pharma-at-buy-with-68-price-target-ce7850dfd988f12c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AVLN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:18Z",
-   "news_id": 145182423,
-   "headline": "National Healthcare Properties Commences 13 Million Share Public Offering",
-   "url": "https://www.globenewswire.com/news-release/2026/12/15/3422147/0/en/national-healthcare-properties-inc-announces-launch-of-public-offering-of-common-stock.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NHP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:18Z",
-   "news_id": 145182422,
-   "headline": "CPI Card Group Expands Card@Once® Instant Issuance Integration with CU*Answers",
-   "url": "https://investingnews.com/cpi-and-cu-answers-expand-beyond-push-provisioning-to-make-card-once-r-instant-issuance-available-to-nearly-300-credit-unions/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PMTS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:18Z",
-   "news_id": 145182421,
-   "headline": "ION to Broadcast Inaugural Scripps Sports Women's Basketball Showcase",
-   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421814/0/en/ion-to-air-inaugural-scripps-sports-women-s-basketball-showcase-dec-16.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SSP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:17Z",
-   "news_id": 145182420,
-   "headline": "Emergent BioSolutions Advances Public Health Preparedness in Saudi Arabia Through Key Medical Countermeasure Regulatory Milestones",
-   "url": "https://ayondo.com/en/bwr/US29089Q1058/emergent-biosolutions/emergent-biosolutions-advances-public-health-preparedness-in-saudi-arabia-through-key-medical-countermeasure-regulatory-milestones-20261215002135r1",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EBS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T22:32:17Z",
-   "news_id": 145182419,
-   "headline": "MVB Financial Corp. Announces Milestone in AI Implementation with 37 Digital Workers",
-   "url": "https://www.businesswire.com/newsroom/industry/professional-services/banking",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MVBF"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-15T22:32:17Z",
    "news_id": 145182418,
@@ -11844,6 +11399,464 @@
     "DAR"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-16T14:06:12Z",
+   "news_id": 145499929,
+   "headline": "UBS Adjusts Price Target on TriplePoint Venture Growth BDC to $3 From $6.25",
+   "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-triplepoint-venture-growth-bdc-to-3-from-6-25-keeps-neutral-rating-ce7850dfd88ef121",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TPVG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:06:06Z",
+   "news_id": 145499928,
+   "headline": "FullBeauty Brands and Destination XL Group Address Balance Sheet Concerns",
+   "url": "https://www.streetinsider.com/Press+Releases?before_id=27480691",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DXLG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:58Z",
+   "news_id": 145499088,
+   "headline": "Next Hydrogen Signs MOU with Integrated Energy & Power Solutions for Alberta Hydrogen Projects",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422477/0/en/next-hydrogen-and-integrated-energy-power-solutions-sign-mou-to-co-develop-green-hydrogen-projects-in-alberta.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NXH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:57Z",
+   "news_id": 145499085,
+   "headline": "Kilo Energy Selects Beam Global to Power Festivals and Outdoor Events in the Gulf Region",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422414/0/en/kilo-energy-deploys-beam-global-s-off-grid-solar-ev-chargers-at-liwa-international-festival-in-abu-dhabi.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BEEM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:57Z",
+   "news_id": 145499083,
+   "headline": "SOL Strategies Announces Agreement for Remaining Orangefin Acquisition Consideration",
+   "url": "https://www.newsfilecorp.com/release/328921/SOL-Strategies-Announces-Agreement-for-Remaining-Orangefin-Acquisition-Consideration",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HODL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:54Z",
+   "news_id": 145499076,
+   "headline": "FireFox Gold Corp. Announces Non-Brokered Private Placement",
+   "url": "https://www.accessnewswire.com/newsroom/en/metals-and-mining/firefox-announces-a-non-brokered-private-placement-1554001",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FFOX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:49Z",
+   "news_id": 145499065,
+   "headline": "Veritone Announces Debt Restructuring and Increased Cost Reduction Targets",
+   "url": "https://www.barchart.com/press-releases/9289738/veritone-enters-into-definitive-exchange-agreements-to-restructure-its-debt-and-provides-update-on-cost-savings-initiative",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VERI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:48Z",
+   "news_id": 145499062,
+   "headline": "Bimergen Energy Subsidiary Receives Conditional Approval for Texas Retail Electric Provider Certificate",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422436/0/en/bimergen-energy-receives-conditional-approval-for-texas-retail-electric-provider-certificate.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BESS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:47Z",
+   "news_id": 145499061,
+   "headline": "Adicet Bio Announces Strategic Reprioritization and Pipeline Focus",
+   "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ACET"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:45Z",
+   "news_id": 145499056,
+   "headline": "Tigo Energy Launches 950W TS4-A MLPE Series in Australia and New Zealand",
+   "url": "https://www.newswirenz.co.nz/media-releases.html?id=1063967&headline=tigo-energy-builds-on-48mw-installed-base-in-australia-and-new-zealand-with-950w-mlpe",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TYGO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:45Z",
+   "news_id": 145499053,
+   "headline": "Starcore Reports Second Quarter Fiscal 2027 Results",
+   "url": "https://www.newsfilecorp.com/release/328912/Starcore-Reports-Q2-Results",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SAM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:40Z",
+   "news_id": 145499045,
+   "headline": "Oppenheimer Adjusts Price Target on Electrovaya to $12 From $13",
+   "url": "https://www.marketscreener.com/news/oppenheimer-adjusts-price-target-on-electrovaya-to-12-from-13-keeps-outperform-rating-ce7850dfd88df023",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ELVA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:37Z",
+   "news_id": 145499040,
+   "headline": "EyePoint Announces Additional Restructuring and Workforce Reduction",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422453/0/en/eyepoint-implements-additional-restructuring-to-sharpen-focus-on-pivotal-program-in-diabetic-macular-edema-dme.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EYPT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:35Z",
+   "news_id": 145499037,
+   "headline": "Blaize Delivers 20,000 Xplorer X600M Accelerators in Fourth Quarter",
+   "url": "https://www.morningstar.com/news/globe-newswire/9897068/blaize-delivers-20000-xplorer-x600m-accelerators-in-the-fourth-quarter-of-2026",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BZAI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:33Z",
+   "news_id": 145499033,
+   "headline": "Seven Hills Realty Trust Insider Transaction Reported",
+   "url": "https://www.moomoo.com/ja/news/post/1007738266",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SEVN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:32Z",
+   "news_id": 145499032,
+   "headline": "electroCore Secures Additional $5.0 Million in Financing and Extends Interest-Only Period",
+   "url": "https://www.morningstar.com/news/globe-newswire/9896599/electrocore-secures-additional-50-million-from-avenue-capital-and-extends-interest-only-period-to-august-2028",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ECOR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:25Z",
+   "news_id": 145499015,
+   "headline": "Jefferies Initiates Coverage on Lightbridge Corporation with Hold Rating",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/lightbridge-corporation-jefferies-co-gibt-eine-neutrale-bewertung-ab-ce7850dfd08af22c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LTBR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:17Z",
+   "news_id": 145499003,
+   "headline": "Investor Summit Group Announces On-Demand Availability of December 9 Virtual Investor Summit Presentations",
+   "url": "https://www.morningstar.com/news/accesswire/1553348msn/december-9-virtual-investor-summit-presentations-now-available-on-demand",
+   "source": "fiscal.ai",
+   "symbols": [
+    "OESX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:17Z",
+   "news_id": 145499002,
+   "headline": "Broadwind Restores Access to Employee Retirement Plan",
+   "url": "https://www.finanznachrichten.de/nachrichten-medien/investing-com-deutsch.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BWEN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:16Z",
+   "news_id": 145499001,
+   "headline": "PDS Biotech Completes PIPE Financing with $10.98 Million Milestone Closing",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422512/37149/en/pds-biotech-receives-10-98-million-in-milestone-closing-proceeds-completing-pipe-financing-and-resulting-in-total-gross-proceeds-of-approximately-26-2-million.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PDSB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:15Z",
+   "news_id": 145498998,
+   "headline": "Nano One to Establish Development Company in the European Union to Advance LFP Cathode Production",
+   "url": "https://www.businesswire.com/newsroom/industry/energy",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NANO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:12Z",
+   "news_id": 145498995,
+   "headline": "JELD-WEN Receives NYSE Notice Regarding Continued Listing Standard",
+   "url": "https://www.prnewswire.com/news-releases/consumer-products-retail-latest-news/home-improvements-list/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JELD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:11Z",
+   "news_id": 145498992,
+   "headline": "Optex Systems Holdings Announces Fiscal 2026 Financial Results",
+   "url": "https://www.morningstar.com/news/accesswire/1554048msn/optex-systems-holdings-announces-fiscal-2026-financial-results",
+   "source": "fiscal.ai",
+   "symbols": [
+    "OPXS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:10Z",
+   "news_id": 145498991,
+   "headline": "CSPi Announces Date for Fiscal 2026 Fourth Quarter and Full Year Financial Results",
+   "url": "https://www.quantisnow.com/insight/cspi-to-announce-fiscal-fourth-quarter-and-full-year-results-6830843",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CSPI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:10Z",
+   "news_id": 145498990,
+   "headline": "Tecogen and Opus Bloom Capital Announce Strategic Partnership to Deploy $150 Million for AI Infrastructure",
+   "url": "https://www.morningstar.com/news/accesswire/1554288msn/opus-bloom-capital-and-tecogen-announce-strategic-partnership-to-deploy-150-million-for-ai-infrastructure",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TGEN"
+   ],
+   "signals": [
+    {
+     "symbol": "TGEN",
+     "action": "buy",
+     "confidence": 0.82,
+     "impact": "medium",
+     "rationale": "El acuerdo de $150 M para financiar infraestructura de IA es un catalizador concreto que puede impulsar los ingresos de Tecogen en el corto plazo.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-16T14:05:10Z",
+   "news_id": 145498989,
+   "headline": "BCM Resources Announces Positive Phase 4 Drilling Results at Thompson Knolls Project",
+   "url": "https://www.newsfilecorp.com/release/328927/Phase-4-Drilling-Delivers-Strongly-Mineralized-Intercepts-at-BCMs-100-Controlled-Thompson-Knolls-Project-Utah",
+   "source": "fiscal.ai",
+   "symbols": [
+    "B"
+   ],
+   "signals": [
+    {
+     "symbol": "B",
+     "action": "buy",
+     "confidence": 0.68,
+     "impact": "medium",
+     "rationale": "Los resultados positivos de la fase 4 de perforación confirman mineralización importante, lo que suele generar una revaluación rápida del precio.",
+     "outcome": "Ignorada: confianza 68% < 75%"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-16T14:05:05Z",
+   "news_id": 145498984,
+   "headline": "Elevate Service Group Inc. Closes $18 Million Bought Deal Private Placement",
+   "url": "https://www.newsfilecorp.com/release/328748/Elevate-Service-Group-Announces-Closing-of-18-Million-Bought-Deal-LIFE-Offering",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SERV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:04Z",
+   "news_id": 145498983,
+   "headline": "Ready Capital Corporation Declares Fourth Quarter 2026 Dividends",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3422161/0/en/ready-capital-corporation-declares-fourth-quarter-2026-dividends.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:04Z",
+   "news_id": 145498982,
+   "headline": "JonesTrading Initiates Coverage on Bakkt with Buy Rating",
+   "url": "https://www.moomoo.com/news/post/1007649893/jonestrading-initiates-bakkt-bkktus-with-buy-rating-announces-target-price",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BKKT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:04Z",
+   "news_id": 145498981,
+   "headline": "iMDx Announces Participation in Upcoming Investor Conferences",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3422144/0/en/imdx-announces-jpm-week-and-btig-snowbird-conference-participation.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IMDX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:03Z",
+   "news_id": 145498980,
+   "headline": "Travelzoo Wins British Travel Award for 15th Consecutive Year",
+   "url": "https://www.prnewswire.com/news-releases/travelzoo-wins-british-travel-award-for-the-15th-consecutive-time-302967945.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TZOO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:02Z",
+   "news_id": 145498979,
+   "headline": "Black Mammoth Metals Receives Drill Approval and Expands 305 Property",
+   "url": "https://www.newswire.ca/news-releases/black-mammoth-metals-extends-drill-target-area-stakes-and-obtains-drill-permit-for-305-property-nv-811638955.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BMM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:05:02Z",
+   "news_id": 145498978,
+   "headline": "Optical Cable Corporation Schedules Conference Call to Discuss Fourth Quarter and Fiscal Year 2026 Results",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261215ny21277/optical-cable-corporation-schedules-conference-call-to-discuss-fourth-quarter-and-fiscal-year-2026-results",
+   "source": "fiscal.ai",
+   "symbols": [
+    "OCC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:04:58Z",
+   "news_id": 145498257,
+   "headline": "Mayfair Gold Achieves Q4 2026 Milestones for Fenn-Gib Project",
+   "url": "https://www.newsfilecorp.com/release/328903/Mayfair-Gold-Delivers-Q4-FennGib-Milestones-with-the-Selection-of-Plant-OEM-EPCM-Firm-and-Advancement-of-LongLead-Electrical-Procurement",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MFG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:04:58Z",
+   "news_id": 145498256,
+   "headline": "UBS Downgrades Runway Growth Finance to Neutral",
+   "url": "https://de.marketscreener.com/kurs/aktie/RUNWAY-GROWTH-FINANCE-COR-128506328/news/Runway-Growth-Finance-Corp-Von-UBS-auf-neutral-reduziert-54951860/?utm_medium=RSS&utm_source=googlenews&utm_content=20261215",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RWAY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:04:58Z",
+   "news_id": 145498255,
+   "headline": "Advanced Flower Capital Inc. Announces Dividend Increase and New Share Repurchase Program",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3422145/0/en/afc-announces-dividend-for-the-fourth-quarter-2026-and-new-5-0-million-share-repurchase-program.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AFCG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:04:52Z",
+   "news_id": 145498250,
+   "headline": "Omdia Reports Eastern Europe Leads Global Microdrama Boom with 220% Revenue Growth",
+   "url": "https://www.businesswirechina.com/en/news/64872.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TTGT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:04:52Z",
+   "news_id": 145498249,
+   "headline": "Omdia Forecasts Semiconductor Revenue to Near $2 Trillion in 2026",
+   "url": "https://www.newswire.co.kr/newsRead.php?no=1049640",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TTGT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:04:50Z",
+   "news_id": 145498246,
+   "headline": "Mesabi Trust Reports Financial Results for Quarter Ended October 31, 2026",
+   "url": "https://www.finanzen.at/nachrichten/aktien/mesabi-trust-so-viel-setzte-das-unternehmen-zuletzt-um-1036843069",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MSB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T14:04:50Z",
+   "news_id": 145498245,
+   "headline": "Sunrise Realty Trust Announces Second Stub Period Dividend for the Fourth Quarter 2026",
+   "url": "https://www.morningstar.com/news/globe-newswire/9896039/sunrise-realty-trust-announces-second-stub-period-dividend-for-the-fourth-quarter-2026-following-completion-of-merger",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SUNS"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -12759,15 +12772,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-14T12:07:19Z",
-   "fetched": 8,
-   "news": 2,
-   "signals": 1,
-   "orders": 0,
-   "errors": [],
-   "tokens": 859
-  },
   {
    "t": "2026-12-14T12:22:17Z",
    "fetched": 0,
@@ -14560,10 +14564,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-16T14:07:18Z",
+   "fetched": 295,
+   "news": 40,
+   "signals": 2,
+   "orders": 0,
+   "errors": [],
+   "tokens": 4591
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-16T13:52:15Z",
+ "updated_at": "2026-12-16T14:07:18Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -14576,22 +14589,22 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100115.43,
+  "equity": 100106.82,
   "cash": 70389.75,
   "last_equity": 100072.82732559698,
-  "buying_power": 364790.89
+  "buying_power": 364766.8
  },
- "pending": 9,
+ "pending": 10,
  "positions": [
   {
    "symbol": "ALC",
    "crypto": false,
    "qty": 68.552131414,
    "avg_entry_price": 73.66,
-   "current_price": 72.41,
-   "market_value": 4963.859836,
-   "unrealized_pl": -85.690164,
-   "unrealized_plpc": -0.01697,
+   "current_price": 72.36,
+   "market_value": 4960.432229,
+   "unrealized_pl": -89.117771,
+   "unrealized_plpc": -0.01765,
    "opened_at": "2026-12-14T17:07:18Z"
   },
   {
@@ -14599,10 +14612,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 83.3176,
-   "market_value": 4922.768597,
-   "unrealized_pl": -118.901403,
-   "unrealized_plpc": -0.02358,
+   "current_price": 83.23,
+   "market_value": 4917.592806,
+   "unrealized_pl": -124.077194,
+   "unrealized_plpc": -0.02461,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
