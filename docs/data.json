@@ -8435,31 +8435,13 @@
   {
    "t": "2026-12-16T13:22:16Z",
    "v": 100117.34
+  },
+  {
+   "t": "2026-12-16T13:37:16Z",
+   "v": 100118.66
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-15T21:31:39Z",
-   "news_id": 145075032,
-   "headline": "Realty Income Announces Holding Company Reorganization Into UPREIT Structure",
-   "url": "https://www.prnewswire.com/news-releases/realty-income-announces-holding-company-reorganization-into-upreit-structure-302968358.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "O"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T21:31:34Z",
-   "news_id": 145075031,
-   "headline": "JPMorgan Chase Declares Preferred Stock Dividends",
-   "url": "https://www.businesswire.com/newsroom/industry/professional-services/banking",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JPM"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-15T21:31:33Z",
    "news_id": 145075030,
@@ -11836,6 +11818,28 @@
     "AMZN"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-16T13:32:14Z",
+   "news_id": 145480451,
+   "headline": "Argus Initiates Arch Capital at Buy With $125 Price Target",
+   "url": "https://www.marketscreener.com/news/argus-initiates-arch-capital-at-buy-with-125-price-target-ce7850dcd98df62d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ACGL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T13:31:46Z",
+   "news_id": 145479905,
+   "headline": "Dar Global and FENDI Casa Unveil Exclusive Mansions in Diriyah",
+   "url": "https://www.prnewswire.com/news-releases/darglobal-and-fendi-casa-bring-italian-craftsmanship-to-diriyah-with-an-exclusive-collection-of-seven-mansions-302969046.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DAR"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -12751,15 +12755,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-14T11:37:16Z",
-   "fetched": 42,
-   "news": 40,
-   "signals": 3,
-   "orders": 0,
-   "errors": [],
-   "tokens": 4404
-  },
   {
    "t": "2026-12-14T11:52:18Z",
    "fetched": 0,
@@ -14552,10 +14547,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-16T13:37:16Z",
+   "fetched": 2,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 710
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-16T13:22:16Z",
+ "updated_at": "2026-12-16T13:37:16Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -14568,10 +14572,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100117.34,
+  "equity": 100118.66,
   "cash": 70389.75,
   "last_equity": 100072.82732559698,
-  "buying_power": 364796.25
+  "buying_power": 364799.96
  },
  "pending": 9,
  "positions": [
@@ -14591,10 +14595,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 83.5008,
-   "market_value": 4933.592855,
-   "unrealized_pl": -108.077145,
-   "unrealized_plpc": -0.02144,
+   "current_price": 83.4,
+   "market_value": 4927.63715,
+   "unrealized_pl": -114.03285,
+   "unrealized_plpc": -0.02262,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -14624,10 +14628,10 @@
    "crypto": false,
    "qty": 11.132898518,
    "avg_entry_price": 452.3,
-   "current_price": 446.3459,
-   "market_value": 4969.123609,
-   "unrealized_pl": -66.286391,
-   "unrealized_plpc": -0.01316,
+   "current_price": 447.0,
+   "market_value": 4976.405638,
+   "unrealized_pl": -59.004362,
+   "unrealized_plpc": -0.01172,
    "opened_at": "2026-12-15T16:37:18Z"
   },
   {
