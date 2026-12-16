@@ -1,21 +1,6 @@
 {
- "news_cursor": "2026-12-16T21:03:20Z",
+ "news_cursor": "2026-12-16T21:32:48Z",
  "seen_ids": [
-  144550120,
-  144550119,
-  144550118,
-  144550117,
-  144550116,
-  144550115,
-  144550114,
-  144550113,
-  144550112,
-  144550111,
-  144550110,
-  144593555,
-  144593554,
-  144593553,
-  144593552,
   144593551,
   144593550,
   144593549,
@@ -2000,7 +1985,22 @@
   145976142,
   145976141,
   145976140,
-  145976139
+  145976139,
+  146018146,
+  146018145,
+  146018144,
+  146018143,
+  146018142,
+  146018141,
+  146018140,
+  146018139,
+  146018138,
+  146016777,
+  146016776,
+  146016775,
+  146016774,
+  146016773,
+  146016772
  ],
  "opened_at": {
   "ALC": "2026-12-14T17:07:18Z",
@@ -2014,5 +2014,103 @@
   "PANW": "2026-12-16T14:37:17Z",
   "D": "2026-12-16T14:37:17Z"
  },
- "pending": []
+ "pending": [
+  {
+   "news_id": 146018141,
+   "symbol": "HOOD",
+   "action": "buy",
+   "confidence": 0.78,
+   "impact": "medium",
+   "rationale": "La solicitud de charter bancario para custodia de cripto es un catalizador concreto que podría impulsar la adopción y los ingresos de Robinhood en el segmento de criptomonedas.",
+   "asset": {
+    "id": "c6e72c57-a1a9-4e4b-a7d0-029160f8bd64",
+    "class": "us_equity",
+    "exchange": "NASDAQ",
+    "symbol": "HOOD",
+    "name": "Robinhood Markets, Inc. Class A Common Stock",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "has_options_extended_hours",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-16T21:37:20Z",
+   "ref_price": 64.59
+  },
+  {
+   "news_id": 146018140,
+   "symbol": "PANW",
+   "action": "buy",
+   "confidence": 0.85,
+   "impact": "medium",
+   "rationale": "JPMorgan eleva significativamente el precio objetivo de Palo Alto Networks, indicando expectativas de crecimiento superiores que pueden traducirse en alza de precio a corto plazo.",
+   "asset": {
+    "id": "ba1cc326-cf8d-4d7c-a49e-8b413555f3d0",
+    "class": "us_equity",
+    "exchange": "NASDAQ",
+    "symbol": "PANW",
+    "name": "Palo Alto Networks, Inc. Common Stock",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-16T21:37:20Z",
+   "ref_price": 455.165
+  },
+  {
+   "news_id": 146016772,
+   "symbol": "MSI",
+   "action": "buy",
+   "confidence": 0.8,
+   "impact": "high",
+   "rationale": "Contrato militar de hasta $200 M para tecnología anti‑drones brinda a Motorola Solutions una fuente de ingresos sustancial y refuerza su posición en defensa.",
+   "asset": {
+    "id": "dc8a1979-4f40-4e60-bc92-686687c28c43",
+    "class": "us_equity",
+    "exchange": "NYSE",
+    "symbol": "MSI",
+    "name": "Motorola Solutions, Inc. New",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-16T21:37:20Z",
+   "ref_price": 542.2
+  }
+ ]
 }
