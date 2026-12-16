@@ -8547,20 +8547,13 @@
   {
    "t": "2026-12-16T20:22:16Z",
    "v": 100616.84
+  },
+  {
+   "t": "2026-12-16T20:37:13Z",
+   "v": 100702.51
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-16T11:31:33Z",
-   "news_id": 145429212,
-   "headline": "Marriott International Discusses Hospitality Development in Uzbekistan",
-   "url": "https://www.uzdaily.uz/en/marriott-discusses-hotel-industry-development-in-uzbekistan/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MAR"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-16T11:31:29Z",
    "news_id": 145429211,
@@ -11930,6 +11923,17 @@
     "SHEL"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-16T20:32:03Z",
+   "news_id": 145937336,
+   "headline": "Goldman Sachs Downgrades Arcos Dorados to Neutral",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-downgrades-arcos-dorados-to-neutral-from-buy-7-70-price-target-ce7850dfd08ff626",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ARCO"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -12905,15 +12909,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-14T18:37:18Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-14T18:52:19Z",
    "fetched": 0,
@@ -14704,10 +14699,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-16T20:37:13Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 640
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-16T20:22:16Z",
+ "updated_at": "2026-12-16T20:37:13Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -14720,10 +14724,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100616.84,
+  "equity": 100702.51,
   "cash": 50191.86,
   "last_equity": 100072.82732559698,
-  "buying_power": 341957.39
+  "buying_power": 342197.27
  },
  "pending": 0,
  "positions": [
@@ -14732,10 +14736,10 @@
    "crypto": false,
    "qty": 68.552131414,
    "avg_entry_price": 73.66,
-   "current_price": 74.16,
-   "market_value": 5083.826066,
-   "unrealized_pl": 34.276066,
-   "unrealized_plpc": 0.00679,
+   "current_price": 74.12,
+   "market_value": 5081.08398,
+   "unrealized_pl": 31.53398,
+   "unrealized_plpc": 0.00624,
    "opened_at": "2026-12-14T17:07:18Z"
   },
   {
@@ -14743,10 +14747,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 83.15,
-   "market_value": 4912.866055,
-   "unrealized_pl": -128.803945,
-   "unrealized_plpc": -0.02555,
+   "current_price": 82.995,
+   "market_value": 4903.707977,
+   "unrealized_pl": -137.962023,
+   "unrealized_plpc": -0.02736,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -14754,10 +14758,10 @@
    "crypto": false,
    "qty": 79.967252396,
    "avg_entry_price": 62.590872,
-   "current_price": 63.515,
-   "market_value": 5079.120036,
-   "unrealized_pl": 73.899977,
-   "unrealized_plpc": 0.01476,
+   "current_price": 63.545,
+   "market_value": 5081.519054,
+   "unrealized_pl": 76.298995,
+   "unrealized_plpc": 0.01524,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -14765,10 +14769,10 @@
    "crypto": false,
    "qty": 102.377173246,
    "avg_entry_price": 48.89,
-   "current_price": 48.81,
-   "market_value": 4997.029826,
-   "unrealized_pl": -8.190174,
-   "unrealized_plpc": -0.00164,
+   "current_price": 48.9,
+   "market_value": 5006.243772,
+   "unrealized_pl": 1.023772,
+   "unrealized_plpc": 0.0002,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -14776,10 +14780,10 @@
    "crypto": false,
    "qty": 313.536691542,
    "avg_entry_price": 16.08,
-   "current_price": 16.745,
-   "market_value": 5250.1719,
-   "unrealized_pl": 208.5019,
-   "unrealized_plpc": 0.04136,
+   "current_price": 16.91,
+   "market_value": 5301.905454,
+   "unrealized_pl": 260.235454,
+   "unrealized_plpc": 0.05162,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -14787,10 +14791,10 @@
    "crypto": false,
    "qty": 374.362004487,
    "avg_entry_price": 13.37,
-   "current_price": 13.25,
-   "market_value": 4960.296559,
-   "unrealized_pl": -44.923441,
-   "unrealized_plpc": -0.00898,
+   "current_price": 13.35,
+   "market_value": 4997.73276,
+   "unrealized_pl": -7.48724,
+   "unrealized_plpc": -0.0015,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -14798,10 +14802,10 @@
    "crypto": false,
    "qty": 11.16215071,
    "avg_entry_price": 448.41,
-   "current_price": 456.06,
-   "market_value": 5090.610453,
-   "unrealized_pl": 85.390453,
-   "unrealized_plpc": 0.01706,
+   "current_price": 455.93,
+   "market_value": 5089.159373,
+   "unrealized_pl": 83.939373,
+   "unrealized_plpc": 0.01677,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -14809,10 +14813,10 @@
    "crypto": false,
    "qty": 193.437620702,
    "avg_entry_price": 25.875112,
-   "current_price": 25.525,
-   "market_value": 4937.495268,
-   "unrealized_pl": -67.724833,
-   "unrealized_plpc": -0.01353,
+   "current_price": 25.495,
+   "market_value": 4931.69214,
+   "unrealized_pl": -73.527961,
+   "unrealized_plpc": -0.01469,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -14820,10 +14824,10 @@
    "crypto": false,
    "qty": 11.132898518,
    "avg_entry_price": 452.3,
-   "current_price": 447.35,
-   "market_value": 4980.302152,
-   "unrealized_pl": -55.107848,
-   "unrealized_plpc": -0.01094,
+   "current_price": 447.08,
+   "market_value": 4977.296269,
+   "unrealized_pl": -58.113731,
+   "unrealized_plpc": -0.01154,
    "opened_at": "2026-12-15T16:37:18Z"
   },
   {
@@ -14831,10 +14835,10 @@
    "crypto": false,
    "qty": 156.573602484,
    "avg_entry_price": 32.2,
-   "current_price": 32.785,
-   "market_value": 5133.265557,
-   "unrealized_pl": 91.595557,
-   "unrealized_plpc": 0.01817,
+   "current_price": 32.83,
+   "market_value": 5140.31137,
+   "unrealized_pl": 98.64137,
+   "unrealized_plpc": 0.01957,
    "opened_at": "2026-12-15T14:37:20Z"
   }
  ]
