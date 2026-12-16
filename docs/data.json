@@ -8331,64 +8331,13 @@
   {
    "t": "2026-12-16T06:52:22Z",
    "v": 100093.01
+  },
+  {
+   "t": "2026-12-16T07:07:16Z",
+   "v": 100076.47
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-15T14:33:16Z",
-   "news_id": 144436773,
-   "headline": "Frank Watanabe, CEO of Arcutis Biotherapeutics, Nominated to ProQR Therapeutics Board",
-   "url": "https://www.morningstar.com/news/globe-newswire/1001318171/proqr-announces-nomination-of-frank-watanabe-to-its-board-of-directors",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ARQT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T14:33:15Z",
-   "news_id": 144436772,
-   "headline": "CarGurus Releases Research on Consumer Pricing Transparency Awareness",
-   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421611/0/en/cargurus-research-3-in-4-shoppers-aren-t-aware-of-new-us-guidelines-making-car-pricing-more-transparent.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CARG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T14:33:14Z",
-   "news_id": 144436771,
-   "headline": "BofA Adjusts Price Target on TG Therapeutics to $25 From $21, Keeps Underperform Rating",
-   "url": "https://www.marketscreener.com/news/bofa-adjusts-price-target-on-tg-therapeutics-to-25-from-21-keeps-underperform-rating-ce7850dfd98cf12c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TGTX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T14:33:14Z",
-   "news_id": 144436770,
-   "headline": "Celldex Therapeutics Names Robert Mecca as Chief Financial Officer",
-   "url": "https://www.nasdaq.com/articles/celldex-names-robert-mecca-cfo",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CLDX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-15T14:33:13Z",
-   "news_id": 144436769,
-   "headline": "Goldman Sachs Adjusts Cognex Price Target",
-   "url": "https://www.moomoo.com/hans/news/post/1007649847",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CGNX"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-15T15:31:55Z",
    "news_id": 144512518,
@@ -11714,6 +11663,61 @@
     "AIR"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-16T07:02:10Z",
+   "news_id": 145370375,
+   "headline": "Sunborn International Plc: Bondholders of Subsidiary Sunborn London Oyj Approve Two-Year Extension",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Fnyheter%2Faltor-uppges-forvarva-wellma-2026-12-15",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SBI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T07:02:08Z",
+   "news_id": 145370374,
+   "headline": "Tsakos Energy Navigation CEO Addresses UN Security Council on Maritime Safety",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421997/0/en/ten-ltd-founder-and-ceo-dr-nikolas-p-tsakos-addresses-united-nations-security-council-calls-for-seafarer-protection-and-global-energy-security.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TEN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T07:02:00Z",
+   "news_id": 145370373,
+   "headline": "MediWound Announces Publication of Peer-Reviewed Post Hoc Analysis Supporting Phase III VALUE Trial Design",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421459/30505/en/peer-reviewed-publication-shows-rapid-wound-closure-following-autograft-or-ctp-when-the-wound-bed-is-adequately-prepared.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MDWD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T07:01:52Z",
+   "news_id": 145370371,
+   "headline": "RADCOM Introduces Automated End-to-End Root Cause Analysis for Neura AI Suite",
+   "url": "https://www.prnewswire.com/news-releases/radcom-expands-its-agentic-ai-strategy-as-neura-agents-automate-root-cause-analysis-302967568.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RDCM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T07:01:49Z",
+   "news_id": 145370370,
+   "headline": "Beyond Oil Ltd. Closes First Tranche of Private Placement for C$12.7 Million",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421593/0/en/beyond-oil-announces-escrow-closing-of-c-12-73-million-in-first-tranche-of-non-brokered-private-placement-with-participation-from-leading-israeli-institutional-investors.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BOIL"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -12629,15 +12633,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-14T05:07:19Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-14T05:22:12Z",
    "fetched": 0,
@@ -14430,10 +14425,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-16T07:07:16Z",
+   "fetched": 17,
+   "news": 5,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 980
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-16T06:52:22Z",
+ "updated_at": "2026-12-16T07:07:16Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -14446,10 +14450,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100093.01,
+  "equity": 100076.47,
   "cash": 70390.28,
   "last_equity": 100717.02613421564,
-  "buying_power": 364728.76
+  "buying_power": 364682.44
  },
  "pending": 4,
  "positions": [
@@ -14469,10 +14473,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 83.7,
-   "market_value": 4945.362463,
-   "unrealized_pl": -96.307537,
-   "unrealized_plpc": -0.0191,
+   "current_price": 83.42,
+   "market_value": 4928.818837,
+   "unrealized_pl": -112.851163,
+   "unrealized_plpc": -0.02238,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
