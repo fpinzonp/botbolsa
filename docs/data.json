@@ -8291,20 +8291,13 @@
   {
    "t": "2026-12-16T04:22:18Z",
    "v": 100127.28
+  },
+  {
+   "t": "2026-12-16T04:37:13Z",
+   "v": 100126.1
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-15T14:33:16Z",
-   "news_id": 144436774,
-   "headline": "Bank of America Securities Maintains Buy Rating on Bread Financial, Raises Price Target",
-   "url": "https://www.moomoo.com/ja/news/post/1007630774/bofa-securities-maintains-bread-financial-bfhus-with-buy-rating-raises",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BFH"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-15T14:33:16Z",
    "news_id": 144436773,
@@ -11674,6 +11667,17 @@
     "AMD"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-16T04:31:44Z",
+   "news_id": 145363118,
+   "headline": "Air New Zealand Joins Partnership to Boost California-New Zealand Business and Tourism Links",
+   "url": "https://travelprnews.com/tag/nityanand-sonthalia/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AIR"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -12589,15 +12593,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-14T02:37:20Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-14T02:52:17Z",
    "fetched": 0,
@@ -14390,10 +14385,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-16T04:37:13Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 660
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-16T04:22:18Z",
+ "updated_at": "2026-12-16T04:37:13Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -14406,10 +14410,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100127.28,
+  "equity": 100126.1,
   "cash": 70390.28,
   "last_equity": 100717.02613421564,
-  "buying_power": 364824.72
+  "buying_power": 364821.41
  },
  "pending": 4,
  "positions": [
@@ -14429,10 +14433,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 83.36,
-   "market_value": 4925.273775,
-   "unrealized_pl": -116.396225,
-   "unrealized_plpc": -0.02309,
+   "current_price": 83.34,
+   "market_value": 4924.092087,
+   "unrealized_pl": -117.577913,
+   "unrealized_plpc": -0.02332,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
