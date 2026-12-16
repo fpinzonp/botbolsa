@@ -1,14 +1,6 @@
 {
- "news_cursor": "2026-12-16T21:32:48Z",
+ "news_cursor": "2026-12-16T22:02:38Z",
  "seen_ids": [
-  144593551,
-  144593550,
-  144593549,
-  144593548,
-  144593547,
-  144593546,
-  144593545,
-  144593544,
   144593543,
   144592131,
   144592130,
@@ -2000,7 +1992,15 @@
   146016775,
   146016774,
   146016773,
-  146016772
+  146016772,
+  146059231,
+  146057854,
+  146057853,
+  146057852,
+  146057851,
+  146057850,
+  146057849,
+  146057848
  ],
  "opened_at": {
   "ALC": "2026-12-14T17:07:18Z",
@@ -2111,6 +2111,38 @@
    },
    "t": "2026-12-16T21:37:20Z",
    "ref_price": 542.2
+  },
+  {
+   "news_id": 146059231,
+   "symbol": "GSK",
+   "action": "buy",
+   "confidence": 0.92,
+   "impact": "medium",
+   "rationale": "La adquisición de Clement Therapeutics refuerza el portafolio respiratorio de GSK y constituye un catalizador positivo que podría impulsar su acción en el corto plazo.",
+   "asset": {
+    "id": "3eb769ed-2754-4de2-aa05-f0fe4e827cfb",
+    "class": "us_equity",
+    "exchange": "NYSE",
+    "symbol": "GSK",
+    "name": "GSK plc American Depositary Shares (Each representing two Ordinary Shares)",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-16T22:07:19Z",
+   "ref_price": 47.76
   }
  ]
 }

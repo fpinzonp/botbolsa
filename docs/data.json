@@ -8571,42 +8571,13 @@
   {
    "t": "2026-12-16T21:52:59Z",
    "v": 100552.77
+  },
+  {
+   "t": "2026-12-16T22:07:19Z",
+   "v": 100529.63
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-16T12:32:41Z",
-   "news_id": 145450331,
-   "headline": "Jefferies Adjusts Price Target on Deckers Outdoor to $100 From $110",
-   "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-deckers-outdoor-to-100-from-110-ce7850dfd08df427",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DECK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-16T12:32:40Z",
-   "news_id": 145450330,
-   "headline": "Chamberlain University Announces Strategic Partnership with Select Medical",
-   "url": "https://www.moomoo.com/hans/news/post/1007780286",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CVSA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-16T12:32:37Z",
-   "news_id": 145450329,
-   "headline": "Rothschild & Co Redburn Initiates Coverage on Remitly Global",
-   "url": "https://www.marketscreener.com/news/rothschild-co-redburn-initiates-remitly-global-at-neutral-with-26-38-price-target-ce7850dfd18df525",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RELY"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-16T12:32:37Z",
    "news_id": 145450328,
@@ -11981,6 +11952,48 @@
      "outcome": "En cola: mercado cerrado"
     }
    ]
+  },
+  {
+   "t": "2026-12-16T22:02:38Z",
+   "news_id": 146059231,
+   "headline": "GSK to Acquire Clement Therapeutics From TCG Labs Soleil",
+   "url": "https://www.marketscreener.com/news/gsk-to-acquire-clement-therapeutics-from-tcg-labs-soleil-ce7850dcdc8af223",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GSK"
+   ],
+   "signals": [
+    {
+     "symbol": "GSK",
+     "action": "buy",
+     "confidence": 0.92,
+     "impact": "medium",
+     "rationale": "La adquisición de Clement Therapeutics refuerza el portafolio respiratorio de GSK y constituye un catalizador positivo que podría impulsar su acción en el corto plazo.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-16T22:01:40Z",
+   "news_id": 146057849,
+   "headline": "Novo Resources Corp. Provides Exploration Update on Australian Portfolio",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3423109/0/en/exploration-and-corporate-update.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-16T22:01:40Z",
+   "news_id": 146057848,
+   "headline": "NFP, an Aon Company, Releases Business Resilience Report on Cyber Risk",
+   "url": "https://techbuzzireland.com/2026/12/16/almost-half-of-irish-businesses-see-cyber-attacks-as-a-significant-risk-over-next-12-24-months/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AON"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -12956,15 +12969,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-14T20:07:19Z",
-   "fetched": 7,
-   "news": 6,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 972
-  },
   {
    "t": "2026-12-14T20:22:17Z",
    "fetched": 0,
@@ -14755,10 +14759,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-16T22:07:19Z",
+   "fetched": 8,
+   "news": 3,
+   "signals": 1,
+   "orders": 0,
+   "errors": [],
+   "tokens": 912
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-16T21:52:59Z",
+ "updated_at": "2026-12-16T22:07:19Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -14771,12 +14784,12 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100552.77,
+  "equity": 100529.63,
   "cash": 50191.86,
   "last_equity": 100072.82732559698,
-  "buying_power": 341777.98
+  "buying_power": 341713.21
  },
- "pending": 3,
+ "pending": 4,
  "positions": [
   {
    "symbol": "ALC",
@@ -14794,10 +14807,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 83.371,
-   "market_value": 4925.923703,
-   "unrealized_pl": -115.746297,
-   "unrealized_plpc": -0.02296,
+   "current_price": 83.35,
+   "market_value": 4924.682931,
+   "unrealized_pl": -116.987069,
+   "unrealized_plpc": -0.0232,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -14816,10 +14829,10 @@
    "crypto": false,
    "qty": 102.377173246,
    "avg_entry_price": 48.89,
-   "current_price": 48.47,
-   "market_value": 4962.221587,
-   "unrealized_pl": -42.998413,
-   "unrealized_plpc": -0.00859,
+   "current_price": 48.24,
+   "market_value": 4938.674837,
+   "unrealized_pl": -66.545163,
+   "unrealized_plpc": -0.0133,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -14849,10 +14862,10 @@
    "crypto": false,
    "qty": 11.16215071,
    "avg_entry_price": 448.41,
-   "current_price": 456.05,
-   "market_value": 5090.498831,
-   "unrealized_pl": 85.278831,
-   "unrealized_plpc": 0.01704,
+   "current_price": 456.2067,
+   "market_value": 5092.24794,
+   "unrealized_pl": 87.02794,
+   "unrealized_plpc": 0.01739,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -14860,10 +14873,10 @@
    "crypto": false,
    "qty": 193.437620702,
    "avg_entry_price": 25.875112,
-   "current_price": 25.5,
-   "market_value": 4932.659328,
-   "unrealized_pl": -72.560773,
-   "unrealized_plpc": -0.0145,
+   "current_price": 25.4995,
+   "market_value": 4932.562609,
+   "unrealized_pl": -72.657492,
+   "unrealized_plpc": -0.01452,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
