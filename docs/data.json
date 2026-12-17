@@ -8715,42 +8715,13 @@
   {
    "t": "2026-12-17T06:52:15Z",
    "v": 100623.53
+  },
+  {
+   "t": "2026-12-17T07:07:15Z",
+   "v": 100603.56
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-16T14:32:37Z",
-   "news_id": 145521957,
-   "headline": "Cohen & Steers Closed-End Funds Declare Distributions for January, February and March 2027",
-   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F8_98b82a61-57d1-4d51-aa1f-29c5a6f7ffc4",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CNS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-16T14:32:35Z",
-   "news_id": 145521956,
-   "headline": "UnitedHealth Group Announces 2027 Financial Outlook and Restructuring of Pharmacy Care Services",
-   "url": "https://www.marketscreener.com/news/unitedhealth-to-move-pharmacy-care-delivery-services-under-optum-health-and-optum-insight-ce7850dfd081f522",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UNH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-16T14:32:35Z",
-   "news_id": 145521955,
-   "headline": "Scotiabank Adjusts Sempra Price Target to $98 From $83",
-   "url": "https://www.marketscreener.com/news/scotiabank-adjusts-sempra-price-target-to-98-from-83-ce7850dfd081f52c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SRE"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-16T14:32:35Z",
    "news_id": 145521954,
@@ -12089,6 +12060,39 @@
     "SPCX"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-17T07:01:50Z",
+   "news_id": 146261268,
+   "headline": "Tsakos Energy Navigation Insider Purchases Shares Worth $425,808",
+   "url": "https://www.marketscreener.com/news/tsakos-energy-navigation-insider-bought-shares-worth-425-808-according-to-a-recent-sec-filing-ce7850dcdc88f220",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TEN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T07:01:46Z",
+   "news_id": 146261264,
+   "headline": "BrainsWay Expands Deep TMS Access for Military Community Near Fort Drum",
+   "url": "https://www.prnewswire.com/news-releases/watertowns-first-tms-clinic-brings-newly-fda-cleared-deep-tms-to-veterans-and-patients-with-depression-and-comorbid-ptsd-symptoms-302968632.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BWAY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T07:01:28Z",
+   "news_id": 146261257,
+   "headline": "A2Z Cust2Mate Increases Fourth Quarter 2026 Revenue Outlook and Advances International Expansion",
+   "url": "https://www.newswire.ca/news-releases/a2z-cust2mate-advances-international-expansion-and-increases-fourth-quarter-outlook-800604299.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AZ"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -13064,15 +13068,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-15T05:07:15Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-15T05:22:25Z",
    "fetched": 0,
@@ -14863,10 +14858,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-17T07:07:15Z",
+   "fetched": 34,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 812
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-17T06:52:15Z",
+ "updated_at": "2026-12-17T07:07:15Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -14879,10 +14883,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100623.53,
+  "equity": 100603.56,
   "cash": 50191.86,
   "last_equity": 100072.82732559698,
-  "buying_power": 341976.12
+  "buying_power": 341920.2
  },
  "pending": 5,
  "positions": [
@@ -14902,10 +14906,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 83.67,
-   "market_value": 4943.589932,
-   "unrealized_pl": -98.080068,
-   "unrealized_plpc": -0.01945,
+   "current_price": 83.57,
+   "market_value": 4937.681494,
+   "unrealized_pl": -103.988506,
+   "unrealized_plpc": -0.02063,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -14957,10 +14961,10 @@
    "crypto": false,
    "qty": 11.16215071,
    "avg_entry_price": 448.41,
-   "current_price": 465.75,
-   "market_value": 5198.771693,
-   "unrealized_pl": 193.551693,
-   "unrealized_plpc": 0.03867,
+   "current_price": 465.01,
+   "market_value": 5190.511702,
+   "unrealized_pl": 185.291702,
+   "unrealized_plpc": 0.03702,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -14968,10 +14972,10 @@
    "crypto": false,
    "qty": 193.437620702,
    "avg_entry_price": 25.875112,
-   "current_price": 25.57,
-   "market_value": 4946.199961,
-   "unrealized_pl": -59.02014,
-   "unrealized_plpc": -0.01179,
+   "current_price": 25.54,
+   "market_value": 4940.396833,
+   "unrealized_pl": -64.823268,
+   "unrealized_plpc": -0.01295,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
