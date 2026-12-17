@@ -67,3 +67,13 @@ def test_chunks_split_by_size():
     batches = analyzer.chunks(news, max_chars=2000)
     assert sum(len(b) for b in batches) == 30
     assert all(len(b) <= 3 for b in batches)
+
+
+def test_company_names_reach_the_model(monkeypatch):
+    calls = fake_post(monkeypatch, [ok([])])
+    news = [{"id": 3, "headline": "AAR Corp wins contract", "symbols": ["AIR"],
+             "companies": {"AIR": "AAR Corp"}}]
+    analyzer.analyze("groq", "m", "key", news, [])
+    user = calls[0]["messages"][1]["content"]
+    assert '"companies": {"AIR": "AAR Corp"}' in user
+    assert "Airbus" in analyzer.SYSTEM_PROMPT

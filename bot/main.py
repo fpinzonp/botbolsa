@@ -8,7 +8,7 @@ from pathlib import Path
 
 import requests
 
-from . import analyzer, config, strategy
+from . import analyzer, config, matching, strategy
 from .alpaca import Alpaca, is_transient, norm
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -96,15 +96,27 @@ def run() -> None:
     fresh = [n for n in alpaca.news(cursor, MAX_FETCH_PER_RUN) if n["id"] not in seen]
     # Filtro sin costo antes del LLM: noticias recientes sobre 1-3 símbolos que Alpaca opera.
     stale_limit = now - timedelta(hours=STALE_HOURS)
-    news = []
+    # Además, el feed a veces etiqueta mal (Roche -> ROP, Airbus -> AIR): solo quedan los
+    # símbolos cuya empresa aparece en el titular o el resumen.
+    news, mismatched = [], []
     for n in fresh:
         symbols = n.get("symbols") or []
-        tradable = [norm(s) for s in symbols if alpaca.tradable_asset(s)]
-        if tradable and len(symbols) <= MAX_SYMBOLS_PER_NEWS \
-                and datetime.fromisoformat(n["created_at"]) >= stale_limit:
-            news.append({**n, "symbols": tradable})
+        if not symbols or len(symbols) > MAX_SYMBOLS_PER_NEWS \
+                or datetime.fromisoformat(n["created_at"]) < stale_limit:
+            continue
+        assets = {norm(s): a for s in symbols if (a := alpaca.tradable_asset(s))}
+        text = f"{n.get('headline') or ''}\n{n.get('summary') or ''}"
+        named = [s for s, a in assets.items() if matching.mentions_company(s, a, text)]
+        mismatched += [f"{s} ({matching.company_name(assets[s])}): {n.get('headline', '')[:90]}"
+                       for s in assets if s not in named]
+        if named:
+            news.append({**n, "symbols": named,
+                         "companies": {s: matching.company_name(assets[s]) for s in named}})
     news = news[:MAX_ANALYZE_PER_RUN]
     run_log["fetched"] = len(fresh)
+    run_log["mismatched"] = len(mismatched)
+    for line in mismatched[:10]:
+        print(f"Descartada, la noticia no nombra a la empresa: {line}")
 
     # Se analiza por lotes; si un lote falla (p. ej. límite de Groq), el resto queda para después.
     signals: list[analyzer.Signal] = []

@@ -22,6 +22,10 @@ Eres un analista financiero cuantitativo y conservador. Recibes noticias recient
 
 Reglas:
 - Analiza solo los símbolos que aparecen en el campo "symbols" de cada noticia.
+- "companies" da el nombre de la empresa de cada símbolo. El feed a veces asigna mal el \
+símbolo (una noticia de Roche etiquetada ROP, que es Roper Technologies; una de Airbus \
+etiquetada AIR, que es AAR Corp). Si la noticia trata de otra empresa, aunque el nombre o el \
+símbolo se parezcan, no emitas señal para ese símbolo.
 - La gran mayoría de las noticias es ruido: notas de rutina, artículos de opinión, \
 resúmenes de mercado, noticias ya descontadas por el precio. En esos casos no emitas señal.
 - "buy": la noticia es un catalizador concreto, nuevo y material que probablemente suba \
@@ -87,6 +91,7 @@ def _user_message(news: list[dict], held: list[str]) -> str:
             "headline": n.get("headline", ""),
             "summary": (n.get("summary") or "")[:400],
             "symbols": n.get("symbols", []),
+            "companies": n.get("companies", {}),
             "source": n.get("source", ""),
         }
         for n in news

@@ -4,6 +4,7 @@ Cada 15 minutos, GitHub Actions ejecuta el bot en la nube (no necesita tu PC):
 
 1. **Salidas por riesgo:** cierra posiciones con stop loss (-4 %), toma de ganancia (+10 %) o más de 5 días abiertas.
 2. **Noticias:** descarga las noticias nuevas de acciones y cripto desde Alpaca (fuente: Benzinga).
+   Solo analiza el símbolo si el titular o el resumen nombran a su empresa: el feed a veces etiqueta mal (una noticia de Roche llegó como ROP, Roper Technologies; una de Airbus como AIR, AAR Corp). Las descartadas salen en el registro de la ejecución.
 3. **Análisis:** un modelo de lenguaje (por defecto `gpt-oss-120b` en el plan gratis de Groq; opcionalmente Claude) lee las noticias y devuelve señales `buy`/`sell` con confianza, impacto y justificación.
 4. **Órdenes:** compra el 5 % del portafolio si la confianza es ≥ 75 % y el impacto no es bajo; vende si hay una noticia negativa sobre algo que ya tienes. Solo opera en largo (nunca en corto).
 5. **Dashboard:** guarda el resultado en `docs/data.json`, que se publica con GitHub Pages.
