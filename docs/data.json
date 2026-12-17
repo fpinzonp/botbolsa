@@ -8867,227 +8867,13 @@
   {
    "t": "2026-12-17T16:22:18Z",
    "v": 101423.73
+  },
+  {
+   "t": "2026-12-17T16:37:15Z",
+   "v": 101531.49
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-17T03:01:41Z",
-   "news_id": 146244415,
-   "headline": "PJM Interconnection Warns of Potential Power Curtailments for Data Centers",
-   "url": "https://www.barchart.com/story/news/9319503/cutting-power-to-data-centers-may-be-only-way-to-prevent-rolling-outages-in-summer-grid-agency-says",
-   "source": "fiscal.ai",
-   "symbols": [
-    "D"
-   ],
-   "signals": [
-    {
-     "symbol": "D",
-     "action": "sell",
-     "confidence": 0.65,
-     "impact": "medium",
-     "rationale": "Aviso de posibles cortes de energía en centros de datos por PJM podría afectar negativamente los ingresos de Dominion Energy a corto plazo.",
-     "outcome": "Ignorada: confianza 65% < 75%"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-17T03:01:40Z",
-   "news_id": 146244414,
-   "headline": "Howmet Aerospace Announces $120 Million Investment in Muskegon County Facility",
-   "url": "https://www.einnews.com/pr_news/963060425/snyder-commends-howmet-aerospace-s-muskegon-county-expansion-announcement",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HWM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T03:01:37Z",
-   "news_id": 146244413,
-   "headline": "UBS Maintains Buy Rating on Kinder Morgan",
-   "url": "https://www.moomoo.com/hans/news/post/1007788932/ubs-maintains-kinder-morgan-kmius-with-buy-rating-maintains-target",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KMI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T03:01:37Z",
-   "news_id": 146244412,
-   "headline": "USACE Buffalo District Conducts Site Visit at Kinder Morgan Facility",
-   "url": "https://www.dvidshub.net/image/10162983/usace-buffalo-district-ohio-dredged-material-management-plan-roadshow-ashtabula-harbor-site-visit",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KMI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T03:01:36Z",
-   "news_id": 146244411,
-   "headline": "Cantor Fitzgerald Maintains Overweight Rating on Lam Research",
-   "url": "https://www.moomoo.com/hans/news/post/1007779265/lam-research-is-maintained-at-overweight-by-cantor-fitzgerald",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LRCX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T03:01:33Z",
-   "news_id": 146244410,
-   "headline": "Norfolk Southern Discontinues Use of Wabtec Auto Router Software on Specific Route",
-   "url": "https://www.trains.com/pro/freight/class-i/theres-a-mouse-in-the-dispatching-house-and-fra-wants-to-know-where/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NSC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T03:01:32Z",
-   "news_id": 146244409,
-   "headline": "Cintas Corporation Named to Forbes 2027 America's Best Companies List",
-   "url": "https://www.barchart.com/press-releases/9318179/cintas-earns-place-on-forbes-2027-americas-best-companies-list",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CTAS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T03:01:23Z",
-   "news_id": 146244408,
-   "headline": "Minor Fire Reported at SpaceX Starbase Facility",
-   "url": "https://www.azernews.az/region/269350.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SPCX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T07:01:50Z",
-   "news_id": 146261268,
-   "headline": "Tsakos Energy Navigation Insider Purchases Shares Worth $425,808",
-   "url": "https://www.marketscreener.com/news/tsakos-energy-navigation-insider-bought-shares-worth-425-808-according-to-a-recent-sec-filing-ce7850dcdc88f220",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TEN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T07:01:46Z",
-   "news_id": 146261264,
-   "headline": "BrainsWay Expands Deep TMS Access for Military Community Near Fort Drum",
-   "url": "https://www.prnewswire.com/news-releases/watertowns-first-tms-clinic-brings-newly-fda-cleared-deep-tms-to-veterans-and-patients-with-depression-and-comorbid-ptsd-symptoms-302968632.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BWAY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T07:01:28Z",
-   "news_id": 146261257,
-   "headline": "A2Z Cust2Mate Increases Fourth Quarter 2026 Revenue Outlook and Advances International Expansion",
-   "url": "https://www.newswire.ca/news-releases/a2z-cust2mate-advances-international-expansion-and-increases-fourth-quarter-outlook-800604299.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AZ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T08:03:54Z",
-   "news_id": 146268193,
-   "headline": "Board Member Scott Zinober Purchases Shares in BioInvent",
-   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_69ea3542-ef6a-4861-b742-b6b7c990d45d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BINV"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T08:02:45Z",
-   "news_id": 146267884,
-   "headline": "Nodebis Applications AB Chairman of the Board Sells Shares",
-   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F1_a0a9f577-8875-4f00-b3e4-1110db520ee2",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NODE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T08:02:40Z",
-   "news_id": 146267880,
-   "headline": "Pharma Equity Group A/S Announces Issuance of Convertible Loans",
-   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422396/0/da/bestyrelsens-beslutning-om-udstedelse-af-konvertible-l%C3%A5n.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PEG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T08:02:30Z",
-   "news_id": 146267866,
-   "headline": "AcadeMedia Reaches Milestone in Norway Through Subsidiary Espira",
-   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F16_374f3706-8283-4d2d-ba09-941e184a196a",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ACAD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T08:02:28Z",
-   "news_id": 146267862,
-   "headline": "Corestate Capital Holding S.A. Executes Lock-up Agreements with Noteholders",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-adhoc-corestate-capital-holding-s-a-abschluss-von-lock-up-agreements-mit-glaubigern-der-super-senior-notes-und-der-senior-notes-1036843965",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CCAP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T08:02:21Z",
-   "news_id": 146267850,
-   "headline": "Elbstein AG Commits to Underwrite ERWE Immobilien AG Capital Increase",
-   "url": "https://www.tradegatebsx.com/finanz-nachrichten-detail.php?id=20261216005038",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EBS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T08:02:20Z",
-   "news_id": 146267847,
-   "headline": "DATRON AG Provides Initial Forecast for Fiscal Year 2027",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-adhoc-datron-ag-gibt-prognose-fuer-das-geschaftsjahr-2027-ab-1036844082",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DAR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T08:02:18Z",
-   "news_id": 146267843,
-   "headline": "Major Shareholder Sells Shares in Hacksaw Following Stock Price Decline",
-   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Frysk-spannmalsexport-via-ostersjon-rusar-930-2026-12-16",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HACK"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-17T08:02:14Z",
    "news_id": 146267834,
@@ -12268,6 +12054,215 @@
     "HD"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-17T16:32:52Z",
+   "news_id": 146608994,
+   "headline": "ABG Sundal Collier Raises Price Target for Himalaya Shipping",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_4a9398a1-e8e1-4778-b2d0-4748842eb1fc",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ABG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T16:32:31Z",
+   "news_id": 146608987,
+   "headline": "LINK Mobility Appoints New CEO",
+   "url": "https://es.marketscreener.com/noticias/link-mobility-nombra-nuevo-consejero-delegado-ce7850ddd98bf721",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LINK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T16:32:21Z",
+   "news_id": 146608978,
+   "headline": "Danske Bank Raises Price Target for Billerud",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_488637cc-fdda-4176-bbbb-a2395ff11b89",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BILL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T16:32:08Z",
+   "news_id": 146608964,
+   "headline": "Atos Named a Leader in ISG Provider Lens Google Cloud Partner Ecosystem Report",
+   "url": "https://www.fidelity.com/news/article/technology/202612170400BIZWIRE_USPR_____20261217_BW033153",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ATO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T16:32:07Z",
+   "news_id": 146608961,
+   "headline": "AcadeMedia Subsidiary Espira Acquires Two Preschools in Norway",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F1_2e8c3b2a-f117-4feb-8810-3ea5278e665f",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ACAD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T16:32:07Z",
+   "news_id": 146608960,
+   "headline": "SEALSQ Announces Plans to Redomicile Its U.S. Subsidiary to Dallas, Texas",
+   "url": "https://www.morningstar.com/news/globe-newswire/9898084/sealsq-announces-plans-to-redomicile-its-us-subsidiary-to-dallas-texas-accelerating-its-made-in-usa-semiconductor-strategy",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LAES"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T16:32:06Z",
+   "news_id": 146608959,
+   "headline": "Aebi Schmidt Secures Third High-Performance Snow Blower Order from Bane NOR",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423433/0/en/aebi-schmidt-group-to-supply-third-high-performance-snow-blower-for-norway-s-rail-network-worth-more-than-usd-10-million.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AEBI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T16:32:05Z",
+   "news_id": 146608957,
+   "headline": "Barclays Raises AstraZeneca Price Target to $223.41",
+   "url": "https://www.moomoo.com/news/post/1007892128/barclays-maintains-astrazeneca-aznus-with-buy-rating-raises-target-price",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AZN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T16:32:05Z",
+   "news_id": 146608956,
+   "headline": "Moody's Maintains AstraZeneca's Credit Ratings Following Rhythm Pharmaceuticals Acquisition",
+   "url": "https://www.marketscreener.com/news/moody-s-maintains-astrazeneca-s-ratings-on-rhythm-pharmaceuticals-takeover-outlook-positive-ce7850dddb8ef02c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AZN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T16:32:02Z",
+   "news_id": 146608953,
+   "headline": "Polenergia Subsidiary Signs Long-Term Energy Agreement with Żabka Polska",
+   "url": "https://pap-mediaroom.pl/biznes-i-finanse/polenergia-sa-402026-zawarcie-transakcji-typu-corporate-power-purchase-agreement",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PEP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T16:32:02Z",
+   "news_id": 146608952,
+   "headline": "Montana Aerospace Shareholders Elect Former CEO Kai Arndt to Board of Directors",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/montana-aerospace-aktionare-wahlen-ex-ceo-kai-arndt-in-verwaltungsrat-1036845814",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AERO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T16:32:01Z",
+   "news_id": 146608951,
+   "headline": "Barclays Expands US Transaction Banking Operations",
+   "url": "https://www.pymnts.com/news/banking/2026/barclays-steps-up-united-states-transaction-banking-push/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BCS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T16:32:01Z",
+   "news_id": 146608950,
+   "headline": "Barclays Pauses Flexible Working Policy Changes Following Staff Backlash",
+   "url": "https://www.fstech.co.uk/fst/Barclays_Reviewing_Office_Working_Arrangements_Following_Backlash.php",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BCS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T16:31:59Z",
+   "news_id": 146608949,
+   "headline": "BBVA and Santander Receive ECB Approval to Apply 'Danish Compromise' to Insurance Holdings",
+   "url": "https://www.marketscreener.com/news/santander-secures-ecb-approval-to-apply-danish-compromise-to-insurance-business-ce7850dcd181f220",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BBVA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T16:31:48Z",
+   "news_id": 146607624,
+   "headline": "Johnson Controls Adopts Veea SecureConnect Platform",
+   "url": "https://www.gjsentinel.com/news/us/veea-advances-commercialization-in-mexico-as-16-businesses-adopt-secureconnect-following/article_bc20fd35-eb50-50ec-aa8c-ad88c166de2c.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JCI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T16:31:46Z",
+   "news_id": 146607621,
+   "headline": "National Grid Named 2026 Utility Customer Champion by Escalent",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423460/0/en/affordability-pressures-weigh-on-customer-engagement-with-energy-utilities-but-brand-trust-and-product-experience-hold-steady.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NGG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T16:31:43Z",
+   "news_id": 146607620,
+   "headline": "Allianz Trade to Integrate Brazilian Operations into Solunion Joint Venture",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/allianz-aktie-legt-zu-brasilien-sparte-von-allianz-trade-wandert-in-joint-venture-1036846162",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ALV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T16:31:42Z",
+   "news_id": 146607619,
+   "headline": "Airbus Expands A350F Flight-Test Campaign with Second Prototype",
+   "url": "https://cargonewswire.com/airbus-expands-a350f-flight-test-campaign-as-second-prototype-takes-to-the-skies/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AIR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T16:31:34Z",
+   "news_id": 146607618,
+   "headline": "Mitsubishi Electric Trane HVAC US Launches ComfortFLEX for Utility Flexibility Programs",
+   "url": "https://finviz.com/news/434797/mitsubishi-electric-trane-hvac-us-metus-launches-comfortflextm-to-bring-mini-split-heat-pumps-to-utility-flexibility-programs-nationwide-through-a-strategic-collaboration-with-energyhub",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TT"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -13263,15 +13258,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-15T14:37:20Z",
-   "fetched": 193,
-   "news": 40,
-   "signals": 0,
-   "orders": 5,
-   "errors": [],
-   "tokens": 4082
-  },
   {
    "t": "2026-12-15T14:52:14Z",
    "fetched": 0,
@@ -15062,10 +15048,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-17T16:37:15Z",
+   "fetched": 66,
+   "news": 19,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 2058
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-17T16:22:18Z",
+ "updated_at": "2026-12-17T16:37:15Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -15078,10 +15073,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101423.73,
+  "equity": 101531.49,
   "cash": 50819.88,
   "last_equity": 100487.76670754676,
-  "buying_power": 344970.29
+  "buying_power": 345272.02
  },
  "pending": 0,
  "positions": [
@@ -15090,10 +15085,10 @@
    "crypto": false,
    "qty": 46.894532334,
    "avg_entry_price": 108.09,
-   "current_price": 108.415,
-   "market_value": 5084.070723,
-   "unrealized_pl": 15.240723,
-   "unrealized_plpc": 0.00301,
+   "current_price": 109.1525,
+   "market_value": 5118.655441,
+   "unrealized_pl": 49.825441,
+   "unrealized_plpc": 0.00983,
    "opened_at": "2026-12-17T15:37:26Z"
   },
   {
@@ -15101,10 +15096,10 @@
    "crypto": false,
    "qty": 68.552131414,
    "avg_entry_price": 73.66,
-   "current_price": 74.865,
-   "market_value": 5132.155318,
-   "unrealized_pl": 82.605318,
-   "unrealized_plpc": 0.01636,
+   "current_price": 75.01,
+   "market_value": 5142.095377,
+   "unrealized_pl": 92.545377,
+   "unrealized_plpc": 0.01833,
    "opened_at": "2026-12-14T17:07:18Z"
   },
   {
@@ -15112,10 +15107,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 83.995,
-   "market_value": 4962.792355,
-   "unrealized_pl": -78.877645,
-   "unrealized_plpc": -0.01565,
+   "current_price": 84.06,
+   "market_value": 4966.63284,
+   "unrealized_pl": -75.03716,
+   "unrealized_plpc": -0.01488,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -15123,10 +15118,10 @@
    "crypto": false,
    "qty": 79.967252396,
    "avg_entry_price": 62.590871,
-   "current_price": 63.955,
-   "market_value": 5114.305627,
-   "unrealized_pl": 109.085648,
-   "unrealized_plpc": 0.02179,
+   "current_price": 63.89,
+   "market_value": 5109.107756,
+   "unrealized_pl": 103.887777,
+   "unrealized_plpc": 0.02076,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15145,10 +15140,10 @@
    "crypto": false,
    "qty": 374.362004487,
    "avg_entry_price": 13.37,
-   "current_price": 13.645,
-   "market_value": 5108.169551,
-   "unrealized_pl": 102.949551,
-   "unrealized_plpc": 0.02057,
+   "current_price": 13.665,
+   "market_value": 5115.656791,
+   "unrealized_pl": 110.436791,
+   "unrealized_plpc": 0.02206,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15156,10 +15151,10 @@
    "crypto": false,
    "qty": 11.16215071,
    "avg_entry_price": 448.41,
-   "current_price": 457.2919,
-   "market_value": 5104.361106,
-   "unrealized_pl": 99.141106,
-   "unrealized_plpc": 0.01981,
+   "current_price": 458.8,
+   "market_value": 5121.194746,
+   "unrealized_pl": 115.974746,
+   "unrealized_plpc": 0.02317,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15167,10 +15162,10 @@
    "crypto": false,
    "qty": 193.437620702,
    "avg_entry_price": 25.875111,
-   "current_price": 25.645,
-   "market_value": 4960.707783,
-   "unrealized_pl": -44.512124,
-   "unrealized_plpc": -0.00889,
+   "current_price": 25.74,
+   "market_value": 4979.084357,
+   "unrealized_pl": -26.13555,
+   "unrealized_plpc": -0.00522,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15178,10 +15173,10 @@
    "crypto": false,
    "qty": 11.132898518,
    "avg_entry_price": 452.3,
-   "current_price": 450.445,
-   "market_value": 5014.758473,
-   "unrealized_pl": -20.651527,
-   "unrealized_plpc": -0.0041,
+   "current_price": 452.06,
+   "market_value": 5032.738104,
+   "unrealized_pl": -2.671896,
+   "unrealized_plpc": -0.00053,
    "opened_at": "2026-12-15T16:37:18Z"
   },
   {
@@ -15189,10 +15184,10 @@
    "crypto": false,
    "qty": 156.573602484,
    "avg_entry_price": 32.2,
-   "current_price": 32.84,
-   "market_value": 5141.877106,
-   "unrealized_pl": 100.207106,
-   "unrealized_plpc": 0.01988,
+   "current_price": 32.865,
+   "market_value": 5145.791446,
+   "unrealized_pl": 104.121446,
+   "unrealized_plpc": 0.02065,
    "opened_at": "2026-12-15T14:37:20Z"
   }
  ]
