@@ -8939,42 +8939,13 @@
   {
    "t": "2026-12-17T20:52:26Z",
    "v": 101648.48
+  },
+  {
+   "t": "2026-12-17T21:07:19Z",
+   "v": 101733.8
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-17T11:31:32Z",
-   "news_id": 146342416,
-   "headline": "The Coca-Cola Company and Coca-Cola Europacific Partners Announce Proposed Bottling Rights Transition",
-   "url": "https://www.newswire.com/newsroom/en/food-and-beverage-products/coca-cola-europacific-partners-plc-proposed-denmark-and-finland-franchise-tran-1554944",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T11:31:31Z",
-   "news_id": 146342415,
-   "headline": "Blackstone Multi-Asset Investing Participates in Protara Therapeutics Offering",
-   "url": "https://www.biospace.com/press-releases/protara-announces-pricing-of-75-million-public-offering-december-16-2026",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T11:31:30Z",
-   "news_id": 146342414,
-   "headline": "Visa Direct Collaborates on PYMNTS Intelligence Report Regarding Insurance Payouts",
-   "url": "https://www.pymnts.com/insurance/2026/72percent-of-insurers-send-no-real-time-payouts-as-policyholders-wait/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "V"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-17T11:31:27Z",
    "news_id": 146342413,
@@ -12340,6 +12311,39 @@
     "SGML"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-17T21:01:50Z",
+   "news_id": 147014778,
+   "headline": "Ferrari N.V. Completes Third Tranche and Announces Fourth Tranche of Share Buyback Program",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423989/0/en/ferrari-n-v-completamento-della-terza-tranche-e-annuncio-della-quarta-tranche-del-programma-pluriennale-di-acquisto-di-azioni-proprie.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RACE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T21:01:37Z",
+   "news_id": 147014773,
+   "headline": "Sanofi and EUROAPI sign six-year API supply agreement and extend shareholding lock-up",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423909/0/en/euroapi-signs-a-six-year-agreement-with-sanofi-for-the-supply-of-apis-sanofi-and-epic-bpifrance-extend-their-shareholding-lock-up-commitments.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SNY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T21:01:36Z",
+   "news_id": 147014772,
+   "headline": "Merck KGaA Wins 2026 BIG Sustainability Product of the Year Award",
+   "url": "https://www.morningstar.com/news/accesswire/1555031msn/sustainability-without-disruption-how-bio-based-hplc-solvents-won-over-scientists",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MRK"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -13355,15 +13359,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-15T19:07:21Z",
-   "fetched": 176,
-   "news": 40,
-   "signals": 1,
-   "orders": 2,
-   "errors": [],
-   "tokens": 4417
-  },
   {
    "t": "2026-12-15T19:22:14Z",
    "fetched": 0,
@@ -15169,11 +15164,21 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-17T21:07:19Z",
+   "fetched": 8,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 973
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-17T20:52:26Z",
- "market_open": true,
+ "updated_at": "2026-12-17T21:07:19Z",
+ "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
  "rules": {
@@ -15185,10 +15190,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101648.48,
+  "equity": 101733.8,
   "cash": 60897.87,
   "last_equity": 100487.76670754676,
-  "buying_power": 357693.2
+  "buying_power": 357932.08
  },
  "pending": 0,
  "positions": [
@@ -15197,10 +15202,10 @@
    "crypto": false,
    "qty": 68.552131414,
    "avg_entry_price": 73.66,
-   "current_price": 75.44,
-   "market_value": 5171.572794,
-   "unrealized_pl": 122.022794,
-   "unrealized_plpc": 0.02417,
+   "current_price": 75.24,
+   "market_value": 5157.862368,
+   "unrealized_pl": 108.312368,
+   "unrealized_plpc": 0.02145,
    "opened_at": "2026-12-14T17:07:18Z"
   },
   {
@@ -15208,10 +15213,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 83.51,
-   "market_value": 4934.136431,
-   "unrealized_pl": -107.533569,
-   "unrealized_plpc": -0.02133,
+   "current_price": 83.7,
+   "market_value": 4945.362463,
+   "unrealized_pl": -96.307537,
+   "unrealized_plpc": -0.0191,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -15219,10 +15224,10 @@
    "crypto": false,
    "qty": 79.967252396,
    "avg_entry_price": 62.590871,
-   "current_price": 64.37,
-   "market_value": 5147.492037,
-   "unrealized_pl": 142.272058,
-   "unrealized_plpc": 0.02842,
+   "current_price": 64.66,
+   "market_value": 5170.68254,
+   "unrealized_pl": 165.462561,
+   "unrealized_plpc": 0.03306,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15241,10 +15246,10 @@
    "crypto": false,
    "qty": 374.362004487,
    "avg_entry_price": 13.37,
-   "current_price": 13.87,
-   "market_value": 5192.401002,
-   "unrealized_pl": 187.181002,
-   "unrealized_plpc": 0.0374,
+   "current_price": 14.05,
+   "market_value": 5259.786163,
+   "unrealized_pl": 254.566163,
+   "unrealized_plpc": 0.05086,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15252,10 +15257,10 @@
    "crypto": false,
    "qty": 11.16215071,
    "avg_entry_price": 448.41,
-   "current_price": 464.745,
-   "market_value": 5187.553732,
-   "unrealized_pl": 182.333732,
-   "unrealized_plpc": 0.03643,
+   "current_price": 464.3371,
+   "market_value": 5183.00069,
+   "unrealized_pl": 177.78069,
+   "unrealized_plpc": 0.03552,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15263,10 +15268,10 @@
    "crypto": false,
    "qty": 193.437620702,
    "avg_entry_price": 25.875111,
-   "current_price": 26.0,
-   "market_value": 5029.378138,
-   "unrealized_pl": 24.158231,
-   "unrealized_plpc": 0.00483,
+   "current_price": 25.9849,
+   "market_value": 5026.45723,
+   "unrealized_pl": 21.237323,
+   "unrealized_plpc": 0.00424,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15274,10 +15279,10 @@
    "crypto": false,
    "qty": 156.573602484,
    "avg_entry_price": 32.2,
-   "current_price": 32.62,
-   "market_value": 5107.430913,
-   "unrealized_pl": 65.760913,
-   "unrealized_plpc": 0.01304,
+   "current_price": 32.65,
+   "market_value": 5112.128121,
+   "unrealized_pl": 70.458121,
+   "unrealized_plpc": 0.01398,
    "opened_at": "2026-12-15T14:37:20Z"
   }
  ]
