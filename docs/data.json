@@ -8603,115 +8603,13 @@
   {
    "t": "2026-12-16T23:52:17Z",
    "v": 100541.51
+  },
+  {
+   "t": "2026-12-17T00:07:29Z",
+   "v": 100504.13
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-16T14:05:15Z",
-   "news_id": 145498998,
-   "headline": "Nano One to Establish Development Company in the European Union to Advance LFP Cathode Production",
-   "url": "https://www.businesswire.com/newsroom/industry/energy",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NANO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-16T14:05:12Z",
-   "news_id": 145498995,
-   "headline": "JELD-WEN Receives NYSE Notice Regarding Continued Listing Standard",
-   "url": "https://www.prnewswire.com/news-releases/consumer-products-retail-latest-news/home-improvements-list/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JELD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-16T14:05:11Z",
-   "news_id": 145498992,
-   "headline": "Optex Systems Holdings Announces Fiscal 2026 Financial Results",
-   "url": "https://www.morningstar.com/news/accesswire/1554048msn/optex-systems-holdings-announces-fiscal-2026-financial-results",
-   "source": "fiscal.ai",
-   "symbols": [
-    "OPXS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-16T14:05:10Z",
-   "news_id": 145498991,
-   "headline": "CSPi Announces Date for Fiscal 2026 Fourth Quarter and Full Year Financial Results",
-   "url": "https://www.quantisnow.com/insight/cspi-to-announce-fiscal-fourth-quarter-and-full-year-results-6830843",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CSPI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-16T14:05:10Z",
-   "news_id": 145498990,
-   "headline": "Tecogen and Opus Bloom Capital Announce Strategic Partnership to Deploy $150 Million for AI Infrastructure",
-   "url": "https://www.morningstar.com/news/accesswire/1554288msn/opus-bloom-capital-and-tecogen-announce-strategic-partnership-to-deploy-150-million-for-ai-infrastructure",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TGEN"
-   ],
-   "signals": [
-    {
-     "symbol": "TGEN",
-     "action": "buy",
-     "confidence": 0.82,
-     "impact": "medium",
-     "rationale": "El acuerdo de $150 M para financiar infraestructura de IA es un catalizador concreto que puede impulsar los ingresos de Tecogen en el corto plazo.",
-     "outcome": "Ignorada: el precio ya subió 7.8% desde la señal ($1.93 → $2.08)"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-16T14:05:10Z",
-   "news_id": 145498989,
-   "headline": "BCM Resources Announces Positive Phase 4 Drilling Results at Thompson Knolls Project",
-   "url": "https://www.newsfilecorp.com/release/328927/Phase-4-Drilling-Delivers-Strongly-Mineralized-Intercepts-at-BCMs-100-Controlled-Thompson-Knolls-Project-Utah",
-   "source": "fiscal.ai",
-   "symbols": [
-    "B"
-   ],
-   "signals": [
-    {
-     "symbol": "B",
-     "action": "buy",
-     "confidence": 0.68,
-     "impact": "medium",
-     "rationale": "Los resultados positivos de la fase 4 de perforación confirman mineralización importante, lo que suele generar una revaluación rápida del precio.",
-     "outcome": "Ignorada: confianza 68% < 75%"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-16T14:05:05Z",
-   "news_id": 145498984,
-   "headline": "Elevate Service Group Inc. Closes $18 Million Bought Deal Private Placement",
-   "url": "https://www.newsfilecorp.com/release/328748/Elevate-Service-Group-Announces-Closing-of-18-Million-Bought-Deal-LIFE-Offering",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SERV"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-16T14:05:04Z",
-   "news_id": 145498983,
-   "headline": "Ready Capital Corporation Declares Fourth Quarter 2026 Dividends",
-   "url": "https://www.globenewswire.com/news-release/2026/12/15/3422161/0/en/ready-capital-corporation-declares-fourth-quarter-2026-dividends.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RC"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-16T14:05:04Z",
    "news_id": 145498982,
@@ -11986,6 +11884,94 @@
     "FICO"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-17T00:02:31Z",
+   "news_id": 146238810,
+   "headline": "Altria Maintains Quarterly Dividend at $1.11 per Share",
+   "url": "https://www.marketscreener.com/news/altria-keeps-quarterly-dividend-at-1-11-per-share-payable-jan-11-2027-to-shareholders-of-record-ce7850dcdd8afe20",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T00:02:22Z",
+   "news_id": 146238809,
+   "headline": "Intuitive Surgical Insider Sold Shares Worth $2,365,881",
+   "url": "https://www.marketscreener.com/news/intuitive-surgical-insider-sold-shares-worth-2-365-881-according-to-a-recent-sec-filing-ce7850dcdc8eff2c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ISRG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T00:02:19Z",
+   "news_id": 146238808,
+   "headline": "Goldman Sachs Adjusts Price Target on Pfizer",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-pfizer-to-24-from-28-ce7850dfd08df620",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T00:01:50Z",
+   "news_id": 146238800,
+   "headline": "Marvell Connectivity Group SVP Xi Wang to Speak at OFC 2027",
+   "url": "https://www.manilatimes.net/2026/12/16/tmt-newswire/globenewswire/ofc-2027-plenary-unites-pioneers-across-industry-and-academia-driving-the-next-era-of-connectivity/2492752",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MRVL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T00:01:44Z",
+   "news_id": 146238799,
+   "headline": "Morgan Stanley Analyst Adjusts Enbridge Price Target",
+   "url": "https://www.moomoo.com/ja/news/post/1007789571/morgan-stanley-maintains-enbridge-enbus-with-hold-rating-cuts-target",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ENB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T00:01:43Z",
+   "news_id": 146238798,
+   "headline": "Mizuho Securities Maintains Shopify Buy Rating and Raises Price Target",
+   "url": "https://www.moomoo.com/news/post/1007814645/mizuho-securities-maintains-shopify-shopus-with-buy-rating-raises-target",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHOP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T00:01:37Z",
+   "news_id": 146238797,
+   "headline": "AbbVie and Simcere Zaiming Present Phase I Data for SIM0500 at 2026 ASH Annual Meeting",
+   "url": "https://www.prnewswire.com/news-releases/sim0500-phase-i-dose-escalation-data-in-6l-rrmm-presented-in-an-oral-session-at-2026-ash-annual-meeting-demonstrating-an-orr-of-90-302969229.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ABBV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T00:01:30Z",
+   "news_id": 146238796,
+   "headline": "Alphabet to Pay $1 Billion Fine Over AI Features in School Search Engine",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/alphabet-aktie-wenig-bewegt-google-zahlt-rekordstrafe-wegen-ki-in-schul-suchmaschine-1036844680",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GOOG"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -12961,15 +12947,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-14T22:07:19Z",
-   "fetched": 6,
-   "news": 3,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 762
-  },
   {
    "t": "2026-12-14T22:22:21Z",
    "fetched": 0,
@@ -14760,10 +14737,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-17T00:07:29Z",
+   "fetched": 9,
+   "news": 8,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 1201
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-16T23:52:17Z",
+ "updated_at": "2026-12-17T00:07:29Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -14776,10 +14762,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100541.51,
+  "equity": 100504.13,
   "cash": 50191.86,
   "last_equity": 100072.82732559698,
-  "buying_power": 341746.45
+  "buying_power": 341641.78
  },
  "pending": 5,
  "positions": [
@@ -14799,10 +14785,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 83.4,
-   "market_value": 4927.63715,
-   "unrealized_pl": -114.03285,
-   "unrealized_plpc": -0.02262,
+   "current_price": 82.92,
+   "market_value": 4899.276648,
+   "unrealized_pl": -142.393352,
+   "unrealized_plpc": -0.02824,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -14843,10 +14829,10 @@
    "crypto": false,
    "qty": 374.362004487,
    "avg_entry_price": 13.37,
-   "current_price": 13.22,
-   "market_value": 4949.065699,
-   "unrealized_pl": -56.154301,
-   "unrealized_plpc": -0.01122,
+   "current_price": 13.1912,
+   "market_value": 4938.284074,
+   "unrealized_pl": -66.935926,
+   "unrealized_plpc": -0.01337,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -14854,10 +14840,10 @@
    "crypto": false,
    "qty": 11.16215071,
    "avg_entry_price": 448.41,
-   "current_price": 456.19,
-   "market_value": 5092.061532,
-   "unrealized_pl": 86.841532,
-   "unrealized_plpc": 0.01735,
+   "current_price": 457.31,
+   "market_value": 5104.563141,
+   "unrealized_pl": 99.343141,
+   "unrealized_plpc": 0.01985,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -14865,10 +14851,10 @@
    "crypto": false,
    "qty": 193.437620702,
    "avg_entry_price": 25.875112,
-   "current_price": 25.4995,
-   "market_value": 4932.562609,
-   "unrealized_pl": -72.657492,
-   "unrealized_plpc": -0.01452,
+   "current_price": 25.48,
+   "market_value": 4928.790575,
+   "unrealized_pl": -76.429526,
+   "unrealized_plpc": -0.01527,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -14887,10 +14873,10 @@
    "crypto": false,
    "qty": 156.573602484,
    "avg_entry_price": 32.2,
-   "current_price": 32.77,
-   "market_value": 5130.916953,
-   "unrealized_pl": 89.246953,
-   "unrealized_plpc": 0.0177,
+   "current_price": 32.7255,
+   "market_value": 5123.949428,
+   "unrealized_pl": 82.279428,
+   "unrealized_plpc": 0.01632,
    "opened_at": "2026-12-15T14:37:20Z"
   }
  ]
