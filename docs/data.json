@@ -8739,31 +8739,13 @@
   {
    "t": "2026-12-17T08:22:21Z",
    "v": 100554.6
+  },
+  {
+   "t": "2026-12-17T08:37:24Z",
+   "v": 100578.71
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-16T16:02:21Z",
-   "news_id": 145611676,
-   "headline": "Moody's Ratings Upgrades First Horizon Corporation's Long-Term Issuer Rating",
-   "url": "https://www.marketscreener.com/news/first-horizon-s-long-term-issuer-rating-earns-moody-s-upgrade-ce7850dfde8eff27",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MCO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-16T16:02:19Z",
-   "news_id": 145611675,
-   "headline": "Jefferies Adjusts Price Target on Bristol-Myers Squibb to $80 From $77",
-   "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-bristol-myers-squibb-to-80-from-77-ce7850dcd88df027",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BMY"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-16T16:02:13Z",
    "news_id": 145611674,
@@ -12095,6 +12077,28 @@
     "CAI"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-17T08:32:05Z",
+   "news_id": 146276682,
+   "headline": "UBS Asset Management Secures £70 Billion Mandate from Scottish Widows",
+   "url": "https://www.marketscreener.com/news/ubs-asset-management-wins-gbp70-billion-mandate-from-scottish-widows-ce7850dcd18af324",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UBS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T08:31:33Z",
+   "news_id": 146276371,
+   "headline": "Novartis Rhapsido® (remibrutinib) Phase III Trial Results in Adolescents with Chronic Spontaneous Urticaria",
+   "url": "https://www.manilatimes.net/author/nina-myka-pauline-arceo",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVS"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -13070,15 +13074,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-15T06:37:34Z",
-   "fetched": 1,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-15T06:52:16Z",
    "fetched": 0,
@@ -14869,10 +14864,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-17T08:37:24Z",
+   "fetched": 13,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "tokens": 740
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-17T08:22:21Z",
+ "updated_at": "2026-12-17T08:37:24Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -14885,10 +14889,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100554.6,
-  "cash": 50191.86,
-  "last_equity": 100072.82732559698,
-  "buying_power": 341783.1
+  "equity": 100578.71,
+  "cash": 50191.75,
+  "last_equity": 100487.76670754676,
+  "buying_power": 341850.5
  },
  "pending": 5,
  "positions": [
@@ -14897,10 +14901,10 @@
    "crypto": false,
    "qty": 68.552131414,
    "avg_entry_price": 73.66,
-   "current_price": 73.74,
-   "market_value": 5055.03417,
-   "unrealized_pl": 5.48417,
-   "unrealized_plpc": 0.00109,
+   "current_price": 73.75,
+   "market_value": 5055.719692,
+   "unrealized_pl": 6.169692,
+   "unrealized_plpc": 0.00122,
    "opened_at": "2026-12-14T17:07:18Z"
   },
   {
@@ -14908,10 +14912,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 83.9,
-   "market_value": 4957.179339,
-   "unrealized_pl": -84.490661,
-   "unrealized_plpc": -0.01676,
+   "current_price": 84.2,
+   "market_value": 4974.904653,
+   "unrealized_pl": -66.765347,
+   "unrealized_plpc": -0.01324,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -14941,10 +14945,10 @@
    "crypto": false,
    "qty": 313.536691542,
    "avg_entry_price": 16.08,
-   "current_price": 16.48,
-   "market_value": 5167.084677,
-   "unrealized_pl": 125.414677,
-   "unrealized_plpc": 0.02488,
+   "current_price": 16.49,
+   "market_value": 5170.220044,
+   "unrealized_pl": 128.550044,
+   "unrealized_plpc": 0.0255,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -14963,10 +14967,10 @@
    "crypto": false,
    "qty": 11.16215071,
    "avg_entry_price": 448.41,
-   "current_price": 465.49,
-   "market_value": 5195.869534,
-   "unrealized_pl": 190.649534,
-   "unrealized_plpc": 0.03809,
+   "current_price": 466.25,
+   "market_value": 5204.352769,
+   "unrealized_pl": 199.132769,
+   "unrealized_plpc": 0.03979,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -14974,10 +14978,10 @@
    "crypto": false,
    "qty": 193.437620702,
    "avg_entry_price": 25.875111,
-   "current_price": 25.56,
-   "market_value": 4944.265585,
-   "unrealized_pl": -60.954322,
-   "unrealized_plpc": -0.01218,
+   "current_price": 25.53,
+   "market_value": 4938.462457,
+   "unrealized_pl": -66.75745,
+   "unrealized_plpc": -0.01334,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
