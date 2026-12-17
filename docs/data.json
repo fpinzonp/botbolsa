@@ -8795,31 +8795,13 @@
   {
    "t": "2026-12-17T11:52:17Z",
    "v": 100871.84
+  },
+  {
+   "t": "2026-12-17T12:07:22Z",
+   "v": 100899.6
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-16T17:31:40Z",
-   "news_id": 145708985,
-   "headline": "Netcall plc Reports First-Half FY27 Trading in Line with Expectations",
-   "url": "https://shareprophets.com/news/89790/netcall-net-current-growth-in-line-with-boards-expectations-confidence-in-continued-progress",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NET"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-16T17:31:40Z",
-   "news_id": 145708984,
-   "headline": "newcleo Completes Assembly of PRECURSOR Reactor Prototype",
-   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422532/0/en/newcleo-launches-world-s-most-powerful-advanced-reactor-demo-paving-the-way-for-commercialization.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NWCL"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-16T17:31:28Z",
    "news_id": 145708978,
@@ -12151,6 +12133,46 @@
     "EMR"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-17T12:01:33Z",
+   "news_id": 146355087,
+   "headline": "Enlight Renewable Energy to Acquire 90% Stake in German Developer EEF",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423319/0/en/enlight-accelerates-its-european-growth-with-agreement-to-acquire-90-of-german-renewable-energy-developer-eef.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ENLT"
+   ],
+   "signals": [
+    {
+     "symbol": "ENLT",
+     "action": "buy",
+     "confidence": 0.88,
+     "impact": "medium",
+     "rationale": "Adquisición del 90% de EEF por €370 M brinda a Enlight una expansión significativa en Europa, lo que probablemente impulse su cotización a corto plazo.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-17T12:01:32Z",
+   "news_id": 146355085,
+   "headline": "Elbit Systems Receives German Budget Approval for Missile Procurement and Production",
+   "url": "https://www.prnewswire.com/il/news-releases/elbit-systems-surface-to-surface-missiles-selected-for-the-german-armed-forces-modernization-program-302970416.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ESLT"
+   ],
+   "signals": [
+    {
+     "symbol": "ESLT",
+     "action": "buy",
+     "confidence": 0.87,
+     "impact": "medium",
+     "rationale": "Aprobación del presupuesto alemán para misiles y producción local es un catalizador concreto que debería reforzar el precio de Elbit Systems en el horizonte de horas a días.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
   }
  ],
  "trades": [
@@ -13126,15 +13148,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-15T10:07:16Z",
-   "fetched": 18,
-   "news": 11,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 1333
-  },
   {
    "t": "2026-12-15T10:22:16Z",
    "fetched": 0,
@@ -14925,10 +14938,19 @@
    "orders": 0,
    "errors": [],
    "tokens": 0
+  },
+  {
+   "t": "2026-12-17T12:07:22Z",
+   "fetched": 8,
+   "news": 2,
+   "signals": 2,
+   "orders": 0,
+   "errors": [],
+   "tokens": 930
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-17T11:52:17Z",
+ "updated_at": "2026-12-17T12:07:22Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -14941,12 +14963,12 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 100871.84,
+  "equity": 100899.6,
   "cash": 50191.75,
   "last_equity": 100487.76670754676,
-  "buying_power": 342671.25
+  "buying_power": 342748.98
  },
- "pending": 5,
+ "pending": 7,
  "positions": [
   {
    "symbol": "ALC",
@@ -14964,10 +14986,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 84.46,
-   "market_value": 4990.266591,
-   "unrealized_pl": -51.403409,
-   "unrealized_plpc": -0.0102,
+   "current_price": 84.44,
+   "market_value": 4989.084903,
+   "unrealized_pl": -52.585097,
+   "unrealized_plpc": -0.01043,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -14997,10 +15019,10 @@
    "crypto": false,
    "qty": 313.536691542,
    "avg_entry_price": 16.08,
-   "current_price": 17.2,
-   "market_value": 5392.831095,
-   "unrealized_pl": 351.161095,
-   "unrealized_plpc": 0.06965,
+   "current_price": 17.19,
+   "market_value": 5389.695728,
+   "unrealized_pl": 348.025728,
+   "unrealized_plpc": 0.06903,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -15019,10 +15041,10 @@
    "crypto": false,
    "qty": 11.16215071,
    "avg_entry_price": 448.41,
-   "current_price": 466.1,
-   "market_value": 5202.678446,
-   "unrealized_pl": 197.458446,
-   "unrealized_plpc": 0.03945,
+   "current_price": 467.34,
+   "market_value": 5216.519513,
+   "unrealized_pl": 211.299513,
+   "unrealized_plpc": 0.04222,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15030,10 +15052,10 @@
    "crypto": false,
    "qty": 193.437620702,
    "avg_entry_price": 25.875111,
-   "current_price": 25.48,
-   "market_value": 4928.790575,
-   "unrealized_pl": -76.429332,
-   "unrealized_plpc": -0.01527,
+   "current_price": 25.55,
+   "market_value": 4942.331209,
+   "unrealized_pl": -62.888698,
+   "unrealized_plpc": -0.01256,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15052,10 +15074,10 @@
    "crypto": false,
    "qty": 156.573602484,
    "avg_entry_price": 32.2,
-   "current_price": 32.77,
-   "market_value": 5130.916953,
-   "unrealized_pl": 89.246953,
-   "unrealized_plpc": 0.0177,
+   "current_price": 32.8,
+   "market_value": 5135.614161,
+   "unrealized_pl": 93.944161,
+   "unrealized_plpc": 0.01863,
    "opened_at": "2026-12-15T14:37:20Z"
   }
  ]

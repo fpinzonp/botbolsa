@@ -1,14 +1,6 @@
 {
- "news_cursor": "2026-12-17T11:32:34Z",
+ "news_cursor": "2026-12-17T12:02:10Z",
  "seen_ids": [
-  145355838,
-  145355837,
-  145355836,
-  145355835,
-  145355834,
-  145355833,
-  145359023,
-  145359022,
   145359021,
   145359020,
   145359019,
@@ -2000,7 +1992,15 @@
   146342407,
   146342406,
   146342405,
-  146342404
+  146342404,
+  146355518,
+  146355517,
+  146355516,
+  146355088,
+  146355087,
+  146355086,
+  146355085,
+  146355084
  ],
  "opened_at": {
   "ALC": "2026-12-14T17:07:18Z",
@@ -2175,6 +2175,70 @@
    },
    "t": "2026-12-16T22:37:20Z",
    "ref_price": 4.03
+  },
+  {
+   "news_id": 146355087,
+   "symbol": "ENLT",
+   "action": "buy",
+   "confidence": 0.88,
+   "impact": "medium",
+   "rationale": "Adquisición del 90% de EEF por €370 M brinda a Enlight una expansión significativa en Europa, lo que probablemente impulse su cotización a corto plazo.",
+   "asset": {
+    "id": "d60e368c-17cb-4cca-8e51-68bf5c6ca46b",
+    "class": "us_equity",
+    "exchange": "NASDAQ",
+    "symbol": "ENLT",
+    "name": "Enlight Renewable Energy Ltd. Ordinary Shares",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": false,
+    "easy_to_borrow": false,
+    "borrow_status": "hard_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-17T12:07:22Z",
+   "ref_price": 76.46
+  },
+  {
+   "news_id": 146355085,
+   "symbol": "ESLT",
+   "action": "buy",
+   "confidence": 0.87,
+   "impact": "medium",
+   "rationale": "Aprobación del presupuesto alemán para misiles y producción local es un catalizador concreto que debería reforzar el precio de Elbit Systems en el horizonte de horas a días.",
+   "asset": {
+    "id": "1b0cfd63-32bc-4e81-931d-bf3c1b9ebd48",
+    "class": "us_equity",
+    "exchange": "NASDAQ",
+    "symbol": "ESLT",
+    "name": "Elbit Systems Ltd. Ordinary Shares",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-17T12:07:22Z",
+   "ref_price": 822.395
   }
  ]
 }
