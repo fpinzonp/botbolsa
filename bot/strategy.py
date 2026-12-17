@@ -17,19 +17,25 @@ class Order:
 
 
 def exit_orders(positions: list[dict], opened_at: dict[str, str], now: datetime,
-                cfg: Settings) -> list[Order]:
-    """Stop loss, take profit y tiempo máximo de permanencia.
+                cfg: Settings, close_requests: dict[str, str] | None = None) -> list[Order]:
+    """Stop loss, take profit, tiempo máximo de permanencia y ventas pedidas a mano.
 
     Solo para posiciones que abrió el bot (opened_at); las manuales no se tocan.
+    close_requests ({símbolo: fecha ISO}) cierra la posición si se abrió antes de esa fecha,
+    así una compra posterior del mismo símbolo no se vende por una petición vieja.
     """
     orders = []
+    requests = {norm(k): v for k, v in (close_requests or {}).items()}
     for p in positions:
         sym = norm(p["symbol"])
         if sym not in opened_at:
             continue
         plpc = float(p.get("unrealized_plpc") or 0)
         crypto = p.get("asset_class") == "crypto"
-        if plpc <= -cfg.stop_loss_pct:
+        asked = requests.get(sym)
+        if asked and datetime.fromisoformat(opened_at[sym]) <= datetime.fromisoformat(asked):
+            orders.append(Order("close", sym, f"Venta pedida a mano ({plpc:+.1%})", is_crypto=crypto))
+        elif plpc <= -cfg.stop_loss_pct:
             orders.append(Order("close", sym, f"Stop loss ({plpc:+.1%})", is_crypto=crypto))
         elif plpc >= cfg.take_profit_pct:
             orders.append(Order("close", sym, f"Toma de ganancia ({plpc:+.1%})", is_crypto=crypto))

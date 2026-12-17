@@ -13,6 +13,8 @@ from .alpaca import Alpaca, is_transient, norm
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE_FILE = ROOT / "data" / "state.json"
+# Ventas pedidas a mano: {"SIMBOLO": "fecha ISO"}. Se edita a mano; el bot solo lo lee.
+CLOSE_FILE = ROOT / "data" / "close_requests.json"
 DASHBOARD_FILE = ROOT / "docs" / "data.json"
 
 MAX_SEEN_IDS = 2000
@@ -85,7 +87,8 @@ def run() -> None:
 
     # 1) Salidas por riesgo (no dependen del LLM).
     closing: set[str] = set()
-    for order in strategy.exit_orders(positions, state["opened_at"], now, cfg):
+    close_requests = load_json(CLOSE_FILE, {})
+    for order in strategy.exit_orders(positions, state["opened_at"], now, cfg, close_requests):
         if can_trade(order.is_crypto):
             execute(order)
             closing.add(order.symbol)

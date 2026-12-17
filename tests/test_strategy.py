@@ -35,6 +35,16 @@ def test_exits_stop_loss_take_profit_and_age():
     assert orders[1].is_crypto
 
 
+def test_manual_close_requests():
+    positions = [{"symbol": s, "unrealized_plpc": "0.01", "asset_class": "us_equity"}
+                 for s in ("AIR", "ROP", "NVDA", "GOOGL")]
+    opened = {"AIR": "2026-11-24T14:00:00Z", "ROP": "2026-11-24T16:00:00Z", "NVDA": "2026-11-24T14:00:00Z"}
+    asked = {"AIR": "2026-11-24T15:00:00Z", "ROP": "2026-11-24T15:00:00Z", "GOOGL": "2026-11-24T15:00:00Z"}
+    orders = strategy.exit_orders(positions, opened, NOW, CFG, asked)
+    # ROP se compró después de la petición y GOOGL es manual: no se venden.
+    assert [(o.symbol, o.reason) for o in orders] == [("AIR", "Venta pedida a mano (+1.0%)")]
+
+
 def test_buy_sizing_and_filters():
     signals = [
         sig("AAPL"),
