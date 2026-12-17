@@ -8931,42 +8931,13 @@
   {
    "t": "2026-12-17T20:22:22Z",
    "v": 101653.23
+  },
+  {
+   "t": "2026-12-17T20:37:18Z",
+   "v": 101689.23
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-17T11:31:51Z",
-   "news_id": 146342419,
-   "headline": "Capital One Cited in DOJ Debanking Investigation",
-   "url": "https://www.marketscreener.com/news/jpmorgan-capital-one-bank-of-america-wells-fargo-td-bank-cited-in-doj-debanking-investigation-ce7850dcd08ff524",
-   "source": "fiscal.ai",
-   "symbols": [
-    "COF"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T11:31:44Z",
-   "news_id": 146342418,
-   "headline": "SpaceX Developing AI Chip With Broadcom",
-   "url": "https://www.marketscreener.com/news/spacex-developing-ai-chip-with-broadcom-ce7850dcd180f723",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AVGO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T11:31:35Z",
-   "news_id": 146342417,
-   "headline": "Morgan Stanley Lowers Price Target for GE Vernova",
-   "url": "https://www.moomoo.com/ja/news/flash/1007904713/ge-vernova-morgan-stanley-cuts-target-price-to-1250-00",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GEV"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-17T11:31:32Z",
    "news_id": 146342416,
@@ -12332,6 +12303,39 @@
     "NEE"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-17T20:32:43Z",
+   "news_id": 146967820,
+   "headline": "UBS Maintains Neutral Rating on Banco BBVA Argentina, Lowers Price Target",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/banco-bbva-argentina-s-a-ubs-empfehlung-weiterhin-neutral-ce7850dddb8ef623",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BBAR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T20:32:32Z",
+   "news_id": 146967819,
+   "headline": "UBS Maintains Neutral Rating on Grupo Supervielle",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/grupo-supervielle-s-a-ubs-bleibt-neutral-ce7850dddb8ef722",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SUPV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-17T20:31:44Z",
+   "news_id": 146966201,
+   "headline": "Sigma Lithium Upgrades Mining Fleet with SANY to Support 2027 Production Ramp-Up",
+   "url": "https://www.newsfilecorp.com/release/329154/Sigma-Lithium-Upgrades-Mining-Fleet-with-SANY-to-Support-2027-Production-RampUp",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SGML"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -13347,15 +13351,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-15T18:37:19Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-15T18:52:16Z",
    "fetched": 0,
@@ -15159,10 +15154,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-17T20:37:18Z",
+   "fetched": 5,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 921
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-17T20:22:22Z",
+ "updated_at": "2026-12-17T20:37:18Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -15175,10 +15180,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101653.23,
+  "equity": 101689.23,
   "cash": 60897.87,
   "last_equity": 100487.76670754676,
-  "buying_power": 357706.49
+  "buying_power": 357807.28
  },
  "pending": 0,
  "positions": [
@@ -15187,10 +15192,10 @@
    "crypto": false,
    "qty": 68.552131414,
    "avg_entry_price": 73.66,
-   "current_price": 75.41,
-   "market_value": 5169.51623,
-   "unrealized_pl": 119.96623,
-   "unrealized_plpc": 0.02376,
+   "current_price": 75.475,
+   "market_value": 5173.972118,
+   "unrealized_pl": 124.422118,
+   "unrealized_plpc": 0.02464,
    "opened_at": "2026-12-14T17:07:18Z"
   },
   {
@@ -15198,10 +15203,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 83.49,
-   "market_value": 4932.954744,
-   "unrealized_pl": -108.715256,
-   "unrealized_plpc": -0.02156,
+   "current_price": 83.68,
+   "market_value": 4944.180776,
+   "unrealized_pl": -97.489224,
+   "unrealized_plpc": -0.01934,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -15209,10 +15214,10 @@
    "crypto": false,
    "qty": 79.967252396,
    "avg_entry_price": 62.590871,
-   "current_price": 64.235,
-   "market_value": 5136.696458,
-   "unrealized_pl": 131.476479,
-   "unrealized_plpc": 0.02627,
+   "current_price": 64.365,
+   "market_value": 5147.0922,
+   "unrealized_pl": 141.872221,
+   "unrealized_plpc": 0.02834,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15231,10 +15236,10 @@
    "crypto": false,
    "qty": 374.362004487,
    "avg_entry_price": 13.37,
-   "current_price": 13.895,
-   "market_value": 5201.760052,
-   "unrealized_pl": 196.540052,
-   "unrealized_plpc": 0.03927,
+   "current_price": 13.925,
+   "market_value": 5212.990912,
+   "unrealized_pl": 207.770912,
+   "unrealized_plpc": 0.04151,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15242,10 +15247,10 @@
    "crypto": false,
    "qty": 11.16215071,
    "avg_entry_price": 448.41,
-   "current_price": 465.42,
-   "market_value": 5195.088183,
-   "unrealized_pl": 189.868183,
-   "unrealized_plpc": 0.03793,
+   "current_price": 464.77,
+   "market_value": 5187.832785,
+   "unrealized_pl": 182.612785,
+   "unrealized_plpc": 0.03648,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15253,10 +15258,10 @@
    "crypto": false,
    "qty": 193.437620702,
    "avg_entry_price": 25.875111,
-   "current_price": 25.945,
-   "market_value": 5018.739069,
-   "unrealized_pl": 13.519162,
-   "unrealized_plpc": 0.0027,
+   "current_price": 26.0,
+   "market_value": 5029.378138,
+   "unrealized_pl": 24.158231,
+   "unrealized_plpc": 0.00483,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15264,10 +15269,10 @@
    "crypto": false,
    "qty": 156.573602484,
    "avg_entry_price": 32.2,
-   "current_price": 32.7,
-   "market_value": 5119.956801,
-   "unrealized_pl": 78.286801,
-   "unrealized_plpc": 0.01553,
+   "current_price": 32.67,
+   "market_value": 5115.259593,
+   "unrealized_pl": 73.589593,
+   "unrealized_plpc": 0.0146,
    "opened_at": "2026-12-15T14:37:20Z"
   }
  ]
