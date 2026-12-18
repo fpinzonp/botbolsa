@@ -9115,42 +9115,13 @@
   {
    "t": "2026-12-18T07:52:21Z",
    "v": 101750.1
+  },
+  {
+   "t": "2026-12-18T08:07:24Z",
+   "v": 101737.36
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-17T14:34:01Z",
-   "news_id": 146458590,
-   "headline": "Mizuho Adjusts Price Target on Kimco Realty to $26 From $23",
-   "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-kimco-realty-to-26-from-23-ce7850ddd98ef324",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KIM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T14:33:57Z",
-   "news_id": 146457336,
-   "headline": "Jefferies Adjusts Price Target for Brown & Brown",
-   "url": "https://www.marketscreener.com/news/jefferies-co-adjusts-brown-brown-price-target-to-72-from-68-ce7850ddd88df125",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JEF"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T14:33:33Z",
-   "news_id": 146457335,
-   "headline": "Morgan Stanley Adjusts WisdomTree Price Target to $23",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-wisdomtree-pt-to-23-from-25-maintains-equalweight-rating-ce7850ddd88ef120",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WT"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-17T14:33:10Z",
    "news_id": 146457334,
@@ -12489,6 +12460,39 @@
     "SEDG"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-18T08:02:50Z",
+   "news_id": 147349469,
+   "headline": "Major Shareholder Fårö Capital Increases Stake in EQL Pharma",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fuppgifter-volvo-cars-problem-med-ex60-storre-an-tidigare-kant-2026-12-17",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EQL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-18T08:02:09Z",
+   "news_id": 147349402,
+   "headline": "Oculis Holding AG to be Added to the Nasdaq Biotechnology Index",
+   "url": "https://www.morningstar.com/news/globe-newswire/1001318841/oculis-to-be-added-to-the-nasdaq-biotechnology-index-nbi",
+   "source": "fiscal.ai",
+   "symbols": [
+    "OCS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-18T08:01:48Z",
+   "news_id": 147349296,
+   "headline": "Orion Innovation Appoints Former Globant Executive Dariyus Setna as President and Chief Revenue Officer",
+   "url": "https://www.prnewswire.com/mx/comunicados-de-prensa/orion-innovation-nombra-a-dariyus-setna-presidente-y-director-de-ingresos-lo-que-marca-el-inicio-de-una-nueva-etapa-de-crecimiento-302970093.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GLOB"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -13504,15 +13508,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-16T06:07:16Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-16T06:22:15Z",
    "fetched": 0,
@@ -15362,10 +15357,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-18T08:07:24Z",
+   "fetched": 125,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 10,
+   "tokens": 901
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-18T07:52:21Z",
+ "updated_at": "2026-12-18T08:07:24Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -15378,10 +15383,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101750.1,
+  "equity": 101737.36,
   "cash": 60897.87,
   "last_equity": 100487.76670754676,
-  "buying_power": 357977.71
+  "buying_power": 357942.04
  },
  "pending": 1,
  "positions": [
@@ -15401,10 +15406,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 82.7,
-   "market_value": 4886.278085,
-   "unrealized_pl": -155.391915,
-   "unrealized_plpc": -0.03082,
+   "current_price": 83.0,
+   "market_value": 4904.003399,
+   "unrealized_pl": -137.666601,
+   "unrealized_plpc": -0.02731,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -15445,10 +15450,10 @@
    "crypto": false,
    "qty": 11.16215071,
    "avg_entry_price": 448.41,
-   "current_price": 471.04,
-   "market_value": 5257.81947,
-   "unrealized_pl": 252.59947,
-   "unrealized_plpc": 0.05047,
+   "current_price": 468.99,
+   "market_value": 5234.937061,
+   "unrealized_pl": 229.717061,
+   "unrealized_plpc": 0.0459,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15456,10 +15461,10 @@
    "crypto": false,
    "qty": 193.437620702,
    "avg_entry_price": 25.875111,
-   "current_price": 26.17,
-   "market_value": 5062.262534,
-   "unrealized_pl": 57.042627,
-   "unrealized_plpc": 0.0114,
+   "current_price": 26.1308,
+   "market_value": 5054.679779,
+   "unrealized_pl": 49.459872,
+   "unrealized_plpc": 0.00988,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
