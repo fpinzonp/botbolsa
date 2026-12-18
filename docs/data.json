@@ -9147,42 +9147,13 @@
   {
    "t": "2026-12-18T09:52:24Z",
    "v": 101808.62
+  },
+  {
+   "t": "2026-12-18T10:07:18Z",
+   "v": 101809.72
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-17T14:32:42Z",
-   "news_id": 146456076,
-   "headline": "Argus Research Adjusts Williams-Sonoma Price Target to $215 From $250",
-   "url": "https://www.marketscreener.com/news/argus-research-adjusts-williams-sonoma-price-target-to-215-from-250-ce7850ddd88efe24",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WSM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T14:32:41Z",
-   "news_id": 146456075,
-   "headline": "Franklin Templeton Partners with tZERO to Distribute OnChain U.S. Government Money Fund",
-   "url": "https://www.newmediawire.com/news/tzero-approved-as-first-ever-third-party-u-s-distributor-of-franklin-templeton-s-benji-tokenized-money-market-fund-7091995",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BEN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T14:32:41Z",
-   "news_id": 146456074,
-   "headline": "Morgan Stanley Adjusts Franklin Templeton Price Target to $37",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-franklin-templeton-price-target-to-37-from-35-maintains-equal-weight-ratin-ce7850ddd88ff022",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BEN"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-17T14:32:41Z",
    "news_id": 146456073,
@@ -12521,6 +12492,39 @@
     "TUYA"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-18T10:01:54Z",
+   "news_id": 147377628,
+   "headline": "Ferrari Hosts Politecnico di Milano Student Racing Team",
+   "url": "https://www.prnewswire.com/news-releases/building-race-cars-exploring-careers-vantage-foundation-takes-students-to-ferrari-302971619.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RACE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-18T10:01:49Z",
+   "news_id": 147377358,
+   "headline": "TotalEnergies and NextDecade Announce Strategic Framework Agreement for Rio Grande LNG",
+   "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TTE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-18T10:01:43Z",
+   "news_id": 147377356,
+   "headline": "BW LPG Limited Announces Acquisition of Gas Gabriela",
+   "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BWLP"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -13536,15 +13540,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-16T08:07:24Z",
-   "fetched": 138,
-   "news": 13,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 1560
-  },
   {
    "t": "2026-12-16T08:22:17Z",
    "fetched": 0,
@@ -15402,10 +15397,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-18T10:07:18Z",
+   "fetched": 10,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 942
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-18T09:52:24Z",
+ "updated_at": "2026-12-18T10:07:18Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -15418,10 +15423,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101808.62,
+  "equity": 101809.72,
   "cash": 60897.53,
   "last_equity": 101723.82508876074,
-  "buying_power": 358141.18
+  "buying_power": 358144.24
  },
  "pending": 1,
  "positions": [
@@ -15441,10 +15446,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 83.13,
-   "market_value": 4911.684368,
-   "unrealized_pl": -129.985632,
-   "unrealized_plpc": -0.02578,
+   "current_price": 83.12,
+   "market_value": 4911.093524,
+   "unrealized_pl": -130.576476,
+   "unrealized_plpc": -0.0259,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -15485,10 +15490,10 @@
    "crypto": false,
    "qty": 11.16215071,
    "avg_entry_price": 448.41,
-   "current_price": 473.02,
-   "market_value": 5279.920529,
-   "unrealized_pl": 274.700529,
-   "unrealized_plpc": 0.05488,
+   "current_price": 473.5,
+   "market_value": 5285.278361,
+   "unrealized_pl": 280.058361,
+   "unrealized_plpc": 0.05595,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15496,10 +15501,10 @@
    "crypto": false,
    "qty": 193.437620702,
    "avg_entry_price": 25.875111,
-   "current_price": 26.09,
-   "market_value": 5046.787524,
-   "unrealized_pl": 41.567617,
-   "unrealized_plpc": 0.0083,
+   "current_price": 26.071,
+   "market_value": 5043.112209,
+   "unrealized_pl": 37.892302,
+   "unrealized_plpc": 0.00757,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
