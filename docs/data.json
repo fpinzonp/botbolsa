@@ -9259,53 +9259,13 @@
   {
    "t": "2026-12-18T16:52:21Z",
    "v": 102316.19
+  },
+  {
+   "t": "2026-12-18T17:07:34Z",
+   "v": 102311.49
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-17T23:02:04Z",
-   "news_id": 147217811,
-   "headline": "COPT Defense Properties CEO Stephen E. Budorick Resumes Full Duties",
-   "url": "https://www.businesswire.com/newsroom/industry/construction-property/reit",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CDP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T23:02:03Z",
-   "news_id": 147217810,
-   "headline": "Barclays Adjusts Price Target for DraftKings",
-   "url": "https://www.moomoo.com/ja/news/post/1007923878/barclays-maintains-draftkings-dkngus-with-buy-rating-cuts-target-price",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DKNG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T23:02:02Z",
-   "news_id": 147217808,
-   "headline": "BXP, Inc. Declares Regular Quarterly Cash Dividend",
-   "url": "https://www.businesswire.com/newsroom/industry/construction-property/reit",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BXP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T00:02:10Z",
-   "news_id": 147329259,
-   "headline": "TD Bank Announces Redemption of 3.06% Medium Term Notes Due 2032",
-   "url": "https://www.newswire.ca/news-releases/td-bank-to-redeem-3-06-medium-term-notes-due-january-26-2032-non-viability-contingent-capital-nvcc-subordinated-indebtedness--843336581.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TD"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-18T00:01:58Z",
    "news_id": 147329250,
@@ -12633,6 +12593,50 @@
     "TTE"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-18T17:02:24Z",
+   "news_id": 147634821,
+   "headline": "Klarna Bank Faces Expanded Regulatory Requirements After Deposit Growth in Sweden",
+   "url": "https://www.marketscreener.com/news/klarna-bank-faces-expanded-regulatory-requirements-after-deposit-growth-in-sweden-ce7850d2db88f72c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "KLAR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-18T17:02:09Z",
+   "news_id": 147634813,
+   "headline": "LATAM Airlines Taps Safran Electrical & Power for APU Generators Support on Entire Airbus Fleet",
+   "url": "https://www.marketscreener.com/news/latam-airlines-taps-safran-electrical-power-for-apu-generators-support-on-entire-airbus-fleet-ce7850d2d88af220",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LTM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-18T17:01:48Z",
+   "news_id": 147633716,
+   "headline": "HSBC Upgrades Itaú Unibanco Holding to Buy",
+   "url": "https://www.moomoo.com/hans/news/post/1008049413",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ITUB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-18T17:01:31Z",
+   "news_id": 147633685,
+   "headline": "Ambev S.A. Announces Upcoming Ex-Dividend Date and Payouts",
+   "url": "https://www.moomoo.com/hans/news/post/1007968397/ambev-sa-to-go-ex-dividend-on-december-21st-2026",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ABEV"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -13688,15 +13692,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-16T15:07:18Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-16T15:22:16Z",
    "fetched": 0,
@@ -15582,10 +15577,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-18T17:07:34Z",
+   "fetched": 71,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 7,
+   "tokens": 997
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-18T16:52:21Z",
+ "updated_at": "2026-12-18T17:07:34Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -15598,10 +15603,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102316.19,
+  "equity": 102311.49,
   "cash": 51130.44,
   "last_equity": 101723.82508876074,
-  "buying_power": 333950.49
+  "buying_power": 333937.35
  },
  "pending": 0,
  "positions": [
@@ -15610,10 +15615,10 @@
    "crypto": false,
    "qty": 68.552131414,
    "avg_entry_price": 73.66,
-   "current_price": 75.4,
-   "market_value": 5168.830709,
-   "unrealized_pl": 119.280709,
-   "unrealized_plpc": 0.02362,
+   "current_price": 75.32,
+   "market_value": 5163.346538,
+   "unrealized_pl": 113.796538,
+   "unrealized_plpc": 0.02254,
    "opened_at": "2026-12-14T17:07:18Z"
   },
   {
@@ -15621,10 +15626,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 84.15,
-   "market_value": 4971.950434,
-   "unrealized_pl": -69.719566,
-   "unrealized_plpc": -0.01383,
+   "current_price": 83.95,
+   "market_value": 4960.133558,
+   "unrealized_pl": -81.536442,
+   "unrealized_plpc": -0.01617,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -15632,10 +15637,10 @@
    "crypto": false,
    "qty": 79.967252396,
    "avg_entry_price": 62.590871,
-   "current_price": 65.61,
-   "market_value": 5246.65143,
-   "unrealized_pl": 241.431451,
-   "unrealized_plpc": 0.04824,
+   "current_price": 65.49,
+   "market_value": 5237.055359,
+   "unrealized_pl": 231.83538,
+   "unrealized_plpc": 0.04632,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15665,10 +15670,10 @@
    "crypto": false,
    "qty": 37.207386363,
    "avg_entry_price": 137.289407,
-   "current_price": 137.75,
-   "market_value": 5125.317472,
-   "unrealized_pl": 17.137462,
-   "unrealized_plpc": 0.00335,
+   "current_price": 137.31,
+   "market_value": 5108.946222,
+   "unrealized_pl": 0.766212,
+   "unrealized_plpc": 0.00015,
    "opened_at": "2026-12-18T16:07:23Z"
   },
   {
@@ -15676,10 +15681,10 @@
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 787.56,
-   "market_value": 5091.84802,
-   "unrealized_pl": -10.261979,
-   "unrealized_plpc": -0.00201,
+   "current_price": 793.0301,
+   "market_value": 5127.21411,
+   "unrealized_pl": 25.104111,
+   "unrealized_plpc": 0.00492,
    "opened_at": "2026-12-18T14:37:21Z"
   },
   {
@@ -15687,10 +15692,10 @@
    "crypto": false,
    "qty": 374.362004487,
    "avg_entry_price": 13.37,
-   "current_price": 14.335,
-   "market_value": 5366.479334,
-   "unrealized_pl": 361.259334,
-   "unrealized_plpc": 0.07218,
+   "current_price": 14.405,
+   "market_value": 5392.684675,
+   "unrealized_pl": 387.464675,
+   "unrealized_plpc": 0.07741,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15698,10 +15703,10 @@
    "crypto": false,
    "qty": 193.437620702,
    "avg_entry_price": 25.875111,
-   "current_price": 25.885,
-   "market_value": 5007.132812,
-   "unrealized_pl": 1.912905,
-   "unrealized_plpc": 0.00038,
+   "current_price": 25.79,
+   "market_value": 4988.756238,
+   "unrealized_pl": -16.463669,
+   "unrealized_plpc": -0.00329,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15709,10 +15714,10 @@
    "crypto": false,
    "qty": 156.573602484,
    "avg_entry_price": 32.2,
-   "current_price": 32.7795,
-   "market_value": 5132.404403,
-   "unrealized_pl": 90.734403,
-   "unrealized_plpc": 0.018,
+   "current_price": 32.75,
+   "market_value": 5127.785481,
+   "unrealized_pl": 86.115481,
+   "unrealized_plpc": 0.01708,
    "opened_at": "2026-12-15T14:37:20Z"
   }
  ]
