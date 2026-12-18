@@ -9043,20 +9043,13 @@
   {
    "t": "2026-12-18T03:22:38Z",
    "v": 101744.05
+  },
+  {
+   "t": "2026-12-18T03:37:23Z",
+   "v": 101729.86
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-17T14:03:48Z",
-   "news_id": 146424202,
-   "headline": "NLRB Rejects Motion for Reconsideration in Beatrice Loving Heart Case, Citing Waiver of Thryv Remedy Objections",
-   "url": "https://www.nacshr.org/flash/2026-12-16",
-   "source": "fiscal.ai",
-   "symbols": [
-    "THRY"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-17T14:03:46Z",
    "news_id": 146424199,
@@ -12417,6 +12410,17 @@
     "MSFT"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-18T03:31:38Z",
+   "news_id": 147334849,
+   "headline": "Sify Technologies Recognized as a Leader in ISG Provider Lens® Enterprise Managed Network Services Report",
+   "url": "https://www.newswire.co.kr/newsRead.php?no=1049870",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SIFY"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -13432,15 +13436,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-16T01:37:18Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-16T01:52:23Z",
    "fetched": 0,
@@ -15272,10 +15267,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-18T03:37:23Z",
+   "fetched": 2,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 737
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-18T03:22:38Z",
+ "updated_at": "2026-12-18T03:37:23Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -15288,10 +15293,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101744.05,
+  "equity": 101729.86,
   "cash": 60897.87,
   "last_equity": 100487.76670754676,
-  "buying_power": 357960.77
+  "buying_power": 357921.07
  },
  "pending": 1,
  "positions": [
@@ -15311,10 +15316,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 83.16,
-   "market_value": 4913.456899,
-   "unrealized_pl": -128.213101,
-   "unrealized_plpc": -0.02543,
+   "current_price": 82.92,
+   "market_value": 4899.276648,
+   "unrealized_pl": -142.393352,
+   "unrealized_plpc": -0.02824,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
