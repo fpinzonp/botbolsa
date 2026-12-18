@@ -9123,42 +9123,13 @@
   {
    "t": "2026-12-18T08:22:22Z",
    "v": 101747.92
+  },
+  {
+   "t": "2026-12-18T08:37:20Z",
+   "v": 101744.16
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-17T14:33:10Z",
-   "news_id": 146457334,
-   "headline": "Autonomous Research Downgrades Fidelity National Information Services to Neutral",
-   "url": "https://www.marketscreener.com/news/autonomous-research-downgrades-fidelity-national-information-services-to-neutral-from-buy-28-price-ce7850ddd981fe24",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FIS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T14:33:09Z",
-   "news_id": 146457333,
-   "headline": "Webull Expands Partnership with X to Integrate Real-Time Market Sentiment",
-   "url": "https://www.prnewswire.com/news-releases/webull-expands-partnership-with-x-bringing-real-time-market-conversation-into-trading-platform-302970778.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BULL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T14:33:08Z",
-   "news_id": 146457332,
-   "headline": "T. Rowe Price Economist Comments on Bank of England Policy",
-   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-difficile-capire-riluttanza-boe-ad-alzare-tassi-t-rowe-price-202612171524018777",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TROW"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-17T14:33:08Z",
    "news_id": 146457331,
@@ -12497,6 +12468,39 @@
     "GLOB"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-18T08:31:57Z",
+   "news_id": 147355367,
+   "headline": "Sanofi's Dupixent Receives Regulatory Approval in Japan for Pediatric Chronic Spontaneous Urticaria",
+   "url": "https://www.nasdaq.com/articles/sanofi-reports-approval-dupixent-japan-treat-young-children-csu",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SNY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-18T08:31:52Z",
+   "news_id": 147355365,
+   "headline": "Novo Nordisk Receives Regulatory Approval for Glemway",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/korrektur-tagesvorschau-freitag-18-dezember-1036846724",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-18T08:31:35Z",
+   "news_id": 147355362,
+   "headline": "Greater Changhua 2b and 4 Offshore Wind Farms Begin Commercial Operations",
+   "url": "https://www.offshorewind.biz/2026/12/18/920-mw-taiwanese-offshore-wind-project-enters-commercial-operation",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TSM"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -13512,15 +13516,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-16T06:37:20Z",
-   "fetched": 1,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-16T06:52:22Z",
    "fetched": 0,
@@ -15372,10 +15367,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-18T08:37:20Z",
+   "fetched": 9,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 946
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-18T08:22:22Z",
+ "updated_at": "2026-12-18T08:37:20Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -15388,10 +15393,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101747.92,
+  "equity": 101744.16,
   "cash": 60897.53,
   "last_equity": 101723.82508876074,
-  "buying_power": 357971.22
+  "buying_power": 357960.69
  },
  "pending": 1,
  "positions": [
@@ -15411,10 +15416,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 83.06,
-   "market_value": 4907.548461,
-   "unrealized_pl": -134.121539,
-   "unrealized_plpc": -0.0266,
+   "current_price": 82.98,
+   "market_value": 4902.821711,
+   "unrealized_pl": -138.848289,
+   "unrealized_plpc": -0.02754,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -15455,10 +15460,10 @@
    "crypto": false,
    "qty": 11.16215071,
    "avg_entry_price": 448.41,
-   "current_price": 470.01,
-   "market_value": 5246.322455,
-   "unrealized_pl": 241.102455,
-   "unrealized_plpc": 0.04817,
+   "current_price": 469.75,
+   "market_value": 5243.420296,
+   "unrealized_pl": 238.200296,
+   "unrealized_plpc": 0.04759,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15466,10 +15471,10 @@
    "crypto": false,
    "qty": 193.437620702,
    "avg_entry_price": 25.875111,
-   "current_price": 26.11,
-   "market_value": 5050.656277,
-   "unrealized_pl": 45.43637,
-   "unrealized_plpc": 0.00908,
+   "current_price": 26.13,
+   "market_value": 5054.525029,
+   "unrealized_pl": 49.305122,
+   "unrealized_plpc": 0.00985,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
