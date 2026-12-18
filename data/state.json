@@ -1,28 +1,6 @@
 {
- "news_cursor": "2026-12-18T00:02:10Z",
+ "news_cursor": "2026-12-18T01:02:34Z",
  "seen_ids": [
-  146144897,
-  146144896,
-  146144895,
-  146144894,
-  146144893,
-  146144892,
-  146144891,
-  146144890,
-  146144889,
-  146144888,
-  146144887,
-  146144886,
-  146144885,
-  146144884,
-  146144883,
-  146144882,
-  146144881,
-  146144880,
-  146144879,
-  146144878,
-  146144877,
-  146144876,
   146144875,
   146144874,
   146144873,
@@ -2000,7 +1978,29 @@
   147329246,
   147329245,
   147329244,
-  147329243
+  147329243,
+  147329831,
+  147329830,
+  147329829,
+  147329828,
+  147329827,
+  147329826,
+  147329825,
+  147329824,
+  147329823,
+  147329822,
+  147329821,
+  147329819,
+  147329800,
+  147329799,
+  147329798,
+  147329797,
+  147329796,
+  147329795,
+  147329794,
+  147329793,
+  147329792,
+  147329791
  ],
  "opened_at": {
   "ALC": "2026-12-14T17:07:18Z",
@@ -2012,5 +2012,39 @@
   "PANW": "2026-12-16T14:37:17Z",
   "D": "2026-12-16T14:37:17Z"
  },
- "pending": []
+ "pending": [
+  {
+   "news_id": 147329793,
+   "symbol": "MU",
+   "action": "buy",
+   "confidence": 0.92,
+   "impact": "medium",
+   "rationale": "Micron y Wolfspeed anunciaron una colaboración estratégica de $600 millones que incluye inversión de capital y desarrollo conjunto de tecnologías SiC y GaN, lo que podría impulsar ingresos y margen en el corto plazo.",
+   "asset": {
+    "id": "1ef18995-5094-4f62-a5c5-e00168611152",
+    "class": "us_equity",
+    "exchange": "NASDAQ",
+    "symbol": "MU",
+    "name": "Micron Technology, Inc. Common Stock",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "has_options_extended_hours",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-18T01:07:15Z",
+   "ref_price": 805.36
+  }
+ ]
 }

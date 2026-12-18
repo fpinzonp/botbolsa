@@ -9003,128 +9003,13 @@
   {
    "t": "2026-12-18T00:52:23Z",
    "v": 101766.53
+  },
+  {
+   "t": "2026-12-18T01:07:15Z",
+   "v": 101786.27
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-17T14:04:26Z",
-   "news_id": 146425182,
-   "headline": "Star Navigation Systems Group Ltd. Announces Board Member Resignation",
-   "url": "https://www.newsfilecorp.com/release/329152/Star-Navigation-Announces-Board-of-Directors-Member-Resignation",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SNA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T14:04:26Z",
-   "news_id": 146425181,
-   "headline": "NU E Power Corp. Signs MOU with Samarth Bharat Foundation for Data Centre Power Infrastructure",
-   "url": "https://www.newsfilecorp.com/release/329009/NUE-Power-and-Indias-Bharatia-Sign-AI-Energy-MOU-at-IndiaCanada-Climate-Action-Forum",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NUE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T14:04:26Z",
-   "news_id": 146425178,
-   "headline": "Wedbush Downgrades Adicet Bio to Neutral and Lowers Price Target",
-   "url": "https://www.marketscreener.com/news/wedbush-downgrades-adicet-bio-to-neutral-from-outperform-cuts-price-target-to-8-from-28-ce7850ddd98af22c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ACET"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T14:04:25Z",
-   "news_id": 146425176,
-   "headline": "Avant Brands Receives EU GMP Certification for Flowr Facility",
-   "url": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/avant-brands-receives-eu-gmp-certification-at-flowr-expanding-access-1554592",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AVNT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T14:04:23Z",
-   "news_id": 146425170,
-   "headline": "NeuroOne Reports Fourth Quarter and Fiscal Year 2026 Financial Results",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423446/0/en/neuroone-reports-39-product-revenue-surge-to-3-8-million-for-fourth-quarter-fiscal-year-2026.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NMTC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T14:04:21Z",
-   "news_id": 146425164,
-   "headline": "Fidelity Minerals Corp. Resumes Exploration Activities at Las Huaquillas Project",
-   "url": "https://www.thenewswire.com/press-releases/1AwGFQPP4-fidelity-minerals-resumes-exploration-at-las-huaquillas-project.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FMN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T14:04:18Z",
-   "news_id": 146425153,
-   "headline": "Power Leaves Receives US$800,000 Purchase Order from Tier 1 Global Beverage Bottler",
-   "url": "https://www.moomoo.com/ja/news/post/1007661725/power-leaves-gets-800000-purchase-order-from-tier-1-global",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NASA"
-   ],
-   "signals": [
-    {
-     "symbol": "NASA",
-     "action": "buy",
-     "confidence": 0.78,
-     "impact": "medium",
-     "rationale": "La orden de compra de US$800,000 para 10,000 litros representa un contrato significativo para Power Leaves, lo que probablemente impulse el precio en el corto plazo.",
-     "outcome": "Ignorada: máximo de 10 posiciones"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-17T14:04:18Z",
-   "news_id": 146425152,
-   "headline": "Power Leaves Achieves Year-End Production Capacity Target",
-   "url": "https://www.newsfilecorp.com/release/328852/Power-Leaves-Achieves-YearEnd-Production-Capacity-Target-Reaching-360000-Litres-of-Estimated-Annualized-Capacity",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NASA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T14:04:16Z",
-   "news_id": 146425147,
-   "headline": "Quantum BioPharma Ltd. Named in Ongoing Legal Proceedings",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423498/0/en/bonk-inc-announces-95-8-million-federal-jury-verdict-against-fsd-pharma-and-fsd-biosciences-for-trade-secret-misappropriation.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "QNTM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T14:04:14Z",
-   "news_id": 146425146,
-   "headline": "Palatin Technologies Announces Pricing of $12 Million Private Placement Financing",
-   "url": "https://www.prnewswire.com/news-releases/palatin-technologies-announces-pricing-of-12-million-private-placement-financing-302968815.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PTN"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-17T14:04:12Z",
    "news_id": 146425143,
@@ -12386,6 +12271,125 @@
     "AMZN"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-18T01:02:23Z",
+   "news_id": 147329830,
+   "headline": "Qualcomm Insider Sold Shares Worth $2.57 Million",
+   "url": "https://www.marketscreener.com/news/qualcomm-insider-sold-shares-worth-2-572-505-according-to-a-recent-sec-filing-ce7850dddd80f724",
+   "source": "fiscal.ai",
+   "symbols": [
+    "QCOM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-18T01:02:17Z",
+   "news_id": 147329829,
+   "headline": "Analysts Adjust UnitedHealth Group Price Targets Following Enterprise Summit",
+   "url": "https://www.marketscreener.com/news/unitedhealth-s-earnings-growth-set-to-accelerate-in-2028-rbc-says-ce7850ddda8ff424",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UNH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-18T01:02:11Z",
+   "news_id": 147329827,
+   "headline": "Meta Plans Enterprise Version of Muse AI Assistant for 2027",
+   "url": "https://www.marketscreener.com/news/meta-platforms-to-launch-enterprise-version-of-muse-assistant-in-h1-2027-ce7850dddd8cf020",
+   "source": "fiscal.ai",
+   "symbols": [
+    "META"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-18T01:02:07Z",
+   "news_id": 147329825,
+   "headline": "51Talk Continues Partnership with Taiwan Science and Art Education Association to Support Rural English Education",
+   "url": "https://life.tw/article/51talk%E6%94%9C%E6%89%8B%E7%A7%91%E8%97%9D%E6%96%87%E6%95%99%E5%8D%94%E6%9C%83%E6%94%AF%E6%8C%81%E5%81%8F%E9%84%89%E8%8B%B1%E8%AA%9E%E6%95%99%E8%82%B2-%E8%AE%93%E5%AD%A9%E5%AD%90%E6%93%81%E6%9C%89%E4%BF%A1%E5%BF%83-3267683",
+   "source": "fiscal.ai",
+   "symbols": [
+    "COE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-18T01:01:58Z",
+   "news_id": 147329798,
+   "headline": "Citi Maintains Buy Rating for Melco Resorts & Entertainment",
+   "url": "https://www.moomoo.com/hans/news/post/1007911883/citi-maintains-melco-resorts-and-entertainment-mlcous-with-buy-rating",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MLCO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-18T01:01:51Z",
+   "news_id": 147329796,
+   "headline": "Petrobras and USP Researchers Present Preliminary Study on Human-Robot Collaboration",
+   "url": "https://dino.ig.com.br/2026-12-17/estudo-da-usp-mede-como-trabalhadores-e-alunos-veem-robos.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PBR.A"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-18T01:01:50Z",
+   "news_id": 147329795,
+   "headline": "Goldman Sachs Initiates Neutral Rating on EHang Holdings",
+   "url": "https://www.moomoo.com/ja/news/post/1007882832/goldman-sachs-initiates-ehang-ehus-with-hold-rating-announces-target",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-18T01:01:50Z",
+   "news_id": 147329794,
+   "headline": "Yuanbao Inc. Announces Third Quarter 2026 Unaudited Financial Results",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423301/0/en/yuanbao-inc-announces-third-quarter-2026-unaudited-financial-results.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "YB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-18T01:01:43Z",
+   "news_id": 147329793,
+   "headline": "Micron and Wolfspeed Announce $600 Million Strategic Collaboration",
+   "url": "https://www.marketscreener.com/news/micron-to-invest-25-billion-in-advanced-packing-site-in-new-york-update-ce7850dddb8cff24",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MU"
+   ],
+   "signals": [
+    {
+     "symbol": "MU",
+     "action": "buy",
+     "confidence": 0.92,
+     "impact": "medium",
+     "rationale": "Micron y Wolfspeed anunciaron una colaboración estratégica de $600 millones que incluye inversión de capital y desarrollo conjunto de tecnologías SiC y GaN, lo que podría impulsar ingresos y margen en el corto plazo.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-18T01:01:40Z",
+   "news_id": 147329791,
+   "headline": "Capital One Financial Corporation Announces Fourth Quarter and Full-Year 2026 Earnings Release Date",
+   "url": "https://investingnews.com/capital-one-financial-corporation-to-webcast-conference-call-on-fourth-quarter-2026-earnings/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "COF"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -13401,15 +13405,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-15T23:07:28Z",
-   "fetched": 104,
-   "news": 40,
-   "signals": 3,
-   "orders": 0,
-   "errors": [],
-   "tokens": 4460
-  },
   {
    "t": "2026-12-15T23:22:16Z",
    "fetched": 0,
@@ -15231,10 +15226,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-18T01:07:15Z",
+   "fetched": 22,
+   "news": 10,
+   "signals": 1,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 1757
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-18T00:52:23Z",
+ "updated_at": "2026-12-18T01:07:15Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -15247,12 +15252,12 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101766.53,
+  "equity": 101786.27,
   "cash": 60897.87,
   "last_equity": 100487.76670754676,
-  "buying_power": 358023.73
+  "buying_power": 358079.01
  },
- "pending": 0,
+ "pending": 1,
  "positions": [
   {
    "symbol": "ALC",
@@ -15270,10 +15275,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 83.56,
-   "market_value": 4937.09065,
-   "unrealized_pl": -104.57935,
-   "unrealized_plpc": -0.02074,
+   "current_price": 83.75,
+   "market_value": 4948.316682,
+   "unrealized_pl": -93.353318,
+   "unrealized_plpc": -0.01852,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -15314,10 +15319,10 @@
    "crypto": false,
    "qty": 11.16215071,
    "avg_entry_price": 448.41,
-   "current_price": 468.33,
-   "market_value": 5227.570042,
-   "unrealized_pl": 222.350042,
-   "unrealized_plpc": 0.04442,
+   "current_price": 468.4001,
+   "market_value": 5228.352509,
+   "unrealized_pl": 223.132509,
+   "unrealized_plpc": 0.04458,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15325,10 +15330,10 @@
    "crypto": false,
    "qty": 193.437620702,
    "avg_entry_price": 25.875111,
-   "current_price": 26.04,
-   "market_value": 5037.115643,
-   "unrealized_pl": 31.895736,
-   "unrealized_plpc": 0.00637,
+   "current_price": 26.08,
+   "market_value": 5044.853148,
+   "unrealized_pl": 39.633241,
+   "unrealized_plpc": 0.00792,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
