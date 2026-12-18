@@ -9099,53 +9099,13 @@
   {
    "t": "2026-12-18T06:52:23Z",
    "v": 101728.11
+  },
+  {
+   "t": "2026-12-18T07:07:24Z",
+   "v": 101726.46
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-17T14:03:46Z",
-   "news_id": 146424199,
-   "headline": "EyePoint CEO to Present at 45th Annual J.P. Morgan Healthcare Conference",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423386/0/en/eyepoint-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EYPT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T14:03:45Z",
-   "news_id": 146424194,
-   "headline": "Sunday Lake Gold Corp. Provides 2026 Operational Review and 2027 Strategic Priorities",
-   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422696/0/en/sunday-lake-gold-closes-a-defining-year-with-a-strengthened-balance-sheet-and-clear-path-forward-for-fenelon.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T14:34:08Z",
-   "news_id": 146458592,
-   "headline": "BNP Paribas Adjusts Price Target on Xylem to $145 From $135",
-   "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-xylem-to-145-from-135-ce7850ddd88df620",
-   "source": "fiscal.ai",
-   "symbols": [
-    "XYL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T14:34:01Z",
-   "news_id": 146458591,
-   "headline": "BNP Paribas Adjusts Teledyne Technologies Price Target to $790 From $780",
-   "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-teledyne-technologies-price-target-to-790-from-780-ce7850ddd88df722",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TDY"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-17T14:34:01Z",
    "news_id": 146458590,
@@ -12473,6 +12433,50 @@
     "SIFY"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-18T07:02:13Z",
+   "news_id": 147344679,
+   "headline": "SuperCom Wins 5th Electronic Monitoring Contract in Alabama",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261217io23209/supercom-wins-5th-electronic-monitoring-contract-in-alabama-to-support-new-county-program",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SPCB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-18T07:02:03Z",
+   "news_id": 147344673,
+   "headline": "Oppenheimer Initiates Coverage of Gilat Satellite Networks with Perform Rating",
+   "url": "https://www.marketscreener.com/news/gilat-satellite-s-revenue-expected-to-recover-after-rocket-launch-delays-oppenheimer-says-ce7850ddda8eff23",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GILT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-18T07:01:55Z",
+   "news_id": 147344609,
+   "headline": "Tsakos Energy Navigation Insider Purchases Shares",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/insider-von-tsakos-energy-navigation-kauft-aktien-im-wert-von-414-621-usd-wie-aus-einer-aktuellen-s-ce7850dddd80fe27",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TEN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-18T07:01:49Z",
+   "news_id": 147344606,
+   "headline": "Goldman Sachs Maintains Sell Rating on SolarEdge Technologies and Lowers Price Target",
+   "url": "https://www.moomoo.com/hans/news/post/1007905567/goldman-sachs-maintains-solaredge-technologies-sedgus-with-sell-rating-cuts",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SEDG"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -13488,15 +13492,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-16T05:07:18Z",
-   "fetched": 1,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-16T05:22:18Z",
    "fetched": 0,
@@ -15342,10 +15337,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-18T07:07:24Z",
+   "fetched": 29,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 1100
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-18T06:52:23Z",
+ "updated_at": "2026-12-18T07:07:24Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -15358,10 +15363,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101728.11,
+  "equity": 101726.46,
   "cash": 60897.87,
   "last_equity": 100487.76670754676,
-  "buying_power": 357916.16
+  "buying_power": 357911.52
  },
  "pending": 1,
  "positions": [
@@ -15381,10 +15386,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 82.6,
-   "market_value": 4880.369647,
-   "unrealized_pl": -161.300353,
-   "unrealized_plpc": -0.03199,
+   "current_price": 82.5266,
+   "market_value": 4876.032854,
+   "unrealized_pl": -165.637146,
+   "unrealized_plpc": -0.03285,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -15425,10 +15430,10 @@
    "crypto": false,
    "qty": 11.16215071,
    "avg_entry_price": 448.41,
-   "current_price": 469.6,
-   "market_value": 5241.745973,
-   "unrealized_pl": 236.525973,
-   "unrealized_plpc": 0.04726,
+   "current_price": 469.84,
+   "market_value": 5244.42489,
+   "unrealized_pl": 239.20489,
+   "unrealized_plpc": 0.04779,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
