@@ -9227,20 +9227,13 @@
   {
    "t": "2026-12-18T14:52:21Z",
    "v": 102002.99
+  },
+  {
+   "t": "2026-12-18T15:07:21Z",
+   "v": 101880.89
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-17T22:32:14Z",
-   "news_id": 147164239,
-   "headline": "ibex Jamaica Earns Great Place To Work® Certification™",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423551/0/en/ibex-jamaica-earns-great-place-to-work-certification-with-95-positive-rating-from-employees.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IBEX"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-17T22:32:14Z",
    "news_id": 147164238,
@@ -12583,6 +12576,17 @@
     "EQT"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-18T15:01:57Z",
+   "news_id": 147518781,
+   "headline": "Morgan Stanley Adjusts Accenture Price Target to $233",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-accenture-to-233-from-236-maintains-equalweight-rating-ce7850d2d880f72d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ACN"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -13608,15 +13612,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-16T13:07:17Z",
-   "fetched": 89,
-   "news": 40,
-   "signals": 4,
-   "orders": 0,
-   "errors": [],
-   "tokens": 4630
-  },
   {
    "t": "2026-12-16T13:22:16Z",
    "fetched": 0,
@@ -15494,10 +15489,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-18T15:07:21Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 719
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-18T14:52:21Z",
+ "updated_at": "2026-12-18T15:07:21Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -15510,10 +15515,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102002.99,
+  "equity": 101880.89,
   "cash": 55795.42,
   "last_equity": 101723.82508876074,
-  "buying_power": 338671.53
+  "buying_power": 338329.64
  },
  "pending": 0,
  "positions": [
@@ -15522,10 +15527,10 @@
    "crypto": false,
    "qty": 68.552131414,
    "avg_entry_price": 73.66,
-   "current_price": 75.48,
-   "market_value": 5174.314879,
-   "unrealized_pl": 124.764879,
-   "unrealized_plpc": 0.02471,
+   "current_price": 75.57,
+   "market_value": 5180.484571,
+   "unrealized_pl": 130.934571,
+   "unrealized_plpc": 0.02593,
    "opened_at": "2026-12-14T17:07:18Z"
   },
   {
@@ -15533,10 +15538,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 82.46,
-   "market_value": 4872.097834,
-   "unrealized_pl": -169.572166,
-   "unrealized_plpc": -0.03363,
+   "current_price": 82.31,
+   "market_value": 4863.235178,
+   "unrealized_pl": -178.434822,
+   "unrealized_plpc": -0.03539,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -15544,10 +15549,10 @@
    "crypto": false,
    "qty": 79.967252396,
    "avg_entry_price": 62.590871,
-   "current_price": 64.95,
-   "market_value": 5193.873043,
-   "unrealized_pl": 188.653064,
-   "unrealized_plpc": 0.03769,
+   "current_price": 65.04,
+   "market_value": 5201.070096,
+   "unrealized_pl": 195.850117,
+   "unrealized_plpc": 0.03913,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15566,10 +15571,10 @@
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 786.85,
-   "market_value": 5087.257624,
-   "unrealized_pl": -14.852375,
-   "unrealized_plpc": -0.00291,
+   "current_price": 772.6199,
+   "market_value": 4995.255102,
+   "unrealized_pl": -106.854897,
+   "unrealized_plpc": -0.02094,
    "opened_at": "2026-12-18T14:37:21Z"
   },
   {
@@ -15577,10 +15582,10 @@
    "crypto": false,
    "qty": 374.362004487,
    "avg_entry_price": 13.37,
-   "current_price": 14.2618,
-   "market_value": 5339.076036,
-   "unrealized_pl": 333.856036,
-   "unrealized_plpc": 0.0667,
+   "current_price": 14.2,
+   "market_value": 5315.940464,
+   "unrealized_pl": 310.720464,
+   "unrealized_plpc": 0.06208,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15588,10 +15593,10 @@
    "crypto": false,
    "qty": 11.16215071,
    "avg_entry_price": 448.41,
-   "current_price": 492.41,
-   "market_value": 5496.354631,
-   "unrealized_pl": 491.134631,
-   "unrealized_plpc": 0.09812,
+   "current_price": 492.5,
+   "market_value": 5497.359225,
+   "unrealized_pl": 492.139225,
+   "unrealized_plpc": 0.09833,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15599,10 +15604,10 @@
    "crypto": false,
    "qty": 193.437620702,
    "avg_entry_price": 25.875111,
-   "current_price": 25.715,
-   "market_value": 4974.248416,
-   "unrealized_pl": -30.971491,
-   "unrealized_plpc": -0.00619,
+   "current_price": 25.625,
+   "market_value": 4956.83903,
+   "unrealized_pl": -48.380877,
+   "unrealized_plpc": -0.00967,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15610,10 +15615,10 @@
    "crypto": false,
    "qty": 156.573602484,
    "avg_entry_price": 32.2,
-   "current_price": 32.631,
-   "market_value": 5109.153223,
-   "unrealized_pl": 67.483223,
-   "unrealized_plpc": 0.01339,
+   "current_price": 32.67,
+   "market_value": 5115.259593,
+   "unrealized_pl": 73.589593,
+   "unrealized_plpc": 0.0146,
    "opened_at": "2026-12-15T14:37:20Z"
   }
  ]
