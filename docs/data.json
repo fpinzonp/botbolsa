@@ -9019,20 +9019,13 @@
   {
    "t": "2026-12-18T01:52:22Z",
    "v": 101789.33
+  },
+  {
+   "t": "2026-12-18T02:07:14Z",
+   "v": 101793.39
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-17T14:04:12Z",
-   "news_id": 146425143,
-   "headline": "aTyr Pharma Announces Plans to Submit IND Application for Phase 1 Study of ATYR2810 in Osteosarcoma",
-   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422536/0/en/atyr-pharma-announces-plans-to-submit-ind-application-for-phase-1-study-of-nrp2-targeting-antibody-atyr2810-in-osteosarcoma.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ATYR"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-17T14:04:10Z",
    "news_id": 146425137,
@@ -12402,6 +12395,17 @@
     "COF"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-18T02:02:17Z",
+   "news_id": 147331692,
+   "headline": "HC Wainwright Initiates Coverage of Indonesia Energy Corporation Limited with Buy Rating",
+   "url": "https://www.marketscreener.com/news/hc-wainwright-initiates-indonesia-energy-corporation-limited-at-buy-with-3-75-price-target-ce7850ddd988f126",
+   "source": "fiscal.ai",
+   "symbols": [
+    "INDO"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -13417,15 +13421,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-16T00:07:17Z",
-   "fetched": 7,
-   "news": 7,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 1105
-  },
   {
    "t": "2026-12-16T00:22:18Z",
    "fetched": 0,
@@ -15251,10 +15246,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-18T02:07:14Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 729
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-18T01:52:22Z",
+ "updated_at": "2026-12-18T02:07:14Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -15267,10 +15272,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101789.33,
+  "equity": 101793.39,
   "cash": 60897.87,
   "last_equity": 100487.76670754676,
-  "buying_power": 358087.58
+  "buying_power": 358098.93
  },
  "pending": 1,
  "positions": [
@@ -15334,10 +15339,10 @@
    "crypto": false,
    "qty": 11.16215071,
    "avg_entry_price": 448.41,
-   "current_price": 468.4001,
-   "market_value": 5228.352509,
-   "unrealized_pl": 223.132509,
-   "unrealized_plpc": 0.04458,
+   "current_price": 468.59,
+   "market_value": 5230.472201,
+   "unrealized_pl": 225.252201,
+   "unrealized_plpc": 0.045,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15345,10 +15350,10 @@
    "crypto": false,
    "qty": 193.437620702,
    "avg_entry_price": 25.875111,
-   "current_price": 26.05,
-   "market_value": 5039.050019,
-   "unrealized_pl": 33.830112,
-   "unrealized_plpc": 0.00676,
+   "current_price": 26.06,
+   "market_value": 5040.984395,
+   "unrealized_pl": 35.764488,
+   "unrealized_plpc": 0.00715,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
