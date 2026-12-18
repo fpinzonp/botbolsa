@@ -9339,31 +9339,13 @@
   {
    "t": "2026-12-18T21:52:23Z",
    "v": 101939.76
+  },
+  {
+   "t": "2026-12-18T22:07:19Z",
+   "v": 101949.78
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-18T11:32:31Z",
-   "news_id": 147402896,
-   "headline": "CrowdStrike Holdings CEO George Kurtz Sells Shares Worth $4.66 Million",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/insider-von-crowdstrike-holdings-verkaufte-laut-aktuellem-sec-bericht-aktien-im-wert-von-4-661-870-u-ce7850ddd181f624",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CRWD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T11:32:31Z",
-   "news_id": 147402895,
-   "headline": "Esports Foundation Partners with Roblox to Include 'RIVALS' in Esports Nations Cup 2027",
-   "url": "https://brickinfotv.com/news/344518",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RBLX"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-18T11:32:31Z",
    "news_id": 147402894,
@@ -12713,6 +12695,28 @@
     "UNP"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-18T22:01:44Z",
+   "news_id": 147994146,
+   "headline": "NatWest Participates in $50 Million Funding Round for Fintech Yonder",
+   "url": "https://news.europawire.eu/yonder-targets-more-european-cities-as-prosus-and-northzone-back-50m-funding-package/2026/12/18/19/16/03/195524/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NWG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-18T22:01:32Z",
+   "news_id": 147994144,
+   "headline": "Shell GameChanger Announces Global Call for Early-Stage Energy Technologies",
+   "url": "https://www.einpresswire.com/article/963176046/bundl-supports-global-call-for-early-stage-innovators-through-shell-gamechanger",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHEL"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -13768,15 +13772,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-16T20:07:17Z",
-   "fetched": 8,
-   "news": 8,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 1134
-  },
   {
    "t": "2026-12-16T20:22:16Z",
    "fetched": 0,
@@ -15682,10 +15677,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-18T22:07:19Z",
+   "fetched": 5,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 815
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-18T21:52:23Z",
+ "updated_at": "2026-12-18T22:07:19Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -15698,10 +15703,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101939.76,
+  "equity": 101949.78,
   "cash": 51130.44,
   "last_equity": 101723.82508876074,
-  "buying_power": 332896.51
+  "buying_power": 332924.57
  },
  "pending": 1,
  "positions": [
@@ -15721,10 +15726,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 83.63,
-   "market_value": 4941.226557,
-   "unrealized_pl": -100.443443,
-   "unrealized_plpc": -0.01992,
+   "current_price": 83.8421,
+   "market_value": 4953.758354,
+   "unrealized_pl": -87.911646,
+   "unrealized_plpc": -0.01744,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -15765,10 +15770,10 @@
    "crypto": false,
    "qty": 37.207386363,
    "avg_entry_price": 137.289407,
-   "current_price": 136.25,
-   "market_value": 5069.506392,
-   "unrealized_pl": -38.673618,
-   "unrealized_plpc": -0.00757,
+   "current_price": 136.3,
+   "market_value": 5071.366761,
+   "unrealized_pl": -36.813249,
+   "unrealized_plpc": -0.00721,
    "opened_at": "2026-12-18T16:07:23Z"
   },
   {
@@ -15776,10 +15781,10 @@
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 804.42,
-   "market_value": 5200.853756,
-   "unrealized_pl": 98.743757,
-   "unrealized_plpc": 0.01935,
+   "current_price": 803.39,
+   "market_value": 5194.19445,
+   "unrealized_pl": 92.084451,
+   "unrealized_plpc": 0.01805,
    "opened_at": "2026-12-18T14:37:21Z"
   },
   {
@@ -15798,10 +15803,10 @@
    "crypto": false,
    "qty": 193.437620702,
    "avg_entry_price": 25.875111,
-   "current_price": 25.8274,
-   "market_value": 4995.990805,
-   "unrealized_pl": -9.229102,
-   "unrealized_plpc": -0.00184,
+   "current_price": 25.83,
+   "market_value": 4996.493743,
+   "unrealized_pl": -8.726164,
+   "unrealized_plpc": -0.00174,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15809,10 +15814,10 @@
    "crypto": false,
    "qty": 156.573602484,
    "avg_entry_price": 32.2,
-   "current_price": 32.8086,
-   "market_value": 5136.960694,
-   "unrealized_pl": 95.290694,
-   "unrealized_plpc": 0.0189,
+   "current_price": 32.82,
+   "market_value": 5138.745634,
+   "unrealized_pl": 97.075634,
+   "unrealized_plpc": 0.01925,
    "opened_at": "2026-12-15T14:37:20Z"
   }
  ]
