@@ -9155,31 +9155,13 @@
   {
    "t": "2026-12-18T10:22:25Z",
    "v": 101807.71
+  },
+  {
+   "t": "2026-12-18T10:37:35Z",
+   "v": 101769.05
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-17T14:32:41Z",
-   "news_id": 146456073,
-   "headline": "Wells Fargo Adjusts Price Target on ON Semiconductor to $85 From $90",
-   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-on-semiconductor-to-85-from-90-ce7850ddd889f324",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ON"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T14:32:40Z",
-   "news_id": 146456072,
-   "headline": "JPMorgan Adjusts Price Target on Regions Financial to $29 From $31",
-   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-regions-financial-to-29-from-31-ce7850dddb8bfe24",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RF"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-17T14:32:40Z",
    "news_id": 146456071,
@@ -12529,6 +12511,28 @@
     "BWLP"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-18T10:31:40Z",
+   "news_id": 147385580,
+   "headline": "Embraer Delivers First Praetor 500E to Flexjet",
+   "url": "https://migflug.com/afterburner/embraer-praetor-500e-first-delivery-flexjet-2026/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EMBJ"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-18T10:31:40Z",
+   "news_id": 147385579,
+   "headline": "LATAM Airlines Group Reaches 400-Aircraft Milestone with Embraer E195-E2 Delivery",
+   "url": "https://airlinergs.com/latam-airlines-reaches-400-aircraft-milestone-with-embraer-e195-e2-delivery/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EMBJ"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -13544,15 +13548,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-16T08:37:18Z",
-   "fetched": 15,
-   "news": 7,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 1106
-  },
   {
    "t": "2026-12-16T08:52:17Z",
    "fetched": 0,
@@ -15412,10 +15407,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-18T10:37:35Z",
+   "fetched": 2,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 840
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-18T10:22:25Z",
+ "updated_at": "2026-12-18T10:37:35Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -15428,10 +15433,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101807.71,
+  "equity": 101769.05,
   "cash": 60897.53,
   "last_equity": 101723.82508876074,
-  "buying_power": 358138.64
+  "buying_power": 358030.38
  },
  "pending": 1,
  "positions": [
@@ -15440,10 +15445,10 @@
    "crypto": false,
    "qty": 68.552131414,
    "avg_entry_price": 73.66,
-   "current_price": 75.7,
-   "market_value": 5189.396348,
-   "unrealized_pl": 139.846348,
-   "unrealized_plpc": 0.02769,
+   "current_price": 75.23,
+   "market_value": 5157.176846,
+   "unrealized_pl": 107.626846,
+   "unrealized_plpc": 0.02131,
    "opened_at": "2026-12-14T17:07:18Z"
   },
   {
@@ -15451,10 +15456,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 83.1,
-   "market_value": 4909.911836,
-   "unrealized_pl": -131.758164,
-   "unrealized_plpc": -0.02613,
+   "current_price": 83.105,
+   "market_value": 4910.207258,
+   "unrealized_pl": -131.462742,
+   "unrealized_plpc": -0.02608,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -15495,10 +15500,10 @@
    "crypto": false,
    "qty": 11.16215071,
    "avg_entry_price": 448.41,
-   "current_price": 473.3,
-   "market_value": 5283.045931,
-   "unrealized_pl": 277.825931,
-   "unrealized_plpc": 0.05551,
+   "current_price": 473.36,
+   "market_value": 5283.71566,
+   "unrealized_pl": 278.49566,
+   "unrealized_plpc": 0.05564,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15506,10 +15511,10 @@
    "crypto": false,
    "qty": 193.437620702,
    "avg_entry_price": 25.875111,
-   "current_price": 26.0783,
-   "market_value": 5044.524304,
-   "unrealized_pl": 39.304397,
-   "unrealized_plpc": 0.00785,
+   "current_price": 26.04,
+   "market_value": 5037.115643,
+   "unrealized_pl": 31.895736,
+   "unrealized_plpc": 0.00637,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
