@@ -9163,86 +9163,13 @@
   {
    "t": "2026-12-18T10:52:17Z",
    "v": 101785.64
+  },
+  {
+   "t": "2026-12-18T11:07:23Z",
+   "v": 101779.73
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-17T14:32:40Z",
-   "news_id": 146456071,
-   "headline": "Tenet Healthcare Insider Sells Shares Worth $1.43 Million",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/insider-von-tenet-healthcare-verkaufte-aktien-im-wert-von-1-432-500-usd-wie-aus-einer-aktuellen-sec-ce7850dcd18ff426",
-   "source": "fiscal.ai",
-   "symbols": [
-    "THC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T14:32:38Z",
-   "news_id": 146456070,
-   "headline": "BNP Paribas Adjusts Price Target on Rockwell Automation to $470 From $520",
-   "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-rockwell-automation-to-470-from-520-ce7850ddd88ff120",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ROK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T14:32:37Z",
-   "news_id": 146456069,
-   "headline": "Revolution Medicines Insider Sells Shares Worth $1.78 Million",
-   "url": "https://www.moomoo.com/ja/news/post/1007897335",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RVMD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T14:32:37Z",
-   "news_id": 146456068,
-   "headline": "Cyberhawk Receives Nationwide FAA Waiver for Multi-Drone BVLOS Operations",
-   "url": "https://www.morningstar.com/news/accesswire/1554905msn/cyberhawk-secures-nationwide-faa-waiver-to-fly-up-to-four-inspection-drones-per-pilot",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ONDS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T14:32:37Z",
-   "news_id": 146456067,
-   "headline": "Raymond James Upgrades United Bankshares to Strong Buy",
-   "url": "https://www.marketscreener.com/news/raymond-james-upgrades-united-bankshares-to-strong-buy-from-outperform-price-target-52-ce7850dcd08af620",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UBSI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T14:32:37Z",
-   "news_id": 146456066,
-   "headline": "BNP Paribas Adjusts Price Target on IDEX Corporation",
-   "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-idex-to-240-from-235-ce7850ddd88ff125",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IEX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-17T14:32:36Z",
-   "news_id": 146456065,
-   "headline": "Pilgrim's Pride Faces Investigation Over $5 Million Inauguration Donation",
-   "url": "https://www.marketscreener.com/news/jbs-unit-pilgrim-s-pride-faces-probe-over-5-million-trump-inauguration-donation-ce7850ddd88ff02d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PPC"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-17T14:32:36Z",
    "news_id": 146456064,
@@ -12537,6 +12464,92 @@
     "EMBJ"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-18T11:03:50Z",
+   "news_id": 147394443,
+   "headline": "Fabrinet Reports 78% Revenue Growth in First Quarter Driven by AI Data Center Demand",
+   "url": "https://news.pchome.com.tw/cat/finance",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FN"
+   ],
+   "signals": [
+    {
+     "symbol": "FN",
+     "action": "buy",
+     "confidence": 0.73,
+     "impact": "medium",
+     "rationale": "El reporte de un crecimiento de ingresos del 78% impulsado por la demanda de centros de datos de IA es un catalizador concreto que probablemente eleve el precio de FN en el corto plazo.",
+     "outcome": "Ignorada: confianza 73% < 75%"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-18T11:03:15Z",
+   "news_id": 147394442,
+   "headline": "Alibaba and Tencent Consider Using US Data Centers for Computing Capacity",
+   "url": "https://www.marketscreener.com/news/alibaba-tencent-mull-using-us-data-centers-for-computing-capacity-ce7850ddd08cfe20",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BABA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-18T11:02:22Z",
+   "news_id": 147394154,
+   "headline": "Barclays Raises Price Target for AstraZeneca",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Frekordkvartal-for-micron-okar-aterkopen-med-36-miljarder-2026-12-18",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BCS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-18T11:02:21Z",
+   "news_id": 147394153,
+   "headline": "Jefferies Upgrades Accenture to Buy From Hold",
+   "url": "https://www.marketscreener.com/news/jefferies-upgrades-accenture-to-buy-from-hold-price-target-is-260-ce7850ddd08df426",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ACN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-18T11:02:06Z",
+   "news_id": 147394152,
+   "headline": "Toyota's China Joint Venture to Address Parking-Assist Software Issue",
+   "url": "https://www.fidelity.com/news/article/technology/202612180500PR_NEWS_USPR_____CN23129",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-18T11:01:56Z",
+   "news_id": 147393867,
+   "headline": "Temu and Lithuania Post Sign MoU to Strengthen Logistics Cooperation Across Baltics",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70424005-temu-and-lithuania-post-sign-mou-to-strengthen-logistics-cooperation-across-baltics-008.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PDD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-18T11:01:39Z",
+   "news_id": 147393864,
+   "headline": "VinFast Launches Kinet Electric Motorcycle in the Philippines",
+   "url": "https://www.media-outreach.com/news/philippines/2026/12/18/509000/vinfast-launches-kinet-electric-motorcycle-in-the-philippines-elevating-the-green-mobility-experience/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VFS"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -13552,15 +13565,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-16T09:07:16Z",
-   "fetched": 40,
-   "news": 10,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 1413
-  },
   {
    "t": "2026-12-16T09:22:17Z",
    "fetched": 0,
@@ -15422,10 +15426,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-18T11:07:23Z",
+   "fetched": 14,
+   "news": 7,
+   "signals": 1,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 1366
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-18T10:52:17Z",
+ "updated_at": "2026-12-18T11:07:23Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -15438,10 +15452,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101785.64,
+  "equity": 101779.73,
   "cash": 60897.53,
   "last_equity": 101723.82508876074,
-  "buying_power": 358076.84
+  "buying_power": 358060.27
  },
  "pending": 1,
  "positions": [
@@ -15505,10 +15519,10 @@
    "crypto": false,
    "qty": 11.16215071,
    "avg_entry_price": 448.41,
-   "current_price": 473.53,
-   "market_value": 5285.613226,
-   "unrealized_pl": 280.393226,
-   "unrealized_plpc": 0.05602,
+   "current_price": 473.52,
+   "market_value": 5285.501604,
+   "unrealized_pl": 280.281604,
+   "unrealized_plpc": 0.056,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -15516,10 +15530,10 @@
    "crypto": false,
    "qty": 193.437620702,
    "avg_entry_price": 25.875111,
-   "current_price": 26.09,
-   "market_value": 5046.787524,
-   "unrealized_pl": 41.567617,
-   "unrealized_plpc": 0.0083,
+   "current_price": 26.06,
+   "market_value": 5040.984395,
+   "unrealized_pl": 35.764488,
+   "unrealized_plpc": 0.00715,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
