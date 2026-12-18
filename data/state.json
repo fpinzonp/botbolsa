@@ -1,18 +1,6 @@
 {
- "news_cursor": "2026-12-18T11:32:44Z",
+ "news_cursor": "2026-12-18T12:03:16Z",
  "seen_ids": [
-  146267841,
-  146267840,
-  146267839,
-  146267838,
-  146267837,
-  146267836,
-  146267835,
-  146267834,
-  146267833,
-  146267832,
-  146267831,
-  146267830,
   146267829,
   146267828,
   146267827,
@@ -2000,7 +1988,19 @@
   147402567,
   147402566,
   147402565,
-  147402564
+  147402564,
+  147412976,
+  147412640,
+  147412639,
+  147412638,
+  147412305,
+  147412304,
+  147412303,
+  147412302,
+  147412301,
+  147412300,
+  147412299,
+  147412298
  ],
  "opened_at": {
   "ALC": "2026-12-14T17:07:18Z",
@@ -2077,6 +2077,39 @@
    },
    "t": "2026-12-18T11:37:23Z",
    "ref_price": 465.83
+  },
+  {
+   "news_id": 147412976,
+   "symbol": "BABA",
+   "action": "buy",
+   "confidence": 0.75,
+   "impact": "medium",
+   "rationale": "El reporte de ingresos de IA supera $4.47 bn, un impulso significativo y inesperado que puede generar un repunte en el precio de BABA en el corto plazo.",
+   "asset": {
+    "id": "fc9ab435-44e7-45f5-ad53-92d3d76a2962",
+    "class": "us_equity",
+    "exchange": "NYSE",
+    "symbol": "BABA",
+    "name": "Alibaba Group Holding Limited American Depositary Shares, each represents eight Ordinary Shares",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "has_options_extended_hours",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-18T12:07:41Z",
+   "ref_price": 83.62
   }
  ]
 }
