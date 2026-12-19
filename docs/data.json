@@ -9563,31 +9563,13 @@
   {
    "t": "2026-12-19T11:52:19Z",
    "v": 102158.77
+  },
+  {
+   "t": "2026-12-19T12:07:26Z",
+   "v": 102158.77
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-18T14:03:24Z",
-   "news_id": 147468245,
-   "headline": "Envoy Medical Enters Final Phase of Pivotal Clinical Trial for Acclaim® Cochlear Implant",
-   "url": "https://www.newsfilecorp.com/release/329105/Envoy-Medical-Enters-Final-Phase-of-Pivotal-Clinical-Trial-as-Final-Cohort-Begins-12Month-Endpoint-Visits",
-   "source": "fiscal.ai",
-   "symbols": [
-    "COCH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T14:03:22Z",
-   "news_id": 147468238,
-   "headline": "Aemetis India Subsidiary Receives ISCC EU Certification for Biodiesel",
-   "url": "https://www.morningstar.com/news/globe-newswire/9898803/aemetis-india-receives-iscc-eu-certification-for-biodiesel-sales-in-europe",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AMTX"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-18T14:03:21Z",
    "news_id": 147468235,
@@ -12919,6 +12901,28 @@
     "PSFE"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-19T12:01:40Z",
+   "news_id": 148250125,
+   "headline": "SK hynix and South Korean Ministry Sign Agreement on Carbon Removal Credits",
+   "url": "https://www.koreaherald.com/Business",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SKHY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-19T12:01:35Z",
+   "news_id": 148250124,
+   "headline": "LG Display to Showcase 'Real-Face Display' for Humanoid Robots at CES 2027",
+   "url": "https://www.finanznachrichten.de/nachrichten-medien/caschys-blog.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LPL"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -13974,15 +13978,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-17T10:07:22Z",
-   "fetched": 10,
-   "news": 7,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 1125
-  },
   {
    "t": "2026-12-17T10:22:15Z",
    "fetched": 0,
@@ -15944,10 +15939,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-19T12:07:26Z",
+   "fetched": 2,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 837
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-19T11:52:19Z",
+ "updated_at": "2026-12-19T12:07:26Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
