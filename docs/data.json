@@ -9515,42 +9515,13 @@
   {
    "t": "2026-12-19T08:52:40Z",
    "v": 102158.77
+  },
+  {
+   "t": "2026-12-19T09:07:19Z",
+   "v": 102158.77
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-18T14:03:30Z",
-   "news_id": 147468256,
-   "headline": "Roth Capital Partners Initiates Coverage of MaxCyte with Buy Rating",
-   "url": "https://www.marketscreener.com/news/roth-capital-partners-initiates-maxcyte-at-buy-with-3-price-target-ce7850ddd080f725",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MXCT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T14:03:28Z",
-   "news_id": 147468253,
-   "headline": "Canlan Ice Sports Corp. Hits 52-Week High",
-   "url": "https://www.baystreet.ca/articles/breakoutstocks.aspx",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ICE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T14:03:25Z",
-   "news_id": 147468249,
-   "headline": "Pro-Dex Insider Sells Shares Worth $1,208,959",
-   "url": "https://www.marketscreener.com/news/pro-dex-insider-sold-shares-worth-1-208-959-according-to-a-recent-sec-filing-ce7850ddd180fe26",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PDEX"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-18T14:03:24Z",
    "news_id": 147468245,
@@ -12871,6 +12842,39 @@
     "ALAR"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-19T09:01:56Z",
+   "news_id": 148202418,
+   "headline": "Silence Therapeutics Receives Termination Notice from AstraZeneca for Collaboration Agreement",
+   "url": "https://www.moomoo.com/news/flash/1008078436/silence-therapeutics-receives-termination-notice-from-astrazeneca-for-collaboration-agreement",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SLN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-19T09:01:50Z",
+   "news_id": 148202413,
+   "headline": "ECARX Receives Golden Grid Award for Innovation of the Year",
+   "url": "https://www.prnewswire.com/news-releases/ecarx-honoured-with-the-golden-grid-award-for-innovation-of-the-year-by-gelonghui-302971768.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ECX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-19T09:01:47Z",
+   "news_id": 148202411,
+   "headline": "Paysafe Envision Formula E Team Launches 'Build & Race Tycoon' on Roblox",
+   "url": "https://www.pymnts.com/partnerships/2026/paysafe-brings-its-formula-e-racing-team-to-roblox/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PSFE"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -13926,15 +13930,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-17T07:07:15Z",
-   "fetched": 34,
-   "news": 3,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 812
-  },
   {
    "t": "2026-12-17T07:22:28Z",
    "fetched": 0,
@@ -15884,10 +15879,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-19T09:07:19Z",
+   "fetched": 44,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 7,
+   "tokens": 900
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-19T08:52:40Z",
+ "updated_at": "2026-12-19T09:07:19Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
