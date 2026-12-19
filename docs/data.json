@@ -9467,20 +9467,13 @@
   {
    "t": "2026-12-19T05:52:20Z",
    "v": 102158.9
+  },
+  {
+   "t": "2026-12-19T06:07:22Z",
+   "v": 102158.9
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-18T14:03:39Z",
-   "news_id": 147468275,
-   "headline": "Viridian Metals Inc. Announces $1.5 Million Flow-Through Private Placement",
-   "url": "https://markets.businessinsider.com/newsroom/en/metals-and-mining/viridian-metals-capitalizes-on-additional-investor-demand-to-accelerate-sedna-cop-1554961-qvi4ee",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VRDN"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-18T14:03:34Z",
    "news_id": 147468263,
@@ -12823,6 +12816,17 @@
     "GE"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-19T06:01:33Z",
+   "news_id": 148178993,
+   "headline": "Hepsiburada Announces Intent to Delist American Depositary Shares from NASDAQ and Deregister with the SEC",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424738/0/en/hepsiburada-announces-intent-to-delist-american-depositary-shares-from-nasdaq-and-deregister-with-the-sec.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HEPS"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -13878,15 +13882,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-17T04:07:16Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-17T04:22:12Z",
    "fetched": 0,
@@ -15824,10 +15819,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-19T06:07:22Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 758
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-19T05:52:20Z",
+ "updated_at": "2026-12-19T06:07:22Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
