@@ -2016,38 +2016,6 @@
  },
  "pending": [
   {
-   "news_id": 147958246,
-   "symbol": "PANW",
-   "action": "buy",
-   "confidence": 0.75,
-   "impact": "medium",
-   "rationale": "Reinstated coverage con rating de compra y aumento de objetivo de precio por BofA y Wells Fargo, lo que suele impulsar al alza el precio en el corto plazo.",
-   "asset": {
-    "id": "ba1cc326-cf8d-4d7c-a49e-8b413555f3d0",
-    "class": "us_equity",
-    "exchange": "NASDAQ",
-    "symbol": "PANW",
-    "name": "Palo Alto Networks, Inc. Common Stock",
-    "status": "active",
-    "tradable": true,
-    "marginable": true,
-    "maintenance_margin_requirement": 30,
-    "margin_requirement_long": "30",
-    "margin_requirement_short": "30",
-    "shortable": true,
-    "easy_to_borrow": true,
-    "borrow_status": "easy_to_borrow",
-    "fractionable": true,
-    "attributes": [
-     "fractional_eh_enabled",
-     "has_options",
-     "overnight_tradable"
-    ]
-   },
-   "t": "2026-12-18T21:37:22Z",
-   "ref_price": 487.33
-  },
-  {
    "news_id": 148034107,
    "symbol": "TLRY",
    "action": "buy",
