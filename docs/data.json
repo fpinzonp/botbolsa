@@ -9483,31 +9483,13 @@
   {
    "t": "2026-12-19T06:52:19Z",
    "v": 102158.9
+  },
+  {
+   "t": "2026-12-19T07:07:39Z",
+   "v": 102158.9
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-18T14:03:34Z",
-   "news_id": 147468263,
-   "headline": "LiveOne Pre-Announces Preliminary Q3 Fiscal 2027 Financial Results",
-   "url": "https://www.morningstar.com/news/accesswire/1554976msn/liveone-nasdaqlvo-pre-announces-preliminary-q3-fiscal-2027-results-nine-month-revenue-of-approximately-55-million-and-audio-adjusted-ebitda-of-934-million",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LVO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T14:03:30Z",
-   "news_id": 147468257,
-   "headline": "TD Cowen Initiates Coverage of Duos Technologies with Buy Rating",
-   "url": "https://www.marketscreener.com/news/td-cowen-initiates-duos-technologies-at-buy-with-8-price-target-ce7850d2d989ff21",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DUOT"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-18T14:03:30Z",
    "news_id": 147468256,
@@ -12839,6 +12821,28 @@
     "HEPS"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-19T07:02:17Z",
+   "news_id": 148183196,
+   "headline": "Caesarstone Receives Nasdaq Delisting Notice",
+   "url": "https://www.moomoo.com/hans/news/post/1007989201",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CSTE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-19T07:01:40Z",
+   "news_id": 148183078,
+   "headline": "Alarum Technologies Reports First Half 2026 Financial Results and Outlook",
+   "url": "https://www.manilatimes.net/2026/12/17/tmt-newswire/globenewswire/alarum-technologies-reports-first-half-2026-results-and-expects-a-significant-loss-in-the-second-half-of-2026/2493554",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ALAR"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -13894,15 +13898,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-17T05:07:13Z",
-   "fetched": 2,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 0
-  },
   {
    "t": "2026-12-17T05:22:17Z",
    "fetched": 0,
@@ -15844,10 +15839,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-19T07:07:39Z",
+   "fetched": 34,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 871
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-19T06:52:19Z",
+ "updated_at": "2026-12-19T07:07:39Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
