@@ -9579,75 +9579,13 @@
   {
    "t": "2026-12-19T12:52:16Z",
    "v": 102158.77
+  },
+  {
+   "t": "2026-12-19T13:07:26Z",
+   "v": 102158.77
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-18T14:03:21Z",
-   "news_id": 147468235,
-   "headline": "H.C. Wainwright Adjusts Tenaya Therapeutics Price Target",
-   "url": "https://www.moomoo.com/news/post/1007939127/hc-wainwright-maintains-tenaya-therapeutics-tnyaus-with-buy-rating-cuts",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TNYA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T14:03:20Z",
-   "news_id": 147468232,
-   "headline": "Werewolf Therapeutics Stockholders Approve Merger with Ambros Therapeutics",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3424039/0/en/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HOWL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T14:03:20Z",
-   "news_id": 147468231,
-   "headline": "LiveWire Group Bankruptcy and Restructuring Developments",
-   "url": "https://finviz.com/news/434569/why-is-harley-davidson-stock-climbing-today",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LVWR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T14:03:18Z",
-   "news_id": 147468230,
-   "headline": "Nikos Capital Management Issues Open Letter to Chegg, Inc. Board",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423463/0/en/nikos-capital-issues-open-letter-to-the-board-of-chegg-inc.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CHGG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T14:03:18Z",
-   "news_id": 147468229,
-   "headline": "Stifel Initiates AN2 Therapeutics at Buy With $11 Price Target",
-   "url": "https://www.marketscreener.com/news/stifel-initiates-an2-therapeutics-at-buy-with-11-price-target-ce7850d2d988f624",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ANTX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T14:03:17Z",
-   "news_id": 147468226,
-   "headline": "iHeartMedia + Entertainment, Inc. Reaches $750,000 Settlement in Data Breach Class Action",
-   "url": "https://www.classaction.org/news/iheartmedia-settlement-750k-deal-resolves-data-breach-lawsuit-over-2024-incident",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IHRT"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-18T14:03:14Z",
    "news_id": 147468222,
@@ -12935,6 +12873,72 @@
     "LPL"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-19T13:01:49Z",
+   "news_id": 148266154,
+   "headline": "XPeng Confirms Sedan and Wagon Models for Australian Market",
+   "url": "https://www.pilbaranews.com.au/lifestyle",
+   "source": "fiscal.ai",
+   "symbols": [
+    "XPEV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-19T13:01:48Z",
+   "news_id": 148266153,
+   "headline": "iQIYI's \"Yunchu's Vengeance\" Achieves Strong Global Viewership",
+   "url": "https://www.prnewswire.com/news-releases/iqiyis-yunchus-vengeance-captivates-global-audiences-highlighting-the-cross-cultural-appeal-of-chinese-storytelling-302972111.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IQ"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-19T13:01:45Z",
+   "news_id": 148266151,
+   "headline": "Grab and Jollibee Partner for Holiday CSR Initiative",
+   "url": "https://www.manilatimes.net/author/victor-n-corpus",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GRAB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-19T13:01:42Z",
+   "news_id": 148266150,
+   "headline": "SM Supermalls Aims for 100 Malls by 2029",
+   "url": "https://www.manilatimes.net/author/nazylen-joy-mabanglo",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-19T13:01:35Z",
+   "news_id": 148266148,
+   "headline": "NIO Day 2026 Event Highlights",
+   "url": "https://www.moomoo.com/hans/news/post/1008116672",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NIO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-19T13:01:31Z",
+   "news_id": 148266146,
+   "headline": "Weibo Account for 'Dune: Part Three' Confirms Cancellation of Chinese Premiere and Screenings",
+   "url": "https://www.independent.co.uk/news/dalai-lama-china-weibo-beijing-denis-villeneuve-b3105638.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "WB"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -13990,15 +13994,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-17T11:07:18Z",
-   "fetched": 5,
-   "news": 3,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "tokens": 793
-  },
   {
    "t": "2026-12-17T11:22:25Z",
    "fetched": 0,
@@ -15964,10 +15959,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-19T13:07:26Z",
+   "fetched": 10,
+   "news": 6,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 1165
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-19T12:52:16Z",
+ "updated_at": "2026-12-19T13:07:26Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
