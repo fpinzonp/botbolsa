@@ -9947,20 +9947,13 @@
   {
    "t": "2026-12-20T11:52:23Z",
    "v": 102158.77
+  },
+  {
+   "t": "2026-12-20T12:07:24Z",
+   "v": 102158.77
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-18T16:31:57Z",
-   "news_id": 147602924,
-   "headline": "Diageo Promotes 'The Cocktail Collection' with New Consumer Research",
-   "url": "https://www.prnewswire.com/news-releases/show-up-not-show-off-what-holiday-guests-really-want-according-to-new-research-302971805.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DEO"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-18T16:31:53Z",
    "news_id": 147602920,
@@ -13321,6 +13314,17 @@
     "CRTO"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-20T12:01:54Z",
+   "news_id": 148668376,
+   "headline": "Honda Cars India Announces EV Battery Warranty and Buyback Program",
+   "url": "https://dailyhunt.in/news/india/english/yourstory-epaper-yourstory/ownership+concerns+major+hurdle+for+faster+ev+adoption+honda+cars+india-newsid-n2000776620?listname=topicsList&topic=news&index=1&topicIndex=0&mode=pwa&action=click",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HMC"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -14376,16 +14380,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-18T10:07:18Z",
-   "fetched": 10,
-   "news": 3,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 1,
-   "tokens": 942
-  },
   {
    "t": "2026-12-18T10:22:25Z",
    "fetched": 0,
@@ -16375,10 +16369,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-20T12:07:24Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 738
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-20T11:52:23Z",
+ "updated_at": "2026-12-20T12:07:24Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
