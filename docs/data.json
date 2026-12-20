@@ -10091,31 +10091,13 @@
   {
    "t": "2026-12-20T20:52:36Z",
    "v": 102158.77
+  },
+  {
+   "t": "2026-12-20T21:07:22Z",
+   "v": 102158.77
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-18T17:31:56Z",
-   "news_id": 147666615,
-   "headline": "Analysts Adjust Price Targets for Accenture Following Fiscal Q1 Results",
-   "url": "https://www.marketscreener.com/news/accenture-s-ai-cybersecurity-spending-may-crowd-out-other-services-spend-morgan-stanley-says-ce7850d2db81f724",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ACN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T17:31:29Z",
-   "news_id": 147666612,
-   "headline": "AstraZeneca Advances Clinical Evaluation of AZD6750",
-   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424512/28124/en/2026-nonmelanoma-skin-cancer-drug-pipeline-and-clinical-trials-analysis-report-key-insights-into-cemiplimab-azd6750-and-rp1.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AZN"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-18T18:02:31Z",
    "news_id": 147700977,
@@ -13465,6 +13447,28 @@
     "PERI"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-20T21:01:35Z",
+   "news_id": 148720495,
+   "headline": "Shell Releases Annual LNG Outlook Forecasting Long-Term Demand Growth",
+   "url": "https://energynow.com/2026/06/hormuz-disruption-to-stall-2026-lng-trade-demand-to-rise-by-2050-says-shell/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHEL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-20T21:01:28Z",
+   "news_id": 148720494,
+   "headline": "Hellmann's Launches New Daily Mayo and Chili Mayo Variants in Indonesia",
+   "url": "https://www.minimeinsights.com/2026/12/20/hellmanns-introduces-daily-mayo-and-chili-mayo-in-indonesia/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UL"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -14520,16 +14524,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-18T19:07:35Z",
-   "fetched": 131,
-   "news": 40,
-   "signals": 1,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 5,
-   "tokens": 5055
-  },
   {
    "t": "2026-12-18T19:22:23Z",
    "fetched": 0,
@@ -16519,10 +16513,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-20T21:07:22Z",
+   "fetched": 7,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 2,
+   "tokens": 810
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-20T20:52:36Z",
+ "updated_at": "2026-12-20T21:07:22Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
