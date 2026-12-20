@@ -10059,31 +10059,13 @@
   {
    "t": "2026-12-20T18:52:20Z",
    "v": 102158.77
+  },
+  {
+   "t": "2026-12-20T19:07:24Z",
+   "v": 102158.77
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-18T17:01:31Z",
-   "news_id": 147633685,
-   "headline": "Ambev S.A. Announces Upcoming Ex-Dividend Date and Payouts",
-   "url": "https://www.moomoo.com/hans/news/post/1007968397/ambev-sa-to-go-ex-dividend-on-december-21st-2026",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ABEV"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T17:32:15Z",
-   "news_id": 147667722,
-   "headline": "Baird Downgrades Capri Holdings to Neutral",
-   "url": "https://www.marketscreener.com/news/baird-downgrades-capri-holdings-to-neutral-from-outperform-price-target-is-18-ce7850ddd08dfe26",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CPRI"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-18T17:31:56Z",
    "news_id": 147666615,
@@ -13433,6 +13415,28 @@
     "HAL"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-20T19:02:15Z",
+   "news_id": 148707081,
+   "headline": "eToro Publishes Analysis on European Christmas Dinner Costs",
+   "url": "https://www.milanofinanza.it/news/natale-la-cena-in-italia-a-prezzi-stabili-crolla-in-danimarca-31-e-francia-15-202612191202525126",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ETOR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-20T19:01:43Z",
+   "news_id": 148706977,
+   "headline": "Perion Announces Withdrawal of Competing Proposal in Affle Merger",
+   "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PERI"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -14488,16 +14492,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-18T17:07:34Z",
-   "fetched": 71,
-   "news": 4,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 7,
-   "tokens": 997
-  },
   {
    "t": "2026-12-18T17:22:24Z",
    "fetched": 0,
@@ -16487,10 +16481,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-20T19:07:24Z",
+   "fetched": 4,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 787
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-20T18:52:20Z",
+ "updated_at": "2026-12-20T19:07:24Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
