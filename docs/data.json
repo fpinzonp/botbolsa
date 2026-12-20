@@ -10003,20 +10003,13 @@
   {
    "t": "2026-12-20T15:22:22Z",
    "v": 102158.77
+  },
+  {
+   "t": "2026-12-20T15:37:16Z",
+   "v": 102158.77
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-18T17:01:48Z",
-   "news_id": 147633716,
-   "headline": "HSBC Upgrades Itaú Unibanco Holding to Buy",
-   "url": "https://www.moomoo.com/hans/news/post/1008049413",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ITUB"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-18T17:01:31Z",
    "news_id": 147633685,
@@ -13377,6 +13370,17 @@
     "CVS"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-20T15:31:42Z",
+   "news_id": 148686396,
+   "headline": "Indian Air Force to Induct HAL-Manufactured HTT-40 'Ankur' Trainer Aircraft",
+   "url": "https://ibgnews.com/2026/12/20/indian-air-force-to-induct-indigenous-htt-40-ankur-basic-trainer-at-air-force-station-tambaram/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HAL"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -14432,16 +14436,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-18T13:37:23Z",
-   "fetched": 1,
-   "news": 1,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 730
-  },
   {
    "t": "2026-12-18T13:52:21Z",
    "fetched": 0,
@@ -16431,10 +16425,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-20T15:37:16Z",
+   "fetched": 5,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 764
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-20T15:22:22Z",
+ "updated_at": "2026-12-20T15:37:16Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
