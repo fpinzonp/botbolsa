@@ -9755,31 +9755,13 @@
   {
    "t": "2026-12-19T23:52:22Z",
    "v": 102158.77
+  },
+  {
+   "t": "2026-12-20T00:07:22Z",
+   "v": 102158.77
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-18T14:32:42Z",
-   "news_id": 147490947,
-   "headline": "Oppenheimer Adjusts Price Target on U.S. Bancorp",
-   "url": "https://www.marketscreener.com/news/oppenheimer-adjusts-price-target-on-u-s-bancorp-to-79-from-74-keeps-outperform-rating-ce7850d2d88df72d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "USB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T14:32:40Z",
-   "news_id": 147490946,
-   "headline": "Bernstein Adjusts Hubbell Price Target to $514 From $560",
-   "url": "https://www.marketscreener.com/news/bernstein-adjusts-hubbell-price-target-to-514-from-560-ce7850d2d889f520",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HUBB"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-18T14:32:39Z",
    "news_id": 147490945,
@@ -13111,6 +13093,28 @@
     "RYAAY"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-20T00:02:04Z",
+   "news_id": 148631098,
+   "headline": "LATAM Airlines Faces Operational Disruptions and Overbooking Complaints in Brazil",
+   "url": "https://ultimosegundo.ig.com.br/2026-12-19/aeroportos-de-sao-paulo-tem-filas-e-relatos-de-overbooking.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LTM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-20T00:01:48Z",
+   "news_id": 148631096,
+   "headline": "Cantareira System Water Levels Increase Following Heavy Rainfall",
+   "url": "https://ultimosegundo.ig.com.br/brasil/sp/2026-12-19/cantareira-aumentou-abastecimento-em-quase-5--em-uma-semana.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SBS"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -14166,16 +14170,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-17T22:07:22Z",
-   "fetched": 1,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-17T22:22:22Z",
    "fetched": 0,
@@ -16165,10 +16159,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-20T00:07:22Z",
+   "fetched": 2,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 836
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-19T23:52:22Z",
+ "updated_at": "2026-12-20T00:07:22Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
