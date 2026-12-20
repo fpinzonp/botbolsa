@@ -9963,31 +9963,13 @@
   {
    "t": "2026-12-20T12:52:22Z",
    "v": 102158.77
+  },
+  {
+   "t": "2026-12-20T13:07:22Z",
+   "v": 102158.77
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-18T16:31:53Z",
-   "news_id": 147602920,
-   "headline": "Barclays Adjusts Moncler Price Target",
-   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-moncler-barclays-riduce-target-price-202612181228021166",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BCS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T16:31:53Z",
-   "news_id": 147602919,
-   "headline": "Barclays Private Bank Releases 2027 Bond Market Outlook",
-   "url": "https://www.finanzen.ch/nachrichten/obligationen/barclays-analyse-die-top-chancen-und-die-groessten-risiken-fuer-anleihen-in-2027-1036845029",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BCS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-18T16:31:45Z",
    "news_id": 147602905,
@@ -13337,6 +13319,28 @@
     "HMC"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-20T13:02:35Z",
+   "news_id": 148673120,
+   "headline": "Grab Releases 2026 Annual Trends Report",
+   "url": "https://brickinfotv.com/en/344625",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GRAB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-20T13:02:24Z",
+   "news_id": 148673119,
+   "headline": "Tencent Shifts YG Entertainment Stake to Music Arm",
+   "url": "https://www.koreaherald.com/article/10975175",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TME"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -14392,16 +14396,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-18T11:07:23Z",
-   "fetched": 14,
-   "news": 7,
-   "signals": 1,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 1366
-  },
   {
    "t": "2026-12-18T11:22:22Z",
    "fetched": 0,
@@ -16391,10 +16385,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-20T13:07:22Z",
+   "fetched": 4,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 814
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-20T12:52:22Z",
+ "updated_at": "2026-12-20T13:07:22Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
