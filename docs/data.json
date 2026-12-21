@@ -10475,42 +10475,13 @@
   {
    "t": "2026-12-21T20:52:45Z",
    "v": 101930.92
+  },
+  {
+   "t": "2026-12-21T21:07:34Z",
+   "v": 101922.22
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-21T02:02:01Z",
-   "news_id": 148751978,
-   "headline": "Circle's USYC Becomes Largest Tokenized Short-Term Treasury Product",
-   "url": "https://bitbank.cc/knowledge/breaking",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CRCL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T02:01:58Z",
-   "news_id": 148751959,
-   "headline": "Blackstone Mortgage Trust Initiates Foreclosure on Manhattan Office Property",
-   "url": "https://www.zerohedge.com/economics/unwilling-commit-additional-capital-blackstone-forecloses-2-billion-manhattan-office-bet",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T02:01:55Z",
-   "news_id": 148751958,
-   "headline": "Flutter Entertainment Plans $200 Million Investment in Prediction Markets for 2027",
-   "url": "https://cdcgaming.com/brief/draftkings-fanduel-may-rethink-prediction-market-spending-in-january-analysts-say/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FLUT"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-21T02:01:53Z",
    "news_id": 148751957,
@@ -13894,6 +13865,39 @@
     "AAPL"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-21T21:01:45Z",
+   "news_id": 149145354,
+   "headline": "Santander Brasil Receives Anti-Fraud Seal",
+   "url": "https://espianews.com.br/economia/pagos-participa-da-entrega-de-16-selos-antifraude/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BSBR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T21:01:45Z",
+   "news_id": 149145353,
+   "headline": "Jefferies Maintains Buy Rating on Argenx Following Conference Call",
+   "url": "https://www.finanzen.ch/analyse/argen-x-se-spons-adrs-buy-1125636",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ARGX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T21:01:40Z",
+   "news_id": 149145351,
+   "headline": "Bradesco Receives Financial Security Certification",
+   "url": "https://espianews.com.br/economia/pagos-participa-da-entrega-de-16-selos-antifraude/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BBD"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -15199,16 +15203,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-19T19:07:42Z",
-   "fetched": 3,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-19T19:22:18Z",
    "fetched": 0,
@@ -17221,11 +17215,21 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-21T21:07:34Z",
+   "fetched": 7,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 2,
+   "tokens": 930
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-21T20:52:45Z",
- "market_open": true,
+ "updated_at": "2026-12-21T21:07:34Z",
+ "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
  "rules": {
@@ -17237,10 +17241,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101930.92,
+  "equity": 101922.22,
   "cash": 51001.15,
   "last_equity": 97197.5749819142,
-  "buying_power": 318236.51
+  "buying_power": 318274.83
  },
  "pending": 0,
  "positions": [
@@ -17249,10 +17253,10 @@
    "crypto": false,
    "qty": 264.883757135,
    "avg_entry_price": 19.27,
-   "current_price": 19.28,
-   "market_value": 5106.958838,
-   "unrealized_pl": 2.648838,
-   "unrealized_plpc": 0.00052,
+   "current_price": 19.37,
+   "market_value": 5130.798376,
+   "unrealized_pl": 26.488376,
+   "unrealized_plpc": 0.00519,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17261,10 +17265,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 45.715,
-   "market_value": 5153.118834,
-   "unrealized_pl": 48.808822,
-   "unrealized_plpc": 0.00956,
+   "current_price": 45.54,
+   "market_value": 5133.39236,
+   "unrealized_pl": 29.082348,
+   "unrealized_plpc": 0.0057,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17273,10 +17277,10 @@
    "crypto": false,
    "qty": 29.841040631,
    "avg_entry_price": 171.05,
-   "current_price": 170.65,
-   "market_value": 5092.373584,
-   "unrealized_pl": -11.936416,
-   "unrealized_plpc": -0.00234,
+   "current_price": 170.37,
+   "market_value": 5084.018092,
+   "unrealized_pl": -20.291908,
+   "unrealized_plpc": -0.00398,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17285,10 +17289,10 @@
    "crypto": false,
    "qty": 4477.45614035,
    "avg_entry_price": 1.14,
-   "current_price": 1.155,
-   "market_value": 5171.461842,
-   "unrealized_pl": 67.161842,
-   "unrealized_plpc": 0.01316,
+   "current_price": 1.15,
+   "market_value": 5149.074561,
+   "unrealized_pl": 44.774561,
+   "unrealized_plpc": 0.00877,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17297,10 +17301,10 @@
    "crypto": false,
    "qty": 5.901714681,
    "avg_entry_price": 864.885932,
-   "current_price": 858.37,
-   "market_value": 5065.854831,
-   "unrealized_pl": -38.455171,
-   "unrealized_plpc": -0.00753,
+   "current_price": 856.68,
+   "market_value": 5055.880933,
+   "unrealized_pl": -48.429069,
+   "unrealized_plpc": -0.00949,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17309,10 +17313,10 @@
    "crypto": false,
    "qty": 28.765514134,
    "avg_entry_price": 177.58,
-   "current_price": 177.91,
-   "market_value": 5117.67262,
-   "unrealized_pl": 9.49262,
-   "unrealized_plpc": 0.00186,
+   "current_price": 177.5,
+   "market_value": 5105.878759,
+   "unrealized_pl": -2.301241,
+   "unrealized_plpc": -0.00045,
    "opened_at": "2026-12-18T16:07:23Z",
    "note": null
   },
@@ -17333,10 +17337,10 @@
    "crypto": false,
    "qty": 37.207386363,
    "avg_entry_price": 137.289407,
-   "current_price": 136.495,
-   "market_value": 5078.622202,
-   "unrealized_pl": -29.557808,
-   "unrealized_plpc": -0.00579,
+   "current_price": 136.28,
+   "market_value": 5070.622614,
+   "unrealized_pl": -37.557396,
+   "unrealized_plpc": -0.00735,
    "opened_at": "2026-12-18T16:07:23Z",
    "note": null
   },
@@ -17345,10 +17349,10 @@
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 791.88,
-   "market_value": 5119.778316,
-   "unrealized_pl": 17.668317,
-   "unrealized_plpc": 0.00346,
+   "current_price": 799.36,
+   "market_value": 5168.139105,
+   "unrealized_pl": 66.029106,
+   "unrealized_plpc": 0.01294,
    "opened_at": "2026-12-18T14:37:21Z",
    "note": null
   },
@@ -17357,10 +17361,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 38.195,
-   "market_value": 5062.729866,
-   "unrealized_pl": -41.58013,
-   "unrealized_plpc": -0.00815,
+   "current_price": 38.19,
+   "market_value": 5062.067118,
+   "unrealized_pl": -42.242878,
+   "unrealized_plpc": -0.00828,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   }
