@@ -10275,64 +10275,13 @@
   {
    "t": "2026-12-21T08:22:23Z",
    "v": 102312.58
+  },
+  {
+   "t": "2026-12-21T08:37:22Z",
+   "v": 102334.8
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-18T19:02:23Z",
-   "news_id": 147768308,
-   "headline": "BofA Securities Adjusts Price Target on Smithfield Foods to $22 From $20",
-   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-smithfield-foods-to-22-from-20-maintains-neutral-rating-ce7850d2d880ff21",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SFD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T19:02:22Z",
-   "news_id": 147768306,
-   "headline": "Provident Financial Services, Inc. Announces New Stock Repurchase Program",
-   "url": "https://www.quantisnow.com/insight/provident-financial-services-inc-announces-authorization-of-new-stock-repurchase-6835159",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PFS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T19:02:22Z",
-   "news_id": 147768304,
-   "headline": "Replimune Group Director Sells Shares Worth Approximately $6.8 Million",
-   "url": "https://news.futunn.com/hk/post/1007776117/replimune-group-insider-sold-shares-worth-6793896-according-to-a",
-   "source": "fiscal.ai",
-   "symbols": [
-    "REPL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T19:02:21Z",
-   "news_id": 147768303,
-   "headline": "LTC Properties Reaches $1 Billion in SHOP Acquisitions for 2026",
-   "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LTC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T20:03:44Z",
-   "news_id": 147844497,
-   "headline": "Blackstone's Head of European Infrastructure for Credit and Insurance Departs",
-   "url": "https://www.marketscreener.com/news/blackstone-s-head-of-european-infrastructure-at-credit-and-insurance-steps-down-ce7850d2da8ff721",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BX"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-18T20:02:00Z",
    "news_id": 147841978,
@@ -13649,6 +13598,61 @@
     "NBTX"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-21T08:31:59Z",
+   "news_id": 148768977,
+   "headline": "JPMorgan Upgrades Merck KGaA to 'Overweight'",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70436156-jpmorgan-stuft-merck-kgaa-auf-overweight-322.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MRK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T08:31:59Z",
+   "news_id": 148768976,
+   "headline": "Jefferies Downgrades Merck KGaA to 'Hold'",
+   "url": "https://www.finanznachrichten.de/nachrichten-branche/pharma.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MRK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T08:31:48Z",
+   "news_id": 148768878,
+   "headline": "STMicroelectronics Completes Acquisition of PICadvanced",
+   "url": "https://www.manilatimes.net/author/tito-f-hermoso",
+   "source": "fiscal.ai",
+   "symbols": [
+    "STM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T08:31:41Z",
+   "news_id": 148768876,
+   "headline": "Ericsson Reports Share Buybacks for December 14–18, 2026",
+   "url": "https://www.manilatimes.net/2026/12/21/tmt-newswire/pr-newswire/share-buybacks-in-ericsson-during-the-period-december-14-december-18-2026/2495163",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ERIC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T08:31:34Z",
+   "news_id": 148768873,
+   "headline": "TORM plc Announces 2027 Financial Calendar",
+   "url": "https://www.prnewswire.com/news-releases/energy-latest-news/utilities-list/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TRMD"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -14704,16 +14708,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-19T06:37:18Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-19T06:52:19Z",
    "fetched": 0,
@@ -16703,10 +16697,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-21T08:37:22Z",
+   "fetched": 19,
+   "news": 5,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 2,
+   "tokens": 1135
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-21T08:22:23Z",
+ "updated_at": "2026-12-21T08:37:22Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -16719,10 +16723,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102312.58,
+  "equity": 102334.8,
   "cash": 51130.31,
   "last_equity": 97197.5749819142,
-  "buying_power": 333940.26
+  "buying_power": 334002.45
  },
  "pending": 1,
  "positions": [
@@ -16731,10 +16735,10 @@
    "crypto": false,
    "qty": 68.552131414,
    "avg_entry_price": 73.66,
-   "current_price": 75.43,
-   "market_value": 5170.887273,
-   "unrealized_pl": 121.337273,
-   "unrealized_plpc": 0.02403,
+   "current_price": 75.71,
+   "market_value": 5190.081869,
+   "unrealized_pl": 140.531869,
+   "unrealized_plpc": 0.02783,
    "opened_at": "2026-12-14T17:07:18Z"
   },
   {
@@ -16797,10 +16801,10 @@
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 814.83,
-   "market_value": 5268.15801,
-   "unrealized_pl": 166.048011,
-   "unrealized_plpc": 0.03254,
+   "current_price": 814.1,
+   "market_value": 5263.438307,
+   "unrealized_pl": 161.328308,
+   "unrealized_plpc": 0.03162,
    "opened_at": "2026-12-18T14:37:21Z"
   },
   {
@@ -16819,10 +16823,10 @@
    "crypto": false,
    "qty": 193.437620702,
    "avg_entry_price": 25.875111,
-   "current_price": 25.74,
-   "market_value": 4979.084357,
-   "unrealized_pl": -26.13555,
-   "unrealized_plpc": -0.00522,
+   "current_price": 25.78,
+   "market_value": 4986.821862,
+   "unrealized_pl": -18.398045,
+   "unrealized_plpc": -0.00368,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
