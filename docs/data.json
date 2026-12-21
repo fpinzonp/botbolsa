@@ -10411,53 +10411,13 @@
   {
    "t": "2026-12-21T16:52:18Z",
    "v": 102245.4
+  },
+  {
+   "t": "2026-12-21T17:07:22Z",
+   "v": 102224.99
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-20T02:02:40Z",
-   "news_id": 148631449,
-   "headline": "Researchers Report Potential Data Exposure Involving Frontier Airlines Booking Records",
-   "url": "https://fmcybersecurity.com/nl/kennis/cyberaanvallen/verenigde-staten/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ULCC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-20T02:02:39Z",
-   "news_id": 148631448,
-   "headline": "German Government Considers Equity Investment in Energy Fuels Inc.",
-   "url": "https://www.moomoo.com/options/UUUU261218C5000-US/news",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UUUU"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-20T02:02:35Z",
-   "news_id": 148631447,
-   "headline": "Newmark Advises Aaru on 27,000-Square-Foot Manhattan Office Lease",
-   "url": "https://nycnewswire.com/manhattan-news",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NMRK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-20T02:02:33Z",
-   "news_id": 148631446,
-   "headline": "Citizens Upgrades Upstart Holdings to Neutral Rating",
-   "url": "https://www.moomoo.com/hant/options/UPST261218P40000-US/news",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UPST"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-20T02:02:11Z",
    "news_id": 148631445,
@@ -13848,6 +13808,50 @@
     "PSQL"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-21T17:01:48Z",
+   "news_id": 148945263,
+   "headline": "Ericsson Expands Cloud and AI Infrastructure Solutions Business",
+   "url": "https://www.prnewswire.com/news-releases/ericsson-expands-cloud-and-ai-infrastructure-solutions-business-with-new-agreements-as-datacenter-demand-grows-302972774.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ERIC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T17:01:38Z",
+   "news_id": 148945252,
+   "headline": "STMicroelectronics Develops Gesture Recognition and Control System for Robotics",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425219/28124/en/embodied-ai-and-humanoid-robot-mcu-report-2026-tracks-the-shift-to-dedicated-edge-ai-chips-for-joints-and-dexterous-hands-profiling-nxp-stmicroelectronics-gigadevice-29-other-key-p.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "STM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T17:01:36Z",
+   "news_id": 148945247,
+   "headline": "Schouw & Co. Share Buy-Back Programme, Week 51 2026",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425071/0/en/schouw-co-share-buy-back-programme-week-51-2026.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SCHO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T17:01:27Z",
+   "news_id": 148945236,
+   "headline": "Itaú Unibanco Receives Certification for Financial Security Initiative",
+   "url": "https://espianews.com.br/economia/pagos-participa-da-entrega-de-16-selos-antifraude/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ITUB"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -15130,19 +15134,19 @@
    "news_id": null,
    "crypto": false,
    "status": "error: {\"code\":40010001,\"message\":\"asset IRDM is not active\"}"
+  },
+  {
+   "t": "2026-12-21T17:07:22Z",
+   "symbol": "IRDM",
+   "side": "close",
+   "reason": "Tiempo máximo (5.1 días, -0.9%)",
+   "notional": 0.0,
+   "news_id": null,
+   "crypto": false,
+   "status": "no negociable: Alpaca ya no permite operarla (activo inactivo: posible fusión, canje o salida de bolsa). No se reintenta la venta"
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-19T15:07:21Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-19T15:22:21Z",
    "fetched": 0,
@@ -17153,10 +17157,22 @@
    ],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-21T17:07:22Z",
+   "fetched": 46,
+   "news": 4,
+   "signals": 0,
+   "orders": 1,
+   "errors": [
+    "IRDM: Alpaca ya no permite operarla (activo inactivo: posible fusión, canje o salida de bolsa). No se reintenta la venta"
+   ],
+   "mismatched": 6,
+   "tokens": 994
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-21T16:52:18Z",
+ "updated_at": "2026-12-21T17:07:22Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -17169,10 +17185,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102245.4,
+  "equity": 102224.99,
   "cash": 46124.91,
   "last_equity": 97197.5749819142,
-  "buying_power": 298477.43
+  "buying_power": 298392.71
  },
  "pending": 0,
  "positions": [
@@ -17181,22 +17197,24 @@
    "crypto": false,
    "qty": 3166.3875,
    "avg_entry_price": 1.61203,
-   "current_price": 1.6397,
-   "market_value": 5191.925584,
-   "unrealized_pl": 87.613942,
-   "unrealized_plpc": 0.01716,
-   "opened_at": "2026-12-21T14:37:19Z"
+   "current_price": 1.6216,
+   "market_value": 5134.61397,
+   "unrealized_pl": 30.302328,
+   "unrealized_plpc": 0.00594,
+   "opened_at": "2026-12-21T14:37:19Z",
+   "note": null
   },
   {
    "symbol": "BLCO",
    "crypto": false,
    "qty": 264.883757135,
    "avg_entry_price": 19.27,
-   "current_price": 19.1,
-   "market_value": 5059.279761,
-   "unrealized_pl": -45.030239,
-   "unrealized_plpc": -0.00882,
-   "opened_at": "2026-12-21T14:37:19Z"
+   "current_price": 19.095,
+   "market_value": 5057.955342,
+   "unrealized_pl": -46.354658,
+   "unrealized_plpc": -0.00908,
+   "opened_at": "2026-12-21T14:37:19Z",
+   "note": null
   },
   {
    "symbol": "BSX",
@@ -17207,51 +17225,56 @@
    "market_value": 5103.520841,
    "unrealized_pl": -0.789171,
    "unrealized_plpc": -0.00015,
-   "opened_at": "2026-12-21T14:37:19Z"
+   "opened_at": "2026-12-21T14:37:19Z",
+   "note": null
   },
   {
    "symbol": "COF",
    "crypto": false,
    "qty": 29.841040631,
    "avg_entry_price": 171.05,
-   "current_price": 170.5625,
-   "market_value": 5089.762493,
-   "unrealized_pl": -14.547507,
-   "unrealized_plpc": -0.00285,
-   "opened_at": "2026-12-21T14:37:19Z"
+   "current_price": 170.19,
+   "market_value": 5078.646705,
+   "unrealized_pl": -25.663295,
+   "unrealized_plpc": -0.00503,
+   "opened_at": "2026-12-21T14:37:19Z",
+   "note": null
   },
   {
    "symbol": "DH",
    "crypto": false,
    "qty": 4477.45614035,
    "avg_entry_price": 1.14,
-   "current_price": 1.175,
-   "market_value": 5261.010965,
-   "unrealized_pl": 156.710965,
-   "unrealized_plpc": 0.0307,
-   "opened_at": "2026-12-21T14:37:19Z"
+   "current_price": 1.19,
+   "market_value": 5328.172807,
+   "unrealized_pl": 223.872807,
+   "unrealized_plpc": 0.04386,
+   "opened_at": "2026-12-21T14:37:19Z",
+   "note": null
   },
   {
    "symbol": "ESLT",
    "crypto": false,
    "qty": 5.901714681,
    "avg_entry_price": 864.885932,
-   "current_price": 855.0,
-   "market_value": 5045.966052,
-   "unrealized_pl": -58.34395,
-   "unrealized_plpc": -0.01143,
-   "opened_at": "2026-12-21T14:37:19Z"
+   "current_price": 855.535,
+   "market_value": 5049.12347,
+   "unrealized_pl": -55.186532,
+   "unrealized_plpc": -0.01081,
+   "opened_at": "2026-12-21T14:37:19Z",
+   "note": null
   },
   {
    "symbol": "ICE",
    "crypto": false,
    "qty": 28.765514134,
    "avg_entry_price": 177.58,
-   "current_price": 177.55,
-   "market_value": 5107.317034,
-   "unrealized_pl": -0.862966,
-   "unrealized_plpc": -0.00017,
-   "opened_at": "2026-12-18T16:07:23Z"
+   "current_price": 177.175,
+   "market_value": 5096.529967,
+   "unrealized_pl": -11.650033,
+   "unrealized_plpc": -0.00228,
+   "opened_at": "2026-12-18T16:07:23Z",
+   "note": null
   },
   {
    "symbol": "IRDM",
@@ -17262,40 +17285,44 @@
    "market_value": 4961.197816,
    "unrealized_pl": -44.022184,
    "unrealized_plpc": -0.0088,
-   "opened_at": "2026-12-16T14:37:17Z"
+   "opened_at": "2026-12-16T14:37:17Z",
+   "note": "Alpaca ya no permite operarla (activo inactivo: posible fusión, canje o salida de bolsa). No se reintenta la venta"
   },
   {
    "symbol": "MRK",
    "crypto": false,
    "qty": 37.207386363,
    "avg_entry_price": 137.289407,
-   "current_price": 136.33,
-   "market_value": 5072.482983,
-   "unrealized_pl": -35.697027,
-   "unrealized_plpc": -0.00699,
-   "opened_at": "2026-12-18T16:07:23Z"
+   "current_price": 135.955,
+   "market_value": 5058.530213,
+   "unrealized_pl": -49.649797,
+   "unrealized_plpc": -0.00972,
+   "opened_at": "2026-12-18T16:07:23Z",
+   "note": null
   },
   {
    "symbol": "MU",
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 795.64,
-   "market_value": 5144.088017,
-   "unrealized_pl": 41.978018,
-   "unrealized_plpc": 0.00823,
-   "opened_at": "2026-12-18T14:37:21Z"
+   "current_price": 796.735,
+   "market_value": 5151.167571,
+   "unrealized_pl": 49.057572,
+   "unrealized_plpc": 0.00962,
+   "opened_at": "2026-12-18T14:37:21Z",
+   "note": null
   },
   {
    "symbol": "NVO",
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 38.355,
-   "market_value": 5083.937793,
-   "unrealized_pl": -20.372203,
-   "unrealized_plpc": -0.00399,
-   "opened_at": "2026-12-21T14:37:19Z"
+   "current_price": 38.33,
+   "market_value": 5080.624055,
+   "unrealized_pl": -23.685941,
+   "unrealized_plpc": -0.00464,
+   "opened_at": "2026-12-21T14:37:19Z",
+   "note": null
   }
  ]
 }
