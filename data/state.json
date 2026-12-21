@@ -1,11 +1,6 @@
 {
- "news_cursor": "2026-12-21T11:33:29Z",
+ "news_cursor": "2026-12-21T12:02:35Z",
  "seen_ids": [
-  147422801,
-  147422800,
-  147422799,
-  147422798,
-  147422797,
   147422796,
   147422795,
   147422794,
@@ -2000,7 +1995,12 @@
   148791049,
   148791048,
   148791047,
-  148791046
+  148791046,
+  148796208,
+  148796037,
+  148796036,
+  148796035,
+  148796034
  ],
  "opened_at": {
   "ALC": "2026-12-14T17:07:18Z",
@@ -2078,6 +2078,38 @@
    },
    "t": "2026-12-21T10:07:18Z",
    "ref_price": 38.52
+  },
+  {
+   "news_id": 148796036,
+   "symbol": "ESLT",
+   "action": "buy",
+   "confidence": 0.92,
+   "impact": "medium",
+   "rationale": "Elbit Systems obtuvo contratos de misiles y un acuerdo de producción local en Alemania, lo que constituye un catalizador positivo y material para el precio.",
+   "asset": {
+    "id": "1b0cfd63-32bc-4e81-931d-bf3c1b9ebd48",
+    "class": "us_equity",
+    "exchange": "NASDAQ",
+    "symbol": "ESLT",
+    "name": "Elbit Systems Ltd. Ordinary Shares",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": false,
+    "easy_to_borrow": false,
+    "borrow_status": "hard_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-21T12:07:32Z",
+   "ref_price": 848.35
   }
  ]
 }
