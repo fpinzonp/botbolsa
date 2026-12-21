@@ -10451,20 +10451,13 @@
   {
    "t": "2026-12-21T19:22:35Z",
    "v": 101982.72
+  },
+  {
+   "t": "2026-12-21T19:37:23Z",
+   "v": 101930.54
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-21T02:02:29Z",
-   "news_id": 148751988,
-   "headline": "ManpowerGroup France Hosts 'The Exchange' on Aerospace and Defence Workforce Skills",
-   "url": "https://news.europawire.eu/ja-europe-highlights-workforce-skills-for-aerospace-and-defence-competitiveness-at-paris-industry-forum/2026/12/20/15/14/03/196178/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MAN"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-21T02:02:17Z",
    "news_id": 148751986,
@@ -13870,6 +13863,17 @@
     "BA"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-21T19:33:08Z",
+   "news_id": 149067712,
+   "headline": "MercadoLibre Establishes First Permanent U.S. Corporate Headquarters in Miami",
+   "url": "https://www.negociosmagazine.com/mercado-libre-establece-su-primera-sede-permanente-en-estados-unidos-en-wynwood-miami/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MELI"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -15165,16 +15169,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-19T17:37:38Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-19T17:52:22Z",
    "fetched": 0,
@@ -17187,10 +17181,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-21T19:37:23Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 729
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-21T19:22:35Z",
+ "updated_at": "2026-12-21T19:37:23Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -17203,10 +17207,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101982.72,
+  "equity": 101930.54,
   "cash": 46124.91,
   "last_equity": 97197.5749819142,
-  "buying_power": 298514.51
+  "buying_power": 298579.15
  },
  "pending": 0,
  "positions": [
@@ -17215,10 +17219,10 @@
    "crypto": false,
    "qty": 3166.3875,
    "avg_entry_price": 1.61203,
-   "current_price": 1.5667,
-   "market_value": 4960.779296,
-   "unrealized_pl": -143.532346,
-   "unrealized_plpc": -0.02812,
+   "current_price": 1.55,
+   "market_value": 4907.900625,
+   "unrealized_pl": -196.411017,
+   "unrealized_plpc": -0.03848,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17227,10 +17231,10 @@
    "crypto": false,
    "qty": 264.883757135,
    "avg_entry_price": 19.27,
-   "current_price": 19.26,
-   "market_value": 5101.661162,
-   "unrealized_pl": -2.648838,
-   "unrealized_plpc": -0.00052,
+   "current_price": 19.24,
+   "market_value": 5096.363487,
+   "unrealized_pl": -7.946513,
+   "unrealized_plpc": -0.00156,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17239,10 +17243,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 45.725,
-   "market_value": 5154.246062,
-   "unrealized_pl": 49.93605,
-   "unrealized_plpc": 0.00978,
+   "current_price": 45.755,
+   "market_value": 5157.627743,
+   "unrealized_pl": 53.317731,
+   "unrealized_plpc": 0.01045,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17251,10 +17255,10 @@
    "crypto": false,
    "qty": 29.841040631,
    "avg_entry_price": 171.05,
-   "current_price": 170.61,
-   "market_value": 5091.179942,
-   "unrealized_pl": -13.130058,
-   "unrealized_plpc": -0.00257,
+   "current_price": 170.845,
+   "market_value": 5098.192587,
+   "unrealized_pl": -6.117413,
+   "unrealized_plpc": -0.0012,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17263,10 +17267,10 @@
    "crypto": false,
    "qty": 4477.45614035,
    "avg_entry_price": 1.14,
-   "current_price": 1.165,
-   "market_value": 5216.236404,
-   "unrealized_pl": 111.936404,
-   "unrealized_plpc": 0.02193,
+   "current_price": 1.16,
+   "market_value": 5193.849123,
+   "unrealized_pl": 89.549123,
+   "unrealized_plpc": 0.01754,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17275,10 +17279,10 @@
    "crypto": false,
    "qty": 5.901714681,
    "avg_entry_price": 864.885932,
-   "current_price": 852.17,
-   "market_value": 5029.2642,
-   "unrealized_pl": -75.045802,
-   "unrealized_plpc": -0.0147,
+   "current_price": 854.015,
+   "market_value": 5040.152863,
+   "unrealized_pl": -64.157139,
+   "unrealized_plpc": -0.01257,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17311,10 +17315,10 @@
    "crypto": false,
    "qty": 37.207386363,
    "avg_entry_price": 137.289407,
-   "current_price": 135.755,
-   "market_value": 5051.088736,
-   "unrealized_pl": -57.091274,
-   "unrealized_plpc": -0.01118,
+   "current_price": 135.895,
+   "market_value": 5056.29777,
+   "unrealized_pl": -51.88224,
+   "unrealized_plpc": -0.01016,
    "opened_at": "2026-12-18T16:07:23Z",
    "note": null
   },
@@ -17323,10 +17327,10 @@
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 792.96,
-   "market_value": 5126.760889,
-   "unrealized_pl": 24.65089,
-   "unrealized_plpc": 0.00483,
+   "current_price": 792.7401,
+   "market_value": 5125.33916,
+   "unrealized_pl": 23.229161,
+   "unrealized_plpc": 0.00455,
    "opened_at": "2026-12-18T14:37:21Z",
    "note": null
   },
@@ -17335,10 +17339,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 38.225,
-   "market_value": 5066.706352,
-   "unrealized_pl": -37.603644,
-   "unrealized_plpc": -0.00737,
+   "current_price": 38.2447,
+   "market_value": 5069.317578,
+   "unrealized_pl": -34.992418,
+   "unrealized_plpc": -0.00686,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   }
