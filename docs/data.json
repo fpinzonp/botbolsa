@@ -10299,53 +10299,13 @@
   {
    "t": "2026-12-21T09:52:21Z",
    "v": 102340.67
+  },
+  {
+   "t": "2026-12-21T10:07:18Z",
+   "v": 102335.82
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-18T20:02:00Z",
-   "news_id": 147841978,
-   "headline": "BTIG Downgrades PepsiCo to Neutral",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/pepsico-inc-btig-senkt-seine-meinung-und-wechselt-zu-neutral-ce7850d2d98df424",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PEP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T20:01:58Z",
-   "news_id": 147841977,
-   "headline": "Union Pacific and Norfolk Southern Withdraw Merger Support Letters",
-   "url": "https://www.trains.com/pro/freight/class-i/up-and-ns-pull-a-dozen-letters-of-support-from-merger-filings/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UNP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T20:01:56Z",
-   "news_id": 147841976,
-   "headline": "Hess Midstream to Rebrand as Rockcrest Infrastructure Following Chevron Acquisition",
-   "url": "https://www.marketscreener.com/news/hess-midstream-to-change-name-to-rockcrest-infrastructure-when-chevron-deal-closes-ce7850d2da8ff524",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CVX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T20:01:54Z",
-   "news_id": 147841973,
-   "headline": "Citi Maintains Buy Rating and $450 Price Target for Cloudflare",
-   "url": "https://www.moomoo.com/hans/news/post/1008031616/citi-maintains-cloudflare-netus-with-buy-rating-maintains-target-price",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NET"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-18T20:01:47Z",
    "news_id": 147841972,
@@ -13673,6 +13633,59 @@
     "TRMD"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-21T10:03:27Z",
+   "news_id": 148779187,
+   "headline": "Deutsche Bank to Transfer Wealth Division Staff to Asset Management Unit",
+   "url": "https://www.marketscreener.com/news/deutsche-bank-to-transfer-wealth-division-staff-to-asset-management-unit-ce7850d2d08ff72d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T10:01:45Z",
+   "news_id": 148778920,
+   "headline": "BW LPG Limited Announces Sale of BW Breeze",
+   "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BWLP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T10:01:42Z",
+   "news_id": 148778919,
+   "headline": "Novo Nordisk Launches Glemway in Denmark Following FDA Approval",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/novo-nordisk-aktie-glemway-zulassung-ohne-kursschub-wegovy-start-in-danemark-im-blick-1036848855",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVO"
+   ],
+   "signals": [
+    {
+     "symbol": "NVO",
+     "action": "buy",
+     "confidence": 0.85,
+     "impact": "medium",
+     "rationale": "Aprobación de la FDA y lanzamiento inmediato de Glemway en Dinamarca son catalizadores claros que pueden impulsar el precio de Novo Nordisk en los próximos días.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-21T10:01:42Z",
+   "news_id": 148778918,
+   "headline": "Novartis Phase III VAYHIT1 Study of Ianalumab in ITP Fails to Meet Primary Endpoint",
+   "url": "https://www.nasdaq.com/articles/novartis-fails-meet-primary-goal-phase-iii-vayhit1-study-ianalumab-itp",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVS"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -14728,16 +14741,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-19T08:07:19Z",
-   "fetched": 119,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 9,
-   "tokens": 0
-  },
   {
    "t": "2026-12-19T08:22:32Z",
    "fetched": 0,
@@ -16727,10 +16730,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-21T10:07:18Z",
+   "fetched": 10,
+   "news": 4,
+   "signals": 1,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 3,
+   "tokens": 1294
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-21T09:52:21Z",
+ "updated_at": "2026-12-21T10:07:18Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -16743,22 +16756,22 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102340.67,
+  "equity": 102335.82,
   "cash": 51130.31,
   "last_equity": 97197.5749819142,
-  "buying_power": 334018.9
+  "buying_power": 334005.32
  },
- "pending": 1,
+ "pending": 2,
  "positions": [
   {
    "symbol": "ALC",
    "crypto": false,
    "qty": 68.552131414,
    "avg_entry_price": 73.66,
-   "current_price": 75.33,
-   "market_value": 5164.032059,
-   "unrealized_pl": 114.482059,
-   "unrealized_plpc": 0.02267,
+   "current_price": 75.38,
+   "market_value": 5167.459666,
+   "unrealized_pl": 117.909666,
+   "unrealized_plpc": 0.02335,
    "opened_at": "2026-12-14T17:07:18Z"
   },
   {
@@ -16766,10 +16779,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 86.28,
-   "market_value": 5097.800159,
-   "unrealized_pl": 56.130159,
-   "unrealized_plpc": 0.01113,
+   "current_price": 86.15,
+   "market_value": 5090.11919,
+   "unrealized_pl": 48.44919,
+   "unrealized_plpc": 0.00961,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -16821,10 +16834,10 @@
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 818.0,
-   "market_value": 5288.653157,
-   "unrealized_pl": 186.543158,
-   "unrealized_plpc": 0.03656,
+   "current_price": 817.01,
+   "market_value": 5282.252465,
+   "unrealized_pl": 180.142466,
+   "unrealized_plpc": 0.03531,
    "opened_at": "2026-12-18T14:37:21Z"
   },
   {
@@ -16843,10 +16856,10 @@
    "crypto": false,
    "qty": 193.437620702,
    "avg_entry_price": 25.875111,
-   "current_price": 25.72,
-   "market_value": 4975.215604,
-   "unrealized_pl": -30.004303,
-   "unrealized_plpc": -0.00599,
+   "current_price": 25.75,
+   "market_value": 4981.018733,
+   "unrealized_pl": -24.201174,
+   "unrealized_plpc": -0.00484,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
