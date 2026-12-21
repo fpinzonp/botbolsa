@@ -10267,20 +10267,13 @@
   {
    "t": "2026-12-21T07:52:16Z",
    "v": 101987.59
+  },
+  {
+   "t": "2026-12-21T08:07:22Z",
+   "v": 102330.16
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-18T19:02:23Z",
-   "news_id": 147768309,
-   "headline": "BofA Securities Adjusts Service Corporation International Price Target to $89 From $97",
-   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-service-international-price-target-to-89-from-97-ce7850d2d880fe21",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SCI"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-18T19:02:23Z",
    "news_id": 147768308,
@@ -13641,6 +13634,17 @@
     "MESO"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-21T08:01:57Z",
+   "news_id": 148766513,
+   "headline": "Nanobiotix to Receive $21 Million Second Tranche Under Strategic Royalty Monetization Agreement",
+   "url": "https://www.morningstar.com/news/globe-newswire/9899583/nanobiotix-to-receive-21-million-second-tranche-under-strategic-royalty-monetization-agreement-with-healthcare-royalty",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NBTX"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -14696,16 +14700,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-19T06:07:22Z",
-   "fetched": 1,
-   "news": 1,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 758
-  },
   {
    "t": "2026-12-19T06:22:18Z",
    "fetched": 0,
@@ -16695,10 +16689,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-21T08:07:22Z",
+   "fetched": 35,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 6,
+   "tokens": 795
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-21T07:52:16Z",
+ "updated_at": "2026-12-21T08:07:22Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -16711,10 +16715,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101987.59,
+  "equity": 102330.16,
   "cash": 51130.31,
   "last_equity": 97197.5749819142,
-  "buying_power": 333030.26
+  "buying_power": 333989.47
  },
  "pending": 1,
  "positions": [
@@ -16723,10 +16727,10 @@
    "crypto": false,
    "qty": 68.552131414,
    "avg_entry_price": 73.66,
-   "current_price": 70.32,
-   "market_value": 4820.585881,
-   "unrealized_pl": -228.964119,
-   "unrealized_plpc": -0.04534,
+   "current_price": 75.43,
+   "market_value": 5170.887273,
+   "unrealized_pl": 121.337273,
+   "unrealized_plpc": 0.02403,
    "opened_at": "2026-12-14T17:07:18Z"
   },
   {
@@ -16734,10 +16738,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 86.12,
-   "market_value": 5088.346659,
-   "unrealized_pl": 46.676659,
-   "unrealized_plpc": 0.00926,
+   "current_price": 86.08,
+   "market_value": 5085.983284,
+   "unrealized_pl": 44.313284,
+   "unrealized_plpc": 0.00879,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -16789,10 +16793,10 @@
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 815.0,
-   "market_value": 5269.257119,
-   "unrealized_pl": 167.14712,
-   "unrealized_plpc": 0.03276,
+   "current_price": 814.47,
+   "market_value": 5265.830485,
+   "unrealized_pl": 163.720486,
+   "unrealized_plpc": 0.03209,
    "opened_at": "2026-12-18T14:37:21Z"
   },
   {
@@ -16811,10 +16815,10 @@
    "crypto": false,
    "qty": 193.437620702,
    "avg_entry_price": 25.875111,
-   "current_price": 25.78,
-   "market_value": 4986.821862,
-   "unrealized_pl": -18.398045,
-   "unrealized_plpc": -0.00368,
+   "current_price": 25.77,
+   "market_value": 4984.887485,
+   "unrealized_pl": -20.332422,
+   "unrealized_plpc": -0.00406,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
