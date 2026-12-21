@@ -3,6 +3,7 @@
 Cada 15 minutos, GitHub Actions ejecuta el bot en la nube (no necesita tu PC):
 
 1. **Salidas por riesgo:** cierra posiciones con stop loss (-4 %), toma de ganancia (+10 %) o más de 5 días abiertas.
+   Si Alpaca dejó de operar la acción (fusión, canje o salida de bolsa), lo registra una vez y no reintenta la venta; la vuelve a intentar solo si Alpaca la reactiva. Las acciones que llegan por ese canje (por ejemplo RKLB a cambio de IRDM) heredan la fecha de compra de la original y siguen sus mismas reglas de salida.
 2. **Noticias:** descarga las noticias nuevas de acciones y cripto desde Alpaca (fuente: Benzinga).
    Solo analiza el símbolo si el titular o el resumen nombran a su empresa: el feed a veces etiqueta mal (una noticia de Roche llegó como ROP, Roper Technologies; una de Airbus como AIR, AAR Corp). Las descartadas salen en el registro de la ejecución.
 3. **Análisis:** un modelo de lenguaje (por defecto `gpt-oss-120b` en el plan gratis de Groq; opcionalmente Claude) lee las noticias y devuelve señales `buy`/`sell` con confianza, impacto y justificación.

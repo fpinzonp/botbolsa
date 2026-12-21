@@ -1,9 +1,11 @@
 """Reglas de trading puras (sin llamadas de red) para poder probarlas fácilmente."""
 from dataclasses import dataclass
-from datetime import datetime
+from datetime import datetime, timedelta
 
 from .alpaca import norm
 from .config import Settings
+
+CONVERT_WINDOW_DAYS = 5  # plazo para que lleguen las acciones de un canje tras desaparecer la original
 
 
 @dataclass
@@ -121,3 +123,24 @@ def signal_orders(signals: list[dict], held: set[str], closing: set[str], equity
     for s in signals:
         outcomes.setdefault((s["news_id"], s["symbol"]), "Agrupada con otra señal del mismo símbolo")
     return orders, outcomes
+
+
+def adopt_received(converted: dict[str, dict], arrivals: list[str],
+                   now: datetime) -> tuple[dict[str, dict], dict[str, dict]]:
+    """Asocia acciones que aparecieron sin compra del bot a una posición que desapareció por canje.
+
+    converted: {símbolo viejo: {"opened_at", "gone"}} de posiciones del bot que Alpaca dejó de
+    operar y luego desaparecieron (p. ej. IRDM al cambiarse por efectivo y RKLB).
+    arrivals: símbolos que aparecieron en la cuenta sin que el bot los comprara.
+    Devuelve ({símbolo nuevo: {"from", "opened_at"}}, converted sin los usados ni los vencidos).
+    Las acciones recibidas heredan la fecha de apertura de la original, así siguen las mismas
+    reglas de salida que ella.
+    """
+    limit = now - timedelta(days=CONVERT_WINDOW_DAYS)
+    live = {s: c for s, c in converted.items() if datetime.fromisoformat(c["gone"]) >= limit}
+    if not arrivals or not live:
+        return {}, live
+    source = min(live, key=lambda s: live[s]["gone"])
+    adopted = {sym: {"from": source, "opened_at": live[source]["opened_at"]} for sym in arrivals}
+    live.pop(source)
+    return adopted, live

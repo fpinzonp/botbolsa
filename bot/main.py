@@ -9,7 +9,7 @@ from pathlib import Path
 import requests
 
 from . import analyzer, config, matching, strategy
-from .alpaca import Alpaca, is_transient, norm
+from .alpaca import Alpaca, is_not_tradable, is_transient, norm
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE_FILE = ROOT / "data" / "state.json"
@@ -56,6 +56,19 @@ def run() -> None:
     market_open = bool(alpaca.clock().get("is_open"))
     held = {norm(p["symbol"]) for p in positions}
     manual = frozenset(held - set(state["opened_at"]))  # posiciones que no abrió el bot
+    # Posiciones del bot que Alpaca ya no deja operar ({símbolo: {"t", "reason"}}): no se
+    # reintenta venderlas. Se revisan en cada ejecución por si vuelven a operarse.
+    inactive = state.setdefault("inactive", {})
+    converted = state.setdefault("converted", {})   # inactivas que desaparecieron (canje)
+    received = state.setdefault("received", {})     # {símbolo recibido por canje: símbolo original}
+    for sym in [s for s in inactive if s in held]:
+        try:
+            asset = alpaca.asset(sym)
+        except requests.RequestException:
+            continue
+        if asset.get("status") == "active" and asset.get("tradable"):
+            inactive.pop(sym)
+            print(f"{sym} vuelve a operarse en Alpaca; el bot puede venderla otra vez")
     run_log = {"t": iso(now), "fetched": 0, "news": 0, "signals": 0, "orders": 0, "errors": []}
     trades: list[dict] = []
 
@@ -79,8 +92,16 @@ def run() -> None:
                 record["status"] = "enviada"
             except requests.HTTPError as e:
                 detail = e.response.text[:200] if e.response is not None else str(e)
-                record["status"] = f"error: {detail}"
-                run_log["errors"].append(f"{order.kind} {order.symbol}: {detail}")
+                if order.kind == "close" and is_not_tradable(e):
+                    reason = ("Alpaca ya no permite operarla (activo inactivo: posible fusión, "
+                              "canje o salida de bolsa). No se reintenta la venta")
+                    inactive[order.symbol] = {"t": iso(now), "reason": reason}
+                    record["status"] = f"no negociable: {reason}"
+                    run_log["errors"].append(f"{order.symbol}: {reason}")
+                    print(f"{order.symbol}: {reason}. Respuesta de Alpaca: {detail}")
+                else:
+                    record["status"] = f"error: {detail}"
+                    run_log["errors"].append(f"{order.kind} {order.symbol}: {detail}")
         trades.append(record)
         run_log["orders"] += 1
         return record["status"]
@@ -89,6 +110,8 @@ def run() -> None:
     closing: set[str] = set()
     close_requests = load_json(CLOSE_FILE, {})
     for order in strategy.exit_orders(positions, state["opened_at"], now, cfg, close_requests):
+        if order.symbol in inactive:
+            continue
         if can_trade(order.is_crypto):
             execute(order)
             closing.add(order.symbol)
@@ -168,8 +191,11 @@ def run() -> None:
         actionable, held, closing, float(account["equity"]), cash, cfg, manual)
     assets = {s["symbol"]: s["asset"] for s in actionable}
     for order in orders:
-        status = execute(order, assets.get(order.symbol))
         key = (order.news_id, order.symbol)
+        if order.kind == "close" and order.symbol in inactive:
+            outcomes[key] = "Sin acción: Alpaca ya no permite operar este activo"
+            continue
+        status = execute(order, assets.get(order.symbol))
         outcomes[key] = f"{outcomes[key]} ${order.notional:,.0f} · {status}" if order.kind == "buy" \
             else f"{outcomes[key]} · {status}"
     for s in queued:
@@ -220,9 +246,26 @@ def run() -> None:
     # Olvida posiciones que ya no existen, salvo las compradas en esta ejecución: la orden
     # de mercado puede tardar unos segundos en ejecutarse y aún no aparecer como posición.
     current = {norm(p["symbol"]) for p in positions}
+    previous = {p["symbol"] for p in dash.get("positions", [])}
     for sym, opened in list(state["opened_at"].items()):
         if sym not in current and opened != iso(now):
             state["opened_at"].pop(sym)
+            if sym in inactive:
+                # La posición inactiva desapareció: Alpaca aplicó el canje o la liquidación.
+                converted[sym] = {"opened_at": opened, "gone": iso(now)}
+                print(f"{sym} ya no está en la cuenta (canje o liquidación)")
+    for sym in [s for s in inactive if s not in state["opened_at"]]:
+        inactive.pop(sym)
+    # Acciones que aparecieron sin compra del bot justo tras un canje (p. ej. RKLB por IRDM):
+    # el bot las adopta con la fecha de la original y les aplica las mismas reglas de salida.
+    arrivals = sorted(current - previous - set(state["opened_at"]))
+    adopted, state["converted"] = strategy.adopt_received(converted, arrivals, now)
+    for sym, src in adopted.items():
+        state["opened_at"][sym] = src["opened_at"]
+        received[sym] = src["from"]
+        print(f"{sym} llegó por el canje de {src['from']}; el bot la maneja como a {src['from']}")
+    for sym in [s for s in received if s not in state["opened_at"]]:
+        received.pop(sym)
     equity = float(account["equity"])
     dash.setdefault("starting_equity", equity)
     dash["equity_history"] = (dash["equity_history"] + [{"t": iso(now), "v": equity}])[-MAX_EQUITY_POINTS:]
@@ -251,6 +294,9 @@ def run() -> None:
             "unrealized_pl": float(p["unrealized_pl"]),
             "unrealized_plpc": float(p["unrealized_plpc"]),
             "opened_at": state["opened_at"].get(norm(p["symbol"])),
+            "note": (inactive.get(norm(p["symbol"])) or {}).get("reason")
+            or (f"Recibida por el canje de {received[norm(p['symbol'])]}"
+                if norm(p["symbol"]) in received else None),
         } for p in positions],
     })
 

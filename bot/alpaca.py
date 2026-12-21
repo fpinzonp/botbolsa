@@ -18,6 +18,13 @@ def is_transient(error: requests.RequestException) -> bool:
     return resp is not None and resp.status_code in RETRY_STATUS
 
 
+def is_not_tradable(error: requests.HTTPError) -> bool:
+    """Alpaca rechazó la orden porque el activo ya no se opera (fusión, canje, salida de bolsa)."""
+    resp = getattr(error, "response", None)
+    text = (getattr(resp, "text", "") or "").lower()
+    return "not active" in text or "not tradable" in text
+
+
 def norm(symbol: str) -> str:
     """Alpaca escribe cripto como 'BTC/USD' en órdenes y 'BTCUSD' en posiciones y noticias."""
     return symbol.replace("/", "").upper()
@@ -54,6 +61,9 @@ class Alpaca:
         return self._req("GET", f"{PAPER_BASE_URL}/v2/clock")
 
     # --- Activos ----------------------------------------------------------
+    def asset(self, symbol: str) -> dict:
+        return self._req("GET", f"{PAPER_BASE_URL}/v2/assets/{norm(symbol)}")
+
     def tradable_asset(self, symbol: str) -> dict | None:
         """Devuelve el activo si se puede operar con montos fraccionados, o None."""
         if self._assets is None:
