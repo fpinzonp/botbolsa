@@ -10323,315 +10323,13 @@
   {
    "t": "2026-12-21T11:22:22Z",
    "v": 102462.94
+  },
+  {
+   "t": "2026-12-21T11:37:20Z",
+   "v": 102441.91
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-18T20:01:19Z",
-   "news_id": 147841968,
-   "headline": "Amazon Partners with Zipline for Drone Delivery",
-   "url": "https://www.retailtechinnovationhub.com/home/2026/12/18/zipline-gears-up-to-offer-drone-delivery-service-for-amazon-orders-in-america-during-2027",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AMZN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T21:02:25Z",
-   "news_id": 147918850,
-   "headline": "Deutsche Bank Downgrades Moelis & Company",
-   "url": "https://www.marketscreener.com/news/deutsche-bank-downgrades-moelis-to-hold-from-buy-price-target-is-50-ce7850d2d988f42d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T21:02:25Z",
-   "news_id": 147918849,
-   "headline": "Deutsche Bank Adjusts HEICO Price Target",
-   "url": "https://www.marketscreener.com/news/deutsche-bank-adjusts-heico-price-target-to-412-from-425-maintains-buy-rating-ce7850d2d98ff32c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T21:02:14Z",
-   "news_id": 147918848,
-   "headline": "UBS Adjusts General Mills Price Target",
-   "url": "https://www.marketscreener.com/news/ubs-adjusts-general-mills-price-target-to-29-from-32-maintains-sell-rating-ce7850d2db89f122",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UBS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T21:02:02Z",
-   "news_id": 147918847,
-   "headline": "Ferrari F1 Team Announces Departure of Track Engineering Head Matteo Togninalli",
-   "url": "https://esporte.ig.com.br/automobilismo/f1/2026-12-18/ferrari-demite-mais-um-chefe-apos-temporada-marcada-por-erros.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RACE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T21:33:43Z",
-   "news_id": 147958246,
-   "headline": "Analysts Update Ratings and Price Targets for Palo Alto Networks",
-   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-palo-alto-networks-to-540-from-510-ce7850d2d889f125",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PANW"
-   ],
-   "signals": [
-    {
-     "symbol": "PANW",
-     "action": "buy",
-     "confidence": 0.75,
-     "impact": "medium",
-     "rationale": "Reinstated coverage con rating de compra y aumento de objetivo de precio por BofA y Wells Fargo, lo que suele impulsar al alza el precio en el corto plazo.",
-     "outcome": "En cola: mercado cerrado"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-18T21:32:31Z",
-   "news_id": 147956964,
-   "headline": "Charles Schwab Addresses Thinkorswim Platform Outage",
-   "url": "https://www.futunn.com/options/SCHW261218P94000-US/news",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SCHW"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T21:32:18Z",
-   "news_id": 147956963,
-   "headline": "Oppenheimer Maintains Outperform Rating and $520 Price Target on Amgen",
-   "url": "https://www.marketscreener.com/news/amgen-s-broad-pipeline-maritide-potential-support-growth-outlook-oppenheimer-says-ce7850d2da88f725",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AMGN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T21:32:10Z",
-   "news_id": 147956962,
-   "headline": "Union Pacific and Norfolk Southern Withdraw Merger Support Letters Following Audit",
-   "url": "https://www.trains.com/pro/freight/class-i/up-and-ns-pull-a-dozen-letters-of-support-from-merger-filings/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NSC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T21:32:09Z",
-   "news_id": 147956961,
-   "headline": "US Labor Board Overturns Ban on Mandatory Anti-Union Meetings in UPS Case",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/ueberblick-am-abend-konjunktur-zentralbanken-politik-ce7850d2da8af225",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UPS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T21:32:08Z",
-   "news_id": 147956960,
-   "headline": "Bespoke Investment Group Identifies Marsh McLennan as Potential AI Beneficiary",
-   "url": "https://www.moomoo.com/hans/news/post/1008068244/why-call-centers-are-the-new-ai-trade-barronscom",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MRSH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T21:32:08Z",
-   "news_id": 147956959,
-   "headline": "Himalaya Shipping Ltd. Ex-Dividend Date",
-   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F17_a45440fb-2ebc-4179-9b75-40febc6b416c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HSHP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T21:32:03Z",
-   "news_id": 147956958,
-   "headline": "Georgia Supreme Court Declines Review of Hanson Spur Railroad Case",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261218cl24117/georgia-supreme-court-declines-review-of-hanson-spur-railroad-case",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CSX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T21:32:01Z",
-   "news_id": 147956957,
-   "headline": "Carvana Director Ira J. Platt Files Form 144 for Proposed Sale of Common Stock",
-   "url": "https://www.moomoo.com/news/flash/1008064463/form-144-carvana-cvnaus-director-proposes-to-sell-4-47",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CVNA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T21:31:52Z",
-   "news_id": 147955683,
-   "headline": "BlackRock Discloses 8.75% Stake in DCC Energy",
-   "url": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/form-8-3-dcc-energy-plc-/9934631",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BLK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T21:31:52Z",
-   "news_id": 147955682,
-   "headline": "Union Pacific Cited for Non-Compliance with STB Document Order",
-   "url": "https://www.trains.com/pro/freight/class-i/regulators-order-up-to-provide-more-information-on-potential-merger-related-retaliation/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UNP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T22:01:44Z",
-   "news_id": 147994146,
-   "headline": "NatWest Participates in $50 Million Funding Round for Fintech Yonder",
-   "url": "https://news.europawire.eu/yonder-targets-more-european-cities-as-prosus-and-northzone-back-50m-funding-package/2026/12/18/19/16/03/195524/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NWG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T22:01:32Z",
-   "news_id": 147994144,
-   "headline": "Shell GameChanger Announces Global Call for Early-Stage Energy Technologies",
-   "url": "https://www.einpresswire.com/article/963176046/bundl-supports-global-call-for-early-stage-innovators-through-shell-gamechanger",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SHEL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T22:34:12Z",
-   "news_id": 148036861,
-   "headline": "BofA Securities Adjusts GMR Solutions Price Target to $16 From $18",
-   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-gmr-solutions-price-target-to-16-from-18-ce7850d2db89f520",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GMRS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T22:32:56Z",
-   "news_id": 148034132,
-   "headline": "Mizuho Maintains Neutral Rating on American Assets Trust",
-   "url": "https://www.moomoo.com/hans/news/post/1007933381/american-assets-trust-is-maintained-at-neutral-by-mizuho?futusource=news_newspage_recommend",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AAT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T22:32:48Z",
-   "news_id": 148034130,
-   "headline": "BNP Paribas Downgrades Array Technologies to Hold",
-   "url": "https://www.moomoo.com/stock/ARRY-US/news?from=share&stockId=77343771282841&a0v5la7bquf89=194987e2537940eb850a42b9480bd0f6&uy3ubftvh0u6o8=b9ec8c3ddfb4afd81a22b577bc89eec9&xnfrr0ncac=&cc4d76fdaf5=",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ARRY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T22:32:44Z",
-   "news_id": 148034129,
-   "headline": "Black Rock Coffee Bar Opens New Peyton Location as Colorado Springs-area Expansion Continues",
-   "url": "https://www.morningstar.com/news/globe-newswire/9898641/black-rock-coffee-bar-opens-new-peyton-location-as-colorado-springs-area-expansion-continues",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BRCB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T22:32:43Z",
-   "news_id": 148034127,
-   "headline": "Piper Sandler Maintains Buy Rating on Alto Neuroscience",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/alto-neuroscience-inc-piper-sandler-behaelt-die-bewertung-kaufen-bei-ce7850ddd081f623",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ANRO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T22:32:41Z",
-   "news_id": 148034126,
-   "headline": "Reports Indicate Potential Interest from Altria in Imperial Brands",
-   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Friksgalden-bedomer-klarna-som-systemviktig-bank-2026-12-18",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T22:32:40Z",
-   "news_id": 148034125,
-   "headline": "Prothena Corporation plc Insider Purchases Shares Worth Over $1 Million",
-   "url": "https://www.marketscreener.com/news/prothena-corp-public-ltd-insider-bought-shares-worth-1-027-420-according-to-a-recent-sec-filing-ce7850d2da8bf12d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PRTA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T22:32:39Z",
-   "news_id": 148034124,
-   "headline": "TAT Technologies Insider Executes Share Sale",
-   "url": "https://www.marketscreener.com/news/tat-technologies-insider-sold-shares-worth-268-688-according-to-a-recent-sec-filing-ce7850d2da81f227",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TATT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-18T22:32:38Z",
-   "news_id": 148034123,
-   "headline": "Sempra Insider Executes Stock Sale",
-   "url": "https://www.marketscreener.com/news/sempra-insider-sold-shares-worth-293-090-according-to-a-recent-sec-filing-ce7850d2dd8af321",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SRE"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-18T22:32:37Z",
    "news_id": 148034122,
@@ -13706,6 +13404,303 @@
     "SHEL"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-21T11:33:29Z",
+   "news_id": 148791385,
+   "headline": "Anthropic to Restrict Pretraining Research with Upcoming Opus Model",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/anthropic-will-mit-einfuehrung-des-naechsten-opus-modells-forschung-zum-pretraining-blockieren-ce7850d2d081f724",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ANT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T11:32:31Z",
+   "news_id": 148791219,
+   "headline": "Wedbush Adjusts Price Target on Quanta Services to $768 From $676, Maintains Outperform Rating",
+   "url": "https://www.marketscreener.com/news/wedbush-adjusts-price-target-on-quanta-services-to-768-from-676-maintains-outperform-rating-ce7850d3d988f726",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PWR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T11:32:27Z",
+   "news_id": 148791218,
+   "headline": "Arista Networks Director Executes Stock Sale",
+   "url": "https://www.marketscreener.com/news/arista-networks-insider-sold-shares-worth-1-000-455-according-to-a-recent-sec-filing-ce7850d2d08afe21",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ANET"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T11:32:26Z",
+   "news_id": 148791217,
+   "headline": "Jefferies Adjusts Price Target on Truist Financial to $37 From $43",
+   "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-truist-financial-to-37-from-43-ce7850d3d98bf12c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TFC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T11:32:24Z",
+   "news_id": 148791216,
+   "headline": "Truist Securities Cuts Price Target on Bristol-Myers Squibb to $64 From $66",
+   "url": "https://www.marketscreener.com/news/truist-securities-cuts-price-target-on-bristol-myers-squibb-to-64-from-66-maintains-buy-rating-ce7850d3d989f124",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BMY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T11:32:23Z",
+   "news_id": 148791215,
+   "headline": "Truist Securities Raises Price Target on Eli Lilly",
+   "url": "https://www.marketscreener.com/news/truist-securities-adjusts-price-target-on-eli-lilly-to-1-708-from-1-612-keeps-buy-rating-ce7850d3d988f727",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LLY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T11:32:23Z",
+   "news_id": 148791214,
+   "headline": "Jefferies Adjusts Price Target on U.S. Bancorp to $65 From $70",
+   "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-u-s-bancorp-to-65-from-70-ce7850d3d98bf322",
+   "source": "fiscal.ai",
+   "symbols": [
+    "USB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T11:32:23Z",
+   "news_id": 148791213,
+   "headline": "Analyst Updates Price Target for Mastercard",
+   "url": "https://www.milanofinanza.it/news/s-p-500-a-7-700-punti-nel-2027-54-azioni-da-comprare-ecco-le-top-pick-di-jp-morgan-settore-per-202612210955048801",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T11:32:12Z",
+   "news_id": 148791212,
+   "headline": "European Commission to Evaluate NVIDIA's Planned Acquisition of Hugging Face",
+   "url": "https://www.marketscreener.com/news/eu-to-evaluate-nvidia-s-planned-acquisition-of-hugging-face-ce7850d3d98af223",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVDA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T11:32:12Z",
+   "news_id": 148791211,
+   "headline": "NVIDIA Partners with Sheba Medical Center to Launch AI Research Hub in Israel",
+   "url": "https://www.marketscreener.com/news/nvidia-teams-up-with-sheba-medical-to-establish-ai-research-center-in-israel-ce7850d2d08efe20",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVDA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T11:32:12Z",
+   "news_id": 148791210,
+   "headline": "Jefferies Adjusts Price Target on Bank of America to $55 From $60",
+   "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-bank-of-america-to-55-from-60-ce7850d3d988f62d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BAC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T11:32:08Z",
+   "news_id": 148791208,
+   "headline": "Robinhood Expands Agentic Trading Capabilities with Level 3 Options",
+   "url": "https://www.moomoo.com/hans/news/post/1008176819/agentic-trading-is-taking-off-wsj",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HOOD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T11:32:07Z",
+   "news_id": 148791207,
+   "headline": "Jefferies Adjusts Price Target on Wells Fargo to $95 From $100",
+   "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-wells-fargo-to-95-from-100-ce7850d3d988f524",
+   "source": "fiscal.ai",
+   "symbols": [
+    "WFC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T11:32:06Z",
+   "news_id": 148791206,
+   "headline": "Jefferies Adjusts Price Target on JPMorgan Chase to $315 From $360",
+   "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-jpmorgan-chase-to-315-from-360-ce7850d2d080f126",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JPM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T11:32:06Z",
+   "news_id": 148791205,
+   "headline": "Fortinet Survey Reveals Challenges in Hiring AI-Skilled Security Talent",
+   "url": "https://biz.heraldcorp.com/article/10975570",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FTNT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T11:32:06Z",
+   "news_id": 148791204,
+   "headline": "BlackRock Canada Announces Estimated December Cash Distributions for iShares ETFs",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3424931/0/en/blackrock-canada-announces-estimated-december-cash-distributions-for-the-ishares-etfs.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BLK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T11:32:05Z",
+   "news_id": 148791203,
+   "headline": "Altria and Japan Tobacco Raise Takeover Bid for Imperial Brands",
+   "url": "https://www.investegate.co.uk/announcement/rns/imperial-brands--imb/statement-re-possible-offer/9935081",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T11:32:02Z",
+   "news_id": 148791202,
+   "headline": "Norges Bank Files Form 8.3 Disclosure Regarding Prologis, Inc.",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70437746-norges-bank-form-8-3-prologis-inc-008.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PLD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T11:31:56Z",
+   "news_id": 148791054,
+   "headline": "Brazilian Court Grants Injunction Against Disney Over HDR Video Patents",
+   "url": "https://www.morningstar.com/news/globe-newswire/9899621/interdigital-awarded-another-injunction-by-brazilian-court",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DIS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T11:31:56Z",
+   "news_id": 148791053,
+   "headline": "Disney Explores AI for Predictive Ride Maintenance",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/theme-parks-turn-to-ai-sensors-and-robots-to-keep-rides-running/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DIS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T11:31:55Z",
+   "news_id": 148791052,
+   "headline": "Alphabet Reports 2025 Tax Payments in European Union",
+   "url": "https://www.marketscreener.com/news/alphabet-reports-362-million-in-paid-taxes-across-european-union-outside-ireland-in-2025-ce7850d3d98af020",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GOOG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T11:31:52Z",
+   "news_id": 148791051,
+   "headline": "Vistra, Amazon, and X-energy Announce Advanced Nuclear Development Project",
+   "url": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VST"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T11:31:46Z",
+   "news_id": 148791050,
+   "headline": "Goldman Sachs Expands Latin American Operations",
+   "url": "https://www.euro2day.gr/news/world/article/2385774/h-goldman-sachs-dieyrynei-ton-daneismo-sth-latinik.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T11:31:45Z",
+   "news_id": 148791049,
+   "headline": "Gencom Acquires Sheraton Grand Chicago Riverwalk",
+   "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MAR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T11:31:40Z",
+   "news_id": 148791048,
+   "headline": "P&G's Pepto-Bismol Hosts Festive Marketing Activation in London",
+   "url": "https://www.prnewswire.co.uk/news-releases/pepto-bismol-brings-pink-cheer-and-digestive-relief-to-christmas-revellers-with-its-pepto-parade-302972218.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T11:31:40Z",
+   "news_id": 148791047,
+   "headline": "Tesla Launches Supervised Pilot Shuttle Program in Grünheide",
+   "url": "https://www.163.com/dy/article/LEMKV98B0529ECH8.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TSLA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-21T11:31:38Z",
+   "news_id": 148791046,
+   "headline": "Amazon, X-energy, and Vistra Announce New Nuclear Energy Collaboration",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3424928/0/en/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AMZN"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -14761,16 +14756,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-19T09:37:20Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-19T09:52:16Z",
    "fetched": 0,
@@ -16760,10 +16745,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-21T11:37:20Z",
+   "fetched": 28,
+   "news": 27,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 2995
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-21T11:22:22Z",
+ "updated_at": "2026-12-21T11:37:20Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -16776,10 +16771,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102462.94,
+  "equity": 102441.91,
   "cash": 51130.31,
   "last_equity": 97197.5749819142,
-  "buying_power": 334361.26
+  "buying_power": 334302.35
  },
  "pending": 2,
  "positions": [
@@ -16799,10 +16794,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 86.35,
-   "market_value": 5101.936066,
-   "unrealized_pl": 60.266066,
-   "unrealized_plpc": 0.01195,
+   "current_price": 86.31,
+   "market_value": 5099.572691,
+   "unrealized_pl": 57.902691,
+   "unrealized_plpc": 0.01148,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -16854,10 +16849,10 @@
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 809.79,
-   "market_value": 5235.572665,
-   "unrealized_pl": 133.462666,
-   "unrealized_plpc": 0.02616,
+   "current_price": 811.78,
+   "market_value": 5248.438704,
+   "unrealized_pl": 146.328705,
+   "unrealized_plpc": 0.02868,
    "opened_at": "2026-12-18T14:37:21Z"
   },
   {
@@ -16876,10 +16871,10 @@
    "crypto": false,
    "qty": 193.437620702,
    "avg_entry_price": 25.875111,
-   "current_price": 25.76,
-   "market_value": 4982.953109,
-   "unrealized_pl": -22.266798,
-   "unrealized_plpc": -0.00445,
+   "current_price": 25.77,
+   "market_value": 4984.887485,
+   "unrealized_pl": -20.332422,
+   "unrealized_plpc": -0.00406,
    "opened_at": "2026-12-16T14:37:17Z"
   },
   {
@@ -16887,10 +16882,10 @@
    "crypto": false,
    "qty": 156.573602484,
    "avg_entry_price": 32.2,
-   "current_price": 32.78,
-   "market_value": 5132.482689,
-   "unrealized_pl": 90.812689,
-   "unrealized_plpc": 0.01801,
+   "current_price": 32.5662,
+   "market_value": 5099.007253,
+   "unrealized_pl": 57.337253,
+   "unrealized_plpc": 0.01137,
    "opened_at": "2026-12-15T14:37:20Z"
   }
  ]
