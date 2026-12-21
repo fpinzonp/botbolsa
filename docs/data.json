@@ -10243,20 +10243,13 @@
   {
    "t": "2026-12-21T06:22:24Z",
    "v": 102006.13
+  },
+  {
+   "t": "2026-12-21T06:37:24Z",
+   "v": 102007.12
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-18T19:02:23Z",
-   "news_id": 147768311,
-   "headline": "Mizuho Adjusts Price Target on Expand Energy to $107 From $138",
-   "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-expand-energy-to-107-from-138-ce7850d2db8df421",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EXE"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-18T19:02:23Z",
    "news_id": 147768309,
@@ -13617,6 +13610,17 @@
     "NVDA"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-21T06:32:41Z",
+   "news_id": 148762680,
+   "headline": "Mesoblast's Chronic Back Pain Trial Key to Upside Potential, Jefferies Says",
+   "url": "https://www.marketscreener.com/news/mesoblast-s-chronic-back-pain-trial-key-to-upside-potential-jefferies-says-ce7850d2de80f42d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MESO"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -14672,16 +14676,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-19T04:37:23Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-19T04:52:41Z",
    "fetched": 0,
@@ -16671,10 +16665,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-21T06:37:24Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 731
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-21T06:22:24Z",
+ "updated_at": "2026-12-21T06:37:24Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -16687,10 +16691,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102006.13,
+  "equity": 102007.12,
   "cash": 51130.31,
   "last_equity": 97197.5749819142,
-  "buying_power": 333082.19
+  "buying_power": 333084.96
  },
  "pending": 1,
  "positions": [
@@ -16710,10 +16714,10 @@
    "crypto": false,
    "qty": 59.084378296,
    "avg_entry_price": 85.33,
-   "current_price": 85.98,
-   "market_value": 5080.074846,
-   "unrealized_pl": 38.404846,
-   "unrealized_plpc": 0.00762,
+   "current_price": 86.12,
+   "market_value": 5088.346659,
+   "unrealized_pl": 46.676659,
+   "unrealized_plpc": 0.00926,
    "opened_at": "2026-12-15T14:37:20Z"
   },
   {
@@ -16754,10 +16758,10 @@
    "crypto": false,
    "qty": 37.207386363,
    "avg_entry_price": 137.289407,
-   "current_price": 135.8,
-   "market_value": 5052.763068,
-   "unrealized_pl": -55.416942,
-   "unrealized_plpc": -0.01085,
+   "current_price": 135.5,
+   "market_value": 5041.600852,
+   "unrealized_pl": -66.579158,
+   "unrealized_plpc": -0.01303,
    "opened_at": "2026-12-18T16:07:23Z"
   },
   {
@@ -16765,10 +16769,10 @@
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 815.0,
-   "market_value": 5269.257119,
-   "unrealized_pl": 167.14712,
-   "unrealized_plpc": 0.03276,
+   "current_price": 815.6,
+   "market_value": 5273.136326,
+   "unrealized_pl": 171.026327,
+   "unrealized_plpc": 0.03352,
    "opened_at": "2026-12-18T14:37:21Z"
   },
   {
