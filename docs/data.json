@@ -10811,20 +10811,13 @@
   {
    "t": "2026-12-22T17:52:17Z",
    "v": 101793.78
+  },
+  {
+   "t": "2026-12-22T18:07:18Z",
+   "v": 101778.17
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-21T23:02:27Z",
-   "news_id": 149256986,
-   "headline": "Jabil Insider Executes Stock Sale",
-   "url": "https://www.marketscreener.com/news/jabil-insider-sold-shares-worth-886-380-according-to-a-recent-sec-filing-ce7850d3dd89f124",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JBL"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-21T23:02:27Z",
    "news_id": 149256985,
@@ -14176,6 +14169,17 @@
     "RZLV"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-22T18:01:47Z",
+   "news_id": 149640310,
+   "headline": "Jazz Pharmaceuticals to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_8dc3f858-e903-4993-8444-4fc9294bd2be",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JAZZ"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -15481,16 +15485,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-20T16:07:20Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-20T16:22:22Z",
    "fetched": 0,
@@ -17503,10 +17497,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-22T18:07:18Z",
+   "fetched": 9,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 2,
+   "tokens": 717
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-22T17:52:17Z",
+ "updated_at": "2026-12-22T18:07:18Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -17519,10 +17523,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101793.78,
+  "equity": 101778.17,
   "cash": 51000.37,
   "last_equity": 96950.31078454135,
-  "buying_power": 317976.96
+  "buying_power": 317933.25
  },
  "pending": 0,
  "positions": [
@@ -17531,10 +17535,10 @@
    "crypto": false,
    "qty": 264.883757135,
    "avg_entry_price": 19.27,
-   "current_price": 19.5,
-   "market_value": 5165.233264,
-   "unrealized_pl": 60.923264,
-   "unrealized_plpc": 0.01194,
+   "current_price": 19.52,
+   "market_value": 5170.530939,
+   "unrealized_pl": 66.220939,
+   "unrealized_plpc": 0.01297,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17543,10 +17547,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 45.785,
-   "market_value": 5161.009424,
-   "unrealized_pl": 56.699412,
-   "unrealized_plpc": 0.01111,
+   "current_price": 45.685,
+   "market_value": 5149.737153,
+   "unrealized_pl": 45.427141,
+   "unrealized_plpc": 0.0089,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17555,10 +17559,10 @@
    "crypto": false,
    "qty": 29.841040631,
    "avg_entry_price": 171.05,
-   "current_price": 168.45,
-   "market_value": 5026.723294,
-   "unrealized_pl": -77.586706,
-   "unrealized_plpc": -0.0152,
+   "current_price": 168.33,
+   "market_value": 5023.142369,
+   "unrealized_pl": -81.167631,
+   "unrealized_plpc": -0.0159,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17579,10 +17583,10 @@
    "crypto": false,
    "qty": 5.901714681,
    "avg_entry_price": 864.885932,
-   "current_price": 845.205,
-   "market_value": 4988.158757,
-   "unrealized_pl": -116.151245,
-   "unrealized_plpc": -0.02276,
+   "current_price": 844.98,
+   "market_value": 4986.830871,
+   "unrealized_pl": -117.479131,
+   "unrealized_plpc": -0.02302,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17591,10 +17595,10 @@
    "crypto": false,
    "qty": 28.765514134,
    "avg_entry_price": 177.58,
-   "current_price": 178.91,
-   "market_value": 5146.438134,
-   "unrealized_pl": 38.258134,
-   "unrealized_plpc": 0.00749,
+   "current_price": 178.78,
+   "market_value": 5142.698617,
+   "unrealized_pl": 34.518617,
+   "unrealized_plpc": 0.00676,
    "opened_at": "2026-12-18T16:07:23Z",
    "note": null
   },
@@ -17615,10 +17619,10 @@
    "crypto": false,
    "qty": 37.207386363,
    "avg_entry_price": 137.289407,
-   "current_price": 136.77,
-   "market_value": 5088.854233,
-   "unrealized_pl": -19.325777,
-   "unrealized_plpc": -0.00378,
+   "current_price": 136.9997,
+   "market_value": 5097.40077,
+   "unrealized_pl": -10.77924,
+   "unrealized_plpc": -0.00211,
    "opened_at": "2026-12-18T16:07:23Z",
    "note": null
   },
@@ -17627,10 +17631,10 @@
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 768.45,
-   "market_value": 4968.295255,
-   "unrealized_pl": -133.814744,
-   "unrealized_plpc": -0.02623,
+   "current_price": 766.36,
+   "market_value": 4954.782682,
+   "unrealized_pl": -147.327317,
+   "unrealized_plpc": -0.02888,
    "opened_at": "2026-12-18T14:37:21Z",
    "note": null
   },
@@ -17639,10 +17643,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 38.935,
-   "market_value": 5160.816529,
-   "unrealized_pl": 56.506533,
-   "unrealized_plpc": 0.01107,
+   "current_price": 38.965,
+   "market_value": 5164.793016,
+   "unrealized_pl": 60.48302,
+   "unrealized_plpc": 0.01185,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   }
