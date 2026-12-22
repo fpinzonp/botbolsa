@@ -10875,31 +10875,13 @@
   {
    "t": "2026-12-22T21:52:24Z",
    "v": 101848.21
+  },
+  {
+   "t": "2026-12-22T22:07:25Z",
+   "v": 101859.85
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-22T03:01:27Z",
-   "news_id": 149324725,
-   "headline": "BlackRock Canada Announces Estimated Annual Reinvested Capital Gains Distributions for iShares ETFs",
-   "url": "https://www.globenewswire.com/news-release/2026/12/21/3424925/0/en/blackrock-canada-announces-estimated-annual-reinvested-capital-gains-distributions-for-the-ishares-etfs.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BLK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T03:01:22Z",
-   "news_id": 149324724,
-   "headline": "Apple Releases Security Updates for watchOS, visionOS, and tvOS",
-   "url": "https://appleosophy.com/2026/12/21/apple-rolls-out-watchos-27-3-1-visionos-27-3-1-tvos-27-3-1-and-more-to-the-public/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AAPL"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-22T07:01:54Z",
    "news_id": 149336743,
@@ -14222,6 +14204,28 @@
     "CDNS"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-22T22:02:08Z",
+   "news_id": 149883807,
+   "headline": "Wells Fargo Lowers Price Target for The Bank of N.T. Butterfield & Son Limited",
+   "url": "https://stocknews.ai/analyst-ratings",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NTB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T22:01:45Z",
+   "news_id": 149882750,
+   "headline": "HSBC Holdings plc Executes Share Repurchase",
+   "url": "https://www.moomoo.com/news/post/1008322051/hsbc-holdings-hsbcus-repurchased-930000-shares-for-cancellation-bringing-the",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HSBC"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -15527,16 +15531,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-20T20:07:21Z",
-   "fetched": 21,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 4,
-   "tokens": 0
-  },
   {
    "t": "2026-12-20T20:22:18Z",
    "fetched": 0,
@@ -17549,10 +17543,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-22T22:07:25Z",
+   "fetched": 5,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 823
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-22T21:52:24Z",
+ "updated_at": "2026-12-22T22:07:25Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -17565,10 +17569,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101848.21,
+  "equity": 101859.85,
   "cash": 51000.37,
   "last_equity": 96950.31078454135,
-  "buying_power": 318185.78
+  "buying_power": 318218.36
  },
  "pending": 0,
  "positions": [
@@ -17589,10 +17593,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 45.85,
-   "market_value": 5168.336401,
-   "unrealized_pl": 64.026389,
-   "unrealized_plpc": 0.01254,
+   "current_price": 45.8,
+   "market_value": 5162.700265,
+   "unrealized_pl": 58.390253,
+   "unrealized_plpc": 0.01144,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17601,10 +17605,10 @@
    "crypto": false,
    "qty": 29.841040631,
    "avg_entry_price": 171.05,
-   "current_price": 169.88,
-   "market_value": 5069.395982,
-   "unrealized_pl": -34.914018,
-   "unrealized_plpc": -0.00684,
+   "current_price": 170.52,
+   "market_value": 5088.494248,
+   "unrealized_pl": -15.815752,
+   "unrealized_plpc": -0.0031,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17673,10 +17677,10 @@
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 776.8772,
-   "market_value": 5022.78002,
-   "unrealized_pl": -79.329979,
-   "unrealized_plpc": -0.01555,
+   "current_price": 776.8,
+   "market_value": 5022.280896,
+   "unrealized_pl": -79.829103,
+   "unrealized_plpc": -0.01565,
    "opened_at": "2026-12-18T14:37:21Z",
    "note": null
   },
@@ -17685,10 +17689,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 38.79,
-   "market_value": 5141.596845,
-   "unrealized_pl": 37.286849,
-   "unrealized_plpc": 0.0073,
+   "current_price": 38.78,
+   "market_value": 5140.27135,
+   "unrealized_pl": 35.961354,
+   "unrealized_plpc": 0.00705,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   }
