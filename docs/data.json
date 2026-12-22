@@ -10859,42 +10859,13 @@
   {
    "t": "2026-12-22T20:52:20Z",
    "v": 101845.27
+  },
+  {
+   "t": "2026-12-22T21:07:35Z",
+   "v": 101834.41
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-22T01:01:33Z",
-   "news_id": 149320154,
-   "headline": "Apple Siri Settlement Claims Open for iPhone Owners",
-   "url": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AAPL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T01:01:33Z",
-   "news_id": 149320153,
-   "headline": "Apple Releases macOS Security Updates",
-   "url": "https://appleosophy.com/2026/12/21/apple-rolls-out-macos-27-3-1-macos-26-7-5-macos-15-8-5-and-more/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AAPL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T01:01:30Z",
-   "news_id": 149320149,
-   "headline": "Tesla Expands FSD (Supervised) Availability to 25 Countries",
-   "url": "https://www.basenor.com/blogs/news/tesla-fsd-supervised-now-live-in-25-countries-across-5-continents",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TSLA"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-22T01:01:27Z",
    "news_id": 149320148,
@@ -14206,6 +14177,39 @@
     "MSFT"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-22T21:02:15Z",
+   "news_id": 149820994,
+   "headline": "Eni Nears Final Investment Decision for Zabazaba Offshore Project",
+   "url": "https://www.marketscreener.com/news/eni-reportedly-close-to-making-final-investment-decision-on-zabazaba-offshore-project-in-nigeria-ce7959dad98ef422",
+   "source": "fiscal.ai",
+   "symbols": [
+    "E"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T21:02:00Z",
+   "news_id": 149820993,
+   "headline": "Public Prosecutor's Office of Paraná Opens Inquiry into Copel's Rural Power Supply",
+   "url": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/22/mppr-inquerito-civil-copel-energia-eletrica-areas-rurais-parana.ghtml",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ELPC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T21:01:57Z",
+   "news_id": 149819954,
+   "headline": "Eve Air Mobility Completes Full eVTOL Transition to Wing-Borne Flight",
+   "url": "https://www.barchart.com/press-releases/9394053/eve-air-mobility-completes-full-evtol-transition-to-wing-borne-flight",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EMBJ"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -15511,16 +15515,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-20T19:07:24Z",
-   "fetched": 4,
-   "news": 2,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 787
-  },
   {
    "t": "2026-12-20T19:22:17Z",
    "fetched": 0,
@@ -17533,11 +17527,21 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-22T21:07:35Z",
+   "fetched": 14,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 3,
+   "tokens": 967
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-22T20:52:20Z",
- "market_open": true,
+ "updated_at": "2026-12-22T21:07:35Z",
+ "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
  "rules": {
@@ -17549,10 +17553,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101845.27,
+  "equity": 101834.41,
   "cash": 51000.37,
   "last_equity": 96950.31078454135,
-  "buying_power": 318183.82
+  "buying_power": 318153.4
  },
  "pending": 0,
  "positions": [
@@ -17561,10 +17565,10 @@
    "crypto": false,
    "qty": 264.883757135,
    "avg_entry_price": 19.27,
-   "current_price": 19.495,
-   "market_value": 5163.908845,
-   "unrealized_pl": 59.598845,
-   "unrealized_plpc": 0.01168,
+   "current_price": 19.51,
+   "market_value": 5167.882102,
+   "unrealized_pl": 63.572102,
+   "unrealized_plpc": 0.01245,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17573,10 +17577,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 45.882,
-   "market_value": 5171.943528,
-   "unrealized_pl": 67.633516,
-   "unrealized_plpc": 0.01325,
+   "current_price": 45.85,
+   "market_value": 5168.336401,
+   "unrealized_pl": 64.026389,
+   "unrealized_plpc": 0.01254,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17585,10 +17589,10 @@
    "crypto": false,
    "qty": 29.841040631,
    "avg_entry_price": 171.05,
-   "current_price": 169.75,
-   "market_value": 5065.516647,
-   "unrealized_pl": -38.793353,
-   "unrealized_plpc": -0.0076,
+   "current_price": 169.88,
+   "market_value": 5069.395982,
+   "unrealized_pl": -34.914018,
+   "unrealized_plpc": -0.00684,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17609,10 +17613,10 @@
    "crypto": false,
    "qty": 5.901714681,
    "avg_entry_price": 864.885932,
-   "current_price": 849.98,
-   "market_value": 5016.339445,
-   "unrealized_pl": -87.970557,
-   "unrealized_plpc": -0.01723,
+   "current_price": 847.32,
+   "market_value": 5000.640884,
+   "unrealized_pl": -103.669118,
+   "unrealized_plpc": -0.02031,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17621,10 +17625,10 @@
    "crypto": false,
    "qty": 28.765514134,
    "avg_entry_price": 177.58,
-   "current_price": 179.19,
-   "market_value": 5154.492478,
-   "unrealized_pl": 46.312478,
-   "unrealized_plpc": 0.00907,
+   "current_price": 178.85,
+   "market_value": 5144.712203,
+   "unrealized_pl": 36.532203,
+   "unrealized_plpc": 0.00715,
    "opened_at": "2026-12-18T16:07:23Z",
    "note": null
   },
@@ -17645,10 +17649,10 @@
    "crypto": false,
    "qty": 37.207386363,
    "avg_entry_price": 137.289407,
-   "current_price": 136.4,
-   "market_value": 5075.0875,
-   "unrealized_pl": -33.09251,
-   "unrealized_plpc": -0.00648,
+   "current_price": 136.19,
+   "market_value": 5067.273949,
+   "unrealized_pl": -40.906061,
+   "unrealized_plpc": -0.00801,
    "opened_at": "2026-12-18T16:07:23Z",
    "note": null
   },
@@ -17657,10 +17661,10 @@
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 770.35,
-   "market_value": 4980.579413,
-   "unrealized_pl": -121.530586,
-   "unrealized_plpc": -0.02382,
+   "current_price": 773.88,
+   "market_value": 5003.402085,
+   "unrealized_pl": -98.707914,
+   "unrealized_plpc": -0.01935,
    "opened_at": "2026-12-18T14:37:21Z",
    "note": null
   },
@@ -17669,10 +17673,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 38.865,
-   "market_value": 5151.538061,
-   "unrealized_pl": 47.228065,
-   "unrealized_plpc": 0.00925,
+   "current_price": 38.83,
+   "market_value": 5146.898827,
+   "unrealized_pl": 42.588831,
+   "unrealized_plpc": 0.00834,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   }
