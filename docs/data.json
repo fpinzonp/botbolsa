@@ -10571,128 +10571,13 @@
   {
    "t": "2026-12-22T02:52:20Z",
    "v": 101973.74
+  },
+  {
+   "t": "2026-12-22T03:07:22Z",
+   "v": 101811.61
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-21T13:02:03Z",
-   "news_id": 148809365,
-   "headline": "Barclays Adjusts Price Target on Duke Energy to $126",
-   "url": "https://www.marketscreener.com/news/barclays-adjusts-price-target-on-duke-energy-to-126-from-124-ce7850d3d98ef327",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DUK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T13:01:58Z",
-   "news_id": 148809359,
-   "headline": "Arctos, a KKR Unit, Closes American Football Fund at $3.4 Billion",
-   "url": "https://www.finanzen.at/nachrichten/aktien/kkrs-arctos-closes-american-football-fund-at-$3-4-bln-1036849071",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KKR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T13:01:56Z",
-   "news_id": 148809353,
-   "headline": "Engitix and Takeda Achieve Early Discovery Milestone in IBD Collaboration",
-   "url": "https://www.globenewswire.com/news-release/2026/12/21/3424909/0/en/engitix-announces-achievement-of-early-discovery-milestone-in-collaboration-with-takeda-in-inflammatory-bowel-disease.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TAK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T13:01:56Z",
-   "news_id": 148809352,
-   "headline": "Aravolta Deploys Infrastructure Monitoring Platform at American Tower Data Centers",
-   "url": "https://www.prnewswire.com/news-releases/aravolta-enables-american-tower-to-achieve-full-data-center-visibility-in-just-three-days-302972368.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AMT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T13:01:55Z",
-   "news_id": 148809068,
-   "headline": "Blackstone Digital Infrastructure Trust Completes $5 Billion Data Center Joint Venture Acquisition",
-   "url": "https://www.nasdaq.com/articles/blackstone-digital-completes-acquisition-majority-interest-data-center-portfolio",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AMZN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T13:01:53Z",
-   "news_id": 148809347,
-   "headline": "Agnico Eagle Mines Limited Exercises Rights to Acquire Shares",
-   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425006/0/en/fury-announces-closing-of-c-6-6-million-equity-financings.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AEM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T13:01:52Z",
-   "news_id": 148809067,
-   "headline": "European Commission Approves Boston Scientific's Acquisition of Penumbra",
-   "url": "https://www.eureporter.co/page/5783/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BSX"
-   ],
-   "signals": [
-    {
-     "symbol": "BSX",
-     "action": "buy",
-     "confidence": 0.88,
-     "impact": "medium",
-     "rationale": "Aprobación regulatoria de la adquisición de Penumbra por Boston Scientific brinda una expansión de mercado y sinergías claras, lo que suele impulsar el precio en el corto plazo.",
-     "outcome": "Compra $5,104 · enviada"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-21T13:01:43Z",
-   "news_id": 148809063,
-   "headline": "Microsoft Announces Upcoming Security Exposure Management and Perception Tools",
-   "url": "https://www.varindia.com/news/microsoft-advances-post-quantum-cryptography-deadline-to-2027-amid-rising-ai-risks",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MSFT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T13:01:37Z",
-   "news_id": 148809061,
-   "headline": "AbbVie Enters into Exclusive Licensing Agreement with Raynovent",
-   "url": "https://www.prnewswire.com/news-releases/health-latest-news/pharmaceuticals-list/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ABBV"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T13:01:35Z",
-   "news_id": 148809060,
-   "headline": "Miami International Holdings to Join S&P SmallCap 600 Index",
-   "url": "https://www.prnewswire.com/news-releases/miax-selected-to-join-sp-smallcap-600-index-302972554.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SPGI"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-21T13:01:32Z",
    "news_id": 148809059,
@@ -13981,6 +13866,116 @@
     "HD"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-22T03:01:59Z",
+   "news_id": 149324734,
+   "headline": "Apollo Credit Fund Limits Investor Payouts",
+   "url": "https://www.marketscreener.com/news/apollo-credit-fund-caps-payouts-as-investors-seek-exit-ce7850d3dd81f622",
+   "source": "fiscal.ai",
+   "symbols": [
+    "APO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T03:01:54Z",
+   "news_id": 149324733,
+   "headline": "Morgan Stanley Adjusts Subaru Price Target",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-subaru-s-price-target-to-2-700-yen-ce7850d3dc8af22d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T03:01:52Z",
+   "news_id": 149324732,
+   "headline": "JPMorgan Chase and Bank of America Avoid Higher Capital Surcharges",
+   "url": "https://www.marketscreener.com/news/jpmorgan-chase-co-bank-of-america-avoid-higher-capital-surcharges-next-year-under-fed-cap-ce7850d3dd8eff2c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JPM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T03:01:48Z",
+   "news_id": 149324731,
+   "headline": "Analyst Maintains Bullish Rating on Cintas",
+   "url": "https://www.moomoo.com/ja/news/post/1008186450/truist-financial-maintains-cintas-ctasus-with-buy-rating-announces-target",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CTAS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T03:01:46Z",
+   "news_id": 149324730,
+   "headline": "BMO Announces Annual Reinvested Distributions for BMO ETFs",
+   "url": "https://www.newswire.ca/news-releases/bmo-annonce-des-distributions-annuelles-reinvesties-a-l-egard-des-fnb-bmo-et-de-la-serie-fnb-des-fonds-d-investissement-bmo-895325276.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BMO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T03:01:38Z",
+   "news_id": 149324728,
+   "headline": "Corning Incorporated Officer Files Form 4 Statement of Changes in Beneficial Ownership",
+   "url": "https://www.moomoo.com/ja/news/notice/1008213535/statement-of-changes-in-beneficial-ownership-of-securities-officer-verkleeren",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GLW"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T03:01:33Z",
+   "news_id": 149324727,
+   "headline": "Stericycle Workers in Rhode Island Vote to Unionize with Teamsters Local 251",
+   "url": "https://www.prnewswire.com/news-releases/workers-at-wm-owned-stericycle-join-teamsters-302973168.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "WM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T03:01:33Z",
+   "news_id": 149324726,
+   "headline": "WM Sets Date for Fourth Quarter and Full-Year 2026 Earnings Call",
+   "url": "https://finviz.com/news/435763/wm-sets-date-for-fourth-quarter-and-full-year-2026-earnings-call",
+   "source": "fiscal.ai",
+   "symbols": [
+    "WM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T03:01:27Z",
+   "news_id": 149324725,
+   "headline": "BlackRock Canada Announces Estimated Annual Reinvested Capital Gains Distributions for iShares ETFs",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3424925/0/en/blackrock-canada-announces-estimated-annual-reinvested-capital-gains-distributions-for-the-ishares-etfs.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BLK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T03:01:22Z",
+   "news_id": 149324724,
+   "headline": "Apple Releases Security Updates for watchOS, visionOS, and tvOS",
+   "url": "https://appleosophy.com/2026/12/21/apple-rolls-out-watchos-27-3-1-visionos-27-3-1-tvos-27-3-1-and-more-to-the-public/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AAPL"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -15286,16 +15281,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-20T01:07:19Z",
-   "fetched": 1,
-   "news": 1,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 729
-  },
   {
    "t": "2026-12-20T01:22:23Z",
    "fetched": 0,
@@ -17308,10 +17293,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-22T03:07:22Z",
+   "fetched": 11,
+   "news": 10,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 1453
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-22T02:52:20Z",
+ "updated_at": "2026-12-22T03:07:22Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -17324,10 +17319,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101973.74,
+  "equity": 101811.61,
   "cash": 51001.15,
   "last_equity": 97197.5749819142,
-  "buying_power": 318304.99
+  "buying_power": 318302.37
  },
  "pending": 2,
  "positions": [
@@ -17372,10 +17367,10 @@
    "crypto": false,
    "qty": 4477.45614035,
    "avg_entry_price": 1.14,
-   "current_price": 1.1591,
-   "market_value": 5189.819412,
-   "unrealized_pl": 85.519412,
-   "unrealized_plpc": 0.01675,
+   "current_price": 1.1231,
+   "market_value": 5028.630991,
+   "unrealized_pl": -75.669009,
+   "unrealized_plpc": -0.01482,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17432,10 +17427,10 @@
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 791.7,
-   "market_value": 5118.614553,
-   "unrealized_pl": 16.504554,
-   "unrealized_plpc": 0.00323,
+   "current_price": 791.76,
+   "market_value": 5119.002474,
+   "unrealized_pl": 16.892475,
+   "unrealized_plpc": 0.00331,
    "opened_at": "2026-12-18T14:37:21Z",
    "note": null
   },
@@ -17444,10 +17439,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 38.23,
-   "market_value": 5067.3691,
-   "unrealized_pl": -36.940896,
-   "unrealized_plpc": -0.00724,
+   "current_price": 38.22,
+   "market_value": 5066.043605,
+   "unrealized_pl": -38.266391,
+   "unrealized_plpc": -0.0075,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   }
