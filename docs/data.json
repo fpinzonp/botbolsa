@@ -10843,97 +10843,13 @@
   {
    "t": "2026-12-22T19:52:20Z",
    "v": 101780.78
+  },
+  {
+   "t": "2026-12-22T20:07:24Z",
+   "v": 101788.33
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-22T00:01:48Z",
-   "news_id": 149319242,
-   "headline": "Truist Securities Lowers Uber Technologies Price Target",
-   "url": "https://www.moomoo.com/hans/news/post/1008205576/uber-technologies-price-target-cut-to-94-00-share-from",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UBER"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T00:01:43Z",
-   "news_id": 149319239,
-   "headline": "NVIDIA Faces Ongoing Securities Litigation and Investigations Regarding Payment Terms",
-   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425622/32716/en/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-on-new-reporting-regarding-extended-payment-terms-amid-securities-class-action-and-regulatory-scrutiny.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NVDA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T00:01:33Z",
-   "news_id": 149319238,
-   "headline": "Meta Accelerates Transition to Post-Quantum Cryptography",
-   "url": "https://interestingengineering.com/ai-robotics/meta-post-quantum-cryptography-2027-deadline",
-   "source": "fiscal.ai",
-   "symbols": [
-    "META"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T01:02:05Z",
-   "news_id": 149320199,
-   "headline": "Deutsche Bank Adjusts EHang Holdings Price Target to $6",
-   "url": "https://www.marketscreener.com/news/deutsche-bank-cuts-price-target-on-ehang-holdings-to-6-from-9-keeps-buy-rating-ce7850d3d980f020",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T01:02:02Z",
-   "news_id": 149320197,
-   "headline": "Bitdeer Expands U.S. Power Portfolio with Texas Site Acquisition",
-   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425645/0/en/bitdeer-deepens-commitment-to-u-s-ai-infrastructure-expands-u-s-power-portfolio-by-approximately-0-6-gw-to-approximately-2-5-gw-with-texas-expansion.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BTDR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T01:02:02Z",
-   "news_id": 149320196,
-   "headline": "Cantor Fitzgerald Downgrades Bitdeer Technologies to Neutral",
-   "url": "https://www.marketscreener.com/news/bitdeer-technologies-shares-fall-after-cantor-fitzgerald-downgrade-ce7850d3da8ef021",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BTDR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T01:01:48Z",
-   "news_id": 149320162,
-   "headline": "Himax to Showcase AI and Display Innovations at CES 2027",
-   "url": "https://www.valuespectrum.com/corporate_news/1550388-himax-to-showcase-ultralow-power-always-on-wiseeye-ai-smart-glasses-innovations-and-automotive-display-leadership-at-ces-2027",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HIMX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T01:01:44Z",
-   "news_id": 149320161,
-   "headline": "Anthropic Joins Nasdaq 100 Index",
-   "url": "https://www.marketscreener.com/news/anthropic-slides-as-ai-lab-joins-nasdaq-100-tigress-evaluates-growth-against-expected-volatility-ce7850d3da8bf625",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ANT"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-22T01:01:33Z",
    "news_id": 149320154,
@@ -14181,6 +14097,103 @@
     "CAT"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-22T20:02:43Z",
+   "news_id": 149759292,
+   "headline": "Uber to Bring WeRide Autonomous Vehicles to London",
+   "url": "https://www.marketscreener.com/news/uber-to-bring-weride-autonomous-vehicles-to-london-ce7959dad989fe27",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UBER"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T20:02:41Z",
+   "news_id": 149759291,
+   "headline": "Raymond James Adjusts Price Target on Regeneron Pharmaceuticals",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/regeneron-pharmaceuticals-inc-raymond-james-empfehlung-weiterhin-neutral-ce7959dad981f12c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "REGN"
+   ],
+   "signals": [
+    {
+     "symbol": "REGN",
+     "action": "buy",
+     "confidence": 0.78,
+     "impact": "medium",
+     "rationale": "Raymond James eleva el objetivo de precio de Regeneron significativamente, lo que suele generar compra de corto plazo.",
+     "outcome": "Ignorada: máximo de 10 posiciones"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-22T20:02:36Z",
+   "news_id": 149759290,
+   "headline": "S&P Global Ratings Downgrades NVIDIA to 'AA-' with Negative Outlook",
+   "url": "https://www.marketscreener.com/news/nvidia-downgraded-to-aa-by-s-p-outlook-negative-ce7959dad98ffe23",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVDA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T20:02:34Z",
+   "news_id": 149759289,
+   "headline": "JPMorgan Chase & Co. Discloses Major Holding in Burberry Group PLC",
+   "url": "https://www.investegate.co.uk/announcement/rns/burberry-group--brby/holding-s-in-company/9939759",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JPM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T20:01:50Z",
+   "news_id": 149758264,
+   "headline": "U.S. Congress Passes Export Controls Modernization Act of 2026",
+   "url": "https://www.prnewswire.com/news-releases/chip-export-package-clears-congress-331-0-and-heads-to-the-white-house-302973723.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LRCX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T20:01:49Z",
+   "news_id": 149758263,
+   "headline": "Salesforce Security Chief Recognized in CI50 AI Defense Ranking",
+   "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/mate-securitys-ci50-names-the-50-cisos-leading-the-defense-agains-1563527",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CRM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T20:01:38Z",
+   "news_id": 149758262,
+   "headline": "Oracle Corporation Japan Reports First Half Fiscal Results",
+   "url": "https://www.nasdaq.com/articles/oracle-corporation-japan-h1-profit-rises",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ORCL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T20:01:36Z",
+   "news_id": 149758261,
+   "headline": "Microsoft Resolves Xbox Service Outage",
+   "url": "https://www.marketscreener.com/news/microsoft-resolves-xbox-outage-citing-server-issue-update-ce7959dad888f527",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MSFT"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -15486,16 +15499,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-20T18:07:23Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-20T18:22:23Z",
    "fetched": 0,
@@ -17508,10 +17511,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-22T20:07:24Z",
+   "fetched": 8,
+   "news": 8,
+   "signals": 1,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 1602
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-22T19:52:20Z",
+ "updated_at": "2026-12-22T20:07:24Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -17524,10 +17537,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101780.78,
+  "equity": 101788.33,
   "cash": 51000.37,
   "last_equity": 96950.31078454135,
-  "buying_power": 318018.29
+  "buying_power": 318036.9
  },
  "pending": 0,
  "positions": [
@@ -17548,10 +17561,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 45.68,
-   "market_value": 5149.17354,
-   "unrealized_pl": 44.863528,
-   "unrealized_plpc": 0.00879,
+   "current_price": 45.755,
+   "market_value": 5157.627743,
+   "unrealized_pl": 53.317731,
+   "unrealized_plpc": 0.01045,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17560,10 +17573,10 @@
    "crypto": false,
    "qty": 29.841040631,
    "avg_entry_price": 171.05,
-   "current_price": 168.79,
-   "market_value": 5036.869248,
-   "unrealized_pl": -67.440752,
-   "unrealized_plpc": -0.01321,
+   "current_price": 168.82,
+   "market_value": 5037.764479,
+   "unrealized_pl": -66.545521,
+   "unrealized_plpc": -0.01304,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17572,10 +17585,10 @@
    "crypto": false,
    "qty": 4477.45614035,
    "avg_entry_price": 1.14,
-   "current_price": 1.1388,
-   "market_value": 5098.927053,
-   "unrealized_pl": -5.372947,
-   "unrealized_plpc": -0.00105,
+   "current_price": 1.139,
+   "market_value": 5099.822544,
+   "unrealized_pl": -4.477456,
+   "unrealized_plpc": -0.00088,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17584,10 +17597,10 @@
    "crypto": false,
    "qty": 5.901714681,
    "avg_entry_price": 864.885932,
-   "current_price": 847.82,
-   "market_value": 5003.591741,
-   "unrealized_pl": -100.718261,
-   "unrealized_plpc": -0.01973,
+   "current_price": 848.34,
+   "market_value": 5006.660632,
+   "unrealized_pl": -97.64937,
+   "unrealized_plpc": -0.01913,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17596,10 +17609,10 @@
    "crypto": false,
    "qty": 28.765514134,
    "avg_entry_price": 177.58,
-   "current_price": 178.715,
-   "market_value": 5140.828858,
-   "unrealized_pl": 32.648858,
-   "unrealized_plpc": 0.00639,
+   "current_price": 178.585,
+   "market_value": 5137.089342,
+   "unrealized_pl": 28.909342,
+   "unrealized_plpc": 0.00566,
    "opened_at": "2026-12-18T16:07:23Z",
    "note": null
   },
@@ -17620,10 +17633,10 @@
    "crypto": false,
    "qty": 37.207386363,
    "avg_entry_price": 137.289407,
-   "current_price": 136.785,
-   "market_value": 5089.412344,
-   "unrealized_pl": -18.767666,
-   "unrealized_plpc": -0.00367,
+   "current_price": 136.7791,
+   "market_value": 5089.19282,
+   "unrealized_pl": -18.98719,
+   "unrealized_plpc": -0.00372,
    "opened_at": "2026-12-18T16:07:23Z",
    "note": null
   },
@@ -17632,10 +17645,10 @@
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 768.775,
-   "market_value": 4970.396493,
-   "unrealized_pl": -131.713506,
-   "unrealized_plpc": -0.02582,
+   "current_price": 769.11,
+   "market_value": 4972.562384,
+   "unrealized_pl": -129.547615,
+   "unrealized_plpc": -0.02539,
    "opened_at": "2026-12-18T14:37:21Z",
    "note": null
   },
@@ -17644,10 +17657,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 38.865,
-   "market_value": 5151.538061,
-   "unrealized_pl": 47.228065,
-   "unrealized_plpc": 0.00925,
+   "current_price": 38.835,
+   "market_value": 5147.561575,
+   "unrealized_pl": 43.251579,
+   "unrealized_plpc": 0.00847,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   }
