@@ -10675,64 +10675,13 @@
   {
    "t": "2026-12-22T09:22:24Z",
    "v": 101680.41
+  },
+  {
+   "t": "2026-12-22T09:37:25Z",
+   "v": 101603.32
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-21T14:03:50Z",
-   "news_id": 148830262,
-   "headline": "Enveric Biosciences to Participate in Sachs Associates' 10th Annual Neuroscience Innovation Forum",
-   "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ENVB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T14:03:47Z",
-   "news_id": 148830259,
-   "headline": "Flux Power Launches High-Frequency Charger to Expand Energy Ecosystem",
-   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425147/24114/en/flux-power-expands-its-energy-ecosystem-with-launch-of-high-frequency-chargers.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FLUX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T14:03:40Z",
-   "news_id": 148830251,
-   "headline": "RBC Initiates Coverage of Remix Therapeutics with Outperform Rating",
-   "url": "https://www.marketscreener.com/news/rbc-initiates-remix-therapeutics-at-outperform-speculative-risk-with-70-price-target-ce7850d3d98ef420",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RMTX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T14:03:40Z",
-   "news_id": 148830249,
-   "headline": "Northland Securities Downgrades Hyster-Yale to Market Perform",
-   "url": "https://www.marketscreener.com/news/northland-downgrades-hyster-yale-to-market-perform-from-outperform-price-target-is-20-ce7850d3d889f721",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T14:03:36Z",
-   "news_id": 148830243,
-   "headline": "Loop Industries Highlights US$146 Million Investment in India Following Canada-India Trade Agreement",
-   "url": "https://www.morningstar.com/news/accesswire/1555097msn/loop-industries-welcomes-canada-india-trade-milestone-highlights-us146-million-investment-in-gujarat",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LOOP"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-21T14:03:34Z",
    "news_id": 148830242,
@@ -14076,6 +14025,61 @@
     "KT"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-22T09:33:01Z",
+   "news_id": 149359601,
+   "headline": "Diageo Delays Sale of East African Breweries and UDV (Kenya) Stakes to Asahi",
+   "url": "https://www.marketscreener.com/news/diageo-s-stake-sales-in-east-african-breweries-udv-kenya-face-delay-ce7850d3de89f423",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DEO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T09:32:10Z",
+   "news_id": 149359353,
+   "headline": "AerCap Holdings Insider Sells Shares Worth $1.76 Million",
+   "url": "https://www.marketscreener.com/news/aercap-holdings-insider-sold-shares-worth-1-764-984-according-to-a-recent-sec-filing-ce7850d3de89f220",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AER"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T09:32:02Z",
+   "news_id": 149359350,
+   "headline": "GSK Receives EU Approval for Single-Dose Bexsero Meningitis B Booster",
+   "url": "https://www.marketscreener.com/news/gsk-receives-eu-approval-for-single-dose-bexsero-meningitis-b-booster-ce7850d3de8bf426",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GSK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T09:31:47Z",
+   "news_id": 149359107,
+   "headline": "Zhihu Inc. Reports Share Repurchases of 75,330 ADSs",
+   "url": "https://www.moomoo.com/ja/news/post/1008182952/zhihu-zhus-repurchased-75330-ads-over-two-days-bringing-the",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ZH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T09:31:44Z",
+   "news_id": 149359106,
+   "headline": "Alkermes Announces Board of Directors Changes",
+   "url": "https://www.businesswire.com/newsroom/industry/health/biotechnology",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ALKS"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -15381,16 +15385,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-20T07:37:25Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-20T07:52:23Z",
    "fetched": 0,
@@ -17403,10 +17397,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-22T09:37:25Z",
+   "fetched": 14,
+   "news": 5,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 2,
+   "tokens": 1116
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-22T09:22:24Z",
+ "updated_at": "2026-12-22T09:37:25Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -17419,10 +17423,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101680.41,
+  "equity": 101603.32,
   "cash": 51000.37,
   "last_equity": 96950.31078454135,
-  "buying_power": 317934.08
+  "buying_power": 317718.23
  },
  "pending": 2,
  "positions": [
@@ -17479,10 +17483,10 @@
    "crypto": false,
    "qty": 5.901714681,
    "avg_entry_price": 864.885932,
-   "current_price": 831.0,
-   "market_value": 4904.3249,
-   "unrealized_pl": -199.985102,
-   "unrealized_plpc": -0.03918,
+   "current_price": 824.5,
+   "market_value": 4865.963754,
+   "unrealized_pl": -238.346248,
+   "unrealized_plpc": -0.0467,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17527,10 +17531,10 @@
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 776.7,
-   "market_value": 5021.634361,
-   "unrealized_pl": -80.475638,
-   "unrealized_plpc": -0.01577,
+   "current_price": 772.35,
+   "market_value": 4993.510105,
+   "unrealized_pl": -108.599894,
+   "unrealized_plpc": -0.02129,
    "opened_at": "2026-12-18T14:37:21Z",
    "note": null
   },
@@ -17539,10 +17543,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 38.59,
-   "market_value": 5115.086936,
-   "unrealized_pl": 10.77694,
-   "unrealized_plpc": 0.00211,
+   "current_price": 38.51,
+   "market_value": 5104.482973,
+   "unrealized_pl": 0.172977,
+   "unrealized_plpc": 3e-05,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   }
