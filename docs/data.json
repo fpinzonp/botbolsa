@@ -10715,31 +10715,13 @@
   {
    "t": "2026-12-22T11:52:23Z",
    "v": 101663.96
+  },
+  {
+   "t": "2026-12-22T12:07:21Z",
+   "v": 101802.74
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-21T14:32:56Z",
-   "news_id": 148846325,
-   "headline": "D-Wave Quantum Announces Participation in Upcoming Investor and User Conferences",
-   "url": "https://www.businesswire.com/newsroom/industry/technology/semiconductor",
-   "source": "fiscal.ai",
-   "symbols": [
-    "QBTS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T14:32:56Z",
-   "news_id": 148846324,
-   "headline": "SL Green Realty Corp. Announces Fourth Quarter 2026 Earnings Release Date",
-   "url": "https://www.morningstar.com/news/globe-newswire/9899516/sl-green-realty-corp-to-release-fourth-quarter-2026-financial-results-after-market-close-on-january-27-2027",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SLG"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-21T14:32:52Z",
    "news_id": 148846322,
@@ -14107,6 +14089,28 @@
     "NVDA"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-22T12:02:02Z",
+   "news_id": 149399302,
+   "headline": "Nokia Defense Signs Procurement Deal With Finnish Border Guard",
+   "url": "https://www.marketscreener.com/news/nokia-defense-signs-procurement-deal-with-finnish-border-guard-for-connectivity-5g-services-ce7850d3de8bf127",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NOK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T12:01:59Z",
+   "news_id": 149399003,
+   "headline": "Arcos Dorados Announces Dividend of $0.07 Per Share",
+   "url": "https://www.moomoo.com/hant/news/post/1008228153/arcos-dorados-to-go-ex-dividend-on-december-23rd-2026",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ARCO"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -15412,16 +15416,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-20T10:07:34Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-20T10:22:19Z",
    "fetched": 0,
@@ -17434,10 +17428,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-22T12:07:21Z",
+   "fetched": 7,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 849
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-22T11:52:23Z",
+ "updated_at": "2026-12-22T12:07:21Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -17450,10 +17454,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101663.96,
+  "equity": 101802.74,
   "cash": 51000.37,
   "last_equity": 96950.31078454135,
-  "buying_power": 317676.14
+  "buying_power": 317813.99
  },
  "pending": 4,
  "positions": [
@@ -17498,10 +17502,10 @@
    "crypto": false,
    "qty": 4477.45614035,
    "avg_entry_price": 1.14,
-   "current_price": 1.14,
-   "market_value": 5104.3,
-   "unrealized_pl": 0.0,
-   "unrealized_plpc": 0.0,
+   "current_price": 1.16,
+   "market_value": 5193.849123,
+   "unrealized_pl": 89.549123,
+   "unrealized_plpc": 0.01754,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17546,10 +17550,10 @@
    "crypto": false,
    "qty": 37.207386363,
    "avg_entry_price": 137.289407,
-   "current_price": 137.8,
-   "market_value": 5127.177841,
-   "unrealized_pl": 18.997831,
-   "unrealized_plpc": 0.00372,
+   "current_price": 138.25,
+   "market_value": 5143.921165,
+   "unrealized_pl": 35.741155,
+   "unrealized_plpc": 0.007,
    "opened_at": "2026-12-18T16:07:23Z",
    "note": null
   },
@@ -17558,10 +17562,10 @@
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 767.05,
-   "market_value": 4959.24377,
-   "unrealized_pl": -142.866229,
-   "unrealized_plpc": -0.028,
+   "current_price": 769.0,
+   "market_value": 4971.851196,
+   "unrealized_pl": -130.258803,
+   "unrealized_plpc": -0.02553,
    "opened_at": "2026-12-18T14:37:21Z",
    "note": null
   },
@@ -17570,10 +17574,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 38.45,
-   "market_value": 5096.53,
-   "unrealized_pl": -7.779996,
-   "unrealized_plpc": -0.00152,
+   "current_price": 38.6,
+   "market_value": 5116.412432,
+   "unrealized_pl": 12.102436,
+   "unrealized_plpc": 0.00237,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   }
