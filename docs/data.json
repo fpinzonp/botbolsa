@@ -10651,31 +10651,13 @@
   {
    "t": "2026-12-22T07:52:23Z",
    "v": 101678.53
+  },
+  {
+   "t": "2026-12-22T08:07:25Z",
+   "v": 101751.39
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-21T14:06:00Z",
-   "news_id": 148831923,
-   "headline": "Tilray Brands' 10 Barrel Brewing Announces Marketing Collaboration with DECKED",
-   "url": "https://stockhouse.com/news/newswire/2026/12/21/tilray-s-10-barrel-brewing-and-decked-team-up-on-double-ipa-promotion",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TLRY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T14:04:19Z",
-   "news_id": 148830820,
-   "headline": "Faraday Future Founder Jia Yueting Announces Robotics Strategy and Personal Stock Purchase",
-   "url": "https://www.moomoo.com/hans/news/post/1008147469",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FFAI"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-21T14:04:05Z",
    "news_id": 148830804,
@@ -14052,6 +14034,28 @@
     "SMWB"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-22T08:02:21Z",
+   "news_id": 149340729,
+   "headline": "NRC Group ASA Executes Finance Documents for Call Option Exercise",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Fgrundaren-blir-vd-for-vuxen-group-igen-2026-12-22",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NRC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T08:02:00Z",
+   "news_id": 149340695,
+   "headline": "AMTD Digital's Subsidiary The Generation Essentials Group Announces Key Leadership Appointments",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261221hk24736/amtd-digitals-subsidiary-tge-announces-key-leadership-appointments-for-media-segment",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HKD"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -15357,16 +15361,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-20T06:07:20Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-20T06:22:18Z",
    "fetched": 0,
@@ -17379,10 +17373,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-22T08:07:25Z",
+   "fetched": 120,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 9,
+   "tokens": 812
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-22T07:52:23Z",
+ "updated_at": "2026-12-22T08:07:25Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -17395,10 +17399,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101678.53,
+  "equity": 101751.39,
   "cash": 51001.15,
   "last_equity": 97197.5749819142,
-  "buying_power": 317929.75
+  "buying_power": 318133.76
  },
  "pending": 2,
  "positions": [
@@ -17431,10 +17435,10 @@
    "crypto": false,
    "qty": 29.841040631,
    "avg_entry_price": 171.05,
-   "current_price": 170.7,
-   "market_value": 5093.865636,
-   "unrealized_pl": -10.444364,
-   "unrealized_plpc": -0.00205,
+   "current_price": 171.24,
+   "market_value": 5109.979798,
+   "unrealized_pl": 5.669798,
+   "unrealized_plpc": 0.00111,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17467,10 +17471,10 @@
    "crypto": false,
    "qty": 28.765514134,
    "avg_entry_price": 177.58,
-   "current_price": 177.5,
-   "market_value": 5105.878759,
-   "unrealized_pl": -2.301241,
-   "unrealized_plpc": -0.00045,
+   "current_price": 178.0,
+   "market_value": 5120.261516,
+   "unrealized_pl": 12.081516,
+   "unrealized_plpc": 0.00237,
    "opened_at": "2026-12-18T16:07:23Z",
    "note": null
   },
@@ -17491,10 +17495,10 @@
    "crypto": false,
    "qty": 37.207386363,
    "avg_entry_price": 137.289407,
-   "current_price": 136.97,
-   "market_value": 5096.29571,
-   "unrealized_pl": -11.8843,
-   "unrealized_plpc": -0.00233,
+   "current_price": 137.37,
+   "market_value": 5111.178665,
+   "unrealized_pl": 2.998655,
+   "unrealized_plpc": 0.00059,
    "opened_at": "2026-12-18T16:07:23Z",
    "note": null
   },
@@ -17503,10 +17507,10 @@
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 771.43,
-   "market_value": 4987.561987,
-   "unrealized_pl": -114.548012,
-   "unrealized_plpc": -0.02245,
+   "current_price": 769.12,
+   "market_value": 4972.627037,
+   "unrealized_pl": -129.482962,
+   "unrealized_plpc": -0.02538,
    "opened_at": "2026-12-18T14:37:21Z",
    "note": null
   },
@@ -17515,10 +17519,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 38.21,
-   "market_value": 5064.718109,
-   "unrealized_pl": -39.591887,
-   "unrealized_plpc": -0.00776,
+   "current_price": 38.53,
+   "market_value": 5107.133964,
+   "unrealized_pl": 2.823968,
+   "unrealized_plpc": 0.00055,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   }
