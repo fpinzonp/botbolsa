@@ -10659,31 +10659,13 @@
   {
    "t": "2026-12-22T08:22:23Z",
    "v": 101793.48
+  },
+  {
+   "t": "2026-12-22T08:37:21Z",
+   "v": 101786.91
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-21T14:04:05Z",
-   "news_id": 148830804,
-   "headline": "BMO Capital Initiates Coverage of Eikon Therapeutics with Outperform Rating",
-   "url": "https://www.marketscreener.com/news/bmo-capital-initiates-eikon-therapeutics-at-outperform-with-26-price-target-ce7850d3d98cf627",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EIKN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T14:03:54Z",
-   "news_id": 148830270,
-   "headline": "SilverCape Investments Proposes $1.50 Per Share Buyout of PetMed Express",
-   "url": "https://www.moomoo.com/hans/news/post/1008187223",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PETS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-21T14:03:52Z",
    "news_id": 148830265,
@@ -14060,6 +14042,28 @@
     "HKD"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-22T08:31:35Z",
+   "news_id": 149346119,
+   "headline": "Youku Unveils Trailer for Animated Series 'The Crow'",
+   "url": "https://www.prnewswire.com/news-releases/entertainment-media-latest-news/entertainment-list/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BABA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T08:31:31Z",
+   "news_id": 149346116,
+   "headline": "SAP Enters Exclusive Talks to Acquire AI-Native Planning Platform Pigment",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70446580-sap-will-plattform-fuer-unternehmensplanung-pigment-uebernehmen-015.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SAP"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -15365,16 +15369,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-20T06:37:22Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-20T06:52:21Z",
    "fetched": 0,
@@ -17387,10 +17381,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-22T08:37:21Z",
+   "fetched": 16,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 2,
+   "tokens": 810
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-22T08:22:23Z",
+ "updated_at": "2026-12-22T08:37:21Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -17403,10 +17407,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101793.48,
+  "equity": 101786.91,
   "cash": 51000.37,
   "last_equity": 96950.31078454135,
-  "buying_power": 318250.66
+  "buying_power": 318232.26
  },
  "pending": 2,
  "positions": [
@@ -17499,10 +17503,10 @@
    "crypto": false,
    "qty": 37.207386363,
    "avg_entry_price": 137.289407,
-   "current_price": 137.5,
-   "market_value": 5116.015625,
-   "unrealized_pl": 7.835615,
-   "unrealized_plpc": 0.00153,
+   "current_price": 137.52,
+   "market_value": 5116.759773,
+   "unrealized_pl": 8.579763,
+   "unrealized_plpc": 0.00168,
    "opened_at": "2026-12-18T16:07:23Z",
    "note": null
   },
@@ -17511,10 +17515,10 @@
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 771.7215,
-   "market_value": 4989.446635,
-   "unrealized_pl": -112.663364,
-   "unrealized_plpc": -0.02208,
+   "current_price": 771.0,
+   "market_value": 4984.781888,
+   "unrealized_pl": -117.328111,
+   "unrealized_plpc": -0.023,
    "opened_at": "2026-12-18T14:37:21Z",
    "note": null
   },
@@ -17523,10 +17527,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 38.69,
-   "market_value": 5128.341891,
-   "unrealized_pl": 24.031895,
-   "unrealized_plpc": 0.00471,
+   "current_price": 38.67,
+   "market_value": 5125.6909,
+   "unrealized_pl": 21.380904,
+   "unrealized_plpc": 0.00419,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   }
