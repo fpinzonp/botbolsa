@@ -1,21 +1,6 @@
 {
- "news_cursor": "2026-12-21T23:02:55Z",
+ "news_cursor": "2026-12-22T00:02:27Z",
  "seen_ids": [
-  147918848,
-  147918847,
-  147918846,
-  147918845,
-  147917580,
-  147918843,
-  147917579,
-  147917578,
-  147958246,
-  147956964,
-  147956963,
-  147956962,
-  147956961,
-  147956960,
-  147956959,
   147956958,
   147956957,
   147955683,
@@ -2000,7 +1985,22 @@
   149255910,
   149255909,
   149255908,
-  149255907
+  149255907,
+  149319262,
+  149319261,
+  149319260,
+  149319259,
+  149319258,
+  149319247,
+  149319246,
+  149319245,
+  149319244,
+  149319243,
+  149319242,
+  149319241,
+  149319240,
+  149319239,
+  149319238
  ],
  "opened_at": {
   "IRDM": "2026-12-16T14:37:17Z",
@@ -2014,7 +2014,72 @@
   "NVO": "2026-12-21T14:37:19Z",
   "BLCO": "2026-12-21T14:37:19Z"
  },
- "pending": [],
+ "pending": [
+  {
+   "news_id": 149319262,
+   "symbol": "RTX",
+   "action": "buy",
+   "confidence": 0.85,
+   "impact": "medium",
+   "rationale": "Modificación de contrato del ejército por $692.4 M es un catalizador material que probablemente impulse el precio a corto plazo.",
+   "asset": {
+    "id": "4d8f7f83-d998-4839-9134-38473cd13123",
+    "class": "us_equity",
+    "exchange": "NYSE",
+    "symbol": "RTX",
+    "name": "RTX Corporation",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-22T00:07:34Z",
+   "ref_price": 205.51
+  },
+  {
+   "news_id": 149319246,
+   "symbol": "LMT",
+   "action": "buy",
+   "confidence": 0.8,
+   "impact": "medium",
+   "rationale": "Aprobación de venta de helicópteros Black Hawk a Canadá por $1.8 B representa un impulso comercial significativo para Lockheed Martin.",
+   "asset": {
+    "id": "6ae1929e-adcd-4de1-9647-25763c8a4548",
+    "class": "us_equity",
+    "exchange": "NYSE",
+    "symbol": "LMT",
+    "name": "Lockheed Martin Corp.",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-22T00:07:34Z",
+   "ref_price": 610.15
+  }
+ ],
  "inactive": {
   "IRDM": {
    "t": "2026-12-21T17:07:22Z",

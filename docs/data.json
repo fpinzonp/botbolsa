@@ -10523,128 +10523,13 @@
   {
    "t": "2026-12-21T23:52:23Z",
    "v": 101875.2
+  },
+  {
+   "t": "2026-12-22T00:07:34Z",
+   "v": 101869.0
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-21T12:32:29Z",
-   "news_id": 148801403,
-   "headline": "Jefferies Adjusts Price Target on Fifth Third Bancorp to $55 From $65",
-   "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-fifth-third-bancorp-to-55-from-65-ce7850d3d98fff25",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FITB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T12:32:29Z",
-   "news_id": 148801402,
-   "headline": "Mizuho Securities Adjusts Price Target on Coinbase Global",
-   "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-coinbase-global-to-110-from-145-ce7850d3d98ff02d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "COIN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T12:32:29Z",
-   "news_id": 148801401,
-   "headline": "Wells Fargo Adjusts Price Target on LyondellBasell Industries to $65 From $70",
-   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-lyondellbasell-industries-to-65-from-70-ce7850d3d98cf621",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LYB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T13:04:06Z",
-   "news_id": 148810077,
-   "headline": "Chardan Capital Initiates Coverage on argenx with Buy Rating",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/argenx-se-chardan-research-gibt-eine-kauf-bewertung-ab-ce7850d3d981f220",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ARGX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T13:04:06Z",
-   "news_id": 148810076,
-   "headline": "RBC Initiates argenx at Buy With $1,285 Price Target",
-   "url": "https://www.marketscreener.com/news/rbc-initiates-argenx-at-buy-with-1-285-price-target-ce7850d3d981f723",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ARGX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T13:03:53Z",
-   "news_id": 148809740,
-   "headline": "Mizuho Adjusts Price Target on Public Storage to $340 From $319",
-   "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-public-storage-to-340-from-319-ce7850d3d98ff727",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PSA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T13:03:27Z",
-   "news_id": 148809739,
-   "headline": "NVIDIA Tightens Partner Vetting Following Reports of Indirect Sales to China",
-   "url": "https://finimize.com/content/wsj-says-nvidias-southeast-asia-sales-raised-china-questions",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NVDA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T13:03:07Z",
-   "news_id": 148809738,
-   "headline": "Capital One Nears Deal to Acquire Cars.com",
-   "url": "https://www.marketscreener.com/news/capital-one-near-deal-to-acquire-cars-com-for-993-million-ce7850d3d88af723",
-   "source": "fiscal.ai",
-   "symbols": [
-    "COF"
-   ],
-   "signals": [
-    {
-     "symbol": "COF",
-     "action": "buy",
-     "confidence": 0.86,
-     "impact": "medium",
-     "rationale": "Capital One está cerca de cerrar la compra de Cars.com, una operación que aumentará su presencia en el sector de comercio digital y puede generar un impulso bursátil inmediato.",
-     "outcome": "Compra $5,104 · enviada"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-21T13:02:40Z",
-   "news_id": 148809402,
-   "headline": "Cantor Fitzgerald Downgrades Nebius to Neutral From Overweight",
-   "url": "https://www.marketscreener.com/news/cantor-fitzgerald-downgrades-nebius-to-neutral-from-overweight-ce7850d3d98ef721",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NBIS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T13:02:38Z",
-   "news_id": 148809401,
-   "headline": "Mizuho Adjusts Price Target on Robinhood Markets to $110 From $130",
-   "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-robinhood-markets-to-110-from-130-ce7850d3d98ff72d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HOOD"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-21T13:02:33Z",
    "news_id": 148809399,
@@ -13915,6 +13800,143 @@
     "PARR"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-22T00:02:27Z",
+   "news_id": 149319262,
+   "headline": "RTX Awarded $692.4 Million Army Contract Modification",
+   "url": "https://www.marketscreener.com/news/rtx-awarded-692-4-million-army-contract-modification-ce7850d3dd8cfe26",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RTX"
+   ],
+   "signals": [
+    {
+     "symbol": "RTX",
+     "action": "buy",
+     "confidence": 0.85,
+     "impact": "medium",
+     "rationale": "Modificación de contrato del ejército por $692.4 M es un catalizador material que probablemente impulse el precio a corto plazo.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-22T00:02:21Z",
+   "news_id": 149319261,
+   "headline": "Vista Energy Secures Tax Incentives for Vaca Muerta Project",
+   "url": "https://www.mining.com/press-release?id=6b296eb2c4f24d42d5e7c9e8",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VIST"
+   ],
+   "signals": [
+    {
+     "symbol": "VIST",
+     "action": "buy",
+     "confidence": 0.7,
+     "impact": "low",
+     "rationale": "Incentivos fiscales para el proyecto Vaca Muerta mejoran la rentabilidad del proyecto, pero el efecto en el precio será moderado.",
+     "outcome": "Ignorada: confianza 70% < 75%"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-22T00:02:03Z",
+   "news_id": 149319259,
+   "headline": "Grupo Aeroportuario del Sureste, S.A.B. de C.V. Declares Dividend",
+   "url": "https://www.moomoo.com/hans/news/post/1008139582/grupo-aeroportuario-del-sureste-sab-de-cv-to-go-ex",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ASR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T00:01:57Z",
+   "news_id": 149319247,
+   "headline": "Vesta Announces Change in the Payment Date of its Fourth Quarter 2026 Dividend Installment",
+   "url": "https://www.businesswire.com/newsroom/industry/construction-property/commercial-real-estate",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VTMX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T00:01:56Z",
+   "news_id": 149319246,
+   "headline": "U.S. Approves Potential $1.8 Billion Black Hawk Helicopter Sale to Canada",
+   "url": "https://unpublished.ca/news-feed-item/2026-12-21/us-approves-black-hawk-helicopter-sale-to-canada-in-18b-package",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LMT"
+   ],
+   "signals": [
+    {
+     "symbol": "LMT",
+     "action": "buy",
+     "confidence": 0.8,
+     "impact": "medium",
+     "rationale": "Aprobación de venta de helicópteros Black Hawk a Canadá por $1.8 B representa un impulso comercial significativo para Lockheed Martin.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-22T00:01:51Z",
+   "news_id": 149319245,
+   "headline": "Morgan Stanley Recommends Buying Meta Platforms Bonds",
+   "url": "https://www.moomoo.com/hans/news/post/1008206929/buy-meta-s-bonds-while-the-ai-spending-is-hot",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T00:01:49Z",
+   "news_id": 149319243,
+   "headline": "CrowdStrike CEO George Kurtz Files to Sell 74,700 Shares",
+   "url": "https://www.moomoo.com/hans/news/flash/1008220847/form-144-crowdstrike-crwdus-insider-proposes-to-sell-19-07",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CRWD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T00:01:48Z",
+   "news_id": 149319242,
+   "headline": "Truist Securities Lowers Uber Technologies Price Target",
+   "url": "https://www.moomoo.com/hans/news/post/1008205576/uber-technologies-price-target-cut-to-94-00-share-from",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UBER"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T00:01:43Z",
+   "news_id": 149319239,
+   "headline": "NVIDIA Faces Ongoing Securities Litigation and Investigations Regarding Payment Terms",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425622/32716/en/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-on-new-reporting-regarding-extended-payment-terms-amid-securities-class-action-and-regulatory-scrutiny.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVDA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T00:01:33Z",
+   "news_id": 149319238,
+   "headline": "Meta Accelerates Transition to Post-Quantum Cryptography",
+   "url": "https://interestingengineering.com/ai-robotics/meta-post-quantum-cryptography-2027-deadline",
+   "source": "fiscal.ai",
+   "symbols": [
+    "META"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -15220,16 +15242,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-19T22:07:24Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-19T22:22:22Z",
    "fetched": 0,
@@ -17242,10 +17254,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-22T00:07:34Z",
+   "fetched": 15,
+   "news": 10,
+   "signals": 3,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 3,
+   "tokens": 2005
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-21T23:52:23Z",
+ "updated_at": "2026-12-22T00:07:34Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -17258,12 +17280,12 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101875.2,
+  "equity": 101869.0,
   "cash": 51001.15,
   "last_equity": 97197.5749819142,
-  "buying_power": 318268.53
+  "buying_power": 318251.17
  },
- "pending": 0,
+ "pending": 2,
  "positions": [
   {
    "symbol": "BLCO",
@@ -17354,10 +17376,10 @@
    "crypto": false,
    "qty": 37.207386363,
    "avg_entry_price": 137.289407,
-   "current_price": 136.7,
-   "market_value": 5086.249716,
-   "unrealized_pl": -21.930294,
-   "unrealized_plpc": -0.00429,
+   "current_price": 136.6754,
+   "market_value": 5085.334414,
+   "unrealized_pl": -22.845596,
+   "unrealized_plpc": -0.00447,
    "opened_at": "2026-12-18T16:07:23Z",
    "note": null
   },
@@ -17366,10 +17388,10 @@
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 796.8,
-   "market_value": 5151.587819,
-   "unrealized_pl": 49.47782,
-   "unrealized_plpc": 0.0097,
+   "current_price": 796.12,
+   "market_value": 5147.191383,
+   "unrealized_pl": 45.081384,
+   "unrealized_plpc": 0.00884,
    "opened_at": "2026-12-18T14:37:21Z",
    "note": null
   },
@@ -17378,10 +17400,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 38.18,
-   "market_value": 5060.741623,
-   "unrealized_pl": -43.568373,
-   "unrealized_plpc": -0.00854,
+   "current_price": 38.1733,
+   "market_value": 5059.853541,
+   "unrealized_pl": -44.456455,
+   "unrealized_plpc": -0.00871,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   }
