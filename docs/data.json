@@ -10763,42 +10763,13 @@
   {
    "t": "2026-12-22T14:52:23Z",
    "v": 101790.79
+  },
+  {
+   "t": "2026-12-22T15:07:25Z",
+   "v": 101745.18
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-21T21:31:42Z",
-   "news_id": 149172145,
-   "headline": "UnitedHealth Group Announces Earnings Release Date for Fourth Quarter and Full Year 2026",
-   "url": "https://www.businesswire.com/newsroom/industry/professional-services/insurance",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UNH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T22:01:45Z",
-   "news_id": 149199305,
-   "headline": "Tamboran Resources Appoints Dale Kokoski as Chief Operating Officer",
-   "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TBN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T22:01:32Z",
-   "news_id": 149199304,
-   "headline": "HSBC Holdings plc Announces Share Buy-Back Transactions",
-   "url": "https://www.investegate.co.uk/announcement/rns/hsbc-holdings--hsba/transaction-in-own-shares/9937442",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HSBC"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-21T22:32:35Z",
    "news_id": 149227567,
@@ -14128,6 +14099,39 @@
     "FBIN"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-22T15:02:20Z",
+   "news_id": 149488956,
+   "headline": "Volaris Announces Resolution Issued by the Mexican National Antitrust Commission",
+   "url": "https://www.globenewswire.com/news/consumer-products-services",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VLRS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T15:01:50Z",
+   "news_id": 149488188,
+   "headline": "DA Davidson Adjusts Accenture Price Target",
+   "url": "https://www.marketscreener.com/news/da-davidson-adjusts-accenture-price-target-to-265-from-252-maintains-buy-rating-ce7850d3d081f222",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ACN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T15:01:22Z",
+   "news_id": 149488187,
+   "headline": "Shell Reports Daily Share Repurchases",
+   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425809/0/en/transaction-in-own-shares.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHEL"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -15433,16 +15437,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-20T13:07:22Z",
-   "fetched": 4,
-   "news": 2,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 814
-  },
   {
    "t": "2026-12-20T13:22:27Z",
    "fetched": 0,
@@ -17455,10 +17449,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-22T15:07:25Z",
+   "fetched": 3,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 898
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-22T14:52:23Z",
+ "updated_at": "2026-12-22T15:07:25Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -17471,10 +17475,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101790.79,
+  "equity": 101745.18,
   "cash": 51000.37,
   "last_equity": 96950.31078454135,
-  "buying_power": 318031.27
+  "buying_power": 317903.55
  },
  "pending": 0,
  "positions": [
@@ -17483,10 +17487,10 @@
    "crypto": false,
    "qty": 264.883757135,
    "avg_entry_price": 19.27,
-   "current_price": 19.55,
-   "market_value": 5178.477452,
-   "unrealized_pl": 74.167452,
-   "unrealized_plpc": 0.01453,
+   "current_price": 19.5,
+   "market_value": 5165.233264,
+   "unrealized_pl": 60.923264,
+   "unrealized_plpc": 0.01194,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17495,10 +17499,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 45.9,
-   "market_value": 5173.972536,
-   "unrealized_pl": 69.662524,
-   "unrealized_plpc": 0.01365,
+   "current_price": 46.02,
+   "market_value": 5187.499262,
+   "unrealized_pl": 83.18925,
+   "unrealized_plpc": 0.0163,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17507,10 +17511,10 @@
    "crypto": false,
    "qty": 29.841040631,
    "avg_entry_price": 171.05,
-   "current_price": 169.21,
-   "market_value": 5049.402485,
-   "unrealized_pl": -54.907515,
-   "unrealized_plpc": -0.01076,
+   "current_price": 168.94,
+   "market_value": 5041.345404,
+   "unrealized_pl": -62.964596,
+   "unrealized_plpc": -0.01234,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17531,10 +17535,10 @@
    "crypto": false,
    "qty": 5.901714681,
    "avg_entry_price": 864.885932,
-   "current_price": 840.05,
-   "market_value": 4957.735418,
-   "unrealized_pl": -146.574584,
-   "unrealized_plpc": -0.02872,
+   "current_price": 837.73,
+   "market_value": 4944.04344,
+   "unrealized_pl": -160.266562,
+   "unrealized_plpc": -0.0314,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17543,10 +17547,10 @@
    "crypto": false,
    "qty": 28.765514134,
    "avg_entry_price": 177.58,
-   "current_price": 179.06,
-   "market_value": 5150.752961,
-   "unrealized_pl": 42.572961,
-   "unrealized_plpc": 0.00833,
+   "current_price": 178.97,
+   "market_value": 5148.164065,
+   "unrealized_pl": 39.984065,
+   "unrealized_plpc": 0.00783,
    "opened_at": "2026-12-18T16:07:23Z",
    "note": null
   },
@@ -17567,10 +17571,10 @@
    "crypto": false,
    "qty": 37.207386363,
    "avg_entry_price": 137.289407,
-   "current_price": 138.2,
-   "market_value": 5142.060795,
-   "unrealized_pl": 33.880785,
-   "unrealized_plpc": 0.00663,
+   "current_price": 137.3994,
+   "market_value": 5112.272562,
+   "unrealized_pl": 4.092552,
+   "unrealized_plpc": 0.0008,
    "opened_at": "2026-12-18T16:07:23Z",
    "note": null
   },
@@ -17579,10 +17583,10 @@
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 763.08,
-   "market_value": 4933.576346,
-   "unrealized_pl": -168.533653,
-   "unrealized_plpc": -0.03303,
+   "current_price": 763.3258,
+   "market_value": 4935.165528,
+   "unrealized_pl": -166.944471,
+   "unrealized_plpc": -0.03272,
    "opened_at": "2026-12-18T14:37:21Z",
    "note": null
   },
@@ -17591,10 +17595,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 38.77,
-   "market_value": 5138.945854,
-   "unrealized_pl": 34.635858,
-   "unrealized_plpc": 0.00679,
+   "current_price": 38.8201,
+   "market_value": 5145.586587,
+   "unrealized_pl": 41.276591,
+   "unrealized_plpc": 0.00809,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   }
