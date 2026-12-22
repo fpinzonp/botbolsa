@@ -1,14 +1,6 @@
 {
- "news_cursor": "2026-12-22T10:02:14Z",
+ "news_cursor": "2026-12-22T11:03:17Z",
  "seen_ids": [
-  148183093,
-  148183092,
-  148183091,
-  148183090,
-  148183089,
-  148183088,
-  148183087,
-  148183086,
   148183085,
   148183084,
   148183083,
@@ -2000,7 +1992,15 @@
   149366493,
   149366492,
   149366491,
-  149366490
+  149366490,
+  149382696,
+  149382427,
+  149382426,
+  149382425,
+  149382424,
+  149382423,
+  149382422,
+  149382421
  ],
  "opened_at": {
   "IRDM": "2026-12-16T14:37:17Z",
@@ -2078,6 +2078,38 @@
    },
    "t": "2026-12-22T00:07:34Z",
    "ref_price": 610.15
+  },
+  {
+   "news_id": 149382423,
+   "symbol": "AZN",
+   "action": "buy",
+   "confidence": 0.85,
+   "impact": "medium",
+   "rationale": "Resultados positivos de fase III de Saphnelo pueden impulsar el precio de AZN en el corto plazo.",
+   "asset": {
+    "id": "7b60bc3b-8715-4e23-a5df-19642434f7a7",
+    "class": "us_equity",
+    "exchange": "NYSE",
+    "symbol": "AZN",
+    "name": "AstraZeneca PLC",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-22T11:07:22Z",
+   "ref_price": 173.87
   }
  ],
  "inactive": {

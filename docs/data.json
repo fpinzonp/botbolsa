@@ -10699,64 +10699,13 @@
   {
    "t": "2026-12-22T10:52:26Z",
    "v": 101680.79
+  },
+  {
+   "t": "2026-12-22T11:07:22Z",
+   "v": 101688.06
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-21T14:02:50Z",
-   "news_id": 148829749,
-   "headline": "MaxCyte Completes Acquisition of Akron Bio",
-   "url": "https://www.streetinsider.com/Globe+Newswire//27499334.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MXCT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T14:02:49Z",
-   "news_id": 148829748,
-   "headline": "BofA Securities Adjusts Price Target on Petco Health & Wellness to $1.60",
-   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-petco-health-wellness-to-1-60-from-2-maintains-underper-ce7850d3d88ef12c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WOOF"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T14:02:43Z",
-   "news_id": 148829742,
-   "headline": "PubMatic Insider Executes Stock Sale",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/pubmatic-insider-verkaufte-aktien-im-wert-von-1-162-385-usd-wie-aus-sec-meldung-hervorgeht-ce7850d2d08bf725",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PUBM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T14:02:43Z",
-   "news_id": 148829741,
-   "headline": "Journey Medical Corporation Secures $65 Million Senior Secured Credit Facility",
-   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425101/0/en/journey-medical-corporation-secures-up-to-65-million-senior-secured-credit-facility-from-oaktree.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DERM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-21T14:02:43Z",
-   "news_id": 148829740,
-   "headline": "Cerence AI Adds Technology Industry Leader Christine Boles to its Board of Directors",
-   "url": "https://www.streetinsider.com/Globe+Newswire//27499334.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CRNC"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-21T14:02:42Z",
    "news_id": 148829738,
@@ -14100,6 +14049,70 @@
     "TTE"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-22T11:03:17Z",
+   "news_id": 149382696,
+   "headline": "European Commission Approves Joint Control of Cellcentric by Toyota, Volvo, and Daimler Truck",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/eu-genehmigt-beteiligung-von-toyota-an-cellcentric-venture-von-volvo-group-und-daimler-truck-ce7850d3de8ff225",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T11:02:28Z",
+   "news_id": 149382427,
+   "headline": "Sony Group Withdraws Acquisition Proposal for Tamron",
+   "url": "https://www.marketscreener.com/news/sony-group-withdraws-acquisition-proposal-for-tamron-ce7850d3de88f421",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SONY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T11:02:25Z",
+   "news_id": 149382426,
+   "headline": "Alibaba-Backed Moonshot AI Launches Kimi K3.2 Flash Model",
+   "url": "https://www.marketscreener.com/news/alibaba-backed-moonshot-launches-kimi-k3-2-flash-ai-model-ce7850d3de8ff023",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BABA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T11:02:10Z",
+   "news_id": 149382425,
+   "headline": "Bernstein Adjusts Price Target on Linde to $585 From $569",
+   "url": "https://www.marketscreener.com/news/bernstein-adjusts-price-target-on-linde-to-585-from-569-ce7850d3de8ef122",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LIN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-22T11:02:07Z",
+   "news_id": 149382423,
+   "headline": "AstraZeneca Announces Positive Phase III Results for Saphnelo and Discontinuation of Volrustomig Program",
+   "url": "https://www.marketscreener.com/news/astrazeneca-s-cutaneous-lupus-erythematosus-trial-meets-endpoints-potential-cancer-program-disconti-ce7850d3de8af623",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AZN"
+   ],
+   "signals": [
+    {
+     "symbol": "AZN",
+     "action": "buy",
+     "confidence": 0.85,
+     "impact": "medium",
+     "rationale": "Resultados positivos de fase III de Saphnelo pueden impulsar el precio de AZN en el corto plazo.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
   }
  ],
  "trades": [
@@ -15405,16 +15418,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-20T09:07:30Z",
-   "fetched": 3,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 1,
-   "tokens": 0
-  },
   {
    "t": "2026-12-20T09:22:19Z",
    "fetched": 0,
@@ -17427,10 +17430,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-22T11:07:22Z",
+   "fetched": 8,
+   "news": 5,
+   "signals": 1,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 1310
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-22T10:52:26Z",
+ "updated_at": "2026-12-22T11:07:22Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -17443,12 +17456,12 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101680.79,
+  "equity": 101688.06,
   "cash": 51000.37,
   "last_equity": 96950.31078454135,
-  "buying_power": 317723.25
+  "buying_power": 317743.62
  },
- "pending": 2,
+ "pending": 3,
  "positions": [
   {
    "symbol": "BLCO",
@@ -17551,10 +17564,10 @@
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 767.89,
-   "market_value": 4964.674661,
-   "unrealized_pl": -137.435338,
-   "unrealized_plpc": -0.02694,
+   "current_price": 769.22,
+   "market_value": 4973.273572,
+   "unrealized_pl": -128.836427,
+   "unrealized_plpc": -0.02525,
    "opened_at": "2026-12-18T14:37:21Z",
    "note": null
   },
@@ -17563,10 +17576,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 38.64,
-   "market_value": 5121.714414,
-   "unrealized_pl": 17.404418,
-   "unrealized_plpc": 0.00341,
+   "current_price": 38.63,
+   "market_value": 5120.388918,
+   "unrealized_pl": 16.078922,
+   "unrealized_plpc": 0.00315,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   }
