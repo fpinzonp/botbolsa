@@ -11155,20 +11155,13 @@
   {
    "t": "2026-12-23T15:22:26Z",
    "v": 101889.26
+  },
+  {
+   "t": "2026-12-23T15:37:21Z",
+   "v": 101999.1
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-22T22:32:09Z",
-   "news_id": 149915594,
-   "headline": "First Community Corporation Announces 2027 Earnings Release Schedule",
-   "url": "https://www.prnewswire.com/news-releases/first-community-corporation-announces-2027-earnings-release-schedule-302973086.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FCCO"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-22T22:32:09Z",
    "news_id": 149915593,
@@ -14556,6 +14549,17 @@
      "outcome": "Ignorada: máximo de 10 posiciones"
     }
    ]
+  },
+  {
+   "t": "2026-12-23T15:32:06Z",
+   "news_id": 150273188,
+   "headline": "Citigroup Adjusts Fiverr International Price Target",
+   "url": "https://www.moomoo.com/ja/news/post/1008407115/citi-maintains-fiverr-international-fvrrus-with-hold-rating-cuts-target",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FVRR"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -15881,16 +15885,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-21T13:37:39Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-21T13:52:23Z",
    "fetched": 0,
@@ -17905,10 +17899,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-23T15:37:21Z",
+   "fetched": 3,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 761
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-23T15:22:26Z",
+ "updated_at": "2026-12-23T15:37:21Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -17921,10 +17925,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101889.26,
+  "equity": 101999.1,
   "cash": 50845.84,
   "last_equity": 96865.4857462222,
-  "buying_power": 318115.27
+  "buying_power": 318366.41
  },
  "pending": 0,
  "positions": [
@@ -17933,10 +17937,10 @@
    "crypto": false,
    "qty": 31.654924336,
    "avg_entry_price": 161.24,
-   "current_price": 160.19,
-   "market_value": 5070.802329,
-   "unrealized_pl": -33.237671,
-   "unrealized_plpc": -0.00651,
+   "current_price": 160.95,
+   "market_value": 5094.860072,
+   "unrealized_pl": -9.179928,
+   "unrealized_plpc": -0.0018,
    "opened_at": "2026-12-23T14:37:23Z",
    "note": null
   },
@@ -17945,10 +17949,10 @@
    "crypto": false,
    "qty": 264.883757135,
    "avg_entry_price": 19.27,
-   "current_price": 19.59,
-   "market_value": 5189.072802,
-   "unrealized_pl": 84.762802,
-   "unrealized_plpc": 0.01661,
+   "current_price": 19.64,
+   "market_value": 5202.31699,
+   "unrealized_pl": 98.00699,
+   "unrealized_plpc": 0.0192,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17957,10 +17961,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 46.095,
-   "market_value": 5195.953466,
-   "unrealized_pl": 91.643454,
-   "unrealized_plpc": 0.01795,
+   "current_price": 46.175,
+   "market_value": 5204.971283,
+   "unrealized_pl": 100.661271,
+   "unrealized_plpc": 0.01972,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17969,10 +17973,10 @@
    "crypto": false,
    "qty": 29.841040631,
    "avg_entry_price": 171.05,
-   "current_price": 169.505,
-   "market_value": 5058.205592,
-   "unrealized_pl": -46.104408,
-   "unrealized_plpc": -0.00903,
+   "current_price": 169.49,
+   "market_value": 5057.757977,
+   "unrealized_pl": -46.552023,
+   "unrealized_plpc": -0.00912,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17981,10 +17985,10 @@
    "crypto": false,
    "qty": 4477.45614035,
    "avg_entry_price": 1.14,
-   "current_price": 1.1405,
-   "market_value": 5106.538728,
-   "unrealized_pl": 2.238728,
-   "unrealized_plpc": 0.00044,
+   "current_price": 1.145,
+   "market_value": 5126.687281,
+   "unrealized_pl": 22.387281,
+   "unrealized_plpc": 0.00439,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17993,10 +17997,10 @@
    "crypto": false,
    "qty": 5.901714681,
    "avg_entry_price": 864.885932,
-   "current_price": 843.6,
-   "market_value": 4978.686505,
-   "unrealized_pl": -125.623497,
-   "unrealized_plpc": -0.02461,
+   "current_price": 846.4,
+   "market_value": 4995.211306,
+   "unrealized_pl": -109.098696,
+   "unrealized_plpc": -0.02137,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18005,10 +18009,10 @@
    "crypto": false,
    "qty": 28.765514134,
    "avg_entry_price": 177.58,
-   "current_price": 179.96,
-   "market_value": 5176.641924,
-   "unrealized_pl": 68.461924,
-   "unrealized_plpc": 0.0134,
+   "current_price": 180.16,
+   "market_value": 5182.395026,
+   "unrealized_pl": 74.215026,
+   "unrealized_plpc": 0.01453,
    "opened_at": "2026-12-18T16:07:23Z",
    "note": null
   },
@@ -18029,10 +18033,10 @@
    "crypto": false,
    "qty": 37.207386363,
    "avg_entry_price": 137.289407,
-   "current_price": 137.865,
-   "market_value": 5129.596321,
-   "unrealized_pl": 21.416311,
-   "unrealized_plpc": 0.00419,
+   "current_price": 138.07,
+   "market_value": 5137.223835,
+   "unrealized_pl": 29.043825,
+   "unrealized_plpc": 0.00569,
    "opened_at": "2026-12-18T16:07:23Z",
    "note": null
   },
@@ -18041,10 +18045,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 39.055,
-   "market_value": 5176.722475,
-   "unrealized_pl": 72.412479,
-   "unrealized_plpc": 0.01419,
+   "current_price": 39.16,
+   "market_value": 5190.640177,
+   "unrealized_pl": 86.330181,
+   "unrealized_plpc": 0.01691,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   }
