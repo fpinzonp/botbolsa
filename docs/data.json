@@ -11235,20 +11235,13 @@
   {
    "t": "2026-12-23T20:22:25Z",
    "v": 102068.12
+  },
+  {
+   "t": "2026-12-23T20:37:23Z",
+   "v": 102072.34
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-23T00:01:56Z",
-   "news_id": 150020174,
-   "headline": "S&P Global Ratings Upgrades Ballad Health Credit Rating to 'A'",
-   "url": "https://www.globenewswire.com/news-release/2026/12/22/3426195/0/en/standard-and-poor-s-upgrades-ballad-health-to-a-credit-rating-citing-transformation-of-ballad-health-into-a-high-performing-consolidated-system.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SPGI"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-23T00:01:49Z",
    "news_id": 150020171,
@@ -14645,6 +14638,17 @@
     "MSFT"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-23T20:31:51Z",
+   "news_id": 150575101,
+   "headline": "Sigma Lithium Announces Additional Lithium Fines Sale and US$96 Million Revolver",
+   "url": "https://blog.newsfilecorp.com/post/10-press-releases-that-stood-out-in-2026",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SGML"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16000,16 +16004,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-21T18:37:21Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-21T18:52:21Z",
    "fetched": 0,
@@ -18001,10 +17995,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-23T20:37:23Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 723
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-23T20:22:25Z",
+ "updated_at": "2026-12-23T20:37:23Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -18017,10 +18021,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102068.12,
+  "equity": 102072.34,
   "cash": 56042.45,
   "last_equity": 96865.4857462222,
-  "buying_power": 324732.92
+  "buying_power": 324807.41
  },
  "pending": 0,
  "positions": [
@@ -18029,10 +18033,10 @@
    "crypto": false,
    "qty": 31.654924336,
    "avg_entry_price": 161.24,
-   "current_price": 161.04,
-   "market_value": 5097.709015,
-   "unrealized_pl": -6.330985,
-   "unrealized_plpc": -0.00124,
+   "current_price": 160.97,
+   "market_value": 5095.49317,
+   "unrealized_pl": -8.54683,
+   "unrealized_plpc": -0.00167,
    "opened_at": "2026-12-23T14:37:23Z",
    "note": null
   },
@@ -18053,10 +18057,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 46.43,
-   "market_value": 5233.715574,
-   "unrealized_pl": 129.405562,
-   "unrealized_plpc": 0.02535,
+   "current_price": 46.435,
+   "market_value": 5234.279188,
+   "unrealized_pl": 129.969176,
+   "unrealized_plpc": 0.02546,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18065,10 +18069,10 @@
    "crypto": false,
    "qty": 29.841040631,
    "avg_entry_price": 171.05,
-   "current_price": 170.44,
-   "market_value": 5086.106965,
-   "unrealized_pl": -18.203035,
-   "unrealized_plpc": -0.00357,
+   "current_price": 170.61,
+   "market_value": 5091.179942,
+   "unrealized_pl": -13.130058,
+   "unrealized_plpc": -0.00257,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18077,10 +18081,10 @@
    "crypto": false,
    "qty": 4477.45614035,
    "avg_entry_price": 1.14,
-   "current_price": 1.15,
-   "market_value": 5149.074561,
-   "unrealized_pl": 44.774561,
-   "unrealized_plpc": 0.00877,
+   "current_price": 1.145,
+   "market_value": 5126.687281,
+   "unrealized_pl": 22.387281,
+   "unrealized_plpc": 0.00439,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18089,10 +18093,10 @@
    "crypto": false,
    "qty": 5.901714681,
    "avg_entry_price": 864.885932,
-   "current_price": 843.66,
-   "market_value": 4979.040608,
-   "unrealized_pl": -125.269394,
-   "unrealized_plpc": -0.02454,
+   "current_price": 843.78,
+   "market_value": 4979.748814,
+   "unrealized_pl": -124.561188,
+   "unrealized_plpc": -0.0244,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18113,10 +18117,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 39.15,
-   "market_value": 5189.314681,
-   "unrealized_pl": 85.004685,
-   "unrealized_plpc": 0.01665,
+   "current_price": 39.12,
+   "market_value": 5185.338195,
+   "unrealized_pl": 81.028199,
+   "unrealized_plpc": 0.01587,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18125,10 +18129,10 @@
    "crypto": false,
    "qty": 211.594941956,
    "avg_entry_price": 24.12,
-   "current_price": 24.275,
-   "market_value": 5136.467216,
-   "unrealized_pl": 32.797216,
-   "unrealized_plpc": 0.00643,
+   "current_price": 24.4,
+   "market_value": 5162.916584,
+   "unrealized_pl": 59.246584,
+   "unrealized_plpc": 0.01161,
    "opened_at": "2026-12-23T19:07:24Z",
    "note": null
   }
