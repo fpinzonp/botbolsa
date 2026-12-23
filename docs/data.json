@@ -11195,53 +11195,13 @@
   {
    "t": "2026-12-23T17:52:39Z",
    "v": 101993.43
+  },
+  {
+   "t": "2026-12-23T18:07:22Z",
+   "v": 102007.62
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-22T22:31:51Z",
-   "news_id": 149914461,
-   "headline": "Gray Media Announces Upcoming Retirements of Five Veteran General Managers",
-   "url": "https://www.globenewswire.com/news-release/2026/12/22/3426224/0/en/gray-media-announces-upcoming-retirements-of-five-veteran-general-managers.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GTN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T22:31:51Z",
-   "news_id": 149914460,
-   "headline": "Law Firms Initiate Investigations into Cars.com Inc. Acquisition",
-   "url": "https://www.globenewswire.com/news-release/2026/12/22/3426331/0/en/cars-shareholders-amparo-law-firm-pllc-is-investigating-whether-cars-com-s-17-00-per-share-sale-to-capital-one-financial-delivers-the-best-value-for-shareholders.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CARS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T22:31:49Z",
-   "news_id": 149914459,
-   "headline": "The Toronto-Dominion Bank Provides Acquisition Financing for Westboro Management Ltd. Transaction",
-   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425931/0/en/peakhill-capital-acquires-westboro-management-ltd-with-derek-serra-and-members-of-westboro-s-executive-and-management-teams-participating-as-equity-investors.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T22:31:49Z",
-   "news_id": 149914458,
-   "headline": "Law Firms Announce Securities Class Action Lawsuit Against Medline Inc.",
-   "url": "https://www.prnewswire.com/news-releases/mdln-lawsuit-announcement-medline-investors-are-notified-of-the-pending-securities-fraud-class-action-to-recover-losses-after-13-stock-drop-302967813.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MDLN"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-22T22:31:49Z",
    "news_id": 149914457,
@@ -14587,6 +14547,50 @@
     "AON"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-23T18:01:43Z",
+   "news_id": 150417296,
+   "headline": "Arch Insurance North America Appoints D. Matthew Olsen as Head of Surety",
+   "url": "https://www.businesswire.com/newsroom/industry/professional-services/insurance",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ACGL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T18:01:40Z",
+   "news_id": 150417295,
+   "headline": "InterContinental Hotels Group Completes Share Buyback Programme",
+   "url": "https://www.investegate.co.uk/announcement/rns/intercontinental-hotels-group--ihg/transaction-in-own-shares/9939953",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IHG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T18:01:35Z",
+   "news_id": 150417294,
+   "headline": "BofA Securities Maintains Sell Rating on Chubb Limited",
+   "url": "https://www.moomoo.com/news/post/1008407209/bofa-securities-maintains-chubb-ltd-cbus-with-sell-rating-cuts",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T18:01:30Z",
+   "news_id": 150417293,
+   "headline": "U.S. House Passes MATCH Act, Impacting ASML's China Operations",
+   "url": "https://www.barchart.com/story/news/9415419/asml-stock-alert-why-the-match-act-could-be-bad-news-for-asml-and-its-peers",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ASML"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -15932,18 +15936,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-21T16:07:39Z",
-   "fetched": 24,
-   "news": 22,
-   "signals": 0,
-   "orders": 1,
-   "errors": [
-    "close IRDM: {\"code\":40010001,\"message\":\"asset IRDM is not active\"}"
-   ],
-   "mismatched": 1,
-   "tokens": 2582
-  },
   {
    "t": "2026-12-21T16:22:41Z",
    "fetched": 0,
@@ -17943,10 +17935,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-23T18:07:22Z",
+   "fetched": 13,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 1095
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-23T17:52:39Z",
+ "updated_at": "2026-12-23T18:07:22Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -17959,10 +17961,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101993.43,
+  "equity": 102007.62,
   "cash": 61146.12,
   "last_equity": 96865.4857462222,
-  "buying_power": 330773.55
+  "buying_power": 330687.93
  },
  "pending": 0,
  "positions": [
@@ -17971,10 +17973,10 @@
    "crypto": false,
    "qty": 31.654924336,
    "avg_entry_price": 161.24,
-   "current_price": 161.53,
-   "market_value": 5113.219928,
-   "unrealized_pl": 9.179928,
-   "unrealized_plpc": 0.0018,
+   "current_price": 161.16,
+   "market_value": 5101.507606,
+   "unrealized_pl": -2.532394,
+   "unrealized_plpc": -0.0005,
    "opened_at": "2026-12-23T14:37:23Z",
    "note": null
   },
@@ -17983,10 +17985,10 @@
    "crypto": false,
    "qty": 264.883757135,
    "avg_entry_price": 19.27,
-   "current_price": 19.57,
-   "market_value": 5183.775127,
-   "unrealized_pl": 79.465127,
-   "unrealized_plpc": 0.01557,
+   "current_price": 19.55,
+   "market_value": 5178.477452,
+   "unrealized_pl": 74.167452,
+   "unrealized_plpc": 0.01453,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17995,10 +17997,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 46.5649,
-   "market_value": 5248.921868,
-   "unrealized_pl": 144.611856,
-   "unrealized_plpc": 0.02833,
+   "current_price": 46.525,
+   "market_value": 5244.424232,
+   "unrealized_pl": 140.11422,
+   "unrealized_plpc": 0.02745,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18007,10 +18009,10 @@
    "crypto": false,
    "qty": 29.841040631,
    "avg_entry_price": 171.05,
-   "current_price": 169.99,
-   "market_value": 5072.678497,
-   "unrealized_pl": -31.631503,
-   "unrealized_plpc": -0.0062,
+   "current_price": 169.75,
+   "market_value": 5065.516647,
+   "unrealized_pl": -38.793353,
+   "unrealized_plpc": -0.0076,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18019,10 +18021,10 @@
    "crypto": false,
    "qty": 4477.45614035,
    "avg_entry_price": 1.14,
-   "current_price": 1.14,
-   "market_value": 5104.3,
-   "unrealized_pl": 0.0,
-   "unrealized_plpc": 0.0,
+   "current_price": 1.15,
+   "market_value": 5149.074561,
+   "unrealized_pl": 44.774561,
+   "unrealized_plpc": 0.00877,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18031,10 +18033,10 @@
    "crypto": false,
    "qty": 5.901714681,
    "avg_entry_price": 864.885932,
-   "current_price": 843.8,
-   "market_value": 4979.866848,
-   "unrealized_pl": -124.443154,
-   "unrealized_plpc": -0.02438,
+   "current_price": 844.15,
+   "market_value": 4981.932448,
+   "unrealized_pl": -122.377554,
+   "unrealized_plpc": -0.02398,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18055,10 +18057,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 39.105,
-   "market_value": 5183.349952,
-   "unrealized_pl": 79.039956,
-   "unrealized_plpc": 0.01548,
+   "current_price": 39.075,
+   "market_value": 5179.373466,
+   "unrealized_pl": 75.06347,
+   "unrealized_plpc": 0.01471,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   }
