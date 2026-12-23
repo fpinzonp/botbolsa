@@ -11171,62 +11171,13 @@
   {
    "t": "2026-12-23T16:22:23Z",
    "v": 101958.56
+  },
+  {
+   "t": "2026-12-23T16:37:33Z",
+   "v": 101976.18
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-22T22:31:56Z",
-   "news_id": 149914474,
-   "headline": "The Wendy's Company to Acquire 163 Meritage Restaurants",
-   "url": "https://www.moomoo.com/news/post/1008305019/press-release-the-wendy-s-company-to-acquire-163-meritage",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WEN"
-   ],
-   "signals": [
-    {
-     "symbol": "WEN",
-     "action": "buy",
-     "confidence": 0.85,
-     "impact": "medium",
-     "rationale": "La adquisición de 163 restaurantes aumenta la presencia de Wendy's y se alinea con su estrategia de crecimiento, lo que probablemente impulse el precio a corto plazo.",
-     "outcome": "En cola: mercado cerrado"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-22T22:31:55Z",
-   "news_id": 149914473,
-   "headline": "Everforth Announces Brand Unification",
-   "url": "https://www.businesswire.com/newsroom/subject/earnings",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EFOR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T22:31:55Z",
-   "news_id": 149914472,
-   "headline": "BMO Capital Adjusts Enovis Price Target to $27",
-   "url": "https://news.futunn.com/post/78648135/bmo-capital-adjusts-enovis-price-target-to-27-from-30",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ENOV"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T22:31:54Z",
-   "news_id": 149914471,
-   "headline": "Financial Institutions, Inc. Announces New Share Repurchase Program",
-   "url": "https://www.globenewswire.com/news-release/2026/12/22/3426447/9870/en/financial-institutions-inc-announces-new-share-repurchase-program.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FISI"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-22T22:31:53Z",
    "news_id": 149914470,
@@ -14572,6 +14523,50 @@
     "LMT"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-23T16:32:13Z",
+   "news_id": 150328855,
+   "headline": "Deutsche Bank AG Issues Regulatory Disclosure Under WpHG",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F17_428ffb53-6181-4d35-95b1-241f1c2f412b",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T16:32:04Z",
+   "news_id": 150328850,
+   "headline": "SATS ASA Provides Status Update on Share Buyback Program",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_ab9c6256-8810-48f3-9a83-50e0851e53ed",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SATS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T16:31:41Z",
+   "news_id": 150327877,
+   "headline": "MoonLake Immunotherapeutics Inks Three-Year Technology Partnership With Komodo Health",
+   "url": "https://stockanalysis.com/private/komodo-health/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MLTX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T16:31:38Z",
+   "news_id": 150327874,
+   "headline": "ICICI Life Insurance Recognized as ESG Company of the Year",
+   "url": "https://www.prnewswire.com/in/news-releases/icici-life-insurance-wins-esg-company-of-the-year-award-at-india-esg-summit-2026-302974323.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IBN"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -15917,19 +15912,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-21T14:37:19Z",
-   "fetched": 85,
-   "news": 40,
-   "signals": 4,
-   "orders": 14,
-   "errors": [
-    "close IRDM: {\"code\":40010001,\"message\":\"asset IRDM is not active\"}",
-    "Órdenes aún pendientes al guardar el dashboard"
-   ],
-   "mismatched": 2,
-   "tokens": 5346
-  },
   {
    "t": "2026-12-21T14:52:21Z",
    "fetched": 0,
@@ -17941,10 +17923,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-23T16:37:33Z",
+   "fetched": 40,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 6,
+   "tokens": 969
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-23T16:22:23Z",
+ "updated_at": "2026-12-23T16:37:33Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -17957,10 +17949,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101958.56,
+  "equity": 101976.18,
   "cash": 61146.12,
   "last_equity": 96865.4857462222,
-  "buying_power": 330613.23
+  "buying_power": 330599.89
  },
  "pending": 0,
  "positions": [
@@ -17969,10 +17961,10 @@
    "crypto": false,
    "qty": 31.654924336,
    "avg_entry_price": 161.24,
-   "current_price": 160.75,
-   "market_value": 5088.529087,
-   "unrealized_pl": -15.510913,
-   "unrealized_plpc": -0.00304,
+   "current_price": 161.02,
+   "market_value": 5097.075917,
+   "unrealized_pl": -6.964083,
+   "unrealized_plpc": -0.00136,
    "opened_at": "2026-12-23T14:37:23Z",
    "note": null
   },
@@ -17981,10 +17973,10 @@
    "crypto": false,
    "qty": 264.883757135,
    "avg_entry_price": 19.27,
-   "current_price": 19.58,
-   "market_value": 5186.423965,
-   "unrealized_pl": 82.113965,
-   "unrealized_plpc": 0.01609,
+   "current_price": 19.53,
+   "market_value": 5173.179777,
+   "unrealized_pl": 68.869777,
+   "unrealized_plpc": 0.01349,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17993,10 +17985,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 46.3476,
-   "market_value": 5224.427223,
-   "unrealized_pl": 120.117211,
-   "unrealized_plpc": 0.02353,
+   "current_price": 46.4095,
+   "market_value": 5231.404759,
+   "unrealized_pl": 127.094747,
+   "unrealized_plpc": 0.0249,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18005,10 +17997,10 @@
    "crypto": false,
    "qty": 29.841040631,
    "avg_entry_price": 171.05,
-   "current_price": 169.17,
-   "market_value": 5048.208844,
-   "unrealized_pl": -56.101156,
-   "unrealized_plpc": -0.01099,
+   "current_price": 169.5,
+   "market_value": 5058.056387,
+   "unrealized_pl": -46.253613,
+   "unrealized_plpc": -0.00906,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18017,10 +18009,10 @@
    "crypto": false,
    "qty": 4477.45614035,
    "avg_entry_price": 1.14,
-   "current_price": 1.145,
-   "market_value": 5126.687281,
-   "unrealized_pl": 22.387281,
-   "unrealized_plpc": 0.00439,
+   "current_price": 1.15,
+   "market_value": 5149.074561,
+   "unrealized_pl": 44.774561,
+   "unrealized_plpc": 0.00877,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18029,10 +18021,10 @@
    "crypto": false,
    "qty": 5.901714681,
    "avg_entry_price": 864.885932,
-   "current_price": 845.68,
-   "market_value": 4990.962071,
-   "unrealized_pl": -113.347931,
-   "unrealized_plpc": -0.02221,
+   "current_price": 845.46,
+   "market_value": 4989.663694,
+   "unrealized_pl": -114.646308,
+   "unrealized_plpc": -0.02246,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18053,10 +18045,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 39.125,
-   "market_value": 5186.000943,
-   "unrealized_pl": 81.690947,
-   "unrealized_plpc": 0.016,
+   "current_price": 39.0026,
+   "market_value": 5169.776878,
+   "unrealized_pl": 65.466882,
+   "unrealized_plpc": 0.01283,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   }
