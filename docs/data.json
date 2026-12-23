@@ -11243,51 +11243,13 @@
   {
    "t": "2026-12-23T20:52:22Z",
    "v": 102133.16
+  },
+  {
+   "t": "2026-12-23T21:07:34Z",
+   "v": 102136.22
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-23T00:01:49Z",
-   "news_id": 150020171,
-   "headline": "Instinct Bio Technical Company Holdings Inc. Announces Extraordinary General Meeting of Shareholders",
-   "url": "https://wn.com/Instinct",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BIOT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T00:01:44Z",
-   "news_id": 150020169,
-   "headline": "Morgan Stanley Revises Price Target for Applied Digital",
-   "url": "https://finabase.io/news/64369877",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T00:01:42Z",
-   "news_id": 150020168,
-   "headline": "Securities Class Action Lawsuit Filed Against Stryker Corporation",
-   "url": "https://pluang.com/news-feed/investor-stryker-hadapi-batas-waktu-gugatan-sekuritas",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SYK"
-   ],
-   "signals": [
-    {
-     "symbol": "SYK",
-     "action": "sell",
-     "confidence": 0.75,
-     "impact": "medium",
-     "rationale": "Se ha presentado una demanda colectiva de valores contra Stryker, lo que constituye un catalizador negativo que podría presionar a la baja el precio.",
-     "outcome": "Sin acción: no hay posición abierta"
-    }
-   ]
-  },
   {
    "t": "2026-12-23T00:01:33Z",
    "news_id": 150020167,
@@ -14653,6 +14615,39 @@
     "SGML"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-23T21:02:12Z",
+   "news_id": 150608533,
+   "headline": "Transportadora de Gas del Sur Board Approves NGL Project Agreements with Pampa Energia",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/vorstand-von-transportadora-de-gas-del-sur-genehmigt-vereinbarungen-mit-pampa-energia-zu-ngl-projekt-ce7959dadc80f326",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TGS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T21:02:02Z",
+   "news_id": 150608532,
+   "headline": "Transportadora de Gas del Sur Board Approves NGL Project Agreements with Pampa Energía",
+   "url": "https://www.marketscreener.com/news/transportadora-de-gas-del-sur-board-clears-ngls-project-deals-with-pampa-energia-ce7959dadc80f326",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PAM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T21:01:35Z",
+   "news_id": 150607444,
+   "headline": "SABESP Reports Exceeding Universalization Targets for 2024-2026 Cycle",
+   "url": "https://pleno.news/brasil/sabesp-acelera-universalizacao-e-conquista-desafios-historicos.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SBS"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16008,16 +16003,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-21T19:07:23Z",
-   "fetched": 77,
-   "news": 40,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 3,
-   "tokens": 4991
-  },
   {
    "t": "2026-12-21T19:22:35Z",
    "fetched": 0,
@@ -18009,11 +17994,21 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-23T21:07:34Z",
+   "fetched": 8,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 2,
+   "tokens": 964
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-23T20:52:22Z",
- "market_open": true,
+ "updated_at": "2026-12-23T21:07:34Z",
+ "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
  "rules": {
@@ -18025,10 +18020,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102133.16,
+  "equity": 102136.22,
   "cash": 56042.45,
   "last_equity": 96865.4857462222,
-  "buying_power": 324915.02
+  "buying_power": 324923.59
  },
  "pending": 0,
  "positions": [
@@ -18037,10 +18032,10 @@
    "crypto": false,
    "qty": 31.654924336,
    "avg_entry_price": 161.24,
-   "current_price": 160.9,
-   "market_value": 5093.277326,
-   "unrealized_pl": -10.762674,
-   "unrealized_plpc": -0.00211,
+   "current_price": 160.75,
+   "market_value": 5088.529087,
+   "unrealized_pl": -15.510913,
+   "unrealized_plpc": -0.00304,
    "opened_at": "2026-12-23T14:37:23Z",
    "note": null
   },
@@ -18049,10 +18044,10 @@
    "crypto": false,
    "qty": 264.883757135,
    "avg_entry_price": 19.27,
-   "current_price": 19.685,
-   "market_value": 5214.236759,
-   "unrealized_pl": 109.926759,
-   "unrealized_plpc": 0.02154,
+   "current_price": 19.7,
+   "market_value": 5218.210016,
+   "unrealized_pl": 113.900016,
+   "unrealized_plpc": 0.02231,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18061,10 +18056,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 46.535,
-   "market_value": 5245.551459,
-   "unrealized_pl": 141.241447,
-   "unrealized_plpc": 0.02767,
+   "current_price": 46.53,
+   "market_value": 5244.987846,
+   "unrealized_pl": 140.677834,
+   "unrealized_plpc": 0.02756,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18073,10 +18068,10 @@
    "crypto": false,
    "qty": 29.841040631,
    "avg_entry_price": 171.05,
-   "current_price": 170.87,
-   "market_value": 5098.938613,
-   "unrealized_pl": -5.371387,
-   "unrealized_plpc": -0.00105,
+   "current_price": 170.83,
+   "market_value": 5097.744971,
+   "unrealized_pl": -6.565029,
+   "unrealized_plpc": -0.00129,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18097,10 +18092,10 @@
    "crypto": false,
    "qty": 5.901714681,
    "avg_entry_price": 864.885932,
-   "current_price": 843.555,
-   "market_value": 4978.420928,
-   "unrealized_pl": -125.889074,
-   "unrealized_plpc": -0.02466,
+   "current_price": 844.39,
+   "market_value": 4983.348859,
+   "unrealized_pl": -120.961143,
+   "unrealized_plpc": -0.0237,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18121,10 +18116,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 39.245,
-   "market_value": 5201.906888,
-   "unrealized_pl": 97.596892,
-   "unrealized_plpc": 0.01912,
+   "current_price": 39.25,
+   "market_value": 5202.569636,
+   "unrealized_pl": 98.25964,
+   "unrealized_plpc": 0.01925,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
