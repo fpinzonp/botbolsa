@@ -11227,42 +11227,13 @@
   {
    "t": "2026-12-23T19:52:45Z",
    "v": 102062.93
+  },
+  {
+   "t": "2026-12-23T20:07:18Z",
+   "v": 102048.66
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-22T23:01:56Z",
-   "news_id": 149948338,
-   "headline": "ServisFirst Bancshares, Inc. Announces Board of Directors Meeting Outcome",
-   "url": "https://www.globenewswire.com/news/banks-financial-services/banks",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SFBS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T00:02:22Z",
-   "news_id": 150020186,
-   "headline": "Blackstone Reports Preliminary Intra-Q4 Realized Performance Revenue",
-   "url": "https://www.marketscreener.com/news/blackstone-reports-intra-q4-preliminary-realized-performance-revenue-ce7959dad880f021",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T00:01:58Z",
-   "news_id": 150020175,
-   "headline": "T-Mobile Partners with Alaska Airlines for In-Flight Benefits",
-   "url": "https://www.prnewswire.com/news-releases/ready-to-make-a-move-atmos-rewards-will-match-your-status-302974027.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TMUS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-23T00:01:56Z",
    "news_id": 150020174,
@@ -14637,6 +14608,39 @@
     "ARXS"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-23T20:01:40Z",
+   "news_id": 150542789,
+   "headline": "BlackRock, Inc. Reports Change in Voting Rights in LEG Immobilien SE",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-leg-immobilien-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036852142",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BLK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T20:01:34Z",
+   "news_id": 150542787,
+   "headline": "Bank of Montreal Leads $250 Million Credit Facility Renewal for Taiga Building Products",
+   "url": "https://www.newswire.ca/news-releases/taiga-announces-renewal-of-senior-credit-facility-894380542.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BMO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T20:01:26Z",
+   "news_id": 150542786,
+   "headline": "UK CMA Continues Investigation into Microsoft's Business Software Ecosystem",
+   "url": "https://www.globenewswire.com/news-release/2026/12/23/3427018/28124/en/cma-s-microsoft-business-software-ecosystem-strategic-market-status-decision-cloud-licensing-requires-separate-consultation-2027-ai-security-and-enterprise-software-outlook.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MSFT"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -15992,16 +15996,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-21T18:07:20Z",
-   "fetched": 13,
-   "news": 1,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 2,
-   "tokens": 725
-  },
   {
    "t": "2026-12-21T18:22:21Z",
    "fetched": 0,
@@ -17993,10 +17987,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-23T20:07:18Z",
+   "fetched": 5,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 957
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-23T19:52:45Z",
+ "updated_at": "2026-12-23T20:07:18Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -18009,10 +18013,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102062.93,
+  "equity": 102048.66,
   "cash": 56042.45,
   "last_equity": 96865.4857462222,
-  "buying_power": 324718.38
+  "buying_power": 324678.43
  },
  "pending": 0,
  "positions": [
@@ -18021,10 +18025,10 @@
    "crypto": false,
    "qty": 31.654924336,
    "avg_entry_price": 161.24,
-   "current_price": 161.355,
-   "market_value": 5107.680316,
-   "unrealized_pl": 3.640316,
-   "unrealized_plpc": 0.00071,
+   "current_price": 161.34,
+   "market_value": 5107.205492,
+   "unrealized_pl": 3.165492,
+   "unrealized_plpc": 0.00062,
    "opened_at": "2026-12-23T14:37:23Z",
    "note": null
   },
@@ -18045,10 +18049,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 46.305,
-   "market_value": 5219.625235,
-   "unrealized_pl": 115.315223,
-   "unrealized_plpc": 0.02259,
+   "current_price": 46.325,
+   "market_value": 5221.87969,
+   "unrealized_pl": 117.569678,
+   "unrealized_plpc": 0.02303,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18057,10 +18061,10 @@
    "crypto": false,
    "qty": 29.841040631,
    "avg_entry_price": 171.05,
-   "current_price": 170.5,
-   "market_value": 5087.897428,
-   "unrealized_pl": -16.412572,
-   "unrealized_plpc": -0.00322,
+   "current_price": 170.3,
+   "market_value": 5081.929219,
+   "unrealized_pl": -22.380781,
+   "unrealized_plpc": -0.00438,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18081,10 +18085,10 @@
    "crypto": false,
    "qty": 5.901714681,
    "avg_entry_price": 864.885932,
-   "current_price": 844.0,
-   "market_value": 4981.047191,
-   "unrealized_pl": -123.262811,
-   "unrealized_plpc": -0.02415,
+   "current_price": 842.87,
+   "market_value": 4974.378253,
+   "unrealized_pl": -129.931749,
+   "unrealized_plpc": -0.02546,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18105,10 +18109,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 39.215,
-   "market_value": 5197.930402,
-   "unrealized_pl": 93.620406,
-   "unrealized_plpc": 0.01834,
+   "current_price": 39.1733,
+   "market_value": 5192.403086,
+   "unrealized_pl": 88.09309,
+   "unrealized_plpc": 0.01726,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18117,10 +18121,10 @@
    "crypto": false,
    "qty": 211.594941956,
    "avg_entry_price": 24.12,
-   "current_price": 24.205,
-   "market_value": 5121.65557,
-   "unrealized_pl": 17.98557,
-   "unrealized_plpc": 0.00352,
+   "current_price": 24.215,
+   "market_value": 5123.771519,
+   "unrealized_pl": 20.101519,
+   "unrealized_plpc": 0.00394,
    "opened_at": "2026-12-23T19:07:24Z",
    "note": null
   }
