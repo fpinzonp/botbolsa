@@ -11099,31 +11099,13 @@
   {
    "t": "2026-12-23T11:52:21Z",
    "v": 101932.86
+  },
+  {
+   "t": "2026-12-23T12:07:21Z",
+   "v": 101957.97
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-22T14:32:17Z",
-   "news_id": 149465982,
-   "headline": "Cogent Biosciences Submits IND Application for KRAS Inhibitor CGT1815",
-   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425911/0/en/cogent-biosciences-announces-ind-submission-for-novel-pan-kras-inhibitor.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "COGT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T14:32:17Z",
-   "news_id": 149465981,
-   "headline": "Mizuho Adjusts Price Target on ResMed to $255 From $270",
-   "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-resmed-to-255-from-270-ce7850d3d181f026",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RMD"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-22T14:32:16Z",
    "news_id": 149465980,
@@ -14455,6 +14437,28 @@
     "KO"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-23T12:01:53Z",
+   "news_id": 150132795,
+   "headline": "Fitch and S&P Downgrade Companhia Siderúrgica Nacional (CSN) Credit Ratings",
+   "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3680130",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SID"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T12:01:43Z",
+   "news_id": 150132794,
+   "headline": "Sibanye-Stillwater Confirms Conversion of $500 Million Convertible Bonds into Equity",
+   "url": "https://irw-press.com/de/rueckzahlung-der-2028-faelligen-wandelanleihen-im-wert-von-500-millionen-us-dollar-mit-einem-zinssatz-von-425-abgeschlossen/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SBSW"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -15760,16 +15764,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-21T10:07:18Z",
-   "fetched": 10,
-   "news": 4,
-   "signals": 1,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 3,
-   "tokens": 1294
-  },
   {
    "t": "2026-12-21T10:22:37Z",
    "fetched": 0,
@@ -17782,10 +17776,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-23T12:07:21Z",
+   "fetched": 4,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 853
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-23T11:52:21Z",
+ "updated_at": "2026-12-23T12:07:21Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -17798,10 +17802,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101932.86,
+  "equity": 101957.97,
   "cash": 51000.37,
   "last_equity": 96865.4857462222,
-  "buying_power": 318307.46
+  "buying_power": 318377.76
  },
  "pending": 4,
  "positions": [
@@ -17822,10 +17826,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 46.3743,
-   "market_value": 5227.436919,
-   "unrealized_pl": 123.126907,
-   "unrealized_plpc": 0.02412,
+   "current_price": 46.3429,
+   "market_value": 5223.897426,
+   "unrealized_pl": 119.587414,
+   "unrealized_plpc": 0.02343,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17894,10 +17898,10 @@
    "crypto": false,
    "qty": 37.207386363,
    "avg_entry_price": 137.289407,
-   "current_price": 135.7906,
-   "market_value": 5052.413319,
-   "unrealized_pl": -55.766691,
-   "unrealized_plpc": -0.01092,
+   "current_price": 136.64,
+   "market_value": 5084.017273,
+   "unrealized_pl": -24.162737,
+   "unrealized_plpc": -0.00473,
    "opened_at": "2026-12-18T16:07:23Z",
    "note": null
   },
@@ -17906,10 +17910,10 @@
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 771.8,
-   "market_value": 4989.954165,
-   "unrealized_pl": -112.155834,
-   "unrealized_plpc": -0.02198,
+   "current_price": 770.9901,
+   "market_value": 4984.717881,
+   "unrealized_pl": -117.392118,
+   "unrealized_plpc": -0.02301,
    "opened_at": "2026-12-18T14:37:21Z",
    "note": null
   },
@@ -17918,10 +17922,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 39.0128,
-   "market_value": 5171.128884,
-   "unrealized_pl": 66.818888,
-   "unrealized_plpc": 0.01309,
+   "current_price": 39.03,
+   "market_value": 5173.408736,
+   "unrealized_pl": 69.09874,
+   "unrealized_plpc": 0.01354,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   }
