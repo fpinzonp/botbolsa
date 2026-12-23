@@ -11179,53 +11179,13 @@
   {
    "t": "2026-12-23T16:52:22Z",
    "v": 102002.52
+  },
+  {
+   "t": "2026-12-23T17:07:24Z",
+   "v": 102010.26
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-22T22:31:53Z",
-   "news_id": 149914470,
-   "headline": "CBL Properties Closes Refinancing of Loan Secured by The Outlet Shoppes at Laredo",
-   "url": "https://www.barchart.com/press-releases/9397790/cbl-properties-closes-refinancing-of-loan-secured-by-the-outlet-shoppes-at-laredo",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CBL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T22:31:53Z",
-   "news_id": 149914468,
-   "headline": "Great Southern Bank Partners with Zelus to Modernize New Account Opening with SNAP",
-   "url": "https://www.einpresswire.com/article/964099875/great-southern-bank-partners-with-zelus-to-modernize-new-account-opening-with-snap",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GSBC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T22:31:53Z",
-   "news_id": 149914467,
-   "headline": "Standard Motor Products, Inc. Announces Release of 4,575 New Part Numbers in 2026",
-   "url": "https://www.prnewswire.com/news-releases/standard-motor-products-releases-4-575-new-numbers-in-2026--302973781.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SMP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T22:31:52Z",
-   "news_id": 149914466,
-   "headline": "Kansas City University Medical Students Surpass 30,000 Ultrasound Scans Using Butterfly Network Technology",
-   "url": "https://www.prnewswire.com/news-releases/training-the-next-generation-kansas-city-university-students-surpass-30-000-ultrasound-scans-using-ai-enhanced-learning-302971229.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BFLY"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-22T22:31:52Z",
    "news_id": 149914465,
@@ -14571,6 +14531,50 @@
     "IBN"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-23T17:02:19Z",
+   "news_id": 150358140,
+   "headline": "AlphaValue/Baader Europe Downgrades Stellantis to Sell",
+   "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-stellantis-to-sell-amid-strategic-reset-ce7959dade8bf420",
+   "source": "fiscal.ai",
+   "symbols": [
+    "STLA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T17:01:41Z",
+   "news_id": 150357142,
+   "headline": "ArcelorMittal Announces Share Transactions by Significant Shareholder",
+   "url": "https://www.globenewswire.com/news-release/2026/12/23/3426872/0/en/notification-of-share-transactions-by-lumen-investments-s-%C3%A0-r-l.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T17:01:28Z",
+   "news_id": 150357141,
+   "headline": "EQT Real Estate Acquires Panattoni Park Lódz West I",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/eqt-ab.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EQT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T17:01:23Z",
+   "news_id": 150357140,
+   "headline": "Petrobras Completes Acquisition of Remaining 50% Stake in Offshore Brazil Assets",
+   "url": "https://www.moomoo.com/t/news/post/1008419071/bayNeMIJBe",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PBR.A"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -15916,18 +15920,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-21T15:07:20Z",
-   "fetched": 1,
-   "news": 1,
-   "signals": 0,
-   "orders": 1,
-   "errors": [
-    "close IRDM: {\"code\":40010001,\"message\":\"asset IRDM is not active\"}"
-   ],
-   "mismatched": 0,
-   "tokens": 730
-  },
   {
    "t": "2026-12-21T15:22:19Z",
    "fetched": 0,
@@ -17935,10 +17927,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-23T17:07:24Z",
+   "fetched": 21,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 1068
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-23T16:52:22Z",
+ "updated_at": "2026-12-23T17:07:24Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -17951,10 +17953,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102002.52,
+  "equity": 102010.26,
   "cash": 61146.12,
   "last_equity": 96865.4857462222,
-  "buying_power": 330673.64
+  "buying_power": 330757.99
  },
  "pending": 0,
  "positions": [
@@ -17963,10 +17965,10 @@
    "crypto": false,
    "qty": 31.654924336,
    "avg_entry_price": 161.24,
-   "current_price": 161.3,
-   "market_value": 5105.939295,
-   "unrealized_pl": 1.899295,
-   "unrealized_plpc": 0.00037,
+   "current_price": 161.285,
+   "market_value": 5105.464472,
+   "unrealized_pl": 1.424472,
+   "unrealized_plpc": 0.00028,
    "opened_at": "2026-12-23T14:37:23Z",
    "note": null
   },
@@ -17975,10 +17977,10 @@
    "crypto": false,
    "qty": 264.883757135,
    "avg_entry_price": 19.27,
-   "current_price": 19.59,
-   "market_value": 5189.072802,
-   "unrealized_pl": 84.762802,
-   "unrealized_plpc": 0.01661,
+   "current_price": 19.63,
+   "market_value": 5199.668153,
+   "unrealized_pl": 95.358153,
+   "unrealized_plpc": 0.01868,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17987,10 +17989,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 46.465,
-   "market_value": 5237.660869,
-   "unrealized_pl": 133.350857,
-   "unrealized_plpc": 0.02613,
+   "current_price": 46.6,
+   "market_value": 5252.878436,
+   "unrealized_pl": 148.568424,
+   "unrealized_plpc": 0.02911,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17999,10 +18001,10 @@
    "crypto": false,
    "qty": 29.841040631,
    "avg_entry_price": 171.05,
-   "current_price": 169.56,
-   "market_value": 5059.846849,
-   "unrealized_pl": -44.463151,
-   "unrealized_plpc": -0.00871,
+   "current_price": 169.52,
+   "market_value": 5058.653208,
+   "unrealized_pl": -45.656792,
+   "unrealized_plpc": -0.00894,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18011,10 +18013,10 @@
    "crypto": false,
    "qty": 4477.45614035,
    "avg_entry_price": 1.14,
-   "current_price": 1.15,
-   "market_value": 5149.074561,
-   "unrealized_pl": 44.774561,
-   "unrealized_plpc": 0.00877,
+   "current_price": 1.145,
+   "market_value": 5126.687281,
+   "unrealized_pl": 22.387281,
+   "unrealized_plpc": 0.00439,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18023,10 +18025,10 @@
    "crypto": false,
    "qty": 5.901714681,
    "avg_entry_price": 864.885932,
-   "current_price": 842.895,
-   "market_value": 4974.525796,
-   "unrealized_pl": -129.784206,
-   "unrealized_plpc": -0.02543,
+   "current_price": 844.87,
+   "market_value": 4986.181683,
+   "unrealized_pl": -118.128319,
+   "unrealized_plpc": -0.02314,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18047,10 +18049,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 39.0728,
-   "market_value": 5179.081857,
-   "unrealized_pl": 74.771861,
-   "unrealized_plpc": 0.01465,
+   "current_price": 39.03,
+   "market_value": 5173.408736,
+   "unrealized_pl": 69.09874,
+   "unrealized_plpc": 0.01354,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   }
