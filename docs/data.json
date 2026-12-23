@@ -11051,64 +11051,13 @@
   {
    "t": "2026-12-23T08:52:23Z",
    "v": 101889.86
+  },
+  {
+   "t": "2026-12-23T09:07:23Z",
+   "v": 101891.64
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-22T14:03:39Z",
-   "news_id": 149446266,
-   "headline": "Nakamoto Inc. Announces Results of 2026 Annual Meeting of Stockholders",
-   "url": "https://www.businesswire.com/newsroom/industry/professional-services/cryptocurrency",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NAKA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T14:03:36Z",
-   "news_id": 149446264,
-   "headline": "HC Wainwright & Co. Maintains Buy Rating on Niagen Bioscience",
-   "url": "https://www.moomoo.com/hans/news/post/1008172771",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NAGE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T14:03:36Z",
-   "news_id": 149446261,
-   "headline": "Newbury Street II Acquisition Corp and FORT Robotics Announce Effectiveness of Form S-4 Registration Statement",
-   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425889/0/en/fort-robotics-and-newbury-street-ii-acquisition-corp-announce-effectiveness-of-form-s-4-registration-statement-in-connection-with-proposed-business-combination.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NTWO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T14:03:35Z",
-   "news_id": 149446260,
-   "headline": "Canaccord Genuity Downgrades Blend Labs to Hold",
-   "url": "https://www.marketscreener.com/news/canaccord-genuity-downgrades-blend-labs-to-hold-0-70-price-target-ce7850d3d18fff25",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BLND"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T14:03:33Z",
-   "news_id": 149446252,
-   "headline": "Clene Inc. Prices Underwritten Offering of Common Stock",
-   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425950/0/en/clene-announces-pricing-of-underwritten-offering-and-concurrent-registered-direct-offering-of-common-stock-for-aggregate-gross-proceeds-of-approximately-22-million.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CLNN"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-22T14:03:33Z",
    "news_id": 149446251,
@@ -14407,6 +14356,61 @@
     "TM"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-23T09:02:15Z",
+   "news_id": 150065333,
+   "headline": "Endava plc Announces Business Optimization Plan and Financial Reporting Update",
+   "url": "https://www.baystreet.ca/articles/stockstowatch/126343/endava-vaults-on-business-update",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DAVA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T09:02:11Z",
+   "news_id": 150065325,
+   "headline": "Northland Securities Maintains Buy Rating on Gorilla Technology",
+   "url": "https://www.moomoo.com/stock/GRRR-US?chain_id=Name1K9-3FXPhg.1lilp6g&global_content=%7B%22promote_id%22%3A%22%22%2C%22sub_promote_id%22%3A64%2C%22subpromote_id%22%3A%22%22%2C%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2F10-xstockpicks-71015631%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GRRR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T09:01:59Z",
+   "news_id": 150064993,
+   "headline": "The Goldman Sachs Group, Inc. Files Major Shareholding Disclosure in Borr Drilling Limited",
+   "url": "https://live.euronext.com/nl/markets/oslo/equities/company-news",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BORR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T09:01:50Z",
+   "news_id": 150064984,
+   "headline": "Honda Motor Consolidates Astemo Subsidiaries",
+   "url": "https://www.marketscreener.com/news/honda-motor-s-astemo-consolidation-makes-nine-overseas-subsidiaries-specified-subsidiaries-ce7959dadd8af127",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HMC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T09:01:43Z",
+   "news_id": 150064982,
+   "headline": "Moody's Affirms Ratings for Freedom Holding Corp.'s Kazakhstan Insurance Subsidiaries",
+   "url": "https://financefeeds.com/moodys-affirms-credit-ratings-of-freedom-holdings-insurance-subsidiaries-with-stable-outlooks/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FRHC"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -15712,16 +15716,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-21T07:07:23Z",
-   "fetched": 3,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-21T07:22:31Z",
    "fetched": 0,
@@ -17734,10 +17728,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-23T09:07:23Z",
+   "fetched": 55,
+   "news": 5,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 8,
+   "tokens": 1102
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-23T08:52:23Z",
+ "updated_at": "2026-12-23T09:07:23Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -17750,10 +17754,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101889.86,
+  "equity": 101891.64,
   "cash": 51000.37,
   "last_equity": 96865.4857462222,
-  "buying_power": 318187.04
+  "buying_power": 318192.04
  },
  "pending": 3,
  "positions": [
@@ -17774,10 +17778,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 45.99,
-   "market_value": 5184.117581,
-   "unrealized_pl": 79.807569,
-   "unrealized_plpc": 0.01564,
+   "current_price": 45.89,
+   "market_value": 5172.845309,
+   "unrealized_pl": 68.535297,
+   "unrealized_plpc": 0.01343,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17846,10 +17850,10 @@
    "crypto": false,
    "qty": 37.207386363,
    "avg_entry_price": 137.289407,
-   "current_price": 136.2,
-   "market_value": 5067.646023,
-   "unrealized_pl": -40.533987,
-   "unrealized_plpc": -0.00794,
+   "current_price": 136.0,
+   "market_value": 5060.204545,
+   "unrealized_pl": -47.975465,
+   "unrealized_plpc": -0.00939,
    "opened_at": "2026-12-18T16:07:23Z",
    "note": null
   },
@@ -17858,10 +17862,10 @@
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 771.6,
-   "market_value": 4988.661096,
-   "unrealized_pl": -113.448903,
-   "unrealized_plpc": -0.02224,
+   "current_price": 771.9,
+   "market_value": 4990.600699,
+   "unrealized_pl": -111.5093,
+   "unrealized_plpc": -0.02186,
    "opened_at": "2026-12-18T14:37:21Z",
    "note": null
   },
@@ -17870,10 +17874,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 38.91,
-   "market_value": 5157.502791,
-   "unrealized_pl": 53.192795,
-   "unrealized_plpc": 0.01042,
+   "current_price": 39.05,
+   "market_value": 5176.059727,
+   "unrealized_pl": 71.749731,
+   "unrealized_plpc": 0.01406,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   }
