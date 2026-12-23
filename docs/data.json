@@ -11147,20 +11147,13 @@
   {
    "t": "2026-12-23T14:52:19Z",
    "v": 102038.59
+  },
+  {
+   "t": "2026-12-23T15:07:33Z",
+   "v": 101916.91
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-22T22:32:10Z",
-   "news_id": 149915596,
-   "headline": "The Marcus Corporation Announces $300 Million Amended and Restated Credit Agreement",
-   "url": "https://www.barchart.com/press-releases/9401355/marcus-corporation-announces-300-million-amended-and-restated-credit-agreement",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MCS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-22T22:32:09Z",
    "news_id": 149915594,
@@ -14539,6 +14532,26 @@
     "PLTR"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-23T15:01:56Z",
+   "news_id": 150244818,
+   "headline": "Shell and YPF Partner in Potential $23.07 Billion Argentine Oil-and-Gas Venture",
+   "url": "https://www.marketscreener.com/news/shell-ypf-partner-in-possible-23-07-billion-argentine-oil-and-gas-venture-ce7959dadd8dfe2d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHEL"
+   ],
+   "signals": [
+    {
+     "symbol": "SHEL",
+     "action": "buy",
+     "confidence": 0.78,
+     "impact": "medium",
+     "rationale": "La asociación con YPF para un proyecto de $23.07 bn representa un potencial de crecimiento de producción y cash flow para Shell, lo que puede impulsar el precio en el corto plazo.",
+     "outcome": "Ignorada: máximo de 10 posiciones"
+    }
+   ]
   }
  ],
  "trades": [
@@ -15864,16 +15877,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-21T13:07:24Z",
-   "fetched": 74,
-   "news": 27,
-   "signals": 2,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 4,
-   "tokens": 3279
-  },
   {
    "t": "2026-12-21T13:22:22Z",
    "fetched": 0,
@@ -17888,10 +17891,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-23T15:07:33Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 1,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 816
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-23T14:52:19Z",
+ "updated_at": "2026-12-23T15:07:33Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -17904,10 +17917,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102038.59,
+  "equity": 101916.91,
   "cash": 50845.84,
   "last_equity": 96865.4857462222,
-  "buying_power": 318414.29
+  "buying_power": 318198.96
  },
  "pending": 0,
  "positions": [
@@ -17916,10 +17929,10 @@
    "crypto": false,
    "qty": 31.654924336,
    "avg_entry_price": 161.24,
-   "current_price": 160.72,
-   "market_value": 5087.579439,
-   "unrealized_pl": -16.460561,
-   "unrealized_plpc": -0.00323,
+   "current_price": 160.515,
+   "market_value": 5081.09018,
+   "unrealized_pl": -22.94982,
+   "unrealized_plpc": -0.0045,
    "opened_at": "2026-12-23T14:37:23Z",
    "note": null
   },
@@ -17928,10 +17941,10 @@
    "crypto": false,
    "qty": 264.883757135,
    "avg_entry_price": 19.27,
-   "current_price": 19.725,
-   "market_value": 5224.832109,
-   "unrealized_pl": 120.522109,
-   "unrealized_plpc": 0.02361,
+   "current_price": 19.595,
+   "market_value": 5190.397221,
+   "unrealized_pl": 86.087221,
+   "unrealized_plpc": 0.01687,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17940,10 +17953,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 45.98,
-   "market_value": 5182.990353,
-   "unrealized_pl": 78.680341,
-   "unrealized_plpc": 0.01541,
+   "current_price": 46.1,
+   "market_value": 5196.517079,
+   "unrealized_pl": 92.207067,
+   "unrealized_plpc": 0.01806,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17952,10 +17965,10 @@
    "crypto": false,
    "qty": 29.841040631,
    "avg_entry_price": 171.05,
-   "current_price": 169.885,
-   "market_value": 5069.545188,
-   "unrealized_pl": -34.764812,
-   "unrealized_plpc": -0.00681,
+   "current_price": 169.98,
+   "market_value": 5072.380086,
+   "unrealized_pl": -31.929914,
+   "unrealized_plpc": -0.00626,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17964,10 +17977,10 @@
    "crypto": false,
    "qty": 4477.45614035,
    "avg_entry_price": 1.14,
-   "current_price": 1.15,
-   "market_value": 5149.074561,
-   "unrealized_pl": 44.774561,
-   "unrealized_plpc": 0.00877,
+   "current_price": 1.14,
+   "market_value": 5104.3,
+   "unrealized_pl": 0.0,
+   "unrealized_plpc": 0.0,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17976,10 +17989,10 @@
    "crypto": false,
    "qty": 5.901714681,
    "avg_entry_price": 864.885932,
-   "current_price": 849.6,
-   "market_value": 5014.096793,
-   "unrealized_pl": -90.213209,
-   "unrealized_plpc": -0.01767,
+   "current_price": 844.81,
+   "market_value": 4985.82758,
+   "unrealized_pl": -118.482422,
+   "unrealized_plpc": -0.02321,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17988,10 +18001,10 @@
    "crypto": false,
    "qty": 28.765514134,
    "avg_entry_price": 177.58,
-   "current_price": 180.09,
-   "market_value": 5180.38144,
-   "unrealized_pl": 72.20144,
-   "unrealized_plpc": 0.01413,
+   "current_price": 180.045,
+   "market_value": 5179.086992,
+   "unrealized_pl": 70.906992,
+   "unrealized_plpc": 0.01388,
    "opened_at": "2026-12-18T16:07:23Z",
    "note": null
   },
@@ -18012,10 +18025,10 @@
    "crypto": false,
    "qty": 37.207386363,
    "avg_entry_price": 137.289407,
-   "current_price": 137.62,
-   "market_value": 5120.480511,
-   "unrealized_pl": 12.300501,
-   "unrealized_plpc": 0.00241,
+   "current_price": 137.4,
+   "market_value": 5112.294886,
+   "unrealized_pl": 4.114876,
+   "unrealized_plpc": 0.00081,
    "opened_at": "2026-12-18T16:07:23Z",
    "note": null
   },
@@ -18024,10 +18037,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 39.25,
-   "market_value": 5202.569636,
-   "unrealized_pl": 98.25964,
-   "unrealized_plpc": 0.01925,
+   "current_price": 39.1399,
+   "market_value": 5187.975931,
+   "unrealized_pl": 83.665935,
+   "unrealized_plpc": 0.01639,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   }
