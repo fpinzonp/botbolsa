@@ -10923,108 +10923,13 @@
   {
    "t": "2026-12-23T00:52:23Z",
    "v": 101916.67
+  },
+  {
+   "t": "2026-12-23T01:07:33Z",
+   "v": 101906.36
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-22T13:02:41Z",
-   "news_id": 149419535,
-   "headline": "Philips Finalizes $335 Million US Settlement Over Respironics Device Recall",
-   "url": "https://www.marketscreener.com/news/philips-finalizes-335-million-us-settlement-over-respironics-device-recall-ce7850d3de8bfe27",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PHG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T13:02:37Z",
-   "news_id": 149419533,
-   "headline": "JPMorgan Adjusts Tesla Price Target to $385",
-   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-tesla-to-385-from-380-ce7850d3d18aff2d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TSLA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T13:02:35Z",
-   "news_id": 149419530,
-   "headline": "Stellantis to Temporarily Halt Production at French Assembly Plant",
-   "url": "https://www.marketscreener.com/news/stellantis-to-temporarily-stop-production-at-french-assembly-plant-ce7850d3de8df021",
-   "source": "fiscal.ai",
-   "symbols": [
-    "STLA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T13:02:33Z",
-   "news_id": 149419528,
-   "headline": "Mizuho Adjusts Price Target on ResMed",
-   "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-resmed-to-255-from-270-ce7850d3d181f026",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MFG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T13:02:33Z",
-   "news_id": 149419527,
-   "headline": "Mizuho Initiates Insulet at Underperform",
-   "url": "https://www.marketscreener.com/news/mizuho-initiates-insulet-at-underperform-with-110-price-target-ce7850d3de8ff021",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MFG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T13:02:23Z",
-   "news_id": 149419524,
-   "headline": "Raymond James Adjusts Marsh & McLennan Price Target to $240 From $225",
-   "url": "https://www.marketscreener.com/news/raymond-james-adjusts-marsh-mclennan-price-target-to-240-from-225-ce7850d3d18efe24",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MRSH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T13:02:18Z",
-   "news_id": 149419520,
-   "headline": "Mizuho Adjusts Price Target on Edwards Lifesciences to $125 From $120",
-   "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-edwards-lifesciences-to-125-from-120-ce7850d3d181f027",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EW"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T13:02:14Z",
-   "news_id": 149419518,
-   "headline": "Himalaya Shipping Ltd. Issues Notification of Major Holdings",
-   "url": "https://live.euronext.com/en/markets/oslo/equities/company-news",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HSHP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T13:02:13Z",
-   "news_id": 149419517,
-   "headline": "Sandisk Corporation Shares Decline Following New U.S. Export Restrictions",
-   "url": "https://www.tradegatebsx.com/finanz-nachrichten-detail.php?id=20261222002172",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SNDK"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-22T13:02:10Z",
    "news_id": 149419512,
@@ -14270,6 +14175,114 @@
     "KO"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-23T01:02:52Z",
+   "news_id": 150020898,
+   "headline": "Boeing Unit Awarded $913 Million US Special Operations Command Contract",
+   "url": "https://www.marketscreener.com/news/boeing-unit-wins-913-million-us-special-operations-command-contract-ce7959dadb89f121",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BA"
+   ],
+   "signals": [
+    {
+     "symbol": "BA",
+     "action": "buy",
+     "confidence": 0.93,
+     "impact": "high",
+     "rationale": "El contrato de $913 millones con el US Special Operations Command es un catalizador material que probablemente impulse el precio de Boeing en el corto plazo.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-23T01:02:24Z",
+   "news_id": 150020897,
+   "headline": "Uber to Bring WeRide Autonomous Vehicles to London",
+   "url": "https://www.marketscreener.com/news/uber-to-bring-weride-autonomous-vehicles-to-london-ce7959dad989fe27",
+   "source": "fiscal.ai",
+   "symbols": [
+    "WRD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T01:02:12Z",
+   "news_id": 150020894,
+   "headline": "Charles Schwab Resolves Platform Functionality Issues",
+   "url": "https://www.moomoo.com/news/post/1008310749?report_type=stock&ns_stock_id=201345&report_id=1008310749&main_broker=WwogIDEwMDgKXQ%3D%3D&sg_cid=105239586&skintype=3&jp_cid=105239586&src=5&my_cid=105239586&user_id=105239586&us_cid=105239586&futusource=news_watchlist_list&client_hour_clock=24&level=0&global_content=%7B%22promote_content%22%3A%22mm%3A1008310749%22%2C%22promote_id%22%3A21301%2C%22sub_promote_id%22%3A1%2C%22invite%22%3A105239586%7D&utm_medium=futu_niuniu_share&utm_content=web_share&utm_campaign=news&utm_term=1008310749",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SCHW"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T01:02:07Z",
+   "news_id": 150020891,
+   "headline": "FinVolution Group Insider Sells Shares Worth $531,250",
+   "url": "https://www.marketscreener.com/news/finvolution-insider-sold-shares-worth-531-250-according-to-a-recent-sec-filing-ce7850d3d18ff620",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FINV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T01:02:06Z",
+   "news_id": 150020890,
+   "headline": "Ascentage Pharma to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+   "url": "https://www.globenewswire.com/news-release/2026/12/22/3426462/0/en/ascentage-pharma-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AAPG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T01:01:53Z",
+   "news_id": 150020847,
+   "headline": "Nu Holdings Executive Files to Sell Shares",
+   "url": "https://www.moomoo.com/hant/news/flash/1008329706/form-144-nu-holdings-nuus-officer-proposes-to-sell-3",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NU"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T01:01:42Z",
+   "news_id": 150020839,
+   "headline": "Burning Rock Biotech Limited Announces Results of 2026 Annual General Meeting",
+   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425810/0/en/burning-rock-announces-results-of-2026-annual-general-meeting.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BNR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T01:01:37Z",
+   "news_id": 150020837,
+   "headline": "Lufax Holding Ltd Announces Results of Extraordinary General Meeting",
+   "url": "https://www.prnewswire.com/news-releases/lufax-announces-poll-results-of-extraordinary-general-meeting-302973521.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LU"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T01:01:32Z",
+   "news_id": 150020836,
+   "headline": "Weibo Cultural Communication Night Held in Singapore",
+   "url": "https://www.globenewswire.com/news-release/2026/12/22/3426264/0/en/josie-ho-conroy-chan-and-iman-take-top-honours-at-weibo-cultural-communication-night-in-singapore.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "WB"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -15575,16 +15588,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-20T23:22:26Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-20T23:37:19Z",
    "fetched": 0,
@@ -17597,10 +17600,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-23T01:07:33Z",
+   "fetched": 33,
+   "news": 9,
+   "signals": 1,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 1493
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-23T00:52:23Z",
+ "updated_at": "2026-12-23T01:07:33Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -17613,12 +17626,12 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101916.67,
+  "equity": 101906.36,
   "cash": 51000.37,
   "last_equity": 96950.31078454135,
-  "buying_power": 318262.11
+  "buying_power": 318233.24
  },
- "pending": 2,
+ "pending": 3,
  "positions": [
   {
    "symbol": "BLCO",
@@ -17721,10 +17734,10 @@
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 780.5,
-   "market_value": 5046.202676,
-   "unrealized_pl": -55.907323,
-   "unrealized_plpc": -0.01096,
+   "current_price": 778.92,
+   "market_value": 5035.987429,
+   "unrealized_pl": -66.12257,
+   "unrealized_plpc": -0.01296,
    "opened_at": "2026-12-18T14:37:21Z",
    "note": null
   },
@@ -17733,10 +17746,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 38.8,
-   "market_value": 5142.922341,
-   "unrealized_pl": 38.612345,
-   "unrealized_plpc": 0.00756,
+   "current_price": 38.7993,
+   "market_value": 5142.829556,
+   "unrealized_pl": 38.51956,
+   "unrealized_plpc": 0.00755,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   }
