@@ -11011,20 +11011,13 @@
   {
    "t": "2026-12-23T06:22:18Z",
    "v": 101897.38
+  },
+  {
+   "t": "2026-12-23T06:37:17Z",
+   "v": 101887.44
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-22T14:03:48Z",
-   "news_id": 149446293,
-   "headline": "Comtech Telecommunications Corp. Appoints Richard Nyren as CFO",
-   "url": "https://www.marketscreener.com/news/comtech-telecommunications-names-richard-nyren-as-cfo-succeeding-longtime-finance-chief-bondi-ce7850d3dd8cf420",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CMTL"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-22T14:03:43Z",
    "news_id": 149446278,
@@ -14367,6 +14360,17 @@
     "HEPS"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-23T06:32:16Z",
+   "news_id": 150038964,
+   "headline": "Mesoblast Announces Manufacturing Enhancements for Rexlemestrocel-L",
+   "url": "https://www.globenewswire.com/news-release/2026/12/22/3426537/0/en/mesoblast-to-integrate-new-manufacturing-processes-to-enhance-rexlemestrocel-l-production.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MESO"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -15672,16 +15676,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-21T04:37:19Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-21T04:52:25Z",
    "fetched": 0,
@@ -17694,10 +17688,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-23T06:37:17Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 734
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-23T06:22:18Z",
+ "updated_at": "2026-12-23T06:37:17Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -17710,10 +17714,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101897.38,
+  "equity": 101887.44,
   "cash": 51000.37,
   "last_equity": 96950.31078454135,
-  "buying_power": 318208.09
+  "buying_power": 318180.28
  },
  "pending": 3,
  "positions": [
@@ -17734,10 +17738,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 46.18,
-   "market_value": 5205.534896,
-   "unrealized_pl": 101.224884,
-   "unrealized_plpc": 0.01983,
+   "current_price": 46.15,
+   "market_value": 5202.153215,
+   "unrealized_pl": 97.843203,
+   "unrealized_plpc": 0.01917,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17806,10 +17810,10 @@
    "crypto": false,
    "qty": 37.207386363,
    "avg_entry_price": 137.289407,
-   "current_price": 136.77,
-   "market_value": 5088.854233,
-   "unrealized_pl": -19.325777,
-   "unrealized_plpc": -0.00378,
+   "current_price": 136.62,
+   "market_value": 5083.273125,
+   "unrealized_pl": -24.906885,
+   "unrealized_plpc": -0.00488,
    "opened_at": "2026-12-18T16:07:23Z",
    "note": null
   },
@@ -17818,10 +17822,10 @@
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 768.63,
-   "market_value": 4969.459017,
-   "unrealized_pl": -132.650982,
-   "unrealized_plpc": -0.026,
+   "current_price": 768.48,
+   "market_value": 4968.489215,
+   "unrealized_pl": -133.620784,
+   "unrealized_plpc": -0.02619,
    "opened_at": "2026-12-18T14:37:21Z",
    "note": null
   },
