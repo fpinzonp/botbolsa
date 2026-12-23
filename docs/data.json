@@ -11251,183 +11251,13 @@
   {
    "t": "2026-12-23T21:22:23Z",
    "v": 102130.17
+  },
+  {
+   "t": "2026-12-23T21:37:22Z",
+   "v": 102112.98
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-23T00:01:33Z",
-   "news_id": 150020167,
-   "headline": "Amazon Web Services Awards Additional Grant Funding to Change Agents Corporation",
-   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425968/0/en/change-agents-awarded-additional-grant-funding-from-amazon-web-services-launches-catch-up-agentic-ai-video-studio.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AMZN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T00:01:32Z",
-   "news_id": 150020166,
-   "headline": "Abarta Coca-Cola Teamsters Ratify New Agreement",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261222ph25797/abarta-coca-cola-teamsters-win-strike-ratify-new-agreement",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T01:02:52Z",
-   "news_id": 150020898,
-   "headline": "Boeing Unit Awarded $913 Million US Special Operations Command Contract",
-   "url": "https://www.marketscreener.com/news/boeing-unit-wins-913-million-us-special-operations-command-contract-ce7959dadb89f121",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BA"
-   ],
-   "signals": [
-    {
-     "symbol": "BA",
-     "action": "buy",
-     "confidence": 0.93,
-     "impact": "high",
-     "rationale": "El contrato de $913 millones con el US Special Operations Command es un catalizador material que probablemente impulse el precio de Boeing en el corto plazo.",
-     "outcome": "Compra $5,104 · enviada"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-23T01:02:24Z",
-   "news_id": 150020897,
-   "headline": "Uber to Bring WeRide Autonomous Vehicles to London",
-   "url": "https://www.marketscreener.com/news/uber-to-bring-weride-autonomous-vehicles-to-london-ce7959dad989fe27",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WRD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T01:02:12Z",
-   "news_id": 150020894,
-   "headline": "Charles Schwab Resolves Platform Functionality Issues",
-   "url": "https://www.moomoo.com/news/post/1008310749?report_type=stock&ns_stock_id=201345&report_id=1008310749&main_broker=WwogIDEwMDgKXQ%3D%3D&sg_cid=105239586&skintype=3&jp_cid=105239586&src=5&my_cid=105239586&user_id=105239586&us_cid=105239586&futusource=news_watchlist_list&client_hour_clock=24&level=0&global_content=%7B%22promote_content%22%3A%22mm%3A1008310749%22%2C%22promote_id%22%3A21301%2C%22sub_promote_id%22%3A1%2C%22invite%22%3A105239586%7D&utm_medium=futu_niuniu_share&utm_content=web_share&utm_campaign=news&utm_term=1008310749",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SCHW"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T01:02:07Z",
-   "news_id": 150020891,
-   "headline": "FinVolution Group Insider Sells Shares Worth $531,250",
-   "url": "https://www.marketscreener.com/news/finvolution-insider-sold-shares-worth-531-250-according-to-a-recent-sec-filing-ce7850d3d18ff620",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FINV"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T01:02:06Z",
-   "news_id": 150020890,
-   "headline": "Ascentage Pharma to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-   "url": "https://www.globenewswire.com/news-release/2026/12/22/3426462/0/en/ascentage-pharma-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AAPG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T01:01:53Z",
-   "news_id": 150020847,
-   "headline": "Nu Holdings Executive Files to Sell Shares",
-   "url": "https://www.moomoo.com/hant/news/flash/1008329706/form-144-nu-holdings-nuus-officer-proposes-to-sell-3",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NU"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T01:01:42Z",
-   "news_id": 150020839,
-   "headline": "Burning Rock Biotech Limited Announces Results of 2026 Annual General Meeting",
-   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425810/0/en/burning-rock-announces-results-of-2026-annual-general-meeting.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BNR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T01:01:37Z",
-   "news_id": 150020837,
-   "headline": "Lufax Holding Ltd Announces Results of Extraordinary General Meeting",
-   "url": "https://www.prnewswire.com/news-releases/lufax-announces-poll-results-of-extraordinary-general-meeting-302973521.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LU"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T01:01:32Z",
-   "news_id": 150020836,
-   "headline": "Weibo Cultural Communication Night Held in Singapore",
-   "url": "https://www.globenewswire.com/news-release/2026/12/22/3426264/0/en/josie-ho-conroy-chan-and-iman-take-top-honours-at-weibo-cultural-communication-night-in-singapore.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T03:02:21Z",
-   "news_id": 150026208,
-   "headline": "Marvell and Lumentum Schedule February 9 Stockholder Vote on Merger",
-   "url": "https://www.marketscreener.com/news/marvell-lumentum-set-feb-9-for-stockholder-vote-on-merger-ce7959dadb89f421",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LITE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T03:01:59Z",
-   "news_id": 150026148,
-   "headline": "Air Products and Chemicals Advances Proposed Gas Processing Complex in Kazakhstan",
-   "url": "https://www.newsfilecorp.com/release/329316/Kazakhstan-Advances-Strategic-and-Economic-Partnerships-at-G20-Summit-in-Miami",
-   "source": "fiscal.ai",
-   "symbols": [
-    "APD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T03:01:57Z",
-   "news_id": 150026147,
-   "headline": "Marvell and Lumentum Schedule Stockholder Vote on Merger",
-   "url": "https://www.marketscreener.com/news/marvell-lumentum-set-feb-9-for-stockholder-vote-on-merger-ce7959dadb89f421",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MRVL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T03:01:51Z",
-   "news_id": 150026146,
-   "headline": "Sixth Circuit Rules in Favor of FedEx in Foreign Tax Credit Dispute",
-   "url": "https://natlawreview.com/article/sixth-circuit-allows-fedex-foreign-tax-credit-earnings-not-taxed-united-states",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FDX"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-23T03:01:50Z",
    "news_id": 150026145,
@@ -14652,6 +14482,171 @@
     "SBS"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-23T21:31:56Z",
+   "news_id": 150640043,
+   "headline": "Norfolk Southern to Reopen Greencastle Terminal and Launch New Intermodal Services",
+   "url": "https://www.trains.com/pro/freight/class-i/norfolk-southern-to-roll-out-new-intermodal-services-in-january/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NSC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T21:31:50Z",
+   "news_id": 150640042,
+   "headline": "Costco Wholesale Insider Executes Share Sale",
+   "url": "https://www.marketscreener.com/news/costco-wholesale-insider-sold-shares-worth-2-579-924-according-to-a-recent-sec-filing-ce7959dad18df225",
+   "source": "fiscal.ai",
+   "symbols": [
+    "COST"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T21:31:49Z",
+   "news_id": 150640041,
+   "headline": "UBS Names Procter & Gamble a Top Pick for 2027",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_aac1c939-df8b-464f-b540-c5506e3839a2",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T21:31:44Z",
+   "news_id": 150640040,
+   "headline": "Omnicom's Adobe Practice Releases Report on AI and Operating Models in Insurance",
+   "url": "https://www.einpresswire.com/article/964618346/omnicom-adobe-practice-examines-the-time-tax-slowing-insurance-marketers-down",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ADBE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T21:31:40Z",
+   "news_id": 150640039,
+   "headline": "Tesla Delivers First Cybercab to Private Customer",
+   "url": "https://www.moomoo.com/news/post/1008440876/tesla-delivers-cybercab-to-individual-customers-for-the-first-time",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TSLA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T21:31:39Z",
+   "news_id": 150640038,
+   "headline": "Roblox to Pay $75 Million to Settle Texas Attorney General's Child-Safety Lawsuit",
+   "url": "https://www.marketscreener.com/news/roblox-to-pay-75-million-to-settle-texas-attorney-general-s-child-safety-lawsuit-ce7959dad18bf120",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RBLX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T21:31:39Z",
+   "news_id": 150640037,
+   "headline": "BofA Securities Maintains Buy Rating on Coherent Corp.",
+   "url": "https://www.moomoo.com/th/news/post/1008386385/bofa-securities-maintains-coherent-cohrus-with-buy-rating-maintains-target",
+   "source": "fiscal.ai",
+   "symbols": [
+    "COHR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T21:31:33Z",
+   "news_id": 150640036,
+   "headline": "Surgery Partners Receives New Acquisition Approach",
+   "url": "https://www.marketscreener.com/news/surgery-partners-gets-new-approach-from-party-a-ce7959dad18bf324",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UNH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T21:31:33Z",
+   "news_id": 150640034,
+   "headline": "BNP Paribas Assigns 'Outperform' Rating to Royal Caribbean Group",
+   "url": "https://www.moomoo.com/news/post/1008410716/the-cruise-industry-s-wave-season-has-started-early-demand",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RCL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T21:31:28Z",
+   "news_id": 150640033,
+   "headline": "Shopify Expands AI Integration by Opening Platform Capabilities to Third-Party Agents",
+   "url": "https://www.moomoo.com/hans/news/post/1008392246",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHOP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T21:31:28Z",
+   "news_id": 150640032,
+   "headline": "Elevance Health Faces Class-Action Lawsuit Over Alleged Privacy Violations",
+   "url": "https://ijr.com/discover/article/class-action-privacy-lawsuit-schlichter-bogard-humana-cigna-blue-cross-blue-shie-09ef9a92-84ef-41bc-8b45-eff39c8614a3",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ELV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T21:31:25Z",
+   "news_id": 150640031,
+   "headline": "SFL Corporation Ltd. Announces Divestiture of Drilling Rig Hercules",
+   "url": "https://www.globenewswire.com/news-release/2026/12/23/3427130/0/en/sfl-update-on-hercules.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SFL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T21:31:21Z",
+   "news_id": 150640030,
+   "headline": "Visa Releases Annual Holiday Retail Spend Monitor for Canada",
+   "url": "https://www.barchart.com/press-releases/9409745/canadian-holiday-spending-rises-3-5-as-online-shopping-surges-10-7",
+   "source": "fiscal.ai",
+   "symbols": [
+    "V"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T21:31:18Z",
+   "news_id": 150640029,
+   "headline": "The Cigna Group Faces Class-Action Lawsuit Over Data Privacy Allegations",
+   "url": "https://ijr.com/discover/article/class-action-privacy-lawsuit-schlichter-bogard-humana-cigna-blue-cross-blue-shie-09ef9a92-84ef-41bc-8b45-eff39c8614a3",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T21:31:15Z",
+   "news_id": 150640028,
+   "headline": "Cosmos Health Subsidiary Assigned Reseller Role in Amazon Brand Registry",
+   "url": "https://www.morningstar.com/news/accesswire/1563982msn/cosmos-health-granted-amazon-uk-reseller-role-for-leading-blood-glucose-monitoring-brands-including-roches-accu-chek-menarinis-glucomen-and-ascensias-contour",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AMZN"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16007,16 +16002,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-21T19:37:23Z",
-   "fetched": 1,
-   "news": 1,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 729
-  },
   {
    "t": "2026-12-21T19:52:23Z",
    "fetched": 0,
@@ -18008,10 +17993,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-23T21:37:22Z",
+   "fetched": 16,
+   "news": 15,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 1968
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-23T21:22:23Z",
+ "updated_at": "2026-12-23T21:37:22Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -18024,10 +18019,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102130.17,
+  "equity": 102112.98,
   "cash": 56042.45,
   "last_equity": 96865.4857462222,
-  "buying_power": 324906.66
+  "buying_power": 324858.53
  },
  "pending": 0,
  "positions": [
@@ -18036,10 +18031,10 @@
    "crypto": false,
    "qty": 31.654924336,
    "avg_entry_price": 161.24,
-   "current_price": 161.175,
-   "market_value": 5101.98243,
-   "unrealized_pl": -2.05757,
-   "unrealized_plpc": -0.0004,
+   "current_price": 161.1,
+   "market_value": 5099.608311,
+   "unrealized_pl": -4.431689,
+   "unrealized_plpc": -0.00087,
    "opened_at": "2026-12-23T14:37:23Z",
    "note": null
   },
@@ -18060,10 +18055,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 46.31,
-   "market_value": 5220.188849,
-   "unrealized_pl": 115.878837,
-   "unrealized_plpc": 0.0227,
+   "current_price": 46.3193,
+   "market_value": 5221.23717,
+   "unrealized_pl": 116.927158,
+   "unrealized_plpc": 0.02291,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18120,10 +18115,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 39.29,
-   "market_value": 5207.871618,
-   "unrealized_pl": 103.561622,
-   "unrealized_plpc": 0.02029,
+   "current_price": 39.1703,
+   "market_value": 5192.005437,
+   "unrealized_pl": 87.695441,
+   "unrealized_plpc": 0.01718,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
