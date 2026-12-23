@@ -11187,42 +11187,13 @@
   {
    "t": "2026-12-23T17:22:21Z",
    "v": 101997.77
+  },
+  {
+   "t": "2026-12-23T17:37:42Z",
+   "v": 101990.68
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-22T22:31:52Z",
-   "news_id": 149914465,
-   "headline": "River City Bank Surpasses $5 Billion in Total Loans and Joins Russell 2000 Index",
-   "url": "https://www.businesswire.com/newsroom/industry/professional-services/banking",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RCBC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T22:31:52Z",
-   "news_id": 149914464,
-   "headline": "StoneX Initiates Coverage of StubHub Holdings, Inc. with Hold Rating",
-   "url": "https://www.moomoo.com/hans/news/flash/1008294427/stubhub-holdings-inc-stonex-initiates-coverage-with-hold-rating",
-   "source": "fiscal.ai",
-   "symbols": [
-    "STUB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-22T22:31:52Z",
-   "news_id": 149914463,
-   "headline": "Trupanion Ranked #1 Most Trusted Pet Insurance Provider in Canada",
-   "url": "https://www.globenewswire.com/news-release/2026/12/22/3426301/0/en/trupanion-ranked-1-most-trusted-pet-insurance-provider-in-canada-by-brandspark-for-third-consecutive-year.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TRUP"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-22T22:31:51Z",
    "news_id": 149914461,
@@ -14579,6 +14550,39 @@
     "PBR.A"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-23T17:31:38Z",
+   "news_id": 150387037,
+   "headline": "Compass Pathways Announces FDA Acceptance of COMP360 New Drug Application for Treatment-Resistant Depression",
+   "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CMPS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T17:31:36Z",
+   "news_id": 150387035,
+   "headline": "Director Trygve Seglem Reports Significant Open-Market Purchases of KNOT Offshore Partners LP Shares",
+   "url": "https://optimistfi.com/insider-buying",
+   "source": "fiscal.ai",
+   "symbols": [
+    "KNOP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T17:31:29Z",
+   "news_id": 150387030,
+   "headline": "Aon Expands U.S. Apprenticeship Program to Six Additional Markets",
+   "url": "https://www.poppress.de/de/aon-plc-aktie-ausbildungsprogramm-waechst-auf-15-us-maerkte-52704/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AON"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -15924,18 +15928,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-21T15:37:20Z",
-   "fetched": 15,
-   "news": 6,
-   "signals": 0,
-   "orders": 1,
-   "errors": [
-    "close IRDM: {\"code\":40010001,\"message\":\"asset IRDM is not active\"}"
-   ],
-   "mismatched": 1,
-   "tokens": 1209
-  },
   {
    "t": "2026-12-21T15:52:22Z",
    "fetched": 0,
@@ -17939,10 +17931,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-23T17:37:42Z",
+   "fetched": 12,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 3,
+   "tokens": 993
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-23T17:22:21Z",
+ "updated_at": "2026-12-23T17:37:42Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -17955,10 +17957,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101997.77,
+  "equity": 101990.68,
   "cash": 61146.12,
   "last_equity": 96865.4857462222,
-  "buying_power": 330723.01
+  "buying_power": 330765.86
  },
  "pending": 0,
  "positions": [
@@ -17967,10 +17969,10 @@
    "crypto": false,
    "qty": 31.654924336,
    "avg_entry_price": 161.24,
-   "current_price": 161.37,
-   "market_value": 5108.15514,
-   "unrealized_pl": 4.11514,
-   "unrealized_plpc": 0.00081,
+   "current_price": 161.49,
+   "market_value": 5111.953731,
+   "unrealized_pl": 7.913731,
+   "unrealized_plpc": 0.00155,
    "opened_at": "2026-12-23T14:37:23Z",
    "note": null
   },
@@ -17991,10 +17993,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 46.645,
-   "market_value": 5257.950958,
-   "unrealized_pl": 153.640946,
-   "unrealized_plpc": 0.0301,
+   "current_price": 46.63,
+   "market_value": 5256.260117,
+   "unrealized_pl": 151.950105,
+   "unrealized_plpc": 0.02977,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18003,10 +18005,10 @@
    "crypto": false,
    "qty": 29.841040631,
    "avg_entry_price": 171.05,
-   "current_price": 169.61,
-   "market_value": 5061.338901,
-   "unrealized_pl": -42.971099,
-   "unrealized_plpc": -0.00842,
+   "current_price": 169.64,
+   "market_value": 5062.234133,
+   "unrealized_pl": -42.075867,
+   "unrealized_plpc": -0.00824,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18015,10 +18017,10 @@
    "crypto": false,
    "qty": 4477.45614035,
    "avg_entry_price": 1.14,
-   "current_price": 1.145,
-   "market_value": 5126.687281,
-   "unrealized_pl": 22.387281,
-   "unrealized_plpc": 0.00439,
+   "current_price": 1.14,
+   "market_value": 5104.3,
+   "unrealized_pl": 0.0,
+   "unrealized_plpc": 0.0,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18027,10 +18029,10 @@
    "crypto": false,
    "qty": 5.901714681,
    "avg_entry_price": 864.885932,
-   "current_price": 842.89,
-   "market_value": 4974.496287,
-   "unrealized_pl": -129.813715,
-   "unrealized_plpc": -0.02543,
+   "current_price": 844.75,
+   "market_value": 4985.473477,
+   "unrealized_pl": -118.836525,
+   "unrealized_plpc": -0.02328,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18051,10 +18053,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 39.025,
-   "market_value": 5172.745988,
-   "unrealized_pl": 68.435992,
-   "unrealized_plpc": 0.01341,
+   "current_price": 39.035,
+   "market_value": 5174.071484,
+   "unrealized_pl": 69.761488,
+   "unrealized_plpc": 0.01367,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   }
