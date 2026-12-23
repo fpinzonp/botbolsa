@@ -11219,6 +11219,10 @@
   {
    "t": "2026-12-23T19:22:21Z",
    "v": 102065.89
+  },
+  {
+   "t": "2026-12-23T19:37:27Z",
+   "v": 102056.41
   }
  ],
  "decisions": [
@@ -15985,16 +15989,6 @@
  ],
  "runs": [
   {
-   "t": "2026-12-21T17:37:18Z",
-   "fetched": 19,
-   "news": 7,
-   "signals": 2,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 3,
-   "tokens": 1602
-  },
-  {
    "t": "2026-12-21T17:52:23Z",
    "fetched": 0,
    "news": 0,
@@ -17985,10 +17979,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-23T19:37:27Z",
+   "fetched": 0,
+   "news": 0,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 0
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-23T19:22:21Z",
+ "updated_at": "2026-12-23T19:37:27Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -18001,10 +18005,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102065.89,
+  "equity": 102056.41,
   "cash": 56042.45,
   "last_equity": 96865.4857462222,
-  "buying_power": 324726.67
+  "buying_power": 324700.13
  },
  "pending": 0,
  "positions": [
@@ -18013,10 +18017,10 @@
    "crypto": false,
    "qty": 31.654924336,
    "avg_entry_price": 161.24,
-   "current_price": 161.3,
-   "market_value": 5105.939295,
-   "unrealized_pl": 1.899295,
-   "unrealized_plpc": 0.00037,
+   "current_price": 161.295,
+   "market_value": 5105.781021,
+   "unrealized_pl": 1.741021,
+   "unrealized_plpc": 0.00034,
    "opened_at": "2026-12-23T14:37:23Z",
    "note": null
   },
@@ -18025,10 +18029,10 @@
    "crypto": false,
    "qty": 264.883757135,
    "avg_entry_price": 19.27,
-   "current_price": 19.675,
-   "market_value": 5211.587922,
-   "unrealized_pl": 107.277922,
-   "unrealized_plpc": 0.02102,
+   "current_price": 19.605,
+   "market_value": 5193.046059,
+   "unrealized_pl": 88.736059,
+   "unrealized_plpc": 0.01738,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18037,10 +18041,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 46.385,
-   "market_value": 5228.643052,
-   "unrealized_pl": 124.33304,
-   "unrealized_plpc": 0.02436,
+   "current_price": 46.365,
+   "market_value": 5226.388598,
+   "unrealized_pl": 122.078586,
+   "unrealized_plpc": 0.02392,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18049,10 +18053,10 @@
    "crypto": false,
    "qty": 29.841040631,
    "avg_entry_price": 171.05,
-   "current_price": 170.36,
-   "market_value": 5083.719682,
-   "unrealized_pl": -20.590318,
-   "unrealized_plpc": -0.00403,
+   "current_price": 170.52,
+   "market_value": 5088.494248,
+   "unrealized_pl": -15.815752,
+   "unrealized_plpc": -0.0031,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18073,10 +18077,10 @@
    "crypto": false,
    "qty": 5.901714681,
    "avg_entry_price": 864.885932,
-   "current_price": 843.24,
-   "market_value": 4976.561888,
-   "unrealized_pl": -127.748114,
-   "unrealized_plpc": -0.02503,
+   "current_price": 844.1,
+   "market_value": 4981.637362,
+   "unrealized_pl": -122.67264,
+   "unrealized_plpc": -0.02403,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18097,10 +18101,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 39.175,
-   "market_value": 5192.62842,
-   "unrealized_pl": 88.318424,
-   "unrealized_plpc": 0.0173,
+   "current_price": 39.21,
+   "market_value": 5197.267654,
+   "unrealized_pl": 92.957658,
+   "unrealized_plpc": 0.01821,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18109,10 +18113,10 @@
    "crypto": false,
    "qty": 211.594941956,
    "avg_entry_price": 24.12,
-   "current_price": 24.165,
-   "market_value": 5113.191772,
-   "unrealized_pl": 9.521772,
-   "unrealized_plpc": 0.00187,
+   "current_price": 24.155,
+   "market_value": 5111.075823,
+   "unrealized_pl": 7.405823,
+   "unrealized_plpc": 0.00145,
    "opened_at": "2026-12-23T19:07:24Z",
    "note": null
   }
