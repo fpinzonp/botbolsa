@@ -11019,20 +11019,13 @@
   {
    "t": "2026-12-23T06:52:19Z",
    "v": 101881.07
+  },
+  {
+   "t": "2026-12-23T07:07:31Z",
+   "v": 101871.01
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-22T14:03:43Z",
-   "news_id": 149446278,
-   "headline": "Beam Global Files for Potential Securities Offering of Up to $150 Million",
-   "url": "https://www.moomoo.com/hant/news/flash/1008213605/beam-global-may-offer-up-to-150-mln-of-securities",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BEEM"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-22T14:03:42Z",
    "news_id": 149446276,
@@ -14375,6 +14368,17 @@
     "MESO"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-23T07:01:52Z",
+   "news_id": 150040839,
+   "headline": "SVRN, Inc. Granted Nasdaq Listing Extension",
+   "url": "https://www.prnewswire.com/news-releases/svrn-granted-extension-by-nasdaq-hearings-panel-to-file-2025-annual-report-302972418.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SVRN"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -15680,16 +15684,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-21T05:07:21Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-21T05:22:24Z",
    "fetched": 0,
@@ -17702,10 +17696,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-23T07:07:31Z",
+   "fetched": 46,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 739
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-23T06:52:19Z",
+ "updated_at": "2026-12-23T07:07:31Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -17718,10 +17722,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 101881.07,
+  "equity": 101871.01,
   "cash": 51000.37,
   "last_equity": 96950.31078454135,
-  "buying_power": 318162.45
+  "buying_power": 318134.26
  },
  "pending": 3,
  "positions": [
@@ -17742,10 +17746,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 46.15,
-   "market_value": 5202.153215,
-   "unrealized_pl": 97.843203,
-   "unrealized_plpc": 0.01917,
+   "current_price": 46.0,
+   "market_value": 5185.244808,
+   "unrealized_pl": 80.934796,
+   "unrealized_plpc": 0.01586,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -17814,10 +17818,10 @@
    "crypto": false,
    "qty": 37.207386363,
    "avg_entry_price": 137.289407,
-   "current_price": 136.62,
-   "market_value": 5083.273125,
-   "unrealized_pl": -24.906885,
-   "unrealized_plpc": -0.00488,
+   "current_price": 136.2,
+   "market_value": 5067.646023,
+   "unrealized_pl": -40.533987,
+   "unrealized_plpc": -0.00794,
    "opened_at": "2026-12-18T16:07:23Z",
    "note": null
   },
@@ -17826,10 +17830,10 @@
    "crypto": false,
    "qty": 6.465346158,
    "avg_entry_price": 789.147228,
-   "current_price": 768.93,
-   "market_value": 4971.398621,
-   "unrealized_pl": -130.711378,
-   "unrealized_plpc": -0.02562,
+   "current_price": 770.97,
+   "market_value": 4984.587927,
+   "unrealized_pl": -117.522072,
+   "unrealized_plpc": -0.02303,
    "opened_at": "2026-12-18T14:37:21Z",
    "note": null
   },
@@ -17838,10 +17842,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 38.72,
-   "market_value": 5132.318377,
-   "unrealized_pl": 28.008381,
-   "unrealized_plpc": 0.00549,
+   "current_price": 38.79,
+   "market_value": 5141.596845,
+   "unrealized_pl": 37.286849,
+   "unrealized_plpc": 0.0073,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   }
