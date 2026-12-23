@@ -1,17 +1,6 @@
 {
- "news_cursor": "2026-12-22T23:02:49Z",
+ "news_cursor": "2026-12-23T00:02:22Z",
  "seen_ids": [
-  148801170,
-  148801169,
-  148801168,
-  148810077,
-  148810076,
-  148809740,
-  148809739,
-  148809738,
-  148809405,
-  148809404,
-  148809403,
   148809402,
   148809401,
   148809400,
@@ -2000,7 +1989,18 @@
   149948312,
   149948311,
   149948310,
-  149948309
+  149948309,
+  150020186,
+  150020175,
+  150020174,
+  150020173,
+  150020172,
+  150020171,
+  150020170,
+  150020169,
+  150020168,
+  150020167,
+  150020166
  ],
  "opened_at": {
   "IRDM": "2026-12-16T14:37:17Z",
@@ -2046,6 +2046,38 @@
    },
    "t": "2026-12-22T22:37:23Z",
    "ref_price": 9.66
+  },
+  {
+   "news_id": 150020168,
+   "symbol": "SYK",
+   "action": "sell",
+   "confidence": 0.75,
+   "impact": "medium",
+   "rationale": "Se ha presentado una demanda colectiva de valores contra Stryker, lo que constituye un catalizador negativo que podría presionar a la baja el precio.",
+   "asset": {
+    "id": "1c8746ac-5a25-4456-95e1-970ae6ade43c",
+    "class": "us_equity",
+    "exchange": "NYSE",
+    "symbol": "SYK",
+    "name": "Stryker Corporation",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-23T00:07:45Z",
+   "ref_price": 291.98
   }
  ],
  "inactive": {
