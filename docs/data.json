@@ -11259,42 +11259,13 @@
   {
    "t": "2026-12-23T21:52:20Z",
    "v": 102158.11
+  },
+  {
+   "t": "2026-12-23T22:07:44Z",
+   "v": 102163.21
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-23T03:01:50Z",
-   "news_id": 150026145,
-   "headline": "Brookfield Sells 65% Interest in Pennsylvania Hydroelectric Portfolio",
-   "url": "https://bep.brookfield.com/press-releases/bep/arclight-and-north-carolina-investment-authority-acquire-65-interest-34-billion",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T03:01:50Z",
-   "news_id": 150026144,
-   "headline": "Brookfield Renewable Completes Corporate Simplification",
-   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425849/0/en/brookfield-renewable-announces-completion-of-corporate-simplification.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T03:01:48Z",
-   "news_id": 150026143,
-   "headline": "Evercore Maintains CSX Corporation Rating and Raises Target Price",
-   "url": "https://www.moomoo.com/hans/news/post/1008329467/evercore-maintains-csx-corp-csxus-with-hold-rating-raises-target",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CSX"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-23T03:01:46Z",
    "news_id": 150026142,
@@ -14651,6 +14622,39 @@
     "AMZN"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-23T22:01:41Z",
+   "news_id": 150673107,
+   "headline": "Assured Guaranty Reports 2026 Strategic Progress and Business Outlook",
+   "url": "https://insurancenewsnet.com/oarticle/assured-guaranty-advances-key-strategic-objectives-in-2026",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AGO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T22:01:30Z",
+   "news_id": 150673105,
+   "headline": "Barclays PLC Files Notification of Major Holdings",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70461391-holding-s-in-company-015.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BCS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-23T22:01:20Z",
+   "news_id": 150673104,
+   "headline": "Shell plc Executes Share Buyback Transactions",
+   "url": "https://www.morningstar.com/news/globe-newswire/1001329631/transaction-in-own-shares",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHEL"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16006,16 +16010,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-21T20:07:23Z",
-   "fetched": 8,
-   "news": 8,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 1310
-  },
   {
    "t": "2026-12-21T20:22:22Z",
    "fetched": 0,
@@ -18007,10 +18001,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-23T22:07:44Z",
+   "fetched": 5,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 925
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-23T21:52:20Z",
+ "updated_at": "2026-12-23T22:07:44Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -18023,10 +18027,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102158.11,
+  "equity": 102163.21,
   "cash": 56042.45,
   "last_equity": 96865.4857462222,
-  "buying_power": 324964.82
+  "buying_power": 324979.11
  },
  "pending": 0,
  "positions": [
@@ -18059,10 +18063,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 46.57,
-   "market_value": 5249.496754,
-   "unrealized_pl": 145.186742,
-   "unrealized_plpc": 0.02844,
+   "current_price": 46.58,
+   "market_value": 5250.623981,
+   "unrealized_pl": 146.313969,
+   "unrealized_plpc": 0.02866,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18119,10 +18123,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 39.23,
-   "market_value": 5199.918645,
-   "unrealized_pl": 95.608649,
-   "unrealized_plpc": 0.01873,
+   "current_price": 39.26,
+   "market_value": 5203.895131,
+   "unrealized_pl": 99.585135,
+   "unrealized_plpc": 0.01951,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
