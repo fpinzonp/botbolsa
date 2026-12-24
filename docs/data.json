@@ -11427,20 +11427,13 @@
   {
    "t": "2026-12-24T08:22:23Z",
    "v": 102213.07
+  },
+  {
+   "t": "2026-12-24T08:37:42Z",
+   "v": 102214.08
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-23T12:32:17Z",
-   "news_id": 150145893,
-   "headline": "Stifel Adjusts Price Target on Casey's General Stores to $820 From $810",
-   "url": "https://www.marketscreener.com/news/stifel-adjusts-price-target-on-casey-s-general-stores-to-820-from-810-ce7959dadd80f021",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CASY"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-23T12:32:09Z",
    "news_id": 150145889,
@@ -14828,6 +14821,17 @@
     "PSQL"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-24T08:31:38Z",
+   "news_id": 150832645,
+   "headline": "Aegon Completes EUR 350 Million Share Buyback Program",
+   "url": "https://www.finanznachrichten.de/nachrichten-branche/finanzdienstleistungen.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AEG"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16183,16 +16187,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-22T06:37:42Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-22T06:52:21Z",
    "fetched": 0,
@@ -18184,10 +18178,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-24T08:37:42Z",
+   "fetched": 2,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 721
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-24T08:22:23Z",
+ "updated_at": "2026-12-24T08:37:42Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -18200,10 +18204,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102213.07,
+  "equity": 102214.08,
   "cash": 56042.12,
   "last_equity": 97170.2072862259,
-  "buying_power": 325263.73
+  "buying_power": 325266.56
  },
  "pending": 2,
  "positions": [
@@ -18212,10 +18216,10 @@
    "crypto": false,
    "qty": 31.654924336,
    "avg_entry_price": 161.24,
-   "current_price": 161.76,
-   "market_value": 5120.500561,
-   "unrealized_pl": 16.460561,
-   "unrealized_plpc": 0.00323,
+   "current_price": 161.97,
+   "market_value": 5127.148095,
+   "unrealized_pl": 23.108095,
+   "unrealized_plpc": 0.00453,
    "opened_at": "2026-12-23T14:37:23Z",
    "note": null
   },
@@ -18236,10 +18240,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 46.65,
-   "market_value": 5258.514571,
-   "unrealized_pl": 154.204559,
-   "unrealized_plpc": 0.03021,
+   "current_price": 46.6,
+   "market_value": 5252.878436,
+   "unrealized_pl": 148.568424,
+   "unrealized_plpc": 0.02911,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
