@@ -11419,42 +11419,13 @@
   {
    "t": "2026-12-24T07:52:23Z",
    "v": 102209.42
+  },
+  {
+   "t": "2026-12-24T08:07:22Z",
+   "v": 102206.77
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-23T12:32:21Z",
-   "news_id": 150145896,
-   "headline": "Qnity Electronics to Acquire Taiwan Campus for $38 Million",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/qnity-electronics-to-acquire-taiwan-campus-for-$38-mln-to-expand-ai-chip-capacity-1036851574",
-   "source": "fiscal.ai",
-   "symbols": [
-    "Q"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T12:32:20Z",
-   "news_id": 150145895,
-   "headline": "Emera, ATCO, and Canadian Utilities Announce Filing of Joint Management Information Circular",
-   "url": "https://www.newswire.ca/news-releases/emera-atco-and-canadian-utilities-announce-filing-of-joint-management-information-circular-and-receipt-of-interim-order-814371838.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EMA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T12:32:17Z",
-   "news_id": 150145894,
-   "headline": "Haemonetics Corporation to Present at 45th Annual J.P. Morgan Healthcare Conference",
-   "url": "https://www.prnewswire.com/news-releases/health-latest-news/health-latest-news-list/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HAE"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-23T12:32:17Z",
    "news_id": 150145893,
@@ -14820,6 +14791,39 @@
     "SHIP"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-24T08:02:23Z",
+   "news_id": 150828961,
+   "headline": "AMTD Digital Inc. Announces ADS Ratio Change",
+   "url": "https://www.businesswire.com/newsroom",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HKD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-24T08:02:07Z",
+   "news_id": 150828950,
+   "headline": "Evotec SE: Voting Rights Announcement by The Goldman Sachs Group, Inc.",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-evotec-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036851212",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EVO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-24T08:01:53Z",
+   "news_id": 150828888,
+   "headline": "Pasqal Announces Management Participation in Upcoming Investor Conferences",
+   "url": "https://www.globenewswire.com/news-release/2026/12/23/3427155/0/en/pasqal-to-participate-in-upcoming-investor-conferences.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PSQL"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16175,16 +16179,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-22T06:07:24Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-22T06:22:32Z",
    "fetched": 0,
@@ -18176,10 +18170,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-24T08:07:22Z",
+   "fetched": 68,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 6,
+   "tokens": 905
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-24T07:52:23Z",
+ "updated_at": "2026-12-24T08:07:22Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -18192,10 +18196,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102209.42,
+  "equity": 102206.77,
   "cash": 56042.45,
   "last_equity": 96865.4857462222,
-  "buying_power": 325253.92
+  "buying_power": 325246.5
  },
  "pending": 2,
  "positions": [
@@ -18288,10 +18292,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 39.27,
-   "market_value": 5205.220627,
-   "unrealized_pl": 100.910631,
-   "unrealized_plpc": 0.01977,
+   "current_price": 39.25,
+   "market_value": 5202.569636,
+   "unrealized_pl": 98.25964,
+   "unrealized_plpc": 0.01925,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
