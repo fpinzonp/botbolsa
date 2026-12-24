@@ -11483,20 +11483,13 @@
   {
    "t": "2026-12-24T11:52:18Z",
    "v": 102200.07
+  },
+  {
+   "t": "2026-12-24T12:07:20Z",
+   "v": 102181.2
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-23T14:04:02Z",
-   "news_id": 150193788,
-   "headline": "Destination XL Group Issues Open Letter to Stockholders Regarding Transfer Restrictions",
-   "url": "https://www.globenewswire.com/news/consumer-products-services/retail",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DXLG"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-23T14:04:01Z",
    "news_id": 150193785,
@@ -14893,6 +14886,17 @@
     "AVGO"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-24T12:01:46Z",
+   "news_id": 150866065,
+   "headline": "Companhia Siderúrgica Nacional Receives NYSE Non-Compliance Notice",
+   "url": "https://www.nasdaq.com/articles/companhia-siderurgica-nacional-received-nyse-non-compliance-notice-regarding-minimum-share",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SID"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16248,16 +16252,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-22T10:07:19Z",
-   "fetched": 15,
-   "news": 8,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 2,
-   "tokens": 1342
-  },
   {
    "t": "2026-12-22T10:22:22Z",
    "fetched": 0,
@@ -18249,10 +18243,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-24T12:07:20Z",
+   "fetched": 2,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 740
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-24T11:52:18Z",
+ "updated_at": "2026-12-24T12:07:20Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -18265,10 +18269,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102200.07,
+  "equity": 102181.2,
   "cash": 56042.12,
   "last_equity": 97170.2072862259,
-  "buying_power": 325227.36
+  "buying_power": 325174.5
  },
  "pending": 2,
  "positions": [
@@ -18277,10 +18281,10 @@
    "crypto": false,
    "qty": 31.654924336,
    "avg_entry_price": 161.24,
-   "current_price": 161.8,
-   "market_value": 5121.766758,
-   "unrealized_pl": 17.726758,
-   "unrealized_plpc": 0.00347,
+   "current_price": 161.5,
+   "market_value": 5112.27028,
+   "unrealized_pl": 8.23028,
+   "unrealized_plpc": 0.00161,
    "opened_at": "2026-12-23T14:37:23Z",
    "note": null
   },
@@ -18361,10 +18365,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 39.32,
-   "market_value": 5211.848104,
-   "unrealized_pl": 107.538108,
-   "unrealized_plpc": 0.02107,
+   "current_price": 39.33,
+   "market_value": 5213.173599,
+   "unrealized_pl": 108.863603,
+   "unrealized_plpc": 0.02133,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18373,10 +18377,10 @@
    "crypto": false,
    "qty": 211.594941956,
    "avg_entry_price": 24.12,
-   "current_price": 24.66,
-   "market_value": 5217.931269,
-   "unrealized_pl": 114.261269,
-   "unrealized_plpc": 0.02239,
+   "current_price": 24.6094,
+   "market_value": 5207.224565,
+   "unrealized_pl": 103.554565,
+   "unrealized_plpc": 0.02029,
    "opened_at": "2026-12-23T19:07:24Z",
    "note": null
   }
