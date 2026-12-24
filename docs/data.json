@@ -11579,20 +11579,13 @@
   {
    "t": "2026-12-24T17:52:25Z",
    "v": 102240.73
+  },
+  {
+   "t": "2026-12-24T18:07:21Z",
+   "v": 102294.04
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-23T18:01:35Z",
-   "news_id": 150417294,
-   "headline": "BofA Securities Maintains Sell Rating on Chubb Limited",
-   "url": "https://www.moomoo.com/news/post/1008407209/bofa-securities-maintains-chubb-ltd-cbus-with-sell-rating-cuts",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CB"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-23T18:01:30Z",
    "news_id": 150417293,
@@ -14962,6 +14955,17 @@
     "BP"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-24T18:01:46Z",
+   "news_id": 150988078,
+   "headline": "IHG Hotels & Resorts Unveils Lanna Heritage House at InterContinental Chiang Mai The Mae Ping",
+   "url": "https://www.superadrianme.com/media-outreach/awc-and-ihg-hotels-resorts-unveil-lanna-heritage-house-a-timeless-lanna-luxury-extension-at-intercontinental-chiang-mai-the-mae-ping-strengthening-chiang-mai-as-a-world-class-cultural-destination/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IHG"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16327,16 +16331,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-22T16:07:23Z",
-   "fetched": 27,
-   "news": 21,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 1,
-   "tokens": 2507
-  },
   {
    "t": "2026-12-22T16:22:38Z",
    "fetched": 0,
@@ -18330,11 +18324,21 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-24T18:07:21Z",
+   "fetched": 5,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 750
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-24T17:52:25Z",
- "market_open": true,
+ "updated_at": "2026-12-24T18:07:21Z",
+ "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
  "rules": {
@@ -18346,10 +18350,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102240.73,
+  "equity": 102294.04,
   "cash": 50932.76,
   "last_equity": 97170.2072862259,
-  "buying_power": 319021.92
+  "buying_power": 319108.49
  },
  "pending": 0,
  "positions": [
@@ -18358,10 +18362,10 @@
    "crypto": false,
    "qty": 31.654924336,
    "avg_entry_price": 161.24,
-   "current_price": 162.02,
-   "market_value": 5128.730841,
-   "unrealized_pl": 24.690841,
-   "unrealized_plpc": 0.00484,
+   "current_price": 162.1,
+   "market_value": 5131.263235,
+   "unrealized_pl": 27.223235,
+   "unrealized_plpc": 0.00533,
    "opened_at": "2026-12-23T14:37:23Z",
    "note": null
   },
@@ -18370,10 +18374,10 @@
    "crypto": false,
    "qty": 264.883757135,
    "avg_entry_price": 19.27,
-   "current_price": 19.64,
-   "market_value": 5202.31699,
-   "unrealized_pl": 98.00699,
-   "unrealized_plpc": 0.0192,
+   "current_price": 19.65,
+   "market_value": 5204.965828,
+   "unrealized_pl": 100.655828,
+   "unrealized_plpc": 0.01972,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18382,10 +18386,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 47.005,
-   "market_value": 5298.531135,
-   "unrealized_pl": 194.221123,
-   "unrealized_plpc": 0.03805,
+   "current_price": 47.05,
+   "market_value": 5303.603657,
+   "unrealized_pl": 199.293645,
+   "unrealized_plpc": 0.03904,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18394,10 +18398,10 @@
    "crypto": false,
    "qty": 29.841040631,
    "avg_entry_price": 171.05,
-   "current_price": 171.505,
-   "market_value": 5117.887673,
-   "unrealized_pl": 13.577673,
-   "unrealized_plpc": 0.00266,
+   "current_price": 172.22,
+   "market_value": 5139.224017,
+   "unrealized_pl": 34.914017,
+   "unrealized_plpc": 0.00684,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18406,10 +18410,10 @@
    "crypto": false,
    "qty": 4477.45614035,
    "avg_entry_price": 1.14,
-   "current_price": 1.155,
-   "market_value": 5171.461842,
-   "unrealized_pl": 67.161842,
-   "unrealized_plpc": 0.01316,
+   "current_price": 1.16,
+   "market_value": 5193.849123,
+   "unrealized_pl": 89.549123,
+   "unrealized_plpc": 0.01754,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18418,10 +18422,10 @@
    "crypto": false,
    "qty": 5.901714681,
    "avg_entry_price": 864.885932,
-   "current_price": 833.32,
-   "market_value": 4918.016878,
-   "unrealized_pl": -186.293124,
-   "unrealized_plpc": -0.0365,
+   "current_price": 833.98,
+   "market_value": 4921.91201,
+   "unrealized_pl": -182.397992,
+   "unrealized_plpc": -0.03573,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18442,10 +18446,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 39.655,
-   "market_value": 5256.252202,
-   "unrealized_pl": 151.942206,
-   "unrealized_plpc": 0.02977,
+   "current_price": 39.57,
+   "market_value": 5244.98549,
+   "unrealized_pl": 140.675494,
+   "unrealized_plpc": 0.02756,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18466,10 +18470,10 @@
    "crypto": false,
    "qty": 446.622377622,
    "avg_entry_price": 11.44,
-   "current_price": 11.545,
-   "market_value": 5156.25535,
-   "unrealized_pl": 46.89535,
-   "unrealized_plpc": 0.00918,
+   "current_price": 11.56,
+   "market_value": 5162.954685,
+   "unrealized_pl": 53.594685,
+   "unrealized_plpc": 0.01049,
    "opened_at": "2026-12-24T14:37:18Z",
    "note": null
   }
