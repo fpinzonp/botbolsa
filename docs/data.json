@@ -11527,227 +11527,13 @@
   {
    "t": "2026-12-24T14:37:18Z",
    "v": 102184.14
+  },
+  {
+   "t": "2026-12-24T14:52:25Z",
+   "v": 102162.8
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-23T14:31:42Z",
-   "news_id": 150217387,
-   "headline": "MasTec, Inc. Announces Retirement of Board Member Robert Dwyer",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/mastec-board-member-robert-dwyer-to-retire-after-22-years-of-service-1036851637",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MTZ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T14:31:38Z",
-   "news_id": 150217386,
-   "headline": "TransDigm's Extant Aerospace Completes Acquisition of Woodward Product Lines",
-   "url": "https://pressreleasehub.pa.media/article/transdigms-extant-aerospace-completes-acquisition-of-woodward-product-lines-92423.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TDG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T14:31:37Z",
-   "news_id": 150217385,
-   "headline": "Palantir Faces Increasing Resistance in European Government Adoption",
-   "url": "https://www.moomoo.com/hans/news/post/1008402139/palantir-pltrus-shares-approach-record-highs-but-its-european-ai",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PLTR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T15:01:56Z",
-   "news_id": 150244818,
-   "headline": "Shell and YPF Partner in Potential $23.07 Billion Argentine Oil-and-Gas Venture",
-   "url": "https://www.marketscreener.com/news/shell-ypf-partner-in-possible-23-07-billion-argentine-oil-and-gas-venture-ce7959dadd8dfe2d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SHEL"
-   ],
-   "signals": [
-    {
-     "symbol": "SHEL",
-     "action": "buy",
-     "confidence": 0.78,
-     "impact": "medium",
-     "rationale": "La asociación con YPF para un proyecto de $23.07 bn representa un potencial de crecimiento de producción y cash flow para Shell, lo que puede impulsar el precio en el corto plazo.",
-     "outcome": "Ignorada: máximo de 10 posiciones"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-23T15:32:06Z",
-   "news_id": 150273188,
-   "headline": "Citigroup Adjusts Fiverr International Price Target",
-   "url": "https://www.moomoo.com/ja/news/post/1008407115/citi-maintains-fiverr-international-fvrrus-with-hold-rating-cuts-target",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FVRR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T16:02:56Z",
-   "news_id": 150300754,
-   "headline": "Citigroup Adjusts Price Target on Intuit to $320 From $343",
-   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-intuit-to-320-from-343-ce7959dade88f42c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "INTU"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T16:02:14Z",
-   "news_id": 150300753,
-   "headline": "Morgan Stanley Downgrades Reckitt Benckiser to Equalweight",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-downgrades-reckitt-benckiser-to-equalweight-ce7959dadf8cf621",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T16:02:12Z",
-   "news_id": 150300752,
-   "headline": "CPKC Announces Results of 2026 Holiday Train Program",
-   "url": "https://www.newswire.ca/news-releases/cpkc-holiday-train-raises-nearly-2-million-to-fight-hunger-across-canada-and-the-u-s--873119897.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T16:02:07Z",
-   "news_id": 150300751,
-   "headline": "LithiumBank Resources Corp. Enters Option Agreement with Canadian Natural Resources Limited",
-   "url": "https://www.newsfilecorp.com/release/329982/LithiumBank-Signs-Option-for-CNRL-Infrastructure-at-Boardwalk",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CNQ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T16:02:06Z",
-   "news_id": 150300750,
-   "headline": "Progressive Corporation Insider Executes Stock Sale",
-   "url": "https://www.marketscreener.com/news/progressive-corp-insider-sold-shares-worth-277-781-according-to-a-recent-sec-filing-ce7959dade88f127",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PGR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T16:02:06Z",
-   "news_id": 150300749,
-   "headline": "Meta Smart Glasses Face Potential Regulatory Ban in the Netherlands",
-   "url": "https://www.marketscreener.com/news/meta-s-smart-glasses-could-face-ban-in-netherlands-amid-privacy-concerns-ce7959dade88f522",
-   "source": "fiscal.ai",
-   "symbols": [
-    "META"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T16:01:46Z",
-   "news_id": 150299819,
-   "headline": "Nokia Divests Public API Marketplace Business",
-   "url": "https://www.prnewswire.com/news-releases/rapidapi-the-api-marketplace-becomes-an-independent-company-302974187.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NOK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T16:01:45Z",
-   "news_id": 150299818,
-   "headline": "GE Vernova Receives Analyst Downgrade",
-   "url": "https://www.moomoo.com/news/post/1008390931/dow-jones-top-energy-headlines-at-4-am-et-oil",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GEV"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T16:01:39Z",
-   "news_id": 150299817,
-   "headline": "New Era Energy & Digital Announces $5.2 Billion AI Data Center Lease",
-   "url": "https://www.globenewswire.com/news-release/2026/12/23/3426717/0/en/new-era-energy-digital-signs-15-year-triple-net-powered-land-lease-with-a-leading-ai-company.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VST"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T16:01:36Z",
-   "news_id": 150299816,
-   "headline": "CVS Health Issues Public Health Update on Respiratory Virus Season",
-   "url": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/cvs-health-covid-19-and-flu-are-spreading.-heres-how-to-protect-yours-1563993",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CVS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T16:01:34Z",
-   "news_id": 150299815,
-   "headline": "UBS Highlights Colgate-Palmolive as a Top Pick for 2027",
-   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F17_428ffb53-6181-4d35-95b1-241f1c2f412b",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T16:01:28Z",
-   "news_id": 150299813,
-   "headline": "Tesla Launches FSD (Supervised) in Germany",
-   "url": "https://www.basenor.com/blogs/news/tesla-fsd-launches-in-germany-as-14th-european-country",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TSLA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T16:01:27Z",
-   "news_id": 150299812,
-   "headline": "NVIDIA CEO Announces New Supply Chain Control Measures",
-   "url": "https://michaelwest.com.au/nvidia-says-changes-will-help-it-track-where-chips-go-aap",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NVDA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T16:01:12Z",
-   "news_id": 150299811,
-   "headline": "Lockheed Martin to Partner on New Australian Weapons Manufacturing Complex",
-   "url": "https://thenightly.com.au/politics/australian-government-plans-lockheed-martin-missile-factory-in-richard-marles-avalon-seat-in-victoria-c-23326505",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LMT"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-23T16:32:13Z",
    "news_id": 150328855,
@@ -14919,6 +14705,215 @@
     "PWP"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-24T14:32:30Z",
+   "news_id": 150903598,
+   "headline": "Yum! Brands, Inc. Completes $3 Billion Refinancing of Senior Secured Credit Facilities",
+   "url": "https://www.marketscreener.com/news/yum-brands-completes-3-billion-refinancing-ce7959dbd88ef026",
+   "source": "fiscal.ai",
+   "symbols": [
+    "YUM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-24T14:32:04Z",
+   "news_id": 150903596,
+   "headline": "Goldman Sachs Adjusts Price Target on Axon Enterprise",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-axon-enterprise-to-555-from-575-ce7959dbd981f123",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-24T14:31:57Z",
+   "news_id": 150903207,
+   "headline": "Brookdale Senior Living Shares Guidance on Supporting Aging Loved Ones",
+   "url": "https://goodmenproject.com/featured-content/noticing-changes-in-an-aging-parent-this-holiday-season-heres-how-to-start-the-conversation/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BKD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-24T14:31:55Z",
+   "news_id": 150903206,
+   "headline": "Lazard Acts as Financial Advisor to NextEra Energy in XPLR Infrastructure Acquisition",
+   "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LAZ"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-24T14:31:55Z",
+   "news_id": 150903205,
+   "headline": "Levi & Korsinsky Announces Investigation into SharkNinja, Inc.",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_e2b4f642-f7fa-41c9-a6b0-cd5d4961fa1a",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-24T14:31:55Z",
+   "news_id": 150903204,
+   "headline": "DD.NYC® Designs New Corporate Website for Match Group",
+   "url": "https://www.prnewswire.com/news-releases/business-technology-latest-news/business-technology-latest-news-list/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MTCH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-24T14:31:54Z",
+   "news_id": 150903203,
+   "headline": "BofA Securities Initiates Coverage on Okta with Buy Rating",
+   "url": "https://www.moomoo.com/hans/news/post/1008500965/bofa-securities-initiates-okta-oktaus-with-buy-rating-announces-target",
+   "source": "fiscal.ai",
+   "symbols": [
+    "OKTA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-24T14:31:53Z",
+   "news_id": 150903202,
+   "headline": "Moelis & Company Advises XPLR OpCo on Convertible Equity Buyout",
+   "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-24T14:31:50Z",
+   "news_id": 150903200,
+   "headline": "Northrop Grumman's LID-1 Payload Selected for NASA Moon Base Mission",
+   "url": "https://www.newswire.ca/news-releases/nasa-awards-voyager-approx-160-million-moon-base-contract-nyse-content-update-832986363.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NOC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-24T14:31:48Z",
+   "news_id": 150903199,
+   "headline": "Brookfield Infrastructure Partners Advances 2027 Asset Sale Strategy",
+   "url": "https://www.moomoo.com/hans/news/post/1008517292",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BIP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-24T14:31:45Z",
+   "news_id": 150903198,
+   "headline": "Additional Class-Action Lawsuits Filed Against Principal Life Insurance Over Service Disruption",
+   "url": "https://insurancenewsnet.com/oarticle/more-class-action-claims-filed-against-principal-over-disruption",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PFG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-24T14:31:44Z",
+   "news_id": 150903197,
+   "headline": "Conagra Brands Enters Into Definitive Agreement to Divest Canadian Tomato Business",
+   "url": "https://www.newswire.ca/news-releases/conagra-brands-enters-into-definitive-agreement-with-highbury-canco-to-divest-its-canadian-tomato-business-855528276.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CAG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-24T14:31:40Z",
+   "news_id": 150903196,
+   "headline": "Evercore Acts as Financial Advisor to XPLR Infrastructure Conflicts Committee in Ares Acquisition",
+   "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EVR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-24T14:31:39Z",
+   "news_id": 150903195,
+   "headline": "Reports Detail Continued Chinese Contracts for Restricted NVIDIA Chips",
+   "url": "https://www.kucoin.com/es/news/flash/chinese-firms-signed-512m-deals-for-banned-nvidia-chips-report-reveals",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVDA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-24T14:31:32Z",
+   "news_id": 150903193,
+   "headline": "Robinhood Discloses Performance-Based Stock Incentive Package for CEO Vlad Tenev",
+   "url": "https://www.techflowpost.com/en-US/newsletter/151118/us-premarket-20261224-futures-rare-earth-crypto-christmas-eve",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HOOD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-24T14:31:31Z",
+   "news_id": 150903192,
+   "headline": "GE Vernova Receives Wall Street Downgrade",
+   "url": "https://www.moomoo.com/hans/news/post/1008511681/dow-jones-top-energy-headlines-at-7-am-et-oil",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GEV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-24T14:31:25Z",
+   "news_id": 150903191,
+   "headline": "Ares Management to Acquire XPLR Infrastructure in Partnership with NextEra Energy",
+   "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NEE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-24T14:31:22Z",
+   "news_id": 150903190,
+   "headline": "Ares Management to Acquire XPLR Infrastructure for $11 per Unit in Cash",
+   "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ARES"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-24T14:31:16Z",
+   "news_id": 150903188,
+   "headline": "Micron Technology Completes $200 Million Equity Investment in Wolfspeed",
+   "url": "https://www.moomoo.com/hant/news/post/1008518859/micron-s-wolfspeed-deal-bolsters-its-ai-central-banker-ambitions",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MU"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16284,16 +16279,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-22T12:52:24Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-22T13:07:25Z",
    "fetched": 63,
@@ -18287,10 +18272,20 @@
    ],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-24T14:52:25Z",
+   "fetched": 19,
+   "news": 19,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 2378
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-24T14:37:18Z",
+ "updated_at": "2026-12-24T14:52:25Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -18303,10 +18298,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102184.14,
+  "equity": 102162.8,
   "cash": 50932.76,
   "last_equity": 97170.2072862259,
-  "buying_power": 318926.13
+  "buying_power": 318866.38
  },
  "pending": 0,
  "positions": [
@@ -18315,10 +18310,10 @@
    "crypto": false,
    "qty": 31.654924336,
    "avg_entry_price": 161.24,
-   "current_price": 161.48,
-   "market_value": 5111.637182,
-   "unrealized_pl": 7.597182,
-   "unrealized_plpc": 0.00149,
+   "current_price": 161.64,
+   "market_value": 5116.70197,
+   "unrealized_pl": 12.66197,
+   "unrealized_plpc": 0.00248,
    "opened_at": "2026-12-23T14:37:23Z",
    "note": null
   },
@@ -18327,10 +18322,10 @@
    "crypto": false,
    "qty": 264.883757135,
    "avg_entry_price": 19.27,
-   "current_price": 19.665,
-   "market_value": 5208.939084,
-   "unrealized_pl": 104.629084,
-   "unrealized_plpc": 0.0205,
+   "current_price": 19.66,
+   "market_value": 5207.614665,
+   "unrealized_pl": 103.304665,
+   "unrealized_plpc": 0.02024,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18339,10 +18334,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 46.7,
-   "market_value": 5264.150707,
-   "unrealized_pl": 159.840695,
-   "unrealized_plpc": 0.03131,
+   "current_price": 46.615,
+   "market_value": 5254.569276,
+   "unrealized_pl": 150.259264,
+   "unrealized_plpc": 0.02944,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18351,10 +18346,10 @@
    "crypto": false,
    "qty": 29.841040631,
    "avg_entry_price": 171.05,
-   "current_price": 171.15,
-   "market_value": 5107.294104,
-   "unrealized_pl": 2.984104,
-   "unrealized_plpc": 0.00058,
+   "current_price": 171.55,
+   "market_value": 5119.23052,
+   "unrealized_pl": 14.92052,
+   "unrealized_plpc": 0.00292,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18375,10 +18370,10 @@
    "crypto": false,
    "qty": 5.901714681,
    "avg_entry_price": 864.885932,
-   "current_price": 840.585,
-   "market_value": 4960.892835,
-   "unrealized_pl": -143.417167,
-   "unrealized_plpc": -0.0281,
+   "current_price": 838.56,
+   "market_value": 4948.941863,
+   "unrealized_pl": -155.368139,
+   "unrealized_plpc": -0.03044,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18399,10 +18394,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 39.4,
-   "market_value": 5222.452068,
-   "unrealized_pl": 118.142072,
-   "unrealized_plpc": 0.02315,
+   "current_price": 39.46,
+   "market_value": 5230.40504,
+   "unrealized_pl": 126.095044,
+   "unrealized_plpc": 0.0247,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18411,10 +18406,10 @@
    "crypto": false,
    "qty": 211.594941956,
    "avg_entry_price": 24.12,
-   "current_price": 24.39,
-   "market_value": 5160.800634,
-   "unrealized_pl": 57.130634,
-   "unrealized_plpc": 0.01119,
+   "current_price": 24.29,
+   "market_value": 5139.64114,
+   "unrealized_pl": 35.97114,
+   "unrealized_plpc": 0.00705,
    "opened_at": "2026-12-23T19:07:24Z",
    "note": null
   },
@@ -18423,10 +18418,10 @@
    "crypto": false,
    "qty": 446.622377622,
    "avg_entry_price": 11.44,
-   "current_price": 11.4301,
-   "market_value": 5104.938438,
-   "unrealized_pl": -4.421562,
-   "unrealized_plpc": -0.00087,
+   "current_price": 11.425,
+   "market_value": 5102.660664,
+   "unrealized_pl": -6.699336,
+   "unrealized_plpc": -0.00131,
    "opened_at": "2026-12-24T14:37:18Z",
    "note": null
   }
