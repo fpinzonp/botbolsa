@@ -1,11 +1,6 @@
 {
- "news_cursor": "2026-12-24T14:04:54Z",
+ "news_cursor": "2026-12-24T14:31:16Z",
  "seen_ids": [
-  149559819,
-  149559818,
-  149559817,
-  149559816,
-  149559815,
   149559814,
   149559813,
   149559812,
@@ -2000,7 +1995,12 @@
   150892247,
   150892246,
   150892245,
-  150892244
+  150892244,
+  150903597,
+  150903208,
+  150903201,
+  150903194,
+  150903189
  ],
  "opened_at": {
   "IRDM": "2026-12-16T14:37:17Z",
@@ -2011,202 +2011,10 @@
   "NVO": "2026-12-21T14:37:19Z",
   "BLCO": "2026-12-21T14:37:19Z",
   "BA": "2026-12-23T14:37:23Z",
-  "SSRM": "2026-12-23T19:07:24Z"
+  "SSRM": "2026-12-23T19:07:24Z",
+  "VG": "2026-12-24T14:37:18Z"
  },
- "pending": [
-  {
-   "news_id": 150708616,
-   "symbol": "EVGO",
-   "action": "buy",
-   "confidence": 0.82,
-   "impact": "medium",
-   "rationale": "La revelación de una participación del 5.8% de Soros Fund Management es un fuerte voto de confianza que suele impulsar el precio de EVgo en el corto plazo.",
-   "asset": {
-    "id": "a18caa90-a447-4bae-86b7-0536ecb31976",
-    "class": "us_equity",
-    "exchange": "NASDAQ",
-    "symbol": "EVGO",
-    "name": "EVgo Inc. Class A Common Stock",
-    "status": "active",
-    "tradable": true,
-    "marginable": true,
-    "maintenance_margin_requirement": 30,
-    "margin_requirement_long": "30",
-    "margin_requirement_short": "30",
-    "shortable": true,
-    "easy_to_borrow": true,
-    "borrow_status": "easy_to_borrow",
-    "fractionable": true,
-    "attributes": [
-     "fractional_eh_enabled",
-     "has_options",
-     "overnight_tradable"
-    ]
-   },
-   "t": "2026-12-23T22:37:25Z",
-   "ref_price": 1.46
-  },
-  {
-   "news_id": 150707449,
-   "symbol": "CMRC",
-   "action": "buy",
-   "confidence": 0.86,
-   "impact": "medium",
-   "rationale": "El anuncio de adquisición en efectivo por $380 M de Haveli Investments actúa como catalizador de compra, generando expectativa de prima para los accionistas.",
-   "asset": {
-    "id": "3665423a-80c5-44bd-b5b6-49cf9aeca260",
-    "class": "us_equity",
-    "exchange": "NASDAQ",
-    "symbol": "CMRC",
-    "name": "Commerce.com, Inc. Series 1 Common Stock",
-    "status": "active",
-    "tradable": true,
-    "marginable": true,
-    "maintenance_margin_requirement": 30,
-    "margin_requirement_long": "30",
-    "margin_requirement_short": "30",
-    "shortable": true,
-    "easy_to_borrow": true,
-    "borrow_status": "easy_to_borrow",
-    "fractionable": true,
-    "attributes": [
-     "fractional_eh_enabled",
-     "has_options",
-     "overnight_tradable"
-    ]
-   },
-   "t": "2026-12-23T22:37:25Z",
-   "ref_price": 3.24
-  },
-  {
-   "news_id": 150871979,
-   "symbol": "IONS",
-   "action": "buy",
-   "confidence": 0.85,
-   "impact": "medium",
-   "rationale": "El acuerdo con AstraZeneca entrega $374 M en efectivo a Ionis, un ingreso significativo que puede impulsar el precio a corto plazo.",
-   "asset": {
-    "id": "0a944f49-22df-4335-9ce1-72a038cfe6c7",
-    "class": "us_equity",
-    "exchange": "NASDAQ",
-    "symbol": "IONS",
-    "name": "Ionis Pharmaceuticals, Inc. Common Stock",
-    "status": "active",
-    "tradable": true,
-    "marginable": true,
-    "maintenance_margin_requirement": 30,
-    "margin_requirement_long": "30",
-    "margin_requirement_short": "30",
-    "shortable": true,
-    "easy_to_borrow": true,
-    "borrow_status": "easy_to_borrow",
-    "fractionable": true,
-    "attributes": [
-     "fractional_eh_enabled",
-     "has_options",
-     "overnight_tradable"
-    ]
-   },
-   "t": "2026-12-24T12:37:18Z",
-   "ref_price": 26.55
-  },
-  {
-   "news_id": 150871974,
-   "symbol": "VG",
-   "action": "buy",
-   "confidence": 0.92,
-   "impact": "high",
-   "rationale": "Venture Global firma un contrato de suministro de LNG de 20 años, un catalizador de gran magnitud que mejora sus flujos de caja futuros.",
-   "asset": {
-    "id": "1787e915-a920-46c9-a2c3-71cf784d02a2",
-    "class": "us_equity",
-    "exchange": "NYSE",
-    "symbol": "VG",
-    "name": "Venture Global, Inc.",
-    "status": "active",
-    "tradable": true,
-    "marginable": true,
-    "maintenance_margin_requirement": 30,
-    "margin_requirement_long": "30",
-    "margin_requirement_short": "30",
-    "shortable": true,
-    "easy_to_borrow": true,
-    "borrow_status": "easy_to_borrow",
-    "fractionable": true,
-    "attributes": [
-     "fractional_eh_enabled",
-     "has_options",
-     "overnight_tradable"
-    ]
-   },
-   "t": "2026-12-24T12:37:18Z",
-   "ref_price": 11.38
-  },
-  {
-   "news_id": 150871769,
-   "symbol": "INCY",
-   "action": "buy",
-   "confidence": 0.78,
-   "impact": "medium",
-   "rationale": "Aprobación regulatoria en Japón del tratamiento Niktimvo brinda a Incyte un nuevo mercado y potencial de ingresos.",
-   "asset": {
-    "id": "460d5fb3-ed90-48a1-b0d7-276f08f617f5",
-    "class": "us_equity",
-    "exchange": "NASDAQ",
-    "symbol": "INCY",
-    "name": "Incyte Corp. Common Stock",
-    "status": "active",
-    "tradable": true,
-    "marginable": true,
-    "maintenance_margin_requirement": 30,
-    "margin_requirement_long": "30",
-    "margin_requirement_short": "30",
-    "shortable": true,
-    "easy_to_borrow": true,
-    "borrow_status": "easy_to_borrow",
-    "fractionable": true,
-    "attributes": [
-     "fractional_eh_enabled",
-     "has_options",
-     "overnight_tradable"
-    ]
-   },
-   "t": "2026-12-24T12:37:18Z",
-   "ref_price": 114.23
-  },
-  {
-   "news_id": 150871967,
-   "symbol": "AKAM",
-   "action": "sell",
-   "confidence": 0.75,
-   "impact": "medium",
-   "rationale": "Investigación de acceso no autorizado en Guardicore indica un posible problema de seguridad que podría presionar a la baja el precio.",
-   "asset": {
-    "id": "b8af2065-5072-453b-9d95-5c3934c2fba7",
-    "class": "us_equity",
-    "exchange": "NASDAQ",
-    "symbol": "AKAM",
-    "name": "Akamai Technologies, Inc. Common Stock",
-    "status": "active",
-    "tradable": true,
-    "marginable": true,
-    "maintenance_margin_requirement": 30,
-    "margin_requirement_long": "30",
-    "margin_requirement_short": "30",
-    "shortable": true,
-    "easy_to_borrow": true,
-    "borrow_status": "easy_to_borrow",
-    "fractionable": true,
-    "attributes": [
-     "fractional_eh_enabled",
-     "has_options",
-     "overnight_tradable"
-    ]
-   },
-   "t": "2026-12-24T12:37:18Z",
-   "ref_price": 117.485
-  }
- ],
+ "pending": [],
  "inactive": {
   "IRDM": {
    "t": "2026-12-21T17:07:22Z",

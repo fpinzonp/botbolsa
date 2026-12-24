@@ -11523,6 +11523,10 @@
   {
    "t": "2026-12-24T14:22:27Z",
    "v": 102349.3
+  },
+  {
+   "t": "2026-12-24T14:37:18Z",
+   "v": 102184.14
   }
  ],
  "decisions": [
@@ -12658,7 +12662,7 @@
      "confidence": 0.82,
      "impact": "medium",
      "rationale": "La revelación de una participación del 5.8% de Soros Fund Management es un fuerte voto de confianza que suele impulsar el precio de EVgo en el corto plazo.",
-     "outcome": "En cola: mercado cerrado"
+     "outcome": "Ignorada: el precio ya subió 3.8% desde la señal ($1.46 → $1.51)"
     }
    ]
   },
@@ -12843,7 +12847,7 @@
      "confidence": 0.86,
      "impact": "medium",
      "rationale": "El anuncio de adquisición en efectivo por $380 M de Haveli Investments actúa como catalizador de compra, generando expectativa de prima para los accionistas.",
-     "outcome": "En cola: mercado cerrado"
+     "outcome": "Ignorada: el precio ya subió 27.0% desde la señal ($3.24 → $4.12)"
     }
    ]
   },
@@ -14159,7 +14163,7 @@
      "confidence": 0.85,
      "impact": "medium",
      "rationale": "El acuerdo con AstraZeneca entrega $374 M en efectivo a Ionis, un ingreso significativo que puede impulsar el precio a corto plazo.",
-     "outcome": "En cola: mercado cerrado"
+     "outcome": "Ignorada: máximo de 10 posiciones"
     }
    ]
   },
@@ -14223,7 +14227,7 @@
      "confidence": 0.92,
      "impact": "high",
      "rationale": "Venture Global firma un contrato de suministro de LNG de 20 años, un catalizador de gran magnitud que mejora sus flujos de caja futuros.",
-     "outcome": "En cola: mercado cerrado"
+     "outcome": "Compra $5,109 · enviada"
     }
    ]
   },
@@ -14309,7 +14313,7 @@
      "confidence": 0.75,
      "impact": "medium",
      "rationale": "Investigación de acceso no autorizado en Guardicore indica un posible problema de seguridad que podría presionar a la baja el precio.",
-     "outcome": "En cola: mercado cerrado"
+     "outcome": "Sin acción: no hay posición abierta"
     }
    ]
   },
@@ -14351,7 +14355,7 @@
      "confidence": 0.78,
      "impact": "medium",
      "rationale": "Aprobación regulatoria en Japón del tratamiento Niktimvo brinda a Incyte un nuevo mercado y potencial de ingresos.",
-     "outcome": "En cola: mercado cerrado"
+     "outcome": "Ignorada: máximo de 10 posiciones"
     }
    ]
   },
@@ -16267,19 +16271,19 @@
    "news_id": 150479519,
    "crypto": false,
    "status": "enviada"
+  },
+  {
+   "t": "2026-12-24T14:37:18Z",
+   "symbol": "VG",
+   "side": "buy",
+   "reason": "Noticia positiva",
+   "notional": 5109.37,
+   "news_id": 150871974,
+   "crypto": false,
+   "status": "enviada"
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-22T12:37:34Z",
-   "fetched": 71,
-   "news": 40,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 2,
-   "tokens": 4919
-  },
   {
    "t": "2026-12-22T12:52:24Z",
    "fetched": 0,
@@ -18271,11 +18275,23 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-24T14:37:18Z",
+   "fetched": 24,
+   "news": 0,
+   "signals": 0,
+   "orders": 1,
+   "errors": [
+    "Groq 400: {\"error\":{\"message\":\"Parsing failed. The model generated output that could not be parsed. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"o"
+   ],
+   "mismatched": 0,
+   "tokens": 0
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-24T14:22:27Z",
- "market_open": false,
+ "updated_at": "2026-12-24T14:37:18Z",
+ "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
  "rules": {
@@ -18287,22 +18303,22 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102349.3,
-  "cash": 56042.12,
+  "equity": 102184.14,
+  "cash": 50932.76,
   "last_equity": 97170.2072862259,
-  "buying_power": 325645.18
+  "buying_power": 318926.13
  },
- "pending": 6,
+ "pending": 0,
  "positions": [
   {
    "symbol": "BA",
    "crypto": false,
    "qty": 31.654924336,
    "avg_entry_price": 161.24,
-   "current_price": 162.11,
-   "market_value": 5131.579784,
-   "unrealized_pl": 27.539784,
-   "unrealized_plpc": 0.0054,
+   "current_price": 161.48,
+   "market_value": 5111.637182,
+   "unrealized_pl": 7.597182,
+   "unrealized_plpc": 0.00149,
    "opened_at": "2026-12-23T14:37:23Z",
    "note": null
   },
@@ -18311,10 +18327,10 @@
    "crypto": false,
    "qty": 264.883757135,
    "avg_entry_price": 19.27,
-   "current_price": 20.0663,
-   "market_value": 5315.236936,
-   "unrealized_pl": 210.926936,
-   "unrealized_plpc": 0.04132,
+   "current_price": 19.665,
+   "market_value": 5208.939084,
+   "unrealized_pl": 104.629084,
+   "unrealized_plpc": 0.0205,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18323,10 +18339,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 46.75,
-   "market_value": 5269.786843,
-   "unrealized_pl": 165.476831,
-   "unrealized_plpc": 0.03242,
+   "current_price": 46.7,
+   "market_value": 5264.150707,
+   "unrealized_pl": 159.840695,
+   "unrealized_plpc": 0.03131,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18335,10 +18351,10 @@
    "crypto": false,
    "qty": 29.841040631,
    "avg_entry_price": 171.05,
-   "current_price": 171.98,
-   "market_value": 5132.062168,
-   "unrealized_pl": 27.752168,
-   "unrealized_plpc": 0.00544,
+   "current_price": 171.15,
+   "market_value": 5107.294104,
+   "unrealized_pl": 2.984104,
+   "unrealized_plpc": 0.00058,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18347,10 +18363,10 @@
    "crypto": false,
    "qty": 4477.45614035,
    "avg_entry_price": 1.14,
-   "current_price": 1.14,
-   "market_value": 5104.3,
-   "unrealized_pl": 0.0,
-   "unrealized_plpc": 0.0,
+   "current_price": 1.15,
+   "market_value": 5149.074561,
+   "unrealized_pl": 44.774561,
+   "unrealized_plpc": 0.00877,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18359,10 +18375,10 @@
    "crypto": false,
    "qty": 5.901714681,
    "avg_entry_price": 864.885932,
-   "current_price": 844.39,
-   "market_value": 4983.348859,
-   "unrealized_pl": -120.961143,
-   "unrealized_plpc": -0.0237,
+   "current_price": 840.585,
+   "market_value": 4960.892835,
+   "unrealized_pl": -143.417167,
+   "unrealized_plpc": -0.0281,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18383,10 +18399,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 39.28,
-   "market_value": 5206.546122,
-   "unrealized_pl": 102.236126,
-   "unrealized_plpc": 0.02003,
+   "current_price": 39.4,
+   "market_value": 5222.452068,
+   "unrealized_pl": 118.142072,
+   "unrealized_plpc": 0.02315,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18395,11 +18411,23 @@
    "crypto": false,
    "qty": 211.594941956,
    "avg_entry_price": 24.12,
-   "current_price": 24.59,
-   "market_value": 5203.119623,
-   "unrealized_pl": 99.449623,
-   "unrealized_plpc": 0.01949,
+   "current_price": 24.39,
+   "market_value": 5160.800634,
+   "unrealized_pl": 57.130634,
+   "unrealized_plpc": 0.01119,
    "opened_at": "2026-12-23T19:07:24Z",
+   "note": null
+  },
+  {
+   "symbol": "VG",
+   "crypto": false,
+   "qty": 446.622377622,
+   "avg_entry_price": 11.44,
+   "current_price": 11.4301,
+   "market_value": 5104.938438,
+   "unrealized_pl": -4.421562,
+   "unrealized_plpc": -0.00087,
+   "opened_at": "2026-12-24T14:37:18Z",
    "note": null
   }
  ]
