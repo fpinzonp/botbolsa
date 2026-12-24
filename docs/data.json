@@ -11611,53 +11611,13 @@
   {
    "t": "2026-12-24T19:52:21Z",
    "v": 102296.38
+  },
+  {
+   "t": "2026-12-24T20:07:19Z",
+   "v": 102297.32
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-23T19:01:58Z",
-   "news_id": 150478464,
-   "headline": "AEP Ohio Announces Residential Electricity Rate Increase Effective January 1, 2027",
-   "url": "https://www.einpresswire.com/article/964355795/ohio-default-electric-rates-to-rise-up-to-8-january-1-ohenergyratings-com-reports",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AEP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T19:01:55Z",
-   "news_id": 150479515,
-   "headline": "plusOne Expands Retail Distribution at Ulta Beauty",
-   "url": "https://www.prnewswire.com/news-releases/plusone-closes-2026-as-americas-1-vibrator-brand-powered-by-breakout-expansion-and-triple-digit-retail-growth-302974060.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ULTA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T19:01:54Z",
-   "news_id": 150478463,
-   "headline": "CPKC Announces Date for Fourth-Quarter and Full-Year 2026 Financial Results",
-   "url": "https://www.newswire.ca/fr/news-releases/cpkc-to-report-fourth-quarter-and-full-year-2026-earnings-results-on-january-27-864747106.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T19:01:53Z",
-   "news_id": 150479513,
-   "headline": "Citigroup Raises Xometry Price Target to $144",
-   "url": "https://www.moomoo.com/ja/news/post/1008407153/citi-maintains-xometry-xmtrus-with-buy-rating-raises-target-price",
-   "source": "fiscal.ai",
-   "symbols": [
-    "XMTR"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-23T19:01:52Z",
    "news_id": 150479511,
@@ -14976,6 +14936,50 @@
     "CSCO"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-24T20:02:07Z",
+   "news_id": 151042268,
+   "headline": "Citigroup Inc. Analyst Actions: Intapp Price Target Raised",
+   "url": "https://www.moomoo.com/hans/news/post/1008511069",
+   "source": "fiscal.ai",
+   "symbols": [
+    "C"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-24T20:02:07Z",
+   "news_id": 151042267,
+   "headline": "Citigroup Inc. Reduces Stake in Workspace Group PLC",
+   "url": "https://www.investegate.co.uk/announcement/rns/workspace-group--wkp/holding-s-in-company/9944123",
+   "source": "fiscal.ai",
+   "symbols": [
+    "C"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-24T20:01:47Z",
+   "news_id": 151041801,
+   "headline": "Lockheed Martin Engages with NSWC PHD for Joint Laser Weapon System Logistics and Engineering",
+   "url": "https://www.dvidshub.net/news/582132/pentagon-taps-warfare-centers-directed-energy-team-lead-logistics-engineering-joint-laser-weapon-system",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LMT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-24T20:01:37Z",
+   "news_id": 151041799,
+   "headline": "Morgan Stanley Increases Stake in Tate & Lyle",
+   "url": "https://www.investegate.co.uk/announcement/rns/tate-lyle--tate/holding-s-in-company/9943916",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MS"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16341,16 +16345,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-22T18:07:18Z",
-   "fetched": 9,
-   "news": 1,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 2,
-   "tokens": 717
-  },
   {
    "t": "2026-12-22T18:22:21Z",
    "fetched": 0,
@@ -18344,10 +18338,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-24T20:07:19Z",
+   "fetched": 6,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 985
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-24T19:52:21Z",
+ "updated_at": "2026-12-24T20:07:19Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -18360,10 +18364,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102296.38,
+  "equity": 102297.32,
   "cash": 50932.76,
   "last_equity": 97170.2072862259,
-  "buying_power": 319115.03
+  "buying_power": 319117.67
  },
  "pending": 0,
  "positions": [
@@ -18372,10 +18376,10 @@
    "crypto": false,
    "qty": 31.654924336,
    "avg_entry_price": 161.24,
-   "current_price": 161.9503,
-   "market_value": 5126.524493,
-   "unrealized_pl": 22.484493,
-   "unrealized_plpc": 0.00441,
+   "current_price": 161.98,
+   "market_value": 5127.464644,
+   "unrealized_pl": 23.424644,
+   "unrealized_plpc": 0.00459,
    "opened_at": "2026-12-23T14:37:23Z",
    "note": null
   },
