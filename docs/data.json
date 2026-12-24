@@ -11571,42 +11571,13 @@
   {
    "t": "2026-12-24T17:22:25Z",
    "v": 102245.78
+  },
+  {
+   "t": "2026-12-24T17:37:20Z",
+   "v": 102214.22
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-23T17:31:29Z",
-   "news_id": 150387030,
-   "headline": "Aon Expands U.S. Apprenticeship Program to Six Additional Markets",
-   "url": "https://www.poppress.de/de/aon-plc-aktie-ausbildungsprogramm-waechst-auf-15-us-maerkte-52704/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AON"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T18:01:43Z",
-   "news_id": 150417296,
-   "headline": "Arch Insurance North America Appoints D. Matthew Olsen as Head of Surety",
-   "url": "https://www.businesswire.com/newsroom/industry/professional-services/insurance",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ACGL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T18:01:40Z",
-   "news_id": 150417295,
-   "headline": "InterContinental Hotels Group Completes Share Buyback Programme",
-   "url": "https://www.investegate.co.uk/announcement/rns/intercontinental-hotels-group--ihg/transaction-in-own-shares/9939953",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IHG"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-23T18:01:35Z",
    "news_id": 150417294,
@@ -14954,6 +14925,39 @@
     "BCS"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-24T17:31:30Z",
+   "news_id": 150975166,
+   "headline": "Shell Continues Share Buyback Program",
+   "url": "https://www.globenewswire.com/news-release/2026/12/24/3427227/0/en/transaction-in-own-shares.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHEL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-24T17:31:30Z",
+   "news_id": 150975165,
+   "headline": "Shell Discloses PDMR Share Acquisitions",
+   "url": "https://www.globenewswire.com/news-release/2026/12/24/3427236/0/en/director-pdmr-shareholding.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHEL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-24T17:31:30Z",
+   "news_id": 150975164,
+   "headline": "Former BP CEO Murray Auchincloss Reported to Join Mercuria",
+   "url": "https://www.finanzen.at/nachrichten/aktien/ft-mercuria-soll-ehemaligen-bp-chef-zum-verwaltungsratsprasidenten-machen-1036852850",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BP"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16319,16 +16323,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-22T15:37:21Z",
-   "fetched": 13,
-   "news": 6,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 1,
-   "tokens": 1253
-  },
   {
    "t": "2026-12-22T15:52:23Z",
    "fetched": 0,
@@ -18322,10 +18316,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-24T17:37:20Z",
+   "fetched": 13,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 913
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-24T17:22:25Z",
+ "updated_at": "2026-12-24T17:37:20Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -18338,10 +18342,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102245.78,
+  "equity": 102214.22,
   "cash": 50932.76,
   "last_equity": 97170.2072862259,
-  "buying_power": 319098.75
+  "buying_power": 319073.05
  },
  "pending": 0,
  "positions": [
@@ -18350,10 +18354,10 @@
    "crypto": false,
    "qty": 31.654924336,
    "avg_entry_price": 161.24,
-   "current_price": 161.82,
-   "market_value": 5122.399856,
-   "unrealized_pl": 18.359856,
-   "unrealized_plpc": 0.0036,
+   "current_price": 161.98,
+   "market_value": 5127.464644,
+   "unrealized_pl": 23.424644,
+   "unrealized_plpc": 0.00459,
    "opened_at": "2026-12-23T14:37:23Z",
    "note": null
   },
@@ -18362,10 +18366,10 @@
    "crypto": false,
    "qty": 264.883757135,
    "avg_entry_price": 19.27,
-   "current_price": 19.67,
-   "market_value": 5210.263503,
-   "unrealized_pl": 105.953503,
-   "unrealized_plpc": 0.02076,
+   "current_price": 19.645,
+   "market_value": 5203.641409,
+   "unrealized_pl": 99.331409,
+   "unrealized_plpc": 0.01946,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18374,10 +18378,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 46.98,
-   "market_value": 5295.713067,
-   "unrealized_pl": 191.403055,
-   "unrealized_plpc": 0.0375,
+   "current_price": 47.05,
+   "market_value": 5303.603657,
+   "unrealized_pl": 199.293645,
+   "unrealized_plpc": 0.03904,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18386,10 +18390,10 @@
    "crypto": false,
    "qty": 29.841040631,
    "avg_entry_price": 171.05,
-   "current_price": 171.73,
-   "market_value": 5124.601908,
-   "unrealized_pl": 20.291908,
-   "unrealized_plpc": 0.00398,
+   "current_price": 171.87,
+   "market_value": 5128.779653,
+   "unrealized_pl": 24.469653,
+   "unrealized_plpc": 0.00479,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18398,10 +18402,10 @@
    "crypto": false,
    "qty": 4477.45614035,
    "avg_entry_price": 1.14,
-   "current_price": 1.15,
-   "market_value": 5149.074561,
-   "unrealized_pl": 44.774561,
-   "unrealized_plpc": 0.00877,
+   "current_price": 1.145,
+   "market_value": 5126.687281,
+   "unrealized_pl": 22.387281,
+   "unrealized_plpc": 0.00439,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18410,10 +18414,10 @@
    "crypto": false,
    "qty": 5.901714681,
    "avg_entry_price": 864.885932,
-   "current_price": 833.03,
-   "market_value": 4916.305381,
-   "unrealized_pl": -188.004621,
-   "unrealized_plpc": -0.03683,
+   "current_price": 833.43,
+   "market_value": 4918.666067,
+   "unrealized_pl": -185.643935,
+   "unrealized_plpc": -0.03637,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18434,10 +18438,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 39.695,
-   "market_value": 5261.554183,
-   "unrealized_pl": 157.244187,
-   "unrealized_plpc": 0.03081,
+   "current_price": 39.66,
+   "market_value": 5256.914949,
+   "unrealized_pl": 152.604953,
+   "unrealized_plpc": 0.0299,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18446,10 +18450,10 @@
    "crypto": false,
    "qty": 211.594941956,
    "avg_entry_price": 24.12,
-   "current_price": 24.145,
-   "market_value": 5108.959874,
-   "unrealized_pl": 5.289874,
-   "unrealized_plpc": 0.00104,
+   "current_price": 24.1496,
+   "market_value": 5109.93321,
+   "unrealized_pl": 6.26321,
+   "unrealized_plpc": 0.00123,
    "opened_at": "2026-12-23T19:07:24Z",
    "note": null
   },
@@ -18458,10 +18462,10 @@
    "crypto": false,
    "qty": 446.622377622,
    "avg_entry_price": 11.44,
-   "current_price": 11.56,
-   "market_value": 5162.954685,
-   "unrealized_pl": 53.594685,
-   "unrealized_plpc": 0.01049,
+   "current_price": 11.5201,
+   "market_value": 5145.134452,
+   "unrealized_pl": 35.774452,
+   "unrealized_plpc": 0.007,
    "opened_at": "2026-12-24T14:37:18Z",
    "note": null
   }
