@@ -11403,20 +11403,13 @@
   {
    "t": "2026-12-24T06:52:21Z",
    "v": 102205.24
+  },
+  {
+   "t": "2026-12-24T07:07:23Z",
+   "v": 102205.24
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-23T12:32:23Z",
-   "news_id": 150145897,
-   "headline": "Balchem Corporation to Participate in the CJS Securities 27th Annual New Ideas for the New Year Investor Conference",
-   "url": "https://www.manilatimes.net/2026/12/23/tmt-newswire/globenewswire/balchem-corporation-to-participate-in-the-cjs-securities-27th-annual-new-ideas-for-the-new-year-investor-conference-on-january-7-2027/2496772",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BCPC"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-23T12:32:21Z",
    "news_id": 150145896,
@@ -14804,6 +14797,17 @@
     "NVDA"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-24T07:01:47Z",
+   "news_id": 150825402,
+   "headline": "Seanergy Maritime Holdings Corp. Publishes 2025 ESG Report",
+   "url": "https://www.morningstar.com/news/globe-newswire/9901527/seanergy-maritime-releases-its-2025-environmental-social-and-governance-report",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHIP"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16159,16 +16163,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-22T05:07:29Z",
-   "fetched": 2,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-22T05:22:24Z",
    "fetched": 0,
@@ -18160,10 +18154,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-24T07:07:23Z",
+   "fetched": 14,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 723
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-24T06:52:21Z",
+ "updated_at": "2026-12-24T07:07:23Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
