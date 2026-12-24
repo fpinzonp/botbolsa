@@ -11435,20 +11435,13 @@
   {
    "t": "2026-12-24T08:52:16Z",
    "v": 102221.04
+  },
+  {
+   "t": "2026-12-24T09:07:18Z",
+   "v": 102201.79
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-23T12:32:09Z",
-   "news_id": 150145889,
-   "headline": "Argus Research Adjusts Darden Restaurants Price Target",
-   "url": "https://www.moomoo.com/hant/news/post/1008268411",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DRI"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-23T12:32:08Z",
    "news_id": 150145888,
@@ -14836,6 +14829,17 @@
     "AEG"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-24T09:02:39Z",
+   "news_id": 150836640,
+   "headline": "Henry Boot PLC Secures Interest Cover Covenant Waiver",
+   "url": "https://shareprophets.com/news/89922/henry-boot-waiver-of-its-interest-cover-covenant-for-december-as-we-progress-targeted-sales",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BOOT"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16191,16 +16195,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-22T07:07:37Z",
-   "fetched": 13,
-   "news": 1,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 718
-  },
   {
    "t": "2026-12-22T07:22:21Z",
    "fetched": 0,
@@ -18192,10 +18186,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-24T09:07:18Z",
+   "fetched": 21,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 4,
+   "tokens": 727
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-24T08:52:16Z",
+ "updated_at": "2026-12-24T09:07:18Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -18208,10 +18212,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102221.04,
+  "equity": 102201.79,
   "cash": 56042.12,
   "last_equity": 97170.2072862259,
-  "buying_power": 325286.06
+  "buying_power": 325232.16
  },
  "pending": 2,
  "positions": [
@@ -18220,10 +18224,10 @@
    "crypto": false,
    "qty": 31.654924336,
    "avg_entry_price": 161.24,
-   "current_price": 161.97,
-   "market_value": 5127.148095,
-   "unrealized_pl": 23.108095,
-   "unrealized_plpc": 0.00453,
+   "current_price": 161.54,
+   "market_value": 5113.536477,
+   "unrealized_pl": 9.496477,
+   "unrealized_plpc": 0.00186,
    "opened_at": "2026-12-23T14:37:23Z",
    "note": null
   },
@@ -18244,10 +18248,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 46.65,
-   "market_value": 5258.514571,
-   "unrealized_pl": 154.204559,
-   "unrealized_plpc": 0.03021,
+   "current_price": 46.6,
+   "market_value": 5252.878436,
+   "unrealized_pl": 148.568424,
+   "unrealized_plpc": 0.02911,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
