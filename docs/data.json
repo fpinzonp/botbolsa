@@ -11859,64 +11859,13 @@
   {
    "t": "2026-12-25T11:22:22Z",
    "v": 102292.98
+  },
+  {
+   "t": "2026-12-25T11:37:24Z",
+   "v": 102292.98
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-23T22:31:41Z",
-   "news_id": 150706321,
-   "headline": "Morgan Stanley Reduces Stake in On the Beach Group",
-   "url": "https://www.investegate.co.uk/announcement/rns/on-the-beach-group--otb/holding-s-in-company/9941184",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T22:31:40Z",
-   "news_id": 150706320,
-   "headline": "Humana Faces Class-Action Lawsuit Over Data Privacy Allegations",
-   "url": "https://ijr.com/discover/article/class-action-privacy-lawsuit-schlichter-bogard-humana-cigna-blue-cross-blue-shie-09ef9a92-84ef-41bc-8b45-eff39c8614a3",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HUM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T22:31:35Z",
-   "news_id": 150706319,
-   "headline": "Truist Financial Adjusts Kinder Morgan Price Target",
-   "url": "https://stocknews.ai/analyst-ratings",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KMI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T23:03:56Z",
-   "news_id": 150743145,
-   "headline": "IQVIA Holdings Inc. Insider Sells Shares Worth $3.5 Million",
-   "url": "https://www.marketscreener.com/news/iqvia-holdings-insider-sold-shares-worth-3-541-420-according-to-a-recent-sec-filing-ce7959dad18ff02c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IQV"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T23:02:43Z",
-   "news_id": 150741959,
-   "headline": "Surgery Partners Files Definitive Proxy Statement and Reports New Proposal from Unnamed Bidder",
-   "url": "https://www.marketscreener.com/news/surgery-partners-files-definitive-proxy-statement-for-proposed-healthspan-acquisition-ce7959dadf80f227",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SGRY"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-23T23:02:30Z",
    "news_id": 150741958,
@@ -15215,6 +15164,61 @@
     "TM"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-25T11:31:40Z",
+   "news_id": 151196826,
+   "headline": "Landlord Sues Airbnb for $22.5 Million Following Fatal Old Montreal Fire",
+   "url": "https://unpublished.ca/news-feed-item/2026-12-24/landlord-of-old-montreal-building-where-fatal-fire-took-place-sues-airbnb",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ABNB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-25T11:31:35Z",
+   "news_id": 151196825,
+   "headline": "Shopify Reports Growth in AI-Driven Merchant Traffic and Orders",
+   "url": "https://www.moomoo.com/hans/news/post/1008573274",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHOP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-25T11:31:28Z",
+   "news_id": 151196824,
+   "headline": "Morgan Stanley Revises 2027 Brent Crude Oil Price Forecasts",
+   "url": "https://www.pna.gov.ph/article/yearender-global-oil-markets-brace-for-2027-surplus-after-turbulent-year",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-25T11:31:25Z",
+   "news_id": 151196823,
+   "headline": "US President Signs Legislation Restricting AI Chip Exports to China",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/nvidia-aktie-trump-unterzeichnet-gesetz-gegen-chip-exporte-nach-china-trotz-bedenken-1036852887",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVDA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-25T11:31:25Z",
+   "news_id": 151196822,
+   "headline": "Reports Suggest Upcoming NVIDIA GeForce RTX 60 Series Launch",
+   "url": "https://www.moomoo.com/news/post/1008569046/a-surge-of-leaks-surrounding-nvidia-s-new-rtx-60",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVDA"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16580,16 +16584,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-23T09:37:26Z",
-   "fetched": 5,
-   "news": 4,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 1050
-  },
   {
    "t": "2026-12-23T09:52:24Z",
    "fetched": 0,
@@ -18583,10 +18577,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-25T11:37:24Z",
+   "fetched": 5,
+   "news": 5,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 1193
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-25T11:22:22Z",
+ "updated_at": "2026-12-25T11:37:24Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
