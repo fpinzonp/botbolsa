@@ -11963,20 +11963,13 @@
   {
    "t": "2026-12-25T17:52:23Z",
    "v": 102292.98
+  },
+  {
+   "t": "2026-12-25T18:07:21Z",
+   "v": 102292.98
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-24T01:02:03Z",
-   "news_id": 150812442,
-   "headline": "EHang Demonstrates EH216-S and Displays VT35 in Bangkok",
-   "url": "https://buncosmos.ai/articles/global-robotics-and-embodied-intelligence",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EH"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-24T01:02:01Z",
    "news_id": 150812441,
@@ -15319,6 +15312,17 @@
     "SHEL"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-25T18:01:21Z",
+   "news_id": 151287193,
+   "headline": "TotalEnergies and Partners Receive Bids for Brazilian Oil Fields",
+   "url": "https://aktien.guide/aktien/ExxonMobil-US30231G1022",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TTE"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16684,16 +16688,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-23T16:07:21Z",
-   "fetched": 17,
-   "news": 14,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 1877
-  },
   {
    "t": "2026-12-23T16:22:23Z",
    "fetched": 0,
@@ -18685,10 +18679,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-25T18:07:21Z",
+   "fetched": 2,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 740
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-25T17:52:23Z",
+ "updated_at": "2026-12-25T18:07:21Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
