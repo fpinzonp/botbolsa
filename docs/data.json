@@ -11931,31 +11931,13 @@
   {
    "t": "2026-12-25T15:52:17Z",
    "v": 102292.98
+  },
+  {
+   "t": "2026-12-25T16:07:20Z",
+   "v": 102292.98
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-24T00:01:37Z",
-   "news_id": 150811876,
-   "headline": "SpaceX Targets January for Inaugural Starship Launch from Kennedy Space Center",
-   "url": "https://www.barchart.com/story/news/9414211/dear-spacex-stock-fans-elon-musk-just-made-history-the-next-big-test-could-come-in-january",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SPCX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T01:03:14Z",
-   "news_id": 150812473,
-   "headline": "ChipMOS Technologies to Acquire NT$621.3 Million of Machinery",
-   "url": "https://www.marketscreener.com/news/chipmos-technologies-to-acquire-nt-612-million-of-machinery-ce7959dadd88fe22",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IMOS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-24T01:02:43Z",
    "news_id": 150812449,
@@ -15287,6 +15269,28 @@
     "ASML"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-25T16:01:53Z",
+   "news_id": 151251031,
+   "headline": "Mizuho Names Snowflake a Top Software Sector Pick for 2027",
+   "url": "https://www.moomoo.com/news/post/1008584182/global-research-picks-software-stocks-may-underperform-the-broader-market",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SNOW"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-25T16:01:36Z",
+   "news_id": 151251030,
+   "headline": "Mizuho Names ServiceNow as a Top Software Sector Pick for 2027",
+   "url": "https://www.moomoo.com/news/post/1008584182/global-research-picks-software-stocks-may-underperform-the-broader-market",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NOW"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16652,16 +16656,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-23T14:07:22Z",
-   "fetched": 371,
-   "news": 40,
-   "signals": 4,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 30,
-   "tokens": 5428
-  },
   {
    "t": "2026-12-23T14:22:22Z",
    "fetched": 5,
@@ -18653,10 +18647,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-25T16:07:20Z",
+   "fetched": 2,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 841
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-25T15:52:17Z",
+ "updated_at": "2026-12-25T16:07:20Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
