@@ -11867,20 +11867,13 @@
   {
    "t": "2026-12-25T11:52:24Z",
    "v": 102292.98
+  },
+  {
+   "t": "2026-12-25T12:07:29Z",
+   "v": 102292.98
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-23T23:02:30Z",
-   "news_id": 150741958,
-   "headline": "Applied Industrial Technologies Insider Sells Shares",
-   "url": "https://www.marketscreener.com/news/applied-industrial-technologies-insider-sold-shares-worth-1-448-174-according-to-a-recent-sec-fili-ce7959dad18df127",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AIT"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-23T23:02:28Z",
    "news_id": 150741957,
@@ -15223,6 +15216,17 @@
     "NVDA"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-25T12:01:39Z",
+   "news_id": 151200698,
+   "headline": "CSN Agrees to Sell German Steel Producer SWT to Megasa",
+   "url": "https://c-level.folha.uol.com.br/negocios/2026/12/csn-fecha-acordo-para-vender-siderurgica-alema-ao-grupo-espanhol-megasa.shtml",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SID"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16588,16 +16592,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-23T10:07:30Z",
-   "fetched": 14,
-   "news": 8,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 1,
-   "tokens": 1389
-  },
   {
    "t": "2026-12-23T10:22:23Z",
    "fetched": 0,
@@ -18591,10 +18585,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-25T12:07:29Z",
+   "fetched": 2,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 750
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-25T11:52:24Z",
+ "updated_at": "2026-12-25T12:07:29Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
