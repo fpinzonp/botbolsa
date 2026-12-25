@@ -11819,20 +11819,13 @@
   {
    "t": "2026-12-25T08:52:26Z",
    "v": 102292.98
+  },
+  {
+   "t": "2026-12-25T09:07:22Z",
+   "v": 102292.98
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-23T22:32:08Z",
-   "news_id": 150707437,
-   "headline": "Class Action Lawsuit Filed Against Applied Aerospace & Defense, Inc.",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261223dc26274/aadx-investors-have-opportunity-to-lead-applied-aerospace-defense-inc-securities-lawsuit",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AADX"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-23T22:32:05Z",
    "news_id": 150707435,
@@ -15175,6 +15168,17 @@
     "NNOX"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-25T09:02:02Z",
+   "news_id": 151178918,
+   "headline": "Mind Gym plc Announces Proposed Cancellation of AIM Listing",
+   "url": "https://www.investegate.co.uk/announcement/rns/mind-gym--mind/proposed-cancellation-of-trading-on-aim/9939968",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MIND"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16540,16 +16544,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-23T07:07:31Z",
-   "fetched": 46,
-   "news": 1,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 739
-  },
   {
    "t": "2026-12-23T07:22:26Z",
    "fetched": 0,
@@ -18543,10 +18537,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-25T09:07:22Z",
+   "fetched": 38,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 3,
+   "tokens": 730
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-25T08:52:26Z",
+ "updated_at": "2026-12-25T09:07:22Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
