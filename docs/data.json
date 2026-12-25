@@ -11915,6 +11915,10 @@
   {
    "t": "2026-12-25T14:52:27Z",
    "v": 102292.98
+  },
+  {
+   "t": "2026-12-25T15:07:21Z",
+   "v": 102292.98
   }
  ],
  "decisions": [
@@ -16637,18 +16641,6 @@
  ],
  "runs": [
   {
-   "t": "2026-12-23T13:07:21Z",
-   "fetched": 59,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [
-    "Groq 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}"
-   ],
-   "mismatched": 8,
-   "tokens": 0
-  },
-  {
    "t": "2026-12-23T13:22:24Z",
    "fetched": 16,
    "news": 16,
@@ -18639,10 +18631,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-25T15:07:21Z",
+   "fetched": 0,
+   "news": 0,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 0
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-25T14:52:27Z",
+ "updated_at": "2026-12-25T15:07:21Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -18660,7 +18662,7 @@
   "last_equity": 97331.78481528972,
   "buying_power": 319105.52
  },
- "pending": 1,
+ "pending": 0,
  "positions": [
   {
    "symbol": "BA",

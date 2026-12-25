@@ -2014,40 +2014,7 @@
   "SSRM": "2026-12-23T19:07:24Z",
   "VG": "2026-12-24T14:37:18Z"
  },
- "pending": [
-  {
-   "news_id": 151128013,
-   "symbol": "IONS",
-   "action": "buy",
-   "confidence": 0.84,
-   "impact": "medium",
-   "rationale": "La subsidiaria Akcea recibió $374 M tras la terminación del acuerdo con AstraZeneca, lo que representa un ingreso inesperado y significativo que puede impulsar el precio de Ionis en el corto plazo.",
-   "asset": {
-    "id": "0a944f49-22df-4335-9ce1-72a038cfe6c7",
-    "class": "us_equity",
-    "exchange": "NASDAQ",
-    "symbol": "IONS",
-    "name": "Ionis Pharmaceuticals, Inc. Common Stock",
-    "status": "active",
-    "tradable": true,
-    "marginable": true,
-    "maintenance_margin_requirement": 30,
-    "margin_requirement_long": "30",
-    "margin_requirement_short": "30",
-    "shortable": true,
-    "easy_to_borrow": true,
-    "borrow_status": "easy_to_borrow",
-    "fractionable": true,
-    "attributes": [
-     "fractional_eh_enabled",
-     "has_options",
-     "overnight_tradable"
-    ]
-   },
-   "t": "2026-12-24T23:07:20Z",
-   "ref_price": 26.95
-  }
- ],
+ "pending": [],
  "inactive": {
   "IRDM": {
    "t": "2026-12-21T17:07:22Z",
