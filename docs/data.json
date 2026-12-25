@@ -11851,20 +11851,13 @@
   {
    "t": "2026-12-25T10:52:21Z",
    "v": 102292.98
+  },
+  {
+   "t": "2026-12-25T11:07:20Z",
+   "v": 102292.98
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-23T22:31:51Z",
-   "news_id": 150706322,
-   "headline": "TITAN Group Recognized in StartupBlink 2026 Index and Advances Innovation Strategy",
-   "url": "https://www.euro2day.gr/news/enterprises/article/2386213/titan-stis-koryfaies-epiheirhseis-sthn-ellada-gia.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TTAM"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-23T22:31:41Z",
    "news_id": 150706321,
@@ -15207,6 +15200,17 @@
     "JD"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-25T11:01:29Z",
+   "news_id": 151193099,
+   "headline": "Toyota Announces Executive Leadership Changes for Asia Region",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/toyota-names-yoichi-miyazaki-ceo-asia-region;-appoints-masando-hashimoto-as-evp-&-coo-toyota-asia-1036852958",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TM"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16572,16 +16576,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-23T09:07:23Z",
-   "fetched": 55,
-   "news": 5,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 8,
-   "tokens": 1102
-  },
   {
    "t": "2026-12-23T09:22:19Z",
    "fetched": 0,
@@ -18575,10 +18569,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-25T11:07:20Z",
+   "fetched": 3,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 719
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-25T10:52:21Z",
+ "updated_at": "2026-12-25T11:07:20Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
