@@ -11691,84 +11691,13 @@
   {
    "t": "2026-12-25T00:52:44Z",
    "v": 102225.75
+  },
+  {
+   "t": "2026-12-25T01:07:23Z",
+   "v": 102225.75
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-23T22:32:16Z",
-   "news_id": 150707451,
-   "headline": "Freedom Capital Markets Downgrades Canadian Solar to Hold",
-   "url": "https://www.moomoo.com/hans/news/post/1008285280/freedom-capital-markets-downgrades-canadian-solar-csiqus-to-hold-rating",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CSIQ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T22:32:15Z",
-   "news_id": 150707449,
-   "headline": "Commerce.com, Inc. to be Acquired by Haveli Investments for $380 Million",
-   "url": "https://www.globenewswire.com/news-release/2026/12/23/3427161/0/en/commerce-to-be-acquired-by-haveli-investments-for-4-15-per-share-in-cash.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CMRC"
-   ],
-   "signals": [
-    {
-     "symbol": "CMRC",
-     "action": "buy",
-     "confidence": 0.86,
-     "impact": "medium",
-     "rationale": "El anuncio de adquisición en efectivo por $380 M de Haveli Investments actúa como catalizador de compra, generando expectativa de prima para los accionistas.",
-     "outcome": "Ignorada: el precio ya subió 27.0% desde la señal ($3.24 → $4.12)"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-23T22:32:13Z",
-   "news_id": 150707448,
-   "headline": "Significant Options Activity Reported for SharonAI Holdings Inc.",
-   "url": "https://www.moomoo.com/hant/news/post/1008334369/options-whale-alert-5-00m-bearish-long-put-opened-on",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SHAZ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T22:32:13Z",
-   "news_id": 150707447,
-   "headline": "Aurora Cannabis Shareholders Approve Arrangement with Organigram",
-   "url": "https://www.businesswire.com/newsroom",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ACB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T22:32:12Z",
-   "news_id": 150707446,
-   "headline": "Stifel Lowers Dentsply Sirona Price Target to $10.00",
-   "url": "https://www.moomoo.com/t/news/flash/1008417310/qqiFnNm7ua",
-   "source": "fiscal.ai",
-   "symbols": [
-    "XRAY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T22:32:11Z",
-   "news_id": 150707445,
-   "headline": "Weiss Ratings Reiterates 'Sell' Rating on Lucid Group",
-   "url": "https://stocktwits.com/symbol/LCID/news",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LCID"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-23T22:32:11Z",
    "news_id": 150707444,
@@ -15056,6 +14985,72 @@
     "MAR"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-25T01:01:58Z",
+   "news_id": 151159432,
+   "headline": "Petrobras Platform P-79 Reaches Peak Production",
+   "url": "https://c-level.folha.uol.com.br/negocios/2026/12/petrobras-diz-que-plataforma-p-79-atingiu-topo-de-producao-em-dois-meses.shtml",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PBR.A"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-25T01:01:45Z",
+   "news_id": 151159418,
+   "headline": "Securities Class Action Lawsuit Filed Against UP Fintech Holding Limited",
+   "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-up-fintech-holding-limited-of-class-action-lawsuit-and-upcoming-deadlines--tigr-302974788.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TIGR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-25T01:01:42Z",
+   "news_id": 151159415,
+   "headline": "BlackRock, Inc. Reduces Stake in Xinjiang Goldwind Science & Technology Co., Ltd.",
+   "url": "https://www.moomoo.com/ja/news/post/1008510237",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BLK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-25T01:01:41Z",
+   "news_id": 151159413,
+   "headline": "Citi Lowers Price Target for Monday.com Ltd.",
+   "url": "https://www.moomoo.com/hans/news/flash/1008516255/mondaycom-ltd-citigroup-cuts-target-price-to-97-from-127",
+   "source": "fiscal.ai",
+   "symbols": [
+    "C"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-25T01:01:37Z",
+   "news_id": 151159411,
+   "headline": "The Coca-Cola System in Tanzania Invests USD 1.94 Million in Ruvu Basin Restoration",
+   "url": "https://africa.com/apo/coca-cola-system-aims-to-strengthen-water-security-in-tanzania-with-usd-1-94-million-investment",
+   "source": "fiscal.ai",
+   "symbols": [
+    "KO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-25T01:01:36Z",
+   "news_id": 151159410,
+   "headline": "Chevron Invited to Bid for Novatek's Zeebrugge Terminal Operations",
+   "url": "https://www.moomoo.com/news/post/1008504535/countdown-to-russian-lng-ban-us-plans-major-lng-exports",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CVX"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16421,16 +16416,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-22T23:07:22Z",
-   "fetched": 69,
-   "news": 40,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 1,
-   "tokens": 4870
-  },
   {
    "t": "2026-12-22T23:22:21Z",
    "fetched": 0,
@@ -18424,10 +18409,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-25T01:07:23Z",
+   "fetched": 24,
+   "news": 6,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 1279
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-25T00:52:44Z",
+ "updated_at": "2026-12-25T01:07:23Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
