@@ -12003,20 +12003,13 @@
   {
    "t": "2026-12-25T20:22:38Z",
    "v": 102292.98
+  },
+  {
+   "t": "2026-12-25T20:37:19Z",
+   "v": 102292.98
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-24T03:01:43Z",
-   "news_id": 150815311,
-   "headline": "Vertiv Holdings Co Officer Files Notice of Proposed Sale of Securities",
-   "url": "https://www.moomoo.com/news/flash/1008444176/form-144-vertiv-holdings-vrtus-officer-proposes-to-sell-19",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VRT"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-24T03:01:41Z",
    "news_id": 150815310,
@@ -15359,6 +15352,17 @@
     "MS"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-25T20:31:31Z",
+   "news_id": 151335446,
+   "headline": "Director Alejandro Gustavo Elsztain Increases Stake in BrasilAgro",
+   "url": "https://www.insidertrades.com/alerts/nyse-lnd-insider-buying-and-selling-2026-12-24/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LND"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16724,16 +16728,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-23T18:37:44Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-23T18:52:35Z",
    "fetched": 0,
@@ -18725,10 +18719,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-25T20:37:19Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 744
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-25T20:22:38Z",
+ "updated_at": "2026-12-25T20:37:19Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
