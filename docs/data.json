@@ -12011,20 +12011,13 @@
   {
    "t": "2026-12-25T20:52:22Z",
    "v": 102292.98
+  },
+  {
+   "t": "2026-12-25T21:07:23Z",
+   "v": 102292.98
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-24T03:01:41Z",
-   "news_id": 150815310,
-   "headline": "Mastercard to Offer Risk and Chargeback Liability Services for Agentic Transactions",
-   "url": "http://www.greensheet.com/newswire&newswire_id=61952",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MA"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-24T03:01:41Z",
    "news_id": 150815309,
@@ -15367,6 +15360,17 @@
     "LND"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-25T21:01:47Z",
+   "news_id": 151345320,
+   "headline": "SABESP Responds to Heatwave with Operational Adjustments and Water Truck Deployment",
+   "url": "https://sbtnews.sbt.com.br/noticia/brasil/sabesp-pede-economia-de-agua-durante-calor-em-sp-e-aciona-caminhoes-pipa",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SBS"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16732,16 +16736,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-23T19:07:24Z",
-   "fetched": 53,
-   "news": 40,
-   "signals": 2,
-   "orders": 1,
-   "errors": [],
-   "mismatched": 2,
-   "tokens": 5128
-  },
   {
    "t": "2026-12-23T19:22:21Z",
    "fetched": 0,
@@ -18733,10 +18727,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-25T21:07:23Z",
+   "fetched": 4,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 3,
+   "tokens": 823
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-25T20:52:22Z",
+ "updated_at": "2026-12-25T21:07:23Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
