@@ -11907,42 +11907,13 @@
   {
    "t": "2026-12-25T14:22:17Z",
    "v": 102292.98
+  },
+  {
+   "t": "2026-12-25T14:37:22Z",
+   "v": 102292.98
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-24T00:02:24Z",
-   "news_id": 150811891,
-   "headline": "Citigroup Adjusts Price Target on State Street",
-   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-state-street-to-192-from-190-ce7959dadc80f520",
-   "source": "fiscal.ai",
-   "symbols": [
-    "C"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T00:01:59Z",
-   "news_id": 150811882,
-   "headline": "BlackRock, Inc. Increases Stake in Contemporary Amperex Technology Co. Ltd.",
-   "url": "https://www.moomoo.com/ja/news/post/1008452585",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BLK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T00:01:55Z",
-   "news_id": 150811879,
-   "headline": "Qualcomm and Skyted to Demonstrate Silent Call Technology at CES 2027",
-   "url": "https://www.prlog.org/13191837-qualcomm-and-skyted-present-silent-call-tech-at-ces27.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "QCOM"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-24T00:01:49Z",
    "news_id": 150811878,
@@ -15263,6 +15234,39 @@
     "SHEL"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-25T14:31:56Z",
+   "news_id": 151225289,
+   "headline": "State Street Global Advisors Discloses Interest in DCC Energy plc",
+   "url": "https://www.globenewswire.com/news-release/2026/12/25/3427411/0/en/form-8-3-dcc-energy-plc.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "STT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-25T14:31:55Z",
+   "news_id": 151225288,
+   "headline": "Moody's Ratings Affirms Freedom Bank's Deposit Ratings",
+   "url": "https://www.globenewswire.com/news-release/2026/12/25/3427405/0/en/moody-s-affirms-freedom-holding-corp-bank-s-rating.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MCO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-25T14:31:45Z",
+   "news_id": 151225287,
+   "headline": "Citi Adjusts Strategy Inc. (MSTR) Target Price to $105",
+   "url": "https://www.moomoo.com/hans/news/post/1008580510",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MSTR"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16628,16 +16632,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-23T12:37:34Z",
-   "fetched": 68,
-   "news": 40,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 4827
-  },
   {
    "t": "2026-12-23T12:52:19Z",
    "fetched": 0,
@@ -18631,10 +18625,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-25T14:37:22Z",
+   "fetched": 3,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 888
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-25T14:22:17Z",
+ "updated_at": "2026-12-25T14:37:22Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
