@@ -11723,53 +11723,13 @@
   {
    "t": "2026-12-25T02:52:35Z",
    "v": 102225.75
+  },
+  {
+   "t": "2026-12-25T03:07:25Z",
+   "v": 102292.99
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-23T22:32:11Z",
-   "news_id": 150707444,
-   "headline": "Century Living Acquires Former Regal Continental Theater Site in Denver for Apartment Development",
-   "url": "https://www.prnewswire.com/news-releases/century-living-acquires-former-regal-continental-theater-site-in-denver-begins-construction-on-two-building-333-unit-apartment-community-302973344.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CCS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T22:32:11Z",
-   "news_id": 150707443,
-   "headline": "Jade Biosciences Initiates Phase 1 Clinical Trial for JADE301",
-   "url": "https://www.globenewswire.com/news-release/2026/12/23/3427118/0/en/jade-biosciences-announces-first-participants-dosed-in-phase-1-healthy-volunteer-clinical-trial-of-jade301-a-novel-half-life-extended-anti-ifn-%CE%B2-monoclonal-antibody.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JBIO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T22:32:10Z",
-   "news_id": 150707442,
-   "headline": "Massachusetts Appeals Court Affirms Dismissal of Class Action Against The Hertz Corporation",
-   "url": "https://natlawreview.com/article/massachusetts-appeals-court-affirms-dismissal-lie-detector-class-action-lack",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HTZ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T22:32:10Z",
-   "news_id": 150707441,
-   "headline": "Unixi Research Identifies Security Vulnerabilities in Enterprise Application Logins",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261222io25478/unixi-research-finds-logins-with-cryptography-across-nearly-200-enterprise-applications-fail-todays-security-standards",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ASAN"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-23T22:32:09Z",
    "news_id": 150707440,
@@ -15079,6 +15039,50 @@
     "CVX"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-25T03:01:52Z",
+   "news_id": 151162976,
+   "headline": "Broadcom Executives Report Multiple Insider Share Sales",
+   "url": "https://www.marketscreener.com/news/broadcom-insider-sold-shares-worth-5-047-232-according-to-a-recent-sec-filing-ce7959dbd98cf320",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AVGO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-25T03:01:40Z",
+   "news_id": 151162975,
+   "headline": "BlackRock Increases Stake in J Sainsbury",
+   "url": "https://www.investegate.co.uk/announcement/rns/sainsbury-j---sbry/holding-s-in-company/9943744",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BLK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-25T03:01:37Z",
+   "news_id": 151162974,
+   "headline": "Bank of America Initiates Coverage on Cloudflare with Buy Rating",
+   "url": "https://www.moomoo.com/hans/news/post/1008500744/bofa-securities-initiates-cloudflare-netus-with-buy-rating-announces-target",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NET"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-25T03:01:30Z",
+   "news_id": 151162973,
+   "headline": "Meta to Appeal Dutch Court Ruling Halting Smart Glasses Sales",
+   "url": "https://www.marketscreener.com/news/meta-to-appeal-dutch-ban-on-smartglasses-sale-ce7959dbdb89f624",
+   "source": "fiscal.ai",
+   "symbols": [
+    "META"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16444,16 +16448,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-23T01:07:33Z",
-   "fetched": 33,
-   "news": 9,
-   "signals": 1,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 1493
-  },
   {
    "t": "2026-12-23T01:22:22Z",
    "fetched": 0,
@@ -18447,10 +18441,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-25T03:07:25Z",
+   "fetched": 4,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 1065
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-25T02:52:35Z",
+ "updated_at": "2026-12-25T03:07:25Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -18463,10 +18467,10 @@
   "max_hold_days": 5.0
  },
  "account": {
-  "equity": 102225.75,
+  "equity": 102292.99,
   "cash": 50932.76,
   "last_equity": 97170.2072862259,
-  "buying_power": 318917.28
+  "buying_power": 319105.56
  },
  "pending": 1,
  "positions": [
@@ -18475,10 +18479,10 @@
    "crypto": false,
    "qty": 31.654924336,
    "avg_entry_price": 161.24,
-   "current_price": 161.98,
-   "market_value": 5127.464644,
-   "unrealized_pl": 23.424644,
-   "unrealized_plpc": 0.00459,
+   "current_price": 162.22,
+   "market_value": 5135.061826,
+   "unrealized_pl": 31.021826,
+   "unrealized_plpc": 0.00608,
    "opened_at": "2026-12-23T14:37:23Z",
    "note": null
   },
@@ -18499,10 +18503,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 47.11,
-   "market_value": 5310.367019,
-   "unrealized_pl": 206.057007,
-   "unrealized_plpc": 0.04037,
+   "current_price": 47.05,
+   "market_value": 5303.603657,
+   "unrealized_pl": 199.293645,
+   "unrealized_plpc": 0.03904,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18559,10 +18563,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 39.54,
-   "market_value": 5241.009004,
-   "unrealized_pl": 136.699008,
-   "unrealized_plpc": 0.02678,
+   "current_price": 39.61,
+   "market_value": 5250.287472,
+   "unrealized_pl": 145.977476,
+   "unrealized_plpc": 0.0286,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -18571,10 +18575,10 @@
    "crypto": false,
    "qty": 211.594941956,
    "avg_entry_price": 24.12,
-   "current_price": 23.82,
-   "market_value": 5040.191517,
-   "unrealized_pl": -63.478483,
-   "unrealized_plpc": -0.01244,
+   "current_price": 24.09,
+   "market_value": 5097.322152,
+   "unrealized_pl": -6.347848,
+   "unrealized_plpc": -0.00124,
    "opened_at": "2026-12-23T19:07:24Z",
    "note": null
   },
