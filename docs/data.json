@@ -11875,42 +11875,13 @@
   {
    "t": "2026-12-25T12:22:20Z",
    "v": 102292.98
+  },
+  {
+   "t": "2026-12-25T12:37:17Z",
+   "v": 102292.98
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-23T23:02:28Z",
-   "news_id": 150741957,
-   "headline": "International Paper Company Removed from Index",
-   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_2b310f4a-3c3b-42b7-989c-8d76835c1d02",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T23:02:28Z",
-   "news_id": 150741956,
-   "headline": "Avantor to Sell Ritter Business for Approximately $150 Million",
-   "url": "https://www.marketscreener.com/news/avantor-to-sell-ritter-business-for-about-150-million-flags-impairment-charge-ce7959dad18ff021",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AVTR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T23:02:24Z",
-   "news_id": 150741955,
-   "headline": "Guggenheim Raises Price Target for SOLV Energy, Inc.",
-   "url": "https://www.moomoo.com/hans/news/post/1008432738/solv-energy-price-target-raised-to-44-00-share-from?futusource=news_newspage_recommend&a0v5la7bquf89=e95fb8733fb82b991zyvhe00m00b58mr&uy3ubftvh0u6o8=b9ec8c3ddfb4afd81a22b577bc89eec9&xnfrr0ncac=&cc4d76fdaf5=",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MWH"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-23T23:02:22Z",
    "news_id": 150741954,
@@ -15231,6 +15202,39 @@
     "SID"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-25T12:32:18Z",
+   "news_id": 151204764,
+   "headline": "California Attorney General and Coalition Urge Federal Regulators to Deny Dave Inc.'s Bank Charter Application",
+   "url": "https://insurancenewsnet.com/oarticle/attorney-general-bonta-urges-federal-government-to-protect-consumers-deny-predatory-lender-dave-inc-s-application-for-national-bank-charter",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DAVE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-25T12:31:47Z",
+   "news_id": 151204630,
+   "headline": "Shopify Reports AI Commerce Growth and Announces CES 2027 Consulting Initiative",
+   "url": "https://www.moomoo.com/hans/news/post/1008573274",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHOP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-25T12:31:22Z",
+   "news_id": 151204629,
+   "headline": "Amazon in Negotiations with Meta Platforms Regarding AI Agent Integration",
+   "url": "https://www.moomoo.com/hans/news/post/1008577099",
+   "source": "fiscal.ai",
+   "symbols": [
+    "META"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16596,16 +16600,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-23T10:37:31Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-23T10:52:22Z",
    "fetched": 0,
@@ -18599,10 +18593,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-25T12:37:17Z",
+   "fetched": 3,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 927
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-25T12:22:20Z",
+ "updated_at": "2026-12-25T12:37:17Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
