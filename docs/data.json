@@ -11955,20 +11955,13 @@
   {
    "t": "2026-12-25T17:22:22Z",
    "v": 102292.98
+  },
+  {
+   "t": "2026-12-25T17:37:23Z",
+   "v": 102292.98
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-24T01:02:12Z",
-   "news_id": 150812445,
-   "headline": "Fangdd Network Group Ltd. Announces Share Consolidation",
-   "url": "https://www.globenewswire.com/news-release/2026/12/23/3426690/0/en/fangdd-announces-share-consolidation.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DUO"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-24T01:02:03Z",
    "news_id": 150812442,
@@ -15311,6 +15304,17 @@
     "EVO"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-25T17:31:32Z",
+   "news_id": 151277833,
+   "headline": "Shell Secures Offshore Oil and Gas Leases in Gulf of Mexico",
+   "url": "https://royaldutchshellplc.com/2026/12/25/shell-wins-28800-acres-of-us-offshore-oil-and-gas-rights-but-government-documents-classify-all-five-blocks-as-economically-nonviable/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHEL"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16676,16 +16680,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-23T15:37:21Z",
-   "fetched": 3,
-   "news": 1,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 761
-  },
   {
    "t": "2026-12-23T15:52:20Z",
    "fetched": 0,
@@ -18677,10 +18671,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-25T17:37:23Z",
+   "fetched": 5,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 721
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-25T17:22:22Z",
+ "updated_at": "2026-12-25T17:37:23Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
