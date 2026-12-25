@@ -11787,31 +11787,13 @@
   {
    "t": "2026-12-25T06:52:37Z",
    "v": 102292.99
+  },
+  {
+   "t": "2026-12-25T07:07:18Z",
+   "v": 102292.99
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-23T22:32:09Z",
-   "news_id": 150707440,
-   "headline": "Satellogic Inc. Appoints Kevin McDonnell as Chief Financial Officer",
-   "url": "https://www.globenewswire.com/news-release/2026/12/23/3427129/0/en/kevin-mcdonnell-appointed-as-chief-financial-officer-of-satellogic.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SATL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T22:32:09Z",
-   "news_id": 150707439,
-   "headline": "STAAR Surgical Company Management to Attend J.P. Morgan Healthcare Conference",
-   "url": "https://www.barchart.com/press-releases/9401357/staar-surgical-management-to-meet-with-investors-in-san-francisco-during-j-p-morgan-healthcare-conference-week",
-   "source": "fiscal.ai",
-   "symbols": [
-    "STAA"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-23T22:32:08Z",
    "news_id": 150707437,
@@ -15143,6 +15125,28 @@
     "META"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-25T07:02:12Z",
+   "news_id": 151171371,
+   "headline": "Silicom Announces Edge System as High-End Next-Generation Platform",
+   "url": "https://www.streetinsider.com/PRNewswire?before_id=25965649",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SILC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-25T07:01:49Z",
+   "news_id": 151171320,
+   "headline": "Nano-X Imaging Announces Wind-Down of Core Business Operations and CEO Departure",
+   "url": "https://www.globenewswire.com/news-release/2026/12/23/3426698/0/en/nano-x-announces-wind-down-of-core-business-operations-ceo-departure-and-additional-cash-preservation-measures.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NNOX"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16508,16 +16512,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-23T05:07:25Z",
-   "fetched": 1,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-23T05:22:23Z",
    "fetched": 0,
@@ -18511,10 +18505,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-25T07:07:18Z",
+   "fetched": 12,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 865
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-25T06:52:37Z",
+ "updated_at": "2026-12-25T07:07:18Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
