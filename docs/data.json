@@ -11827,31 +11827,13 @@
   {
    "t": "2026-12-25T09:22:23Z",
    "v": 102292.98
+  },
+  {
+   "t": "2026-12-25T09:37:21Z",
+   "v": 102292.98
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-23T22:32:05Z",
-   "news_id": 150707435,
-   "headline": "Yext Appoints Dan Garcia as Chief Information Security Officer",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/yext-names-dan-garcia-as-chief-information-security-officer;-shares-down-1036852164",
-   "source": "fiscal.ai",
-   "symbols": [
-    "YEXT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-23T22:31:58Z",
-   "news_id": 150707434,
-   "headline": "The Metals Company Featured on New to The Street Show #785",
-   "url": "https://stocktwits.com/symbol/TMC/news",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TMC"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-23T22:31:56Z",
    "news_id": 150707433,
@@ -15183,6 +15165,28 @@
     "MIND"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-25T09:31:54Z",
+   "news_id": 151182296,
+   "headline": "iQIYI Launches New Original Comedy Variety Show 'The Big Laugh Show'",
+   "url": "https://www.prnewswire.com/news-releases/multimedia/multimedia-list/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IQ"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-25T09:31:51Z",
+   "news_id": 151182295,
+   "headline": "Needham Maintains Bullish Rating on Bitdeer Technologies Group",
+   "url": "https://www.moomoo.com/ja/news/post/1008505619/needham-maintains-bitdeer-technologies-group-btdrus-with-buy-rating-maintains",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BTDR"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16548,16 +16552,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-23T07:37:25Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-23T07:52:19Z",
    "fetched": 0,
@@ -18551,10 +18545,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-25T09:37:21Z",
+   "fetched": 2,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 826
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-25T09:22:23Z",
+ "updated_at": "2026-12-25T09:37:21Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
