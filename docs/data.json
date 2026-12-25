@@ -11835,20 +11835,13 @@
   {
    "t": "2026-12-25T09:52:22Z",
    "v": 102292.98
+  },
+  {
+   "t": "2026-12-25T10:07:17Z",
+   "v": 102292.98
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-23T22:31:56Z",
-   "news_id": 150707433,
-   "headline": "Alphatec Holdings, Inc. to Participate in the J.P. Morgan 45th Annual Healthcare Conference",
-   "url": "https://www.businesswire.com/newsroom/industry/health/medical-devices",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ATEC"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-23T22:31:51Z",
    "news_id": 150706322,
@@ -15191,6 +15184,17 @@
     "BTDR"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-25T10:01:21Z",
+   "news_id": 151185837,
+   "headline": "JD.com Signs Strategic Cooperation Agreement with Fuzhou Municipal Bureau of Ocean and Fisheries",
+   "url": "https://www.manilatimes.net/tmt-newswire/globenewswire",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JD"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16556,16 +16560,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-23T08:07:21Z",
-   "fetched": 179,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 11,
-   "tokens": 0
-  },
   {
    "t": "2026-12-23T08:22:25Z",
    "fetched": 0,
@@ -18559,10 +18553,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-25T10:07:17Z",
+   "fetched": 3,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 752
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-25T09:52:22Z",
+ "updated_at": "2026-12-25T10:07:17Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
