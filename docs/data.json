@@ -12027,31 +12027,13 @@
   {
    "t": "2026-12-25T21:52:20Z",
    "v": 102292.98
+  },
+  {
+   "t": "2026-12-25T22:07:20Z",
+   "v": 102292.98
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-24T03:01:27Z",
-   "news_id": 150815306,
-   "headline": "Freedom Holding Corp. Announces $400 Million NVIDIA Equipment Order",
-   "url": "https://www.prnewswire.com/news-releases/freedom-holding-corp-details-planned-400-million-nvidia-equipment-order-and-ai-infrastructure-in-kazakhstan-302974563.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NVDA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T07:01:47Z",
-   "news_id": 150825402,
-   "headline": "Seanergy Maritime Holdings Corp. Publishes 2025 ESG Report",
-   "url": "https://www.morningstar.com/news/globe-newswire/9901527/seanergy-maritime-releases-its-2025-environmental-social-and-governance-report",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SHIP"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-24T08:02:23Z",
    "news_id": 150828961,
@@ -15383,6 +15365,28 @@
     "WMT"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-25T22:01:37Z",
+   "news_id": 151365364,
+   "headline": "Lloyds Banking Group Appoints Karl Reid as Managing Director of Lending & Working Capital",
+   "url": "https://news.europawire.eu/lloyds-recruits-hsbc-lending-veteran-to-shape-its-business-finance-strategy/2026/12/25/21/04/03/197502/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LYG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-25T22:01:28Z",
+   "news_id": 151365363,
+   "headline": "Lloyds Banking Group Appoints Former HSBC UK Lending Chief Karl Reid",
+   "url": "https://news.europawire.eu/lloyds-recruits-hsbc-lending-veteran-to-shape-its-business-finance-strategy/2026/12/25/21/04/03/197502/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HSBC"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16748,16 +16752,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-23T20:07:18Z",
-   "fetched": 5,
-   "news": 3,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 1,
-   "tokens": 957
-  },
   {
    "t": "2026-12-23T20:22:25Z",
    "fetched": 0,
@@ -18749,10 +18743,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-25T22:07:20Z",
+   "fetched": 2,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 863
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-25T21:52:20Z",
+ "updated_at": "2026-12-25T22:07:20Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
