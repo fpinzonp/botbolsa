@@ -12043,42 +12043,13 @@
   {
    "t": "2026-12-25T22:52:19Z",
    "v": 102292.98
+  },
+  {
+   "t": "2026-12-25T23:07:17Z",
+   "v": 102292.98
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-24T10:02:00Z",
-   "news_id": 150845809,
-   "headline": "SK Hynix to Commit $10 Billion to AI and Semiconductor Investment Fund",
-   "url": "https://www.koreaherald.com/article/10980044",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SKHY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T10:01:50Z",
-   "news_id": 150845648,
-   "headline": "NIO Inc.'s Battery Asset Operator Mirattery Completes First REIT Expansion",
-   "url": "https://www.moomoo.com/hans/news/post/1008494105/nio-battery-asset-operator-mirattery-completes-83-2-million-first",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NIO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T11:32:26Z",
-   "news_id": 150860611,
-   "headline": "TD Cowen Adjusts Price Target on Marriott International to $460 From $420",
-   "url": "https://www.marketscreener.com/news/td-cowen-adjusts-price-target-on-marriott-international-to-460-from-420-ce7959dbd981f12d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MAR"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-24T11:32:13Z",
    "news_id": 150860610,
@@ -15399,6 +15370,39 @@
     "ANT"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-25T23:01:57Z",
+   "news_id": 151385919,
+   "headline": "Primo Brands Joins REfresh Alliance for Renewable Energy Procurement",
+   "url": "https://news.europawire.eu/beverage-industry-suppliers-pool-electricity-demand-in-bid-to-unlock-renewable-power/2026/12/25/21/23/03/197531/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PRMB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-25T23:01:45Z",
+   "news_id": 151385918,
+   "headline": "Carrefour Pilots Cross-Border Payments Using Circle's USDC",
+   "url": "https://news.europawire.eu/carrefour-tests-round-the-clock-treasury-transfers-using-regulated-dollar-stablecoin/2026/12/25/20/44/03/197469/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CRCL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-25T23:01:39Z",
+   "news_id": 151385917,
+   "headline": "Con Edison and PSEG Deploy Extra Crews for Holiday Outages",
+   "url": "https://goachronicle.com/winter-storms-cut-power-to-thousands-and-disrupt-flights-across-us-on-christmas-day/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ED"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16764,16 +16768,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-23T21:07:34Z",
-   "fetched": 8,
-   "news": 3,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 2,
-   "tokens": 964
-  },
   {
    "t": "2026-12-23T21:22:23Z",
    "fetched": 0,
@@ -18765,10 +18759,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-25T23:07:17Z",
+   "fetched": 3,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 886
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-25T22:52:19Z",
+ "updated_at": "2026-12-25T23:07:17Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
