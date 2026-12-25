@@ -11939,20 +11939,13 @@
   {
    "t": "2026-12-25T16:22:29Z",
    "v": 102292.98
+  },
+  {
+   "t": "2026-12-25T16:37:19Z",
+   "v": 102292.98
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-24T01:02:43Z",
-   "news_id": 150812449,
-   "headline": "ATRenew Inc. Reaffirms Full-Year 2026 Financial Guidance",
-   "url": "https://www.moomoo.com/stock/09618-HK?chain_id=Name1K9-3FXPhg.1linadg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2F00016-HK%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RERE"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-24T01:02:12Z",
    "news_id": 150812445,
@@ -15295,6 +15288,17 @@
     "NOW"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-25T16:32:03Z",
+   "news_id": 151260026,
+   "headline": "Sandoz and Evotec SE Announce Proposed Transaction Involving Just-Evotec Biologics",
+   "url": "https://www.sandoz.com/media/news/?page=2",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EVO"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16660,16 +16664,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-23T14:37:23Z",
-   "fetched": 43,
-   "news": 39,
-   "signals": 2,
-   "orders": 2,
-   "errors": [],
-   "mismatched": 1,
-   "tokens": 5032
-  },
   {
    "t": "2026-12-23T14:52:19Z",
    "fetched": 0,
@@ -18661,10 +18655,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-25T16:37:19Z",
+   "fetched": 6,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 763
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-25T16:22:29Z",
+ "updated_at": "2026-12-25T16:37:19Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
