@@ -12283,128 +12283,13 @@
   {
    "t": "2026-12-26T13:52:23Z",
    "v": 102292.98
+  },
+  {
+   "t": "2026-12-26T14:07:33Z",
+   "v": 102292.98
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-24T11:32:05Z",
-   "news_id": 150860605,
-   "headline": "TD Cowen Adjusts Price Target on Royal Caribbean Group to $360 From $340",
-   "url": "https://www.marketscreener.com/news/td-cowen-adjusts-price-target-on-royal-caribbean-group-to-360-from-340-ce7959dbd981f120",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RCL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T11:32:03Z",
-   "news_id": 150860604,
-   "headline": "ExxonMobil to Sell 70% Stake in Southwest Crete Offshore Block to Hellenic Energy",
-   "url": "https://www.marketscreener.com/news/exxon-mobil-to-sell-70-southwest-crete-stake-to-hellenic-energy-ce7959dbd888f426",
-   "source": "fiscal.ai",
-   "symbols": [
-    "XOM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T11:32:02Z",
-   "news_id": 150860603,
-   "headline": "Meta Ordered to Halt Sales of Smart Glasses in Netherlands Over Privacy Concerns",
-   "url": "https://www.marketscreener.com/news/meta-ordered-to-halt-sales-of-smart-glasses-in-netherlands-over-privacy-concerns-ce7959dbd889fe22",
-   "source": "fiscal.ai",
-   "symbols": [
-    "META"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T11:32:02Z",
-   "news_id": 150860602,
-   "headline": "Meta Platforms COO Javier Olivan Sells Shares Worth Over $1 Million",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/meta-platforms-insider-verkaufte-laut-aktueller-sec-einreichung-aktien-im-wert-von-1-062-850-usd-ce7959dbd98ff12d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "META"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T11:31:58Z",
-   "news_id": 150860423,
-   "headline": "NVIDIA Chips Involved in Singapore Criminal Proceeds Case",
-   "url": "https://www.marketscreener.com/news/nvidia-chips-at-center-of-singapore-criminal-proceeds-case-against-megaspeed-ce7959dbd981f522",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NVDA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T11:31:55Z",
-   "news_id": 150860422,
-   "headline": "Anthropic Pressured by SEC to Adopt \"Super Intelligence\" Terminology in IPO Filing",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/anthropic-von-sec-gedraengt-in-ipo-antrag-den-vom-weissen-haus-bevorzugten-begriff-super-intelligenc-ce7959dbd981f42c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ANT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T11:31:53Z",
-   "news_id": 150860421,
-   "headline": "Qatar Airways Cargo Takes Delivery of New Boeing 777 Freighter",
-   "url": "https://cargonewswire.com/qatar-airways-cargo-welcomes-new-boeing-777-freighter-unveils-dedicated-aerospace-product-livery-featuring-ge-aerospace-genx-1b-engine-artwork/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BA"
-   ],
-   "signals": [
-    {
-     "symbol": "BA",
-     "action": "buy",
-     "confidence": 0.6,
-     "impact": "low",
-     "rationale": "La entrega de un nuevo Boeing 777 freighter refuerza la demanda de aviones de carga, lo que puede impulsar brevemente el precio de BA.",
-     "outcome": "Ignorada: confianza 60% < 75%"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-24T11:31:53Z",
-   "news_id": 150860420,
-   "headline": "Vietjet Australia Receives First Boeing 737-8 Aircraft",
-   "url": "https://greekcitytimes.com/2026/12/24/vietjet-australia-receives-first-boeing-737-8-in-brisbane-ahead-of-2027-launch/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T11:31:52Z",
-   "news_id": 150860419,
-   "headline": "Amazon Declines to Release Film About OpenAI Amid Growing Business Ties",
-   "url": "https://www.marketscreener.com/news/amazon-declines-to-release-45-million-film-about-openai-following-growing-business-ties-ce7959dbd981f325",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AMZN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T11:31:49Z",
-   "news_id": 150860418,
-   "headline": "BlackRock, Inc. Files Voting Rights Notification for MTU Aero Engines AG",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-mtu-aero-engines-ag-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036852491",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BLK"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-24T11:31:45Z",
    "news_id": 150860417,
@@ -15639,6 +15524,116 @@
     "KO"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-26T14:03:59Z",
+   "news_id": 151412009,
+   "headline": "Hadron Energy Selects North Charleston for Corporate Headquarters",
+   "url": "https://thegpu.ai/p/gpu-daily-2026-12-25",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HDRN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-26T14:02:59Z",
+   "news_id": 151411988,
+   "headline": "NETGEAR Implements Additional Price Increases on Business Switches",
+   "url": "https://www.moomoo.com/news/post/1008594962/corporate-america-keeps-raising-prices-and-customers-are-paying-wsj",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NTGR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-26T14:02:52Z",
+   "news_id": 151411987,
+   "headline": "Annexon Reports Phase 3 Geographic Atrophy Trial Results",
+   "url": "https://stocktwits.com/symbol/ANNX/news",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ANNX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-26T14:02:50Z",
+   "news_id": 151411986,
+   "headline": "Uber Takes Delivery of First Lucid Robotaxis",
+   "url": "https://longbridge.com/news/309787665",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LCID"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-26T14:02:40Z",
+   "news_id": 151411985,
+   "headline": "President of Zevra Therapeutics, Inc. Sells Shares",
+   "url": "https://www.moomoo.com/hans/news/post/1008583078/have-insiders-sold-zevra-therapeutics-shares-recently",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ZVRA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-26T14:02:30Z",
+   "news_id": 151411984,
+   "headline": "Nektar Therapeutics Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
+   "url": "https://www.prnewswire.com/news-releases/health-latest-news/biotechnology-list/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NKTR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-26T14:02:16Z",
+   "news_id": 151411983,
+   "headline": "Centerspace Announces Anticipated Closing Date for Merger with Independence Realty Trust",
+   "url": "https://capdex.com/news/independence-realty-trust-and-centerspace-merger-targets",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IRT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-26T14:01:52Z",
+   "news_id": 151411968,
+   "headline": "Sanofi S.A. Initiates Merger Control Proceeding for Acquisition of Insmed Incorporated",
+   "url": "https://www.finanznachrichten.de/nachrichten-medien/bundeskartellamt.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "INSM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-26T14:01:38Z",
+   "news_id": 151411966,
+   "headline": "BNY Appointed as Depositary Bank for Meey Global ADR Program",
+   "url": "https://www.manilatimes.net/tmt-newswire/pr-newswire",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BNY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-26T14:01:30Z",
+   "news_id": 151411965,
+   "headline": "Microsoft Unveils 2027 Foundational Outlook for Enterprise AI",
+   "url": "https://www.thailand-business-news.com/news/347886-microsoft-unveils-seven-key-2027-trends-across-ai-work-and-healthcare",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MSFT"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -17004,16 +16999,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-24T12:07:20Z",
-   "fetched": 2,
-   "news": 1,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 740
-  },
   {
    "t": "2026-12-24T12:22:20Z",
    "fetched": 0,
@@ -19005,10 +18990,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-26T14:07:33Z",
+   "fetched": 12,
+   "news": 10,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 1683
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-26T13:52:23Z",
+ "updated_at": "2026-12-26T14:07:33Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
