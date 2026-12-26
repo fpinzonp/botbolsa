@@ -12323,6 +12323,10 @@
   {
    "t": "2026-12-26T16:22:25Z",
    "v": 102292.98
+  },
+  {
+   "t": "2026-12-26T16:37:37Z",
+   "v": 102292.98
   }
  ],
  "decisions": [
@@ -17036,18 +17040,6 @@
  ],
  "runs": [
   {
-   "t": "2026-12-24T14:37:18Z",
-   "fetched": 24,
-   "news": 0,
-   "signals": 0,
-   "orders": 1,
-   "errors": [
-    "Groq 400: {\"error\":{\"message\":\"Parsing failed. The model generated output that could not be parsed. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"o"
-   ],
-   "mismatched": 0,
-   "tokens": 0
-  },
-  {
    "t": "2026-12-24T14:52:25Z",
    "fetched": 19,
    "news": 19,
@@ -19036,10 +19028,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-26T16:37:37Z",
+   "fetched": 0,
+   "news": 0,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 0
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-26T16:22:25Z",
+ "updated_at": "2026-12-26T16:37:37Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
