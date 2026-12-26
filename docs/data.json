@@ -12379,53 +12379,13 @@
   {
    "t": "2026-12-26T19:52:22Z",
    "v": 102292.98
+  },
+  {
+   "t": "2026-12-26T20:07:21Z",
+   "v": 102292.98
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-24T11:31:45Z",
-   "news_id": 150860417,
-   "headline": "Nigerian Regulators Confirm Data Center Readiness for Payment Data Localisation",
-   "url": "https://fintechmagazine.africa/2026/12/23/cbn-holds-firm-on-january-1-deadline-for-keeping-nigerias-payment-data-at-home/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EQIX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T11:31:42Z",
-   "news_id": 150860416,
-   "headline": "Goldman Sachs to Acquire Controlling Stake in Tmap Mobility",
-   "url": "https://m.koreaherald.com/article/10980044",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T11:31:42Z",
-   "news_id": 150860415,
-   "headline": "Micron Extends Long-Term Memory Supply Agreements to Seven Years",
-   "url": "https://www.moomoo.com/news/post/1008495167/is-the-memory-cycle-peak-theory-untenable-top-three-players",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MU"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T11:31:42Z",
-   "news_id": 150860414,
-   "headline": "Micron Director Executes Insider Stock Sale",
-   "url": "https://news.futunn.com/hk/post/1008225183/micron-technology-insider-sold-shares-worth-3916185-according-to-a",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MU"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-24T11:31:42Z",
    "news_id": 150860413,
@@ -15726,6 +15686,50 @@
     "MSFT"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-26T20:02:22Z",
+   "news_id": 151420191,
+   "headline": "IGD to Delist Following Integration with Carmila",
+   "url": "https://www.milanofinanza.it/news/dal-prossimo-delisting-di-igd-alla-liquidazione-di-abitarein-l-immobiliare-e-sempre-piu-lontano-dalla-202612241233581992",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IGD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-26T20:02:19Z",
+   "news_id": 151420190,
+   "headline": "Giovanni Tamburi Discusses Investment Strategy and Market Outlook",
+   "url": "https://www.milanofinanza.it/news/il-futuro-cercatelo-in-asia-parola-di-giovanni-tamburi-tip-202612260025001690",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TIP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-26T20:01:37Z",
+   "news_id": 151420158,
+   "headline": "Jeep Brand Launches 'Jeep 4x4 Around and Find Out' Marketing Campaign",
+   "url": "https://www.stockwatch.com/News/Item/U-DE26280-U!STLA-20261226/U/STLA",
+   "source": "fiscal.ai",
+   "symbols": [
+    "STLA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-26T20:01:32Z",
+   "news_id": 151420157,
+   "headline": "Novartis Implements AI-Driven Speech-to-Text Governance Framework",
+   "url": "https://www.einpresswire.com/article/964937298/novartis-advances-ai-speech-to-text-governance-framework-to-support-data-driven-patient-support-operations",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVS"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -17091,16 +17095,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-24T18:07:21Z",
-   "fetched": 5,
-   "news": 1,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 750
-  },
   {
    "t": "2026-12-24T18:22:23Z",
    "fetched": 0,
@@ -19090,10 +19084,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-26T20:07:21Z",
+   "fetched": 8,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 1048
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-26T19:52:22Z",
+ "updated_at": "2026-12-26T20:07:21Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
