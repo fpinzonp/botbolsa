@@ -12059,20 +12059,13 @@
   {
    "t": "2026-12-25T23:52:35Z",
    "v": 102292.98
+  },
+  {
+   "t": "2026-12-26T00:07:23Z",
+   "v": 102292.98
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-24T11:32:13Z",
-   "news_id": 150860610,
-   "headline": "Altria and Japan Tobacco Extend Deadline for Potential Imperial Brands Takeover Bid",
-   "url": "https://www.marketscreener.com/news/altria-japan-tobacco-extend-deadline-for-potential-imperial-brands-takeover-bid-ce7959dbd888f322",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MO"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-24T11:32:06Z",
    "news_id": 150860607,
@@ -15415,6 +15408,17 @@
     "ED"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-26T00:01:55Z",
+   "news_id": 151406981,
+   "headline": "Marriott International Sued Over Alleged Loss of $100,000 in Jewelry",
+   "url": "https://www.independent.co.uk/news/fifa-new-york-florida-massachusetts-b3108480.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MAR"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16780,16 +16784,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-23T22:07:44Z",
-   "fetched": 5,
-   "news": 3,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 925
-  },
   {
    "t": "2026-12-23T22:22:21Z",
    "fetched": 0,
@@ -18781,10 +18775,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-26T00:07:23Z",
+   "fetched": 2,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 771
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-25T23:52:35Z",
+ "updated_at": "2026-12-26T00:07:23Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
