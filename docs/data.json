@@ -12075,31 +12075,13 @@
   {
    "t": "2026-12-26T00:52:20Z",
    "v": 102292.98
+  },
+  {
+   "t": "2026-12-26T01:07:38Z",
+   "v": 102292.98
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-24T11:32:06Z",
-   "news_id": 150860607,
-   "headline": "TD Cowen Adjusts Price Target on Hilton Worldwide to $410 From $390",
-   "url": "https://www.marketscreener.com/news/td-cowen-adjusts-price-target-on-hilton-worldwide-to-410-from-390-ce7959dbd981f02d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HLT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T11:32:06Z",
-   "news_id": 150860606,
-   "headline": "Baird Adjusts Price Target on S&P Global to $512 From $513",
-   "url": "https://www.marketscreener.com/news/baird-adjusts-price-target-on-s-p-global-to-512-from-513-ce7959dbd981ff25",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SPGI"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-24T11:32:05Z",
    "news_id": 150860605,
@@ -15431,6 +15413,28 @@
     "MAR"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-26T01:01:50Z",
+   "news_id": 151407103,
+   "headline": "BlackRock, Inc. Issues Voting Rights Notification for AIXTRON SE",
+   "url": "https://www.finanzen.at/nachrichten/aktien/eqs-pvr-aixtron-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036853452",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BLK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-26T01:01:31Z",
+   "news_id": 151407102,
+   "headline": "Alex Eala Named Brand Ambassador for Coca-Cola",
+   "url": "https://www.manilatimes.net/2026/12/26/sports/how-eala-filters-brand-endorsement-offers/2497520",
+   "source": "fiscal.ai",
+   "symbols": [
+    "KO"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -16796,16 +16800,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-23T23:07:18Z",
-   "fetched": 37,
-   "news": 34,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 2,
-   "tokens": 4433
-  },
   {
    "t": "2026-12-23T23:22:19Z",
    "fetched": 0,
@@ -18797,10 +18791,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-26T01:07:38Z",
+   "fetched": 2,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 796
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-26T00:52:20Z",
+ "updated_at": "2026-12-26T01:07:38Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
