@@ -12667,159 +12667,13 @@
   {
    "t": "2026-12-27T13:52:22Z",
    "v": 102292.98
+  },
+  {
+   "t": "2026-12-27T14:07:24Z",
+   "v": 102292.98
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-24T12:32:21Z",
-   "news_id": 150871972,
-   "headline": "ReNew Energy Global Plc Ranked World's Highest-Scoring Electric Utility in S&P Global's 2026 Sustainability Assessment",
-   "url": "https://www.businesswire.com/newsroom/industry/energy/utilities",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RNW"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T12:32:10Z",
-   "news_id": 150871971,
-   "headline": "Invesco Ltd. Files Form 8.3 Public Dealing Disclosure for Segro Plc",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70465948-invesco-ltd-invesco-ltd-form-8-3-segro-plc-public-dealing-disclosure-008.htm",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IVZ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T12:32:10Z",
-   "news_id": 150871970,
-   "headline": "GoDaddy CEO Aman Bhutani Shares Interview Red Flags",
-   "url": "https://stocktwits.com/symbol/GDDY/news",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GDDY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T12:32:09Z",
-   "news_id": 150871969,
-   "headline": "CoreWeave CFO Nitin Agrawal Sells Shares",
-   "url": "https://www.moomoo.com/ja/news/post/1008492912/coreweave-insider-sold-shares-worth-3000024-according-to-a-recent",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CRWV"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T12:32:08Z",
-   "news_id": 150871968,
-   "headline": "Baird Adjusts Price Target on Equifax to $190 From $193",
-   "url": "https://www.marketscreener.com/news/baird-adjusts-price-target-on-equifax-to-190-from-193-ce7959dbd981ff20",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EFX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T12:32:03Z",
-   "news_id": 150871967,
-   "headline": "Akamai Investigating Unauthorized Access at Guardicore",
-   "url": "https://fmcybersecurity.com/fr/ressources/cyberattaques/amerique-du-nord/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AKAM"
-   ],
-   "signals": [
-    {
-     "symbol": "AKAM",
-     "action": "sell",
-     "confidence": 0.75,
-     "impact": "medium",
-     "rationale": "Investigación de acceso no autorizado en Guardicore indica un posible problema de seguridad que podría presionar a la baja el precio.",
-     "outcome": "Sin acción: no hay posición abierta"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-24T12:32:00Z",
-   "news_id": 150871966,
-   "headline": "Devon Energy Faces $50 Million Verdict in Permian Wastewater Lawsuit",
-   "url": "https://www.marketscreener.com/news/devon-energy-faces-50-million-verdict-in-permian-wastewater-lawsuit-ce7959dbd98ef724",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DVN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T12:31:56Z",
-   "news_id": 150871770,
-   "headline": "Charter Communications Customers Face Billing Disruptions Following Cyberattack on Payment Processor",
-   "url": "https://fmcybersecurity.com/fr/ressources/cyberattaques/amerique-du-nord/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CHTR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T12:31:51Z",
-   "news_id": 150871769,
-   "headline": "Incyte Japan Announces Approval of Niktimvo (axatilimab) for the Treatment of Chronic Graft-Versus-Host Disease",
-   "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
-   "source": "fiscal.ai",
-   "symbols": [
-    "INCY"
-   ],
-   "signals": [
-    {
-     "symbol": "INCY",
-     "action": "buy",
-     "confidence": 0.78,
-     "impact": "medium",
-     "rationale": "Aprobación regulatoria en Japón del tratamiento Niktimvo brinda a Incyte un nuevo mercado y potencial de ingresos.",
-     "outcome": "Ignorada: máximo de 10 posiciones"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-24T12:31:48Z",
-   "news_id": 150871768,
-   "headline": "ConocoPhillips Contacted Regarding Potential Bid for Novatek Operations",
-   "url": "https://www.moomoo.com/news/post/1008504535/countdown-to-russian-lng-ban-us-plans-major-lng-exports",
-   "source": "fiscal.ai",
-   "symbols": [
-    "COP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T12:31:39Z",
-   "news_id": 150871767,
-   "headline": "Nike Confirms Athlete Association Status",
-   "url": "https://wjno.iheart.com/content/2026-12-24-lebron-sells-stake-in-youth-league-to-maintain-nike-ties/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NKE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T12:31:28Z",
-   "news_id": 150871766,
-   "headline": "Anthropic Releases AI-Built Quantum Topology Library in Lean",
-   "url": "https://techmeme.com/index.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ANT"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-24T13:02:46Z",
    "news_id": 150878319,
@@ -16014,6 +15868,138 @@
     "PFE"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-27T14:05:39Z",
+   "news_id": 151446228,
+   "headline": "Bronstein, Gewirtz & Grossman, LLC Announces Investigation into Duolingo, Inc.",
+   "url": "https://stockhouse.com/news/press-releases/2026/12/27/bronstein-gewirtz-grossman-llc-is-investigating-duolingo-inc-duol-and-encourages",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DUOL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-27T14:03:56Z",
+   "news_id": 151446133,
+   "headline": "Bronstein, Gewirtz & Grossman, LLC Announces Investigation into Vital Farms, Inc.",
+   "url": "https://stockhouse.com/news/press-releases/2026/12/27/bronstein-gewirtz-grossman-llc-announces-an-investigation-against-vital-farms",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VITL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-27T14:03:44Z",
+   "news_id": 151446132,
+   "headline": "Investor Investigation Announced Following Auditor Resignation at Hub Group, Inc.",
+   "url": "https://stockhouse.com/news/press-releases/2026/12/27/bronstein-gewirtz-grossman-llc-encourages-hub-group-inc-hubg-investors-to",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HUBG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-27T14:03:34Z",
+   "news_id": 151446131,
+   "headline": "MarketWise, Inc. Declares Quarterly Dividend",
+   "url": "https://www.streetinsider.com/Press+Releases?before_id=27237842",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MKTW"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-27T14:03:32Z",
+   "news_id": 151446130,
+   "headline": "Silver Bow Mining Signs Definitive Agreements with Ocean Partners for US$88 Million Funding and Credit Support Package",
+   "url": "https://www.streetinsider.com/Press+Releases?before_id=27500080",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SBMT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-27T14:03:03Z",
+   "news_id": 151446126,
+   "headline": "Allogene Therapeutics Appoints Geoffrey Parker as Executive Vice President and Chief Financial Officer",
+   "url": "https://www.quantisnow.com/company/ALLO/leadership-updates",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ALLO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-27T14:03:02Z",
+   "news_id": 151446125,
+   "headline": "Stifel Maintains Buy Rating and Raises Price Target for Lexeo Therapeutics",
+   "url": "https://www.moomoo.com/options/LXEO261218P7000-US",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LXEO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-27T14:02:22Z",
+   "news_id": 151446088,
+   "headline": "The Metals Company CFO Craig Shesky Discusses Deep-Sea Mining Strategy on Bloomberg Television",
+   "url": "https://www.accessnewswire.com/newsroom/en/publishing-and-media/new-to-the-street-show-%23786-premieres-tonight-on-bloomberg-television-with-s-1565302",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TMC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-27T14:02:05Z",
+   "news_id": 151446087,
+   "headline": "Joby Aviation and Metropolis Announce Partnership to Develop 25 Vertiport Sites",
+   "url": "https://stockanalysis.com/private/metropolis/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JOBY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-27T14:02:01Z",
+   "news_id": 151446086,
+   "headline": "TeraWulf Announces Anthropic Lease at Justified Data Campus and Sale of Majority Interest in Abernathy Joint Venture to Fluidstack",
+   "url": "https://stockanalysis.com/private/fluidstack/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "WULF"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-27T14:01:58Z",
+   "news_id": 151446054,
+   "headline": "BlackRock, Inc. Reports Change in Voting Rights in Nordex SE",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-nordex-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036853559",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BLK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-27T14:01:46Z",
+   "news_id": 151446052,
+   "headline": "Citi Acts as Financial Adviser to Beyon Group",
+   "url": "https://www.einnews.com/pr_news/965137733/beyon-and-stc-group-announce-agreement-for-the-sale-of-umniah",
+   "source": "fiscal.ai",
+   "symbols": [
+    "C"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -17379,16 +17365,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-25T12:07:29Z",
-   "fetched": 2,
-   "news": 1,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 750
-  },
   {
    "t": "2026-12-25T12:22:20Z",
    "fetched": 0,
@@ -19378,10 +19354,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-27T14:07:24Z",
+   "fetched": 20,
+   "news": 12,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 1824
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-27T13:52:22Z",
+ "updated_at": "2026-12-27T14:07:24Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
