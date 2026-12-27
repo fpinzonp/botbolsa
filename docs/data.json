@@ -12683,6 +12683,10 @@
   {
    "t": "2026-12-27T14:52:24Z",
    "v": 102292.98
+  },
+  {
+   "t": "2026-12-27T15:07:21Z",
+   "v": 102292.98
   }
  ],
  "decisions": [
@@ -17378,16 +17382,6 @@
  ],
  "runs": [
   {
-   "t": "2026-12-25T13:07:18Z",
-   "fetched": 7,
-   "news": 6,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 1242
-  },
-  {
    "t": "2026-12-25T13:22:18Z",
    "fetched": 0,
    "news": 0,
@@ -19376,10 +19370,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-27T15:07:21Z",
+   "fetched": 0,
+   "news": 0,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 0
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-27T14:52:24Z",
+ "updated_at": "2026-12-27T15:07:21Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
