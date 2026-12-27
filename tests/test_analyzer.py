@@ -77,3 +77,12 @@ def test_company_names_reach_the_model(monkeypatch):
     user = calls[0]["messages"][1]["content"]
     assert '"companies": {"AIR": "AAR Corp"}' in user
     assert "Airbus" in analyzer.SYSTEM_PROMPT
+
+
+def test_news_is_wrapped_as_untrusted_text(monkeypatch):
+    calls = fake_post(monkeypatch, [ok([]), ok([])])
+    for _ in range(2):
+        analyzer.analyze("groq", "m", "key", NEWS, [])
+    first, second = (c["messages"][1]["content"] for c in calls)
+    assert '<noticias id="' in first and first != second  # id distinto en cada petición
+    assert "texto de terceros" in analyzer.SYSTEM_PROMPT

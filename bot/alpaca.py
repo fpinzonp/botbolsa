@@ -120,6 +120,25 @@ class Alpaca:
             return {}
         return {norm(sym): float(t["p"]) for sym, t in (data.get("trades") or {}).items() if t.get("p")}
 
+    def benchmark(self, symbol: str, start_iso: str) -> dict | None:
+        """Precio de un índice al iniciar el bot y sus cierres diarios, para comparar.
+
+        Los precios van ajustados por dividendos. En el día en curso, el cierre es el último
+        precio. Devuelve None si la consulta falla: la comparación nunca debe frenar al bot.
+        """
+        url = f"{DATA_BASE_URL}/v2/stocks/{symbol}/bars"
+        common = {"start": start_iso, "adjustment": "all", "feed": "iex"}
+        try:
+            first = self._req("GET", url, params={**common, "timeframe": "15Min", "limit": 1})
+            daily = self._req("GET", url, params={**common, "start": start_iso[:10],
+                                                  "timeframe": "1Day", "limit": 10000})
+        except requests.RequestException:
+            return None
+        if not (first or {}).get("bars") or not (daily or {}).get("bars"):
+            return None
+        return {"symbol": symbol, "start_price": first["bars"][0]["o"],
+                "closes": [{"t": b["t"], "c": b["c"]} for b in daily["bars"]]}
+
     # --- Noticias ---------------------------------------------------------
     def news(self, start_iso: str, max_items: int) -> list[dict]:
         """Noticias publicadas desde start_iso, de la más nueva a la más vieja.

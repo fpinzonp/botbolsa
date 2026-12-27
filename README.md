@@ -8,7 +8,7 @@ Cada 15 minutos, GitHub Actions ejecuta el bot en la nube (no necesita tu PC):
    Solo analiza el símbolo si el titular o el resumen nombran a su empresa: el feed a veces etiqueta mal (una noticia de Roche llegó como ROP, Roper Technologies; una de Airbus como AIR, AAR Corp). Las descartadas salen en el registro de la ejecución.
 3. **Análisis:** un modelo de lenguaje (por defecto `gpt-oss-120b` en el plan gratis de Groq; opcionalmente Claude) lee las noticias y devuelve señales `buy`/`sell` con confianza, impacto y justificación.
 4. **Órdenes:** compra el 5 % del portafolio si la confianza es ≥ 75 % y el impacto no es bajo; vende si hay una noticia negativa sobre algo que ya tienes. Solo opera en largo (nunca en corto).
-5. **Dashboard:** guarda el resultado en `docs/data.json`, que se publica con GitHub Pages.
+5. **Dashboard:** guarda el resultado en `docs/data.json`, que se publica con GitHub Pages. Compara el resultado con haber comprado SPY (S&P 500) al iniciar el bot.
 
 Las acciones solo se operan con el mercado de EE.UU. abierto. Las señales que llegan con el mercado cerrado quedan en cola (16 h como máximo) y se ejecutan en la apertura. La cripto se opera 24/7.
 
@@ -64,12 +64,13 @@ En **Settings → Secrets and variables → Actions → Variables**:
 |---|---|---|
 | `MIN_CONFIDENCE` | `0.75` | Confianza mínima del modelo para operar |
 | `POSITION_PCT` | `0.05` | Porcentaje del portafolio por operación |
-| `MAX_POSITIONS` | `10` | Máximo de posiciones abiertas |
+| `MAX_POSITIONS` | `10` | Máximo de posiciones abiertas (no cuentan las que Alpaca ya no deja operar) |
 | `STOP_LOSS_PCT` | `0.04` | Cierra si la posición pierde un 4 % |
 | `TAKE_PROFIT_PCT` | `0.10` | Cierra si la posición gana un 10 % |
 | `MAX_HOLD_DAYS` | `5` | Cierra posiciones con más días abiertas |
 | `PENDING_MAX_HOURS` | `16` | Horas que una señal de acciones espera en cola con el mercado cerrado (`0` desactiva la cola) |
 | `MAX_CHASE_PCT` | `0.03` | Al abrir el mercado, no compra una señal en cola si el precio ya subió más de esto desde la señal |
+| `MAX_DAILY_LOSS_PCT` | `0.03` | Si la cuenta cae un 3 % en el día (hora de Colombia), no compra más hasta el día siguiente; las ventas siguen (`0` desactiva el límite) |
 | `TRADE_STOCKS` / `TRADE_CRYPTO` | `true` | Activa o desactiva cada mercado |
 | `DRY_RUN` | `false` | Analiza y registra sin enviar órdenes |
 | `ANALYZER` | `groq` | `claude` para usar la API de Anthropic (de pago; requiere el secret `ANTHROPIC_API_KEY`) |

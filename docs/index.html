@@ -9,7 +9,7 @@
   color-scheme: light;
   --bg: #f6f5f2; --surface: #fcfcfb; --border: #e4e2dc;
   --text: #0b0b0b; --text-2: #52514e; --muted: #8a8984;
-  --series: #2a78d6; --series-fill: rgba(42,120,214,.10); --ref: #b9b7b0;
+  --series: #2a78d6; --series-fill: rgba(42,120,214,.10); --ref: #b9b7b0; --bench: #b26a00;
   --good: #0a7d32; --bad: #c62f2f; --accent-bg: #eef4fc;
   --radius: 10px;
 }
@@ -18,7 +18,7 @@
     color-scheme: dark;
     --bg: #121211; --surface: #1a1a19; --border: #2e2d2b;
     --text: #f0efec; --text-2: #c3c2b7; --muted: #8b8a83;
-    --series: #3987e5; --series-fill: rgba(57,135,229,.16); --ref: #55544f;
+    --series: #3987e5; --series-fill: rgba(57,135,229,.16); --ref: #55544f; --bench: #e0a040;
     --good: #3fbf6a; --bad: #ef6b6b; --accent-bg: #1c2633;
   }
 }
@@ -26,7 +26,7 @@
   color-scheme: dark;
   --bg: #121211; --surface: #1a1a19; --border: #2e2d2b;
   --text: #f0efec; --text-2: #c3c2b7; --muted: #8b8a83;
-  --series: #3987e5; --series-fill: rgba(57,135,229,.16); --ref: #55544f;
+  --series: #3987e5; --series-fill: rgba(57,135,229,.16); --ref: #55544f; --bench: #e0a040;
   --good: #3fbf6a; --bad: #ef6b6b; --accent-bg: #1c2633;
 }
 * { box-sizing: border-box; }
@@ -59,6 +59,9 @@ h2 { font-size: 15px; margin: 0 0 12px; }
   border-radius: 8px; padding: 6px 9px; font-size: 12px; box-shadow: 0 2px 8px rgba(0,0,0,.08); white-space: nowrap; }
 .chart .tip b { font-variant-numeric: tabular-nums; }
 .axis text { fill: var(--muted); font-size: 11px; }
+.legend { display: flex; gap: 14px; color: var(--text-2); font-size: 12px; margin-top: 6px; }
+.legend i { display: inline-block; width: 16px; border-top: 2px solid var(--series); vertical-align: middle; margin-right: 5px; }
+.legend i.b { border-top: 2px dashed var(--bench); }
 .grid line { stroke: var(--border); }
 .table-wrap { overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
@@ -167,20 +170,33 @@ function drawMeta() {
     `Actualizado ${ago(d.updated_at)}${stale ? ' <span class="pill warn">⚠ sin ejecuciones recientes</span>' : ""}`,
     `Mercado EE.UU. ${d.market_open ? "abierto" : "cerrado"}`,
     d.dry_run ? '<span class="pill warn">DRY_RUN: no envía órdenes</span>' : "",
+    d.buys_halted ? '<span class="pill warn">Límite de pérdida diaria: sin compras hasta mañana</span>' : "",
     last?.errors?.length ? `<span class="pill warn" title="${esc(last.errors.join("\n"))}">⚠ ${last.errors.length} error(es) en la última ejecución</span>` : "",
     `Modelo ${esc(d.model)}`,
   ].filter(Boolean).join("<span aria-hidden='true'>·</span>");
 }
 
+// SPY convertido a dólares: cuánto valdría hoy la cuenta si al inicio se hubiera comprado SPY.
+function benchPoints() {
+  const b = DATA.benchmark, start = DATA.starting_equity;
+  if (!b?.start_price || !start) return [];
+  const upd = +new Date(DATA.updated_at);
+  return [{ t: new Date(DATA.started_at), v: start },
+    ...b.closes.map((c) => ({ t: new Date(Math.min(+new Date(c.t) + 16 * 3600000, upd)), v: start * c.c / b.start_price }))
+      .filter((p) => p.t > new Date(DATA.started_at))];
+}
+
 function drawKpis() {
   const a = DATA.account, start = DATA.starting_equity || a.equity;
-  const total = a.equity - start, day = a.equity - a.last_equity;
+  const total = a.equity - start, base = DATA.day_start_equity || a.last_equity, day = a.equity - base;
+  const spy = benchPoints().at(-1), spyRet = spy ? spy.v / start - 1 : 0, edge = total / start - spyRet;
   const pos = DATA.positions || [];
   const inStock = pos.filter((p) => !p.crypto).reduce((s, p) => s + p.market_value, 0);
   const inCrypto = pos.filter((p) => p.crypto).reduce((s, p) => s + p.market_value, 0);
   const tiles = [
-    ["Valor del portafolio", usd(a.equity), `<span class="${cls(day)}">${usd(day)} (${pct(a.last_equity ? day / a.last_equity : 0)})</span> hoy`],
+    ["Valor del portafolio", usd(a.equity), `<span class="${cls(day)}">${usd(day)} (${pct(base ? day / base : 0)})</span> hoy`],
     ["Ganancia total", `<span class="${cls(total)}">${usd(total)}</span>`, `${pct(start ? total / start : 0)} desde ${usd(start, 0)}`],
+    ...(spy ? [["Frente a SPY", `<span class="${cls(edge)}">${edge > 0 ? "+" : ""}${(edge * 100).toFixed(2)} pts</span>`, `S&amp;P 500: ${pct(spyRet)} en el mismo período`]] : []),
     ["Efectivo", usd(a.cash), `${pct(a.equity ? a.cash / a.equity : 0).replace("+", "")} del portafolio`],
     ["Posiciones", pos.length, `Acciones ${usd(inStock, 0)} · Cripto ${usd(inCrypto, 0)}${DATA.pending ? ` · ${DATA.pending} en cola` : ""}`],
   ];
@@ -192,11 +208,12 @@ function drawChart() {
   const el = $("chart");
   let pts = (DATA.equity_history || []).map((p) => ({ t: new Date(p.t), v: p.v }));
   if (range) { const from = Date.now() - range * 86400000; pts = pts.filter((p) => p.t >= from); }
+  const bench = pts.length ? benchPoints().filter((p) => p.t >= pts[0].t && p.t <= pts.at(-1).t) : [];
   if (pts.length < 2) { el.innerHTML = '<div class="empty">Aún no hay suficientes datos. La gráfica aparece después de dos ejecuciones.</div>'; return; }
 
   const W = el.clientWidth || 800, H = 260, m = { t: 12, r: 12, b: 24, l: 64 };
   const start = DATA.starting_equity;
-  const vs = pts.map((p) => p.v).concat(start ? [start] : []);
+  const vs = pts.map((p) => p.v).concat(start ? [start] : [], bench.map((p) => p.v));
   let lo = Math.min(...vs), hi = Math.max(...vs); const pad = (hi - lo) * 0.1 || hi * 0.01; lo -= pad; hi += pad;
   const t0 = +pts[0].t, t1 = +pts.at(-1).t;
   const x = (t) => m.l + ((+t - t0) / (t1 - t0 || 1)) * (W - m.l - m.r);
@@ -206,6 +223,7 @@ function drawChart() {
   const xt = Array.from({ length: 4 }, (_, i) => new Date(t0 + ((t1 - t0) * i) / 3));
   const fmtX = (d) => (t1 - t0 < 2 * 86400000) ? d.toLocaleTimeString("es-CO", { hour: "2-digit", minute: "2-digit" }) : d.toLocaleDateString("es-CO", { day: "2-digit", month: "short" });
   const line = pts.map((p, i) => `${i ? "L" : "M"}${x(p.t).toFixed(1)},${y(p.v).toFixed(1)}`).join("");
+  const bline = bench.length > 1 ? bench.map((p, i) => `${i ? "L" : "M"}${x(p.t).toFixed(1)},${y(p.v).toFixed(1)}`).join("") : "";
   const area = `${line}L${x(t1)},${H - m.b}L${x(t0)},${H - m.b}Z`;
 
   el.innerHTML = `
@@ -217,12 +235,13 @@ function drawChart() {
         <text x="${W - m.r}" y="${y(start) - 5}" text-anchor="end" fill="var(--muted)" font-size="11">Inicial</text>` : ""}
       <path d="${area}" fill="var(--series-fill)"/>
       <path d="${line}" fill="none" stroke="var(--series)" stroke-width="2" stroke-linejoin="round"/>
+      ${bline ? `<path d="${bline}" fill="none" stroke="var(--bench)" stroke-width="1.75" stroke-dasharray="6 4" stroke-linejoin="round"/>` : ""}
       <g id="hover" visibility="hidden">
         <line id="hx" y1="${m.t}" y2="${H - m.b}" stroke="var(--muted)" stroke-width="1"/>
         <circle id="hc" r="4.5" fill="var(--series)" stroke="var(--surface)" stroke-width="2"/>
       </g>
       <rect x="${m.l}" y="0" width="${W - m.l - m.r}" height="${H}" fill="transparent" id="hit"/>
-    </svg><div class="tip" hidden id="tip"></div>`;
+    </svg>${bline ? '<div class="legend"><span><i></i>Bot</span><span><i class="b"></i>Si hubieras comprado SPY</span></div>' : ""}<div class="tip" hidden id="tip"></div>`;
 
   const hit = $("hit"), tip = $("tip"), hover = $("hover");
   const move = (e) => {
@@ -294,7 +313,7 @@ function drawTrades() {
 
 function drawRules() {
   const r = DATA.rules; if (!r) return;
-  $("rules").textContent = `Reglas: compra si la confianza es de al menos ${(r.min_confidence * 100).toFixed(0)}% · ${(r.position_pct * 100).toFixed(0)}% del portafolio por operación · máximo ${r.max_positions} posiciones · stop loss -${(r.stop_loss_pct * 100).toFixed(0)}% · toma de ganancia +${(r.take_profit_pct * 100).toFixed(0)}% · cierre después de ${r.max_hold_days} días.`;
+  $("rules").textContent = `Reglas: compra si la confianza es de al menos ${(r.min_confidence * 100).toFixed(0)}% · ${(r.position_pct * 100).toFixed(0)}% del portafolio por operación · máximo ${r.max_positions} posiciones · stop loss -${(r.stop_loss_pct * 100).toFixed(0)}% · toma de ganancia +${(r.take_profit_pct * 100).toFixed(0)}% · cierre después de ${r.max_hold_days} días${r.max_daily_loss_pct ? ` · sin compras si cae ${(r.max_daily_loss_pct * 100).toFixed(0)}% en el día` : ""}.`;
 }
 
 async function load() {

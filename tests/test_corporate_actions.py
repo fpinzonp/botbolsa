@@ -44,9 +44,11 @@ class FakeAlpaca:
         self.positions_list = []
         self.closes = []
         self.irdm_active = False
+        self.equity = "100000"
+        self.bench = {"symbol": "SPY", "start_price": 100.0, "closes": []}
 
     def account(self):
-        return {"equity": "100000", "cash": "50000"}
+        return {"equity": self.equity, "cash": "50000"}
 
     def positions(self):
         return self.positions_list
@@ -71,6 +73,9 @@ class FakeAlpaca:
 
     def latest_stock_prices(self, *_):
         return {}
+
+    def benchmark(self, symbol, start_iso):
+        return self.bench
 
     def wait_for_fills(self):
         return True
