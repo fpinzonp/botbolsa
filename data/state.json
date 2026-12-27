@@ -1,23 +1,6 @@
 {
- "news_cursor": "2026-12-27T01:02:34Z",
+ "news_cursor": "2026-12-27T02:03:06Z",
  "seen_ids": [
-  150047877,
-  150048121,
-  150047876,
-  150047875,
-  150047874,
-  150047873,
-  150047872,
-  150047871,
-  150047870,
-  150047869,
-  150047868,
-  150047867,
-  150047866,
-  150047865,
-  150047864,
-  150047863,
-  150047862,
   150047861,
   150047860,
   150047859,
@@ -2000,7 +1983,24 @@
   151420157,
   151422054,
   151422021,
-  151429975
+  151429975,
+  151430072,
+  151430071,
+  151430070,
+  151430054,
+  151430053,
+  151430052,
+  151430051,
+  151430050,
+  151430049,
+  151430048,
+  151430047,
+  151430046,
+  151430039,
+  151430038,
+  151430037,
+  151430036,
+  151430035
  ],
  "opened_at": {
   "IRDM": "2026-12-16T14:37:17Z",
@@ -2014,7 +2014,40 @@
   "SSRM": "2026-12-23T19:07:24Z",
   "VG": "2026-12-24T14:37:18Z"
  },
- "pending": [],
+ "pending": [
+  {
+   "news_id": 151430049,
+   "symbol": "TENB",
+   "action": "buy",
+   "confidence": 0.78,
+   "impact": "medium",
+   "rationale": "Tenable es el favorito en una licitación de $400 M para adquirir la startup Novee, lo que indica un potencial impulso de ingresos y posicionamiento tecnológico.",
+   "asset": {
+    "id": "a11dd4a7-88d0-4f23-8dc5-921f01af0237",
+    "class": "us_equity",
+    "exchange": "NASDAQ",
+    "symbol": "TENB",
+    "name": "Tenable Holdings, Inc. Common Stock",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-27T02:07:27Z",
+   "ref_price": 56.6
+  }
+ ],
  "inactive": {
   "IRDM": {
    "t": "2026-12-21T17:07:22Z",

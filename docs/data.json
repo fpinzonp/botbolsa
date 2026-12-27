@@ -12475,170 +12475,13 @@
   {
    "t": "2026-12-27T01:52:20Z",
    "v": 102292.98
+  },
+  {
+   "t": "2026-12-27T02:07:27Z",
+   "v": 102292.98
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-24T11:31:42Z",
-   "news_id": 150860413,
-   "headline": "Cohen & Steers, Inc. Files Form 8.3 Disclosure Regarding Prologis, Inc.",
-   "url": "https://www.lse.co.uk/rns/form-83-prologis-inc-oyrvyqcp9q26gk5.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PLD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T11:31:41Z",
-   "news_id": 150860412,
-   "headline": "BofA Securities Initiates Coverage on CrowdStrike with Buy Rating",
-   "url": "https://www.moomoo.com/news/post/1008500749/bofa-securities-initiates-crowdstrike-crwdus-with-buy-rating-announces-target",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CRWD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T11:31:36Z",
-   "news_id": 150860411,
-   "headline": "Cloudflare Reports 3,000% Surge in Cyberattack Response Requests",
-   "url": "https://www.moomoo.com/hant/news/post/1008504337",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NET"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T11:31:34Z",
-   "news_id": 150860410,
-   "headline": "Broadcom Executives Report Insider Stock Sales",
-   "url": "https://www.moomoo.com/news/post/1008492075/broadcom-insider-sold-shares-worth-3635667-according-to-a-recent",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AVGO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T12:01:46Z",
-   "news_id": 150866065,
-   "headline": "Companhia Siderúrgica Nacional Receives NYSE Non-Compliance Notice",
-   "url": "https://www.nasdaq.com/articles/companhia-siderurgica-nacional-received-nyse-non-compliance-notice-regarding-minimum-share",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SID"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T12:34:17Z",
-   "news_id": 150872398,
-   "headline": "Dianthus Therapeutics Insider Reports Significant Stock Sale",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/insider-von-dianthus-therapeutics-verkaufte-laut-aktueller-sec-meldung-aktien-im-wert-von-20-257-315-ce7959dbd98cf621",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DNTH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T12:32:36Z",
-   "news_id": 150871979,
-   "headline": "Ionis Pharmaceuticals Subsidiary Akcea Therapeutics to Receive $374 Million Following AstraZeneca Agreement Termination",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/ionis-tochter-erhaelt-nach-ausstieg-374-mio-usd-von-astrazeneca-ce7959dbd88afe2d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IONS"
-   ],
-   "signals": [
-    {
-     "symbol": "IONS",
-     "action": "buy",
-     "confidence": 0.85,
-     "impact": "medium",
-     "rationale": "El acuerdo con AstraZeneca entrega $374 M en efectivo a Ionis, un ingreso significativo que puede impulsar el precio a corto plazo.",
-     "outcome": "Ignorada: máximo de 10 posiciones"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-24T12:32:35Z",
-   "news_id": 150871978,
-   "headline": "TD Cowen Adjusts Price Target on Carnival to $38 From $35",
-   "url": "https://www.marketscreener.com/news/td-cowen-adjusts-price-target-on-carnival-to-38-from-35-ce7959dbd981f125",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CCL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T12:32:31Z",
-   "news_id": 150871977,
-   "headline": "TD Cowen Adjusts Price Target on Norwegian Cruise Line to $22 From $20",
-   "url": "https://www.marketscreener.com/news/td-cowen-adjusts-price-target-on-norwegian-cruise-line-to-22-from-20-ce7959dbd981f121",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NCLH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T12:32:30Z",
-   "news_id": 150871976,
-   "headline": "Baird Adjusts Price Target on Fair Isaac to $900 From $990",
-   "url": "https://www.marketscreener.com/news/baird-adjusts-price-target-on-fair-isaac-to-900-from-990-ce7959dbd980ff24",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FICO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T12:32:28Z",
-   "news_id": 150871975,
-   "headline": "Goldman Sachs Adjusts Price Target on Axon Enterprise to $555 From $575",
-   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-axon-enterprise-to-555-from-575-ce7959dbd981f123",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AXON"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T12:32:25Z",
-   "news_id": 150871974,
-   "headline": "Venture Global, Inc. Signs 20-Year LNG Sales and Purchase Agreement with Marubeni",
-   "url": "https://www.marketscreener.com/news/venture-global-marubeni-sign-20-year-lng-sales-agreement-starting-2031-ce7959dbd98ef326",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VG"
-   ],
-   "signals": [
-    {
-     "symbol": "VG",
-     "action": "buy",
-     "confidence": 0.92,
-     "impact": "high",
-     "rationale": "Venture Global firma un contrato de suministro de LNG de 20 años, un catalizador de gran magnitud que mejora sus flujos de caja futuros.",
-     "outcome": "Compra $5,109 · enviada"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-24T12:32:23Z",
-   "news_id": 150871973,
-   "headline": "TD Cowen Adjusts Price Target on Generac Holdings to $300 From $295",
-   "url": "https://www.marketscreener.com/news/td-cowen-adjusts-price-target-on-generac-holdings-to-300-from-295-ce7959dbd981ff24",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GNRC"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-24T12:32:21Z",
    "news_id": 150871972,
@@ -15822,6 +15665,167 @@
     "NVS"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-27T02:03:06Z",
+   "news_id": 151430072,
+   "headline": "Compass Diversified Holdings Board to Allow Shareholder Vote on ADW Capital Nominees",
+   "url": "https://www.streetinsider.com/Press+Releases?before_id=27511644",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CODI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-27T02:03:00Z",
+   "news_id": 151430070,
+   "headline": "Organigram Global Inc. Shareholders Approve Acquisition of Aurora Cannabis",
+   "url": "https://www.finanznachrichten.de/nachrichten-medien/business-wire.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ACB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-27T02:02:44Z",
+   "news_id": 151430054,
+   "headline": "Insider Sale of Movado Group, Inc. Shares",
+   "url": "https://www.moomoo.com/hans/news/post/1008574118/don-t-ignore-the-insider-selling-in-movado-group",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MOV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-27T02:02:25Z",
+   "news_id": 151430051,
+   "headline": "Dune: Part Three Secured for IMAX Theatrical Release",
+   "url": "https://www.manilatimes.net/2026/12/27/the-sunday-times/filipino-champions/2026-at-the-movies-a-fangirls-highs-oddities-and-one-big-humbug/2497696",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IMAX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-27T02:02:10Z",
+   "news_id": 151430050,
+   "headline": "Tenable Executives Share 2027 Cybersecurity Predictions",
+   "url": "https://www.manilatimes.net/2026/12/27/business/sunday-business-it/ai-cyber-risks-to-test-business-readiness-in-2027/2497688",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TENB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-27T02:02:10Z",
+   "news_id": 151430049,
+   "headline": "Tenable Holdings, Inc. Reported as Frontrunner to Acquire Startup Novee",
+   "url": "https://www.finanznachrichten.de/nachrichten-medien/ctech.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TENB"
+   ],
+   "signals": [
+    {
+     "symbol": "TENB",
+     "action": "buy",
+     "confidence": 0.78,
+     "impact": "medium",
+     "rationale": "Tenable es el favorito en una licitación de $400 M para adquirir la startup Novee, lo que indica un potencial impulso de ingresos y posicionamiento tecnológico.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-27T02:02:08Z",
+   "news_id": 151430048,
+   "headline": "Uber Takes Delivery of First Lucid Robotaxis",
+   "url": "https://longbridge.com/news/309787665",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UBER"
+   ],
+   "signals": [
+    {
+     "symbol": "UBER",
+     "action": "buy",
+     "confidence": 0.65,
+     "impact": "medium",
+     "rationale": "Uber recibió su primera flota de robotaxis Lucid y planea lanzar el servicio en el próximo trimestre, lo que podría generar un aumento inmediato del entusiasmo del mercado.",
+     "outcome": "Ignorada: confianza 65% < 75%"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-27T02:02:07Z",
+   "news_id": 151430047,
+   "headline": "Sentry Safety Solutions Receives HF Sinclair 2026 Contractor Innovation Award",
+   "url": "https://www.streetinsider.com/Press+Releases?before_id=27507086",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DINO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-27T02:02:02Z",
+   "news_id": 151430046,
+   "headline": "Residents File Lawsuit Against Ares Management-Owned GLP Japan",
+   "url": "https://www.manilatimes.net/2026/12/27/business/tokyo-suburb-residents-want-data-center-project-stopped/2497728",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ARES"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-27T02:01:54Z",
+   "news_id": 151430039,
+   "headline": "FDA Recall Notice for Regeneron's Libtayo",
+   "url": "https://www.recall411.com/states/CA.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "REGN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-27T02:01:49Z",
+   "news_id": 151430038,
+   "headline": "Security Firm Reports Potential Skimming Code on Lowe's Website",
+   "url": "https://fmcybersecurity.com/fr/ressources/cyberattaques/amerique-du-nord/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LOW"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-27T02:01:40Z",
+   "news_id": 151430037,
+   "headline": "Sentara Health to End In-Network Relationship with Anthem Blue Cross Blue Shield",
+   "url": "https://insurancenewsnet.com/oarticle/sentara-to-drop-anthem-insurance-amid-dispute-over-rising-healthcare-costs",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ELV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-27T02:01:40Z",
+   "news_id": 151430036,
+   "headline": "Ontario Extends Drug Coverage Following Pfizer Product Discontinuation",
+   "url": "https://unpublished.ca/news-feed-item/2026-12-26/ontario-doctor-urges-permanent-drug-coverage-for-menopause-cream-after",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PFE"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -17187,16 +17191,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-25T00:07:22Z",
-   "fetched": 5,
-   "news": 2,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 1,
-   "tokens": 843
-  },
   {
    "t": "2026-12-25T00:22:17Z",
    "fetched": 0,
@@ -19186,10 +19180,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-27T02:07:27Z",
+   "fetched": 17,
+   "news": 13,
+   "signals": 2,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 2009
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-27T01:52:20Z",
+ "updated_at": "2026-12-27T02:07:27Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -19207,7 +19211,7 @@
   "last_equity": 97331.78481528972,
   "buying_power": 319105.52
  },
- "pending": 0,
+ "pending": 1,
  "positions": [
   {
    "symbol": "BA",
