@@ -7,7 +7,7 @@ from bot.config import Settings
 CFG = Settings(
     alpaca_key="k", alpaca_secret="s", analyzer="groq", analyzer_key="g", model="m", min_confidence=0.75, position_pct=0.05,
     max_positions=3, stop_loss_pct=0.05, take_profit_pct=0.10, max_hold_days=5,
-    pending_max_hours=16, max_chase_pct=0.03, trade_stocks=True, trade_crypto=True, dry_run=False,
+    pending_max_hours=16, max_chase_pct=0.03, max_daily_loss_pct=0.03, trade_stocks=True, trade_crypto=True, dry_run=False,
 )
 STOCK = {"symbol": "AAPL", "class": "us_equity"}
 BTC = {"symbol": "BTC/USD", "class": "crypto"}
@@ -94,3 +94,35 @@ def test_max_positions_and_cash_limit():
     assert len(orders) == 1 and orders[0].symbol == "C"   # la de mayor confianza
     assert orders[0].notional == 1900                      # limitado por el efectivo
     assert "máximo" in outcomes[(0, "A")]
+
+
+def test_inactive_positions_do_not_take_a_slot():
+    held = {"IRDM", "X", "Y"}
+    blocked, _ = strategy.signal_orders([sig("AAPL")], held, set(), 100_000, 100_000, CFG)
+    orders, _ = strategy.signal_orders([sig("AAPL")], held, set(), 100_000, 100_000, CFG,
+                                       inactive=frozenset({"IRDM"}))
+    assert blocked == [] and [o.symbol for o in orders] == ["AAPL"]
+
+
+def test_daily_loss_limit_stops_buys_but_not_sells():
+    signals = [sig("AAPL"), sig("MSFT", action="sell", news_id=2)]
+    orders, outcomes = strategy.signal_orders(signals, {"MSFT"}, set(), 100_000, 100_000, CFG,
+                                              buys_halted=True)
+    assert [(o.kind, o.symbol) for o in orders] == [("close", "MSFT")]
+    assert outcomes[(1, "AAPL")] == "Ignorada: límite de pérdida diaria (3%)"
+
+
+def test_day_start_equity_uses_previous_day_close():
+    # Medianoche de Colombia = 05:00 UTC: el punto de las 04:45 todavía es de ayer.
+    history = [{"t": "2026-11-23T21:00:00Z", "v": 98.0}, {"t": "2026-11-24T04:45:00Z", "v": 100.0},
+               {"t": "2026-11-24T05:00:00Z", "v": 99.0}, {"t": "2026-11-24T14:45:00Z", "v": 97.5}]
+    assert strategy.day_start_equity(history, NOW) == 100.0
+    assert strategy.day_start_equity(history[2:], NOW) == 99.0  # primer día del bot
+    assert strategy.day_start_equity([], NOW) is None
+
+
+def test_daily_loss_hit_threshold():
+    assert strategy.daily_loss_hit(96.9, 100.0, CFG)
+    assert not strategy.daily_loss_hit(97.1, 100.0, CFG)
+    assert not strategy.daily_loss_hit(50.0, None, CFG)
+    assert not strategy.daily_loss_hit(50.0, 100.0, replace(CFG, max_daily_loss_pct=0))

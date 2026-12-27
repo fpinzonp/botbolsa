@@ -99,3 +99,25 @@ def test_main_still_fails_on_other_errors(monkeypatch):
     monkeypatch.setattr(bot_main, "run", boom)
     with pytest.raises(requests.HTTPError):
         bot_main.main()
+
+
+def test_benchmark_start_price_and_closes(monkeypatch):
+    a = Alpaca("k", "s")
+    asked = []
+
+    def req(method, url, params):
+        asked.append(params["timeframe"])
+        return {"bars": [{"t": "2026-11-24T15:45:00Z", "o": 100.0, "c": 101.0}]}
+    monkeypatch.setattr(a, "_req", req)
+    b = a.benchmark("SPY", "2026-11-24T15:43:56Z")
+    assert asked == ["15Min", "1Day"]
+    assert b["start_price"] == 100.0 and b["closes"][0]["c"] == 101.0
+
+
+def test_benchmark_failure_does_not_break_the_run(monkeypatch):
+    a = Alpaca("k", "s")
+
+    def req(*args, **kwargs):
+        raise requests.ConnectionError("caído")
+    monkeypatch.setattr(a, "_req", req)
+    assert a.benchmark("SPY", "2026-11-24T15:43:56Z") is None

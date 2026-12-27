@@ -17,6 +17,7 @@ STATE_FILE = ROOT / "data" / "state.json"
 CLOSE_FILE = ROOT / "data" / "close_requests.json"
 DASHBOARD_FILE = ROOT / "docs" / "data.json"
 
+BENCHMARK = "SPY"         # índice con el que se compara el bot en el dashboard
 MAX_SEEN_IDS = 2000
 MAX_DECISIONS = 300
 MAX_TRADES = 500
@@ -187,8 +188,18 @@ def run() -> None:
     state["pending"] = queued
 
     cash = float(account.get("non_marginable_buying_power") or account.get("cash") or 0)
+    # Límite de pérdida diaria: una vez alcanzado, no hay compras hasta el día siguiente aunque la
+    # cuenta se recupere. Las ventas (stops, noticias negativas) siguen funcionando.
+    equity_now = float(account["equity"])
+    day_start = strategy.day_start_equity(dash["equity_history"], now)
+    today = strategy.trading_day(now)
+    if strategy.daily_loss_hit(equity_now, day_start, cfg) and state.get("loss_halt") != today:
+        state["loss_halt"] = today
+        print(f"Límite de pérdida diaria: ${day_start:,.2f} → ${equity_now:,.2f}. Sin compras hasta mañana")
+    buys_halted = state.get("loss_halt") == today and cfg.max_daily_loss_pct > 0
+
     orders, outcomes = strategy.signal_orders(
-        actionable, held, closing, float(account["equity"]), cash, cfg, manual)
+        actionable, held, closing, equity_now, cash, cfg, manual, frozenset(inactive), buys_halted)
     assets = {s["symbol"]: s["asset"] for s in actionable}
     for order in orders:
         key = (order.news_id, order.symbol)
@@ -269,6 +280,10 @@ def run() -> None:
     equity = float(account["equity"])
     dash.setdefault("starting_equity", equity)
     dash["equity_history"] = (dash["equity_history"] + [{"t": iso(now), "v": equity}])[-MAX_EQUITY_POINTS:]
+    # El inicio se guarda aparte porque equity_history descarta los puntos más viejos.
+    dash.setdefault("started_at", dash["equity_history"][0]["t"])
+    # Si SPY no responde se conserva la comparación anterior.
+    dash["benchmark"] = alpaca.benchmark(BENCHMARK, dash["started_at"]) or dash.get("benchmark")
     dash["decisions"] = dash["decisions"][-MAX_DECISIONS:]
     dash["trades"] = (dash["trades"] + trades)[-MAX_TRADES:]
     dash["runs"] = (dash["runs"] + [run_log])[-MAX_RUNS:]
@@ -281,8 +296,11 @@ def run() -> None:
             "min_confidence": cfg.min_confidence, "position_pct": cfg.position_pct,
             "max_positions": cfg.max_positions, "stop_loss_pct": cfg.stop_loss_pct,
             "take_profit_pct": cfg.take_profit_pct, "max_hold_days": cfg.max_hold_days,
+            "max_daily_loss_pct": cfg.max_daily_loss_pct,
         },
         "account": {k: float(account.get(k) or 0) for k in ("equity", "cash", "last_equity", "buying_power")},
+        "day_start_equity": day_start,
+        "buys_halted": buys_halted,
         "pending": len(state["pending"]),
         "positions": [{
             "symbol": norm(p["symbol"]),

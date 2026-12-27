@@ -1,10 +1,11 @@
 """Reglas de trading puras (sin llamadas de red) para poder probarlas fácilmente."""
 from dataclasses import dataclass
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 
 from .alpaca import norm
 from .config import Settings
 
+DAY_OFFSET = timedelta(hours=5)  # el día empieza a medianoche de Colombia (UTC-5)
 CONVERT_WINDOW_DAYS = 5  # plazo para que lleguen las acciones de un canje tras desaparecer la original
 
 
@@ -16,6 +17,34 @@ class Order:
     notional: float = 0.0
     news_id: int | None = None
     is_crypto: bool = False
+
+
+def trading_day(t: datetime) -> str:
+    """Día (AAAA-MM-DD) al que pertenece un momento, en hora de Colombia."""
+    return (t.astimezone(timezone.utc) - DAY_OFFSET).date().isoformat()
+
+
+def day_start_equity(history: list[dict], now: datetime) -> float | None:
+    """Valor de la cuenta al empezar el día, según el historial del propio bot.
+
+    No se usa last_equity de Alpaca porque puede dejar por fuera una posición inactiva (pasó con
+    IRDM) y entonces la pérdida del día saldría mal calculada. En el primer día no hay valor
+    anterior: se usa el primero registrado.
+    """
+    today = trading_day(now)
+    first_today = None
+    for p in reversed(history):
+        if trading_day(datetime.fromisoformat(p["t"])) < today:
+            return p["v"]
+        first_today = p["v"]
+    return first_today
+
+
+def daily_loss_hit(equity: float, day_start: float | None, cfg: Settings) -> bool:
+    """True si la cuenta ya perdió en el día el máximo permitido."""
+    if not day_start or cfg.max_daily_loss_pct <= 0:
+        return False
+    return equity / day_start - 1 <= -cfg.max_daily_loss_pct
 
 
 def exit_orders(positions: list[dict], opened_at: dict[str, str], now: datetime,
@@ -66,13 +95,16 @@ def reject_reason(s: dict, cfg: Settings) -> str | None:
 
 def signal_orders(signals: list[dict], held: set[str], closing: set[str], equity: float,
                   cash: float, cfg: Settings,
-                  manual: frozenset[str] = frozenset()) -> tuple[list[Order], dict[tuple[int, str], str]]:
+                  manual: frozenset[str] = frozenset(), inactive: frozenset[str] = frozenset(),
+                  buys_halted: bool = False) -> tuple[list[Order], dict[tuple[int, str], str]]:
     """Convierte señales en órdenes. Devuelve también el resultado de cada señal para el registro.
 
     signals: dicts con news_id, symbol, action, confidence, impact y la clave extra
     "asset" (activo operable de Alpaca o None).
     held: todos los símbolos con posición; manual: los que no abrió el bot (no se venden
-    ni se compran, para no mezclar con posiciones del usuario).
+    ni se compran, para no mezclar con posiciones del usuario); inactive: los que Alpaca ya no
+    deja operar (no ocupan cupo); buys_halted: límite de pérdida diaria alcanzado (solo frena
+    las compras, nunca las ventas).
     """
     outcomes: dict[tuple[int, str], str] = {}
     best: dict[str, dict] = {}
@@ -90,7 +122,7 @@ def signal_orders(signals: list[dict], held: set[str], closing: set[str], equity
                 best[s["symbol"]] = s
 
     orders: list[Order] = []
-    open_slots = cfg.max_positions - len(held - manual - closing)
+    open_slots = cfg.max_positions - len(held - manual - closing - inactive)
     for sym, s in sorted(best.items(), key=lambda kv: -kv[1]["confidence"]):
         key = (s["news_id"], sym)
         crypto = s["asset"].get("class") == "crypto"
@@ -107,6 +139,8 @@ def signal_orders(signals: list[dict], held: set[str], closing: set[str], equity
                 outcomes[key] = "Sin acción: no hay posición abierta"
         elif sym in held:
             outcomes[key] = "Sin acción: ya hay posición abierta"
+        elif buys_halted:
+            outcomes[key] = f"Ignorada: límite de pérdida diaria ({cfg.max_daily_loss_pct:.0%})"
         elif open_slots <= 0:
             outcomes[key] = f"Ignorada: máximo de {cfg.max_positions} posiciones"
         else:
