@@ -12735,6 +12735,10 @@
   {
    "t": "2026-12-27T18:07:20Z",
    "v": 102292.98
+  },
+  {
+   "t": "2026-12-27T18:22:32Z",
+   "v": 102292.98
   }
  ],
  "decisions": [
@@ -17430,16 +17434,6 @@
  ],
  "runs": [
   {
-   "t": "2026-12-25T16:22:29Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
-  {
    "t": "2026-12-25T16:37:19Z",
    "fetched": 6,
    "news": 1,
@@ -19428,10 +19422,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-27T18:22:32Z",
+   "fetched": 0,
+   "news": 0,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 0
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-27T18:07:20Z",
+ "updated_at": "2026-12-27T18:22:32Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -19449,7 +19453,7 @@
   "last_equity": 97331.78481528972,
   "buying_power": 319105.52
  },
- "pending": 1,
+ "pending": 0,
  "positions": [
   {
    "symbol": "BA",
