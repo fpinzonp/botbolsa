@@ -12955,20 +12955,13 @@
   {
    "t": "2026-12-28T07:52:16Z",
    "v": 102141.56
+  },
+  {
+   "t": "2026-12-28T08:07:22Z",
+   "v": 102148.07
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-24T14:03:18Z",
-   "news_id": 150892911,
-   "headline": "Grandstand Limited Announces Strategic Review and Provides Financial Update",
-   "url": "https://financewire.com/2026/12/23/these-stocks-are-setting-up-2027-with-big-catalysts/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GRSD"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-24T14:03:15Z",
    "news_id": 150892908,
@@ -16284,6 +16277,17 @@
     "NFLX"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-28T08:02:10Z",
+   "news_id": 151483268,
+   "headline": "SEALSQ Announces $150 Million Strategic Capital Allocation for 2027",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/sealsq-to-allocate-$150-mln-toward-two-strategic-initiatives-1036853736",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LAES"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -17649,16 +17653,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-26T06:07:22Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-26T06:22:19Z",
    "fetched": 0,
@@ -19648,10 +19642,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-28T08:07:22Z",
+   "fetched": 13,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 807
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-28T07:52:16Z",
+ "updated_at": "2026-12-28T08:07:22Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -19665,10 +19669,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 102141.56,
+  "equity": 102148.07,
   "cash": 50932.75,
   "last_equity": 97331.78481528972,
-  "buying_power": 318681.54
+  "buying_power": 318699.76
  },
  "pending": 0,
  "positions": [
@@ -19701,10 +19705,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 46.71,
-   "market_value": 5265.277934,
-   "unrealized_pl": 160.967922,
-   "unrealized_plpc": 0.03154,
+   "current_price": 46.7115,
+   "market_value": 5265.447018,
+   "unrealized_pl": 161.137006,
+   "unrealized_plpc": 0.03157,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -19761,10 +19765,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 39.2,
-   "market_value": 5195.942159,
-   "unrealized_pl": 91.632163,
-   "unrealized_plpc": 0.01795,
+   "current_price": 39.45,
+   "market_value": 5229.079545,
+   "unrealized_pl": 124.769549,
+   "unrealized_plpc": 0.02444,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -19785,10 +19789,10 @@
    "crypto": false,
    "qty": 446.622377622,
    "avg_entry_price": 11.44,
-   "current_price": 11.67,
-   "market_value": 5212.083147,
-   "unrealized_pl": 102.723147,
-   "unrealized_plpc": 0.0201,
+   "current_price": 11.61,
+   "market_value": 5185.285804,
+   "unrealized_pl": 75.925804,
+   "unrealized_plpc": 0.01486,
    "opened_at": "2026-12-24T14:37:18Z",
    "note": null
   }
