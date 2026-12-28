@@ -13083,31 +13083,13 @@
   {
    "t": "2026-12-28T15:52:23Z",
    "v": 102036.17
+  },
+  {
+   "t": "2026-12-28T16:07:25Z",
+   "v": 102051.67
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-24T22:32:09Z",
-   "news_id": 151112910,
-   "headline": "Halper Sadeh LLC Investigates Acquisition of Commerce.com, Inc.",
-   "url": "https://ayondo.com/en/bwr/US08975P1084/commercecom/cmrc-stock-alert-halper-sadeh-llc-is-investigating-whether-commercecom-inc-is-obtaining-a-fair-deal-for-its-shareholders-20261223163109r1",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CMRC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T22:32:07Z",
-   "news_id": 151112908,
-   "headline": "Patria Investments Launches Amazon Private Credit Fund",
-   "url": "https://esgnews.com/amazon-fund-conab-40-projects/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PAX"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-24T22:32:05Z",
    "news_id": 151112907,
@@ -16430,6 +16412,28 @@
     "SPOT"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-28T16:02:12Z",
+   "news_id": 151532006,
+   "headline": "Enlight Renewable Energy Insiders Report Multiple Share Sales",
+   "url": "https://ch.marketscreener.com/boerse-nachrichten/enlight-renewable-energy-insider-veraeusserte-laut-aktueller-sec-meldung-aktien-im-wert-von-2-829-746-ce7959dbd18bf225",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ENLT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T16:01:42Z",
+   "news_id": 151531787,
+   "headline": "CrowdStrike Named a Frost Radar™ Visionary Leader in Exposure Discovery, Assessment, and Prioritization",
+   "url": "https://www.morningstar.com/news/business-wire",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CRWD"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -17885,16 +17889,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-26T14:07:33Z",
-   "fetched": 12,
-   "news": 10,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 1683
-  },
   {
    "t": "2026-12-26T14:22:23Z",
    "fetched": 0,
@@ -19886,10 +19880,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-28T16:07:25Z",
+   "fetched": 4,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 900
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-28T15:52:23Z",
+ "updated_at": "2026-12-28T16:07:25Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -19903,10 +19907,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 102036.17,
+  "equity": 102051.67,
   "cash": 76621.85,
   "last_equity": 97331.78481528972,
-  "buying_power": 359589.61
+  "buying_power": 359629.36
  },
  "pending": 0,
  "positions": [
@@ -19927,10 +19931,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.12,
-   "market_value": 5123.517039,
-   "unrealized_pl": 20.566902,
-   "unrealized_plpc": 0.00403,
+   "current_price": 6.1106,
+   "market_value": 5115.647585,
+   "unrealized_pl": 12.697448,
+   "unrealized_plpc": 0.00249,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -19939,10 +19943,10 @@
    "crypto": false,
    "qty": 211.594941956,
    "avg_entry_price": 24.12,
-   "current_price": 23.54,
-   "market_value": 4980.944934,
-   "unrealized_pl": -122.725066,
-   "unrealized_plpc": -0.02405,
+   "current_price": 23.565,
+   "market_value": 4986.234807,
+   "unrealized_pl": -117.435193,
+   "unrealized_plpc": -0.02301,
    "opened_at": "2026-12-23T19:07:24Z",
    "note": null
   },
@@ -19951,10 +19955,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584439,
-   "current_price": 2.6377,
-   "market_value": 5208.174295,
-   "unrealized_pl": 105.164565,
-   "unrealized_plpc": 0.02061,
+   "current_price": 2.64,
+   "market_value": 5212.715676,
+   "unrealized_pl": 109.705946,
+   "unrealized_plpc": 0.0215,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -19963,10 +19967,10 @@
    "crypto": false,
    "qty": 446.622377622,
    "avg_entry_price": 11.44,
-   "current_price": 11.5097,
-   "market_value": 5140.48958,
-   "unrealized_pl": 31.12958,
-   "unrealized_plpc": 0.00609,
+   "current_price": 11.54,
+   "market_value": 5154.022238,
+   "unrealized_pl": 44.662238,
+   "unrealized_plpc": 0.00874,
    "opened_at": "2026-12-24T14:37:18Z",
    "note": null
   }
@@ -20066,7 +20070,7 @@
    },
    {
     "t": "2026-12-28T05:00:00Z",
-    "c": 736.21
+    "c": 735.79
    }
   ]
  },
