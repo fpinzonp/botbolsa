@@ -13155,20 +13155,13 @@
   {
    "t": "2026-12-28T20:22:20Z",
    "v": 102131.37
+  },
+  {
+   "t": "2026-12-28T20:37:23Z",
+   "v": 102130.96
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-25T09:31:54Z",
-   "news_id": 151182296,
-   "headline": "iQIYI Launches New Original Comedy Variety Show 'The Big Laugh Show'",
-   "url": "https://www.prnewswire.com/news-releases/multimedia/multimedia-list/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IQ"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-25T09:31:51Z",
    "news_id": 151182295,
@@ -16493,6 +16486,17 @@
     "UBER"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-28T20:31:26Z",
+   "news_id": 151604874,
+   "headline": "ANEEL Approves Sale of CSN Cimentos Brasil to Huaxin Building Materials",
+   "url": "https://www.moomoo.com/news/post/1008619384/hk-stock-market-movements-huaxin-cement-06655-rises-over-3",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SID"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -17958,16 +17962,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-26T18:37:25Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-26T18:52:19Z",
    "fetched": 0,
@@ -19959,10 +19953,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-28T20:37:23Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 857
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-28T20:22:20Z",
+ "updated_at": "2026-12-28T20:37:23Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -19976,10 +19980,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 102131.37,
+  "equity": 102130.96,
   "cash": 81617.61,
   "last_equity": 97331.78481528972,
-  "buying_power": 365815.86
+  "buying_power": 365814.7
  },
  "pending": 0,
  "positions": [
@@ -20000,10 +20004,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.1686,
-   "market_value": 5164.203792,
-   "unrealized_pl": 61.253655,
-   "unrealized_plpc": 0.012,
+   "current_price": 6.1601,
+   "market_value": 5157.087797,
+   "unrealized_pl": 54.13766,
+   "unrealized_plpc": 0.01061,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -20024,10 +20028,10 @@
    "crypto": false,
    "qty": 446.622377622,
    "avg_entry_price": 11.44,
-   "current_price": 11.5,
-   "market_value": 5136.157343,
-   "unrealized_pl": 26.797343,
-   "unrealized_plpc": 0.00524,
+   "current_price": 11.515,
+   "market_value": 5142.856678,
+   "unrealized_pl": 33.496678,
+   "unrealized_plpc": 0.00656,
    "opened_at": "2026-12-24T14:37:18Z",
    "note": null
   }
@@ -20127,7 +20131,7 @@
    },
    {
     "t": "2026-12-28T05:00:00Z",
-    "c": 738.87
+    "c": 738.93
    }
   ]
  },
