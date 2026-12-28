@@ -12987,53 +12987,13 @@
   {
    "t": "2026-12-28T09:52:20Z",
    "v": 102193.91
+  },
+  {
+   "t": "2026-12-28T10:07:18Z",
+   "v": 102202.21
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-24T14:02:50Z",
-   "news_id": 150892568,
-   "headline": "New York Attorney General Secures $600,000 Settlement from Shutterstock",
-   "url": "https://www.einpresswire.com/article/964586037/attorney-general-james-secures-600-000-from-shutterstock-for-deceiving-new-yorkers",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SSTK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T14:02:49Z",
-   "news_id": 150892565,
-   "headline": "Traeger, Inc. Announces Agreement to Sell MEATER Business to Typhur",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/trager-agrees-to-sell-meater-business-to-typhur-1036852541",
-   "source": "fiscal.ai",
-   "symbols": [
-    "COOK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T14:02:46Z",
-   "news_id": 150892561,
-   "headline": "Aquestive Therapeutics and Pharmanovia Mutually Terminate Diazepam Buccal Film License Agreement",
-   "url": "https://www.marketscreener.com/news/aquestive-therapeutics-pharmanovia-end-diazepam-buccal-film-license-deal-ce7959dad181f626",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AQST"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T14:02:43Z",
-   "news_id": 150892558,
-   "headline": "Teamshares Inc. Files Form 25-NSE for Delisting",
-   "url": "https://www.quantisnow.com/company/SPEG",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TMS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-24T14:02:42Z",
    "news_id": 150892557,
@@ -16316,6 +16276,50 @@
     "HSBC"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-28T10:02:26Z",
+   "news_id": 151488111,
+   "headline": "Equinor Hires Aker Solutions for Åsgard B Platform Upgrade",
+   "url": "https://www.marketscreener.com/news/equinor-hires-aker-solutions-for-asgard-b-platform-upgrade-ce7959dbdf8efe21",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EQNR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T10:02:11Z",
+   "news_id": 151488110,
+   "headline": "Class Action Lawsuit Filed Against Trip.com Group Limited",
+   "url": "https://www.newsfilecorp.com/release/330349/Kaplan-Fox-Encourages-Trip.com-Group-Limited-TCOM-Investors-Seeking-Recovery-to-Contact-the-Firm-Before-January-25-2027",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TCOM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T10:01:59Z",
+   "news_id": 151488057,
+   "headline": "SK hynix Commences Mass Production of 8-High HBM4E Memory",
+   "url": "https://www.marketscreener.com/news/sk-hynix-starts-mass-production-of-8-high-hbm4e-memory-for-ai-ce7959dbdf80f325",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SKHY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T10:01:59Z",
+   "news_id": 151488056,
+   "headline": "SK hynix Finalizes Branding and Development for Next-Generation 3D-Stacked DRAM",
+   "url": "https://www.moomoo.com/news/post/1008643513/sk-hynix-finalizes-shbm-technology-to-seize-the-next-high",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SKHY"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -17681,16 +17685,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-26T08:07:30Z",
-   "fetched": 4,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 1,
-   "tokens": 0
-  },
   {
    "t": "2026-12-26T08:22:20Z",
    "fetched": 0,
@@ -19680,10 +19674,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-28T10:07:18Z",
+   "fetched": 6,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 1120
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-28T09:52:20Z",
+ "updated_at": "2026-12-28T10:07:18Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -19697,10 +19701,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 102193.91,
+  "equity": 102202.21,
   "cash": 50932.75,
   "last_equity": 97331.78481528972,
-  "buying_power": 318828.11
+  "buying_power": 318851.36
  },
  "pending": 0,
  "positions": [
@@ -19709,10 +19713,10 @@
    "crypto": false,
    "qty": 31.654924336,
    "avg_entry_price": 161.24,
-   "current_price": 161.5,
-   "market_value": 5112.27028,
-   "unrealized_pl": 8.23028,
-   "unrealized_plpc": 0.00161,
+   "current_price": 161.4,
+   "market_value": 5109.104788,
+   "unrealized_pl": 5.064788,
+   "unrealized_plpc": 0.00099,
    "opened_at": "2026-12-23T14:37:23Z",
    "note": null
   },
@@ -19733,10 +19737,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 47.18,
-   "market_value": 5318.257609,
-   "unrealized_pl": 213.947597,
-   "unrealized_plpc": 0.04192,
+   "current_price": 47.27,
+   "market_value": 5328.402654,
+   "unrealized_pl": 224.092642,
+   "unrealized_plpc": 0.0439,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -19793,10 +19797,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 39.89,
-   "market_value": 5287.401345,
-   "unrealized_pl": 183.091349,
-   "unrealized_plpc": 0.03587,
+   "current_price": 39.9,
+   "market_value": 5288.72684,
+   "unrealized_pl": 184.416844,
+   "unrealized_plpc": 0.03613,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
