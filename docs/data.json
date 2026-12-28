@@ -13131,458 +13131,13 @@
   {
    "t": "2026-12-28T18:52:19Z",
    "v": 102085.67
+  },
+  {
+   "t": "2026-12-28T19:07:21Z",
+   "v": 102076.24
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-24T22:31:52Z",
-   "news_id": 151112412,
-   "headline": "Linkind Completes 'Upgrade Your Holiday Lights' Giveaway on Nextdoor",
-   "url": "https://www.prnewswire.com/news-releases/linkind-wraps-upgrade-your-holiday-lights-nextdoor-giveaway-bringing-permanent-smart-lighting-to-10-homes-302974642.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NXDR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T22:31:51Z",
-   "news_id": 151112411,
-   "headline": "NAPCO Security Technologies Expands Free MVP Access Control Training Program",
-   "url": "https://www.sdmmag.com/articles/106108-napco-expands-free-mvp-access-control-training-with-nationwide-intro-classes",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NSSC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T22:31:49Z",
-   "news_id": 151112410,
-   "headline": "Micron Completes $200 Million Equity Investment in Wolfspeed",
-   "url": "https://www.moomoo.com/news/post/1008518859/micron-s-wolfspeed-deal-bolsters-its-ai-central-banker-ambitions",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WOLF"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T22:31:47Z",
-   "news_id": 151112409,
-   "headline": "Citi Maintains Asana Buy Rating, Lowers Price Target to $10",
-   "url": "https://www.moomoo.com/hans/news/post/1008519762/citi-maintains-asana-asanus-with-buy-rating-cuts-target-price",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ASAN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T22:31:46Z",
-   "news_id": 151112408,
-   "headline": "Getty Realty Corp. Announces 2026 Getty Gives Campaign Results",
-   "url": "https://www.globenewswire.com/news-release/2026/12/23/3426712/0/en/getty-realty-corp-announces-2026-getty-gives-activity.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GTY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T22:31:36Z",
-   "news_id": 151112407,
-   "headline": "JPMorgan Chase & Co. Increases Stake in Burberry Group PLC",
-   "url": "https://www.investegate.co.uk/announcement/rns/burberry-group--brby/holding-s-in-company/9943444",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JPM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T22:31:36Z",
-   "news_id": 151112406,
-   "headline": "JPMorgan Chase & Co. Increases Stake in Ceres Power",
-   "url": "https://www.investegate.co.uk/announcement/rns/ceres-power-holdings--cwr/holding-s-in-company/9943886",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JPM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T22:31:19Z",
-   "news_id": 151112405,
-   "headline": "Amazon Air Implements Volan Technology for Asset Tracking",
-   "url": "https://www.einpresswire.com/article/964163797/amazon-ups-healthcare-and-united-rentals-select-volan-for-operational-intelligence-in-2026",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AMZN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T23:05:52Z",
-   "news_id": 151129594,
-   "headline": "Law Firm Investigates Potential Claims Against Celsius Holdings, Inc.",
-   "url": "https://stockhouse.com/news/press-releases/2026/12/24/celsius-holdings-inc-celh-investigation-bronstein-gewirtz-grossman-llc",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CELH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T23:02:54Z",
-   "news_id": 151128015,
-   "headline": "Assurant, Inc. Files Trademark Application for 'POSSIBILITIES BEYOND PROTECTION'",
-   "url": "https://insurancenewsnet.com/oarticle/trademark-application-for-possibilities-beyond-protection-filed-by-assurant-inc-assurant-inc",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AIZ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T23:02:33Z",
-   "news_id": 151128014,
-   "headline": "Pulse Biosciences Insider Reports Sale of Shares",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/insider-von-pulse-biosciences-verkaufte-laut-aktueller-sec-meldung-aktien-im-wert-von-9-202-mio-usd-ce7959dbd98cf624",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PLSE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T23:02:22Z",
-   "news_id": 151128013,
-   "headline": "Ionis Pharmaceuticals Subsidiary Akcea Receives $374 Million Following AstraZeneca Agreement Termination",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/ionis-tochter-erhaelt-nach-ausstieg-374-mio-usd-von-astrazeneca-ce7959dbd88afe2d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IONS"
-   ],
-   "signals": [
-    {
-     "symbol": "IONS",
-     "action": "buy",
-     "confidence": 0.84,
-     "impact": "medium",
-     "rationale": "La subsidiaria Akcea recibió $374 M tras la terminación del acuerdo con AstraZeneca, lo que representa un ingreso inesperado y significativo que puede impulsar el precio de Ionis en el corto plazo.",
-     "outcome": "En cola: mercado cerrado"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-24T23:02:22Z",
-   "news_id": 151128012,
-   "headline": "J.P. Morgan Maintains Buy Rating on Ionis Pharmaceuticals, Adjusts Price Target",
-   "url": "https://www.moomoo.com/news/post/1008513578/jp-morgan-maintains-ionis-pharmaceuticals-ionsus-with-buy-rating-cuts",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IONS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T23:02:06Z",
-   "news_id": 151128011,
-   "headline": "Circle Collaborates with Sasai Fintech to Expand USDC Adoption in Africa",
-   "url": "https://africa.com/apo/circle-and-sasai-fintech-collaborate-to-expand-access-to-usdc-in-africa",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CRCL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T23:02:05Z",
-   "news_id": 151128010,
-   "headline": "Paychex Price Target Raised by Analysts",
-   "url": "https://www.moomoo.com/hans/news/post/1008520460",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PAYX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T23:02:04Z",
-   "news_id": 151128009,
-   "headline": "Citi Maintains Hold Rating on Open Text Corporation, Lowers Price Target",
-   "url": "https://www.moomoo.com/news/post/1008519757/citi-maintains-open-text-otexus-with-hold-rating-cuts-target",
-   "source": "fiscal.ai",
-   "symbols": [
-    "OTEX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T23:02:02Z",
-   "news_id": 151128008,
-   "headline": "Satellogic Appoints Former AeroVironment CFO Kevin McDonnell as Chief Financial Officer",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/satellogic-names-kevin-mcdonnell-as-cfo-1036852548",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AVAV"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T23:02:00Z",
-   "news_id": 151128007,
-   "headline": "Strategy Inc. Announces Ex-Dividend Date for Preferred Stock",
-   "url": "https://www.moomoo.com/hans/news/post/1008343239/strategy-inc-var-rt-ser-a-perp-stretch-preferred-stk",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MSTR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T23:02:00Z",
-   "news_id": 151127489,
-   "headline": "MP Materials and Other Rare Earth Miners Decline Following Trade Truce Extension",
-   "url": "https://news.futunn.com/en/post/1008246264/mp-materials-nvidia-strategy-and-other-stocks-that-explain-today",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T23:01:58Z",
-   "news_id": 151127488,
-   "headline": "J.P. Morgan lowers Virtu Financial price target to $81",
-   "url": "https://www.moomoo.com/hans/news/post/1008513570/jp-morgan-maintains-virtu-financial-virtus-with-buy-rating-cuts",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VIRT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T23:01:57Z",
-   "news_id": 151127487,
-   "headline": "nLIGHT, Inc. Engaged as Design Agent for Joint Laser Weapon System (JLWS)",
-   "url": "https://www.dvidshub.net/news/582132/pentagon-taps-warfare-centers-directed-energy-team-lead-logistics-engineering-joint-laser-weapon-system",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LASR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T23:01:56Z",
-   "news_id": 151127486,
-   "headline": "Glaukos Corporation Reaches All-Time High Stock Price Amid $1 Billion Revenue Goal",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/show-me-the-money-glaukos-delivers-251percent-returns-has-a-billion-dollar-vision-for-2027-1036852492",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GKOS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T23:01:54Z",
-   "news_id": 151127485,
-   "headline": "Bronstein, Gewirtz & Grossman, LLC Announces Investigation into Graphic Packaging Holding Company",
-   "url": "https://stockhouse.com/news/press-releases/2026/12/24/bronstein-gewirtz-grossman-llc-encourages-graphic-packaging-holding-company-gpk",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GPK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T23:01:54Z",
-   "news_id": 151127484,
-   "headline": "Camden Property Trust Leads S&P 500 Gainers in Pre-Market Trading",
-   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F21_25cbccbb-bcca-495e-87e9-88ec2fb4ec3d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CPT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T23:01:53Z",
-   "news_id": 151127483,
-   "headline": "Citi Maintains Buy Rating on Workiva Inc. and Adjusts Price Target",
-   "url": "https://www.moomoo.com/news/post/1008516997/citi-maintains-workiva-wkus-with-buy-rating-cuts-target-price",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T23:01:50Z",
-   "news_id": 151127482,
-   "headline": "Mizuho Reaffirms 'Best Idea' Status for Marriott Vacations Worldwide",
-   "url": "https://www.finanznachrichten.de/nachrichten-medien/investing-com-deutsch.htm",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VAC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T23:01:49Z",
-   "news_id": 151127481,
-   "headline": "Sun Life Financial Launches Three New Segregated Funds in Canada",
-   "url": "https://www.prlog.org/13191884-sun-life-launched-3-segregated-funds-that-are-high-performing.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SLF"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T23:01:49Z",
-   "news_id": 151127480,
-   "headline": "Revolution Medicines Commits to Accelerated Access for Rasonque in France",
-   "url": "https://www.manilatimes.net/2026/12/25/world/americas-emea/france-to-get-accelerated-access-to-pancreatic-cancer-treatment/2497448",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RVMD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T23:01:45Z",
-   "news_id": 151127479,
-   "headline": "Recent Insider Stock Purchases at Fidelity National Information Services, Inc.",
-   "url": "https://www.moomoo.com/news/post/1008521506/insider-stock-buying-reaches-us-1-05m-on-fidelity-national",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FIS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T23:01:44Z",
-   "news_id": 151127478,
-   "headline": "J.P. Morgan Maintains Bullish Rating on Relay Therapeutics",
-   "url": "https://www.moomoo.com/ja/news/post/1008513626/jp-morgan-maintains-relay-therapeutics-rlayus-with-buy-rating-maintains",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RLAY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T23:01:43Z",
-   "news_id": 151127477,
-   "headline": "BofA Global Research Raises HEICO Corporation Price Objective to $430",
-   "url": "https://www.moomoo.com/hans/news/flash/1008515155/heico-corporation-bofa-global-research-raises-price-objective-to-430",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HEI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T23:01:39Z",
-   "news_id": 151127476,
-   "headline": "Bank of America Securities Maintains Buy Rating on C.H. Robinson Worldwide, Adjusts Price Target",
-   "url": "https://www.moomoo.com/ja/news/post/1008516992/bofa-securities-maintains-ch-robinson-worldwide-chrwus-with-buy-rating",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CHRW"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T23:01:32Z",
-   "news_id": 151127475,
-   "headline": "Raymond James Wealth Management Increases Stake in Billington Holdings",
-   "url": "https://www.investegate.co.uk/announcement/rns/billington-holdings--biln/holding-s-in-company/9943658",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RJF"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-25T00:02:08Z",
-   "news_id": 151159113,
-   "headline": "Morguard and Morguard North American Residential REIT Close CA$1.1 Billion Acquisition from TD Asset Management",
-   "url": "https://www.moomoo.com/hans/news/post/1008525068/morguard-morguard-north-american-reit-close-ca-1-1-billion?futusource=news_newspage_recommend&a0v5la7bquf89=e95fb8733fb82b991zyvhe00m00b58mr&uy3ubftvh0u6o8=b9ec8c3ddfb4afd81a22b577bc89eec9&xnfrr0ncac=&cc4d76fdaf5=",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-25T00:01:44Z",
-   "news_id": 151159108,
-   "headline": "Marriott Bonvoy and Ethiopian Airlines Announce Loyalty Partnership",
-   "url": "https://africa.com/apo/marriott-bonvoy-partners-with-ethiopian-airlines-taking-member-travel-benefits-to-new-heights",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MAR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-25T01:01:58Z",
-   "news_id": 151159432,
-   "headline": "Petrobras Platform P-79 Reaches Peak Production",
-   "url": "https://c-level.folha.uol.com.br/negocios/2026/12/petrobras-diz-que-plataforma-p-79-atingiu-topo-de-producao-em-dois-meses.shtml",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PBR.A"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-25T01:01:45Z",
-   "news_id": 151159418,
-   "headline": "Securities Class Action Lawsuit Filed Against UP Fintech Holding Limited",
-   "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-up-fintech-holding-limited-of-class-action-lawsuit-and-upcoming-deadlines--tigr-302974788.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TIGR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-25T01:01:42Z",
-   "news_id": 151159415,
-   "headline": "BlackRock, Inc. Reduces Stake in Xinjiang Goldwind Science & Technology Co., Ltd.",
-   "url": "https://www.moomoo.com/ja/news/post/1008510237",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BLK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-25T01:01:41Z",
-   "news_id": 151159413,
-   "headline": "Citi Lowers Price Target for Monday.com Ltd.",
-   "url": "https://www.moomoo.com/hans/news/flash/1008516255/mondaycom-ltd-citigroup-cuts-target-price-to-97-from-127",
-   "source": "fiscal.ai",
-   "symbols": [
-    "C"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-25T01:01:37Z",
-   "news_id": 151159411,
-   "headline": "The Coca-Cola System in Tanzania Invests USD 1.94 Million in Ruvu Basin Restoration",
-   "url": "https://africa.com/apo/coca-cola-system-aims-to-strengthen-water-security-in-tanzania-with-usd-1-94-million-investment",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KO"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-25T01:01:36Z",
    "news_id": 151159410,
@@ -16478,6 +16033,446 @@
     "SAP"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-28T19:03:57Z",
+   "news_id": 151577346,
+   "headline": "Casey's General Stores Insider Reports Sale of Shares",
+   "url": "https://www.marketscreener.com/news/caseys-general-stores-insider-sold-shares-worth-790-910-according-to-a-recent-sec-filing-ce7959dbd08af222",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CASY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:03:02Z",
+   "news_id": 151577345,
+   "headline": "Ares Management's Private Credit Fund to Limit Q4 Withdrawals to 5%",
+   "url": "https://www.marketscreener.com/news/ares-management-s-private-credit-fund-to-limit-q4-withdrawals-to-5-ce7959dbd18ff125",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ARES"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:02:55Z",
+   "news_id": 151577036,
+   "headline": "Dave Inc. Faces Analyst Downgrade and Regulatory Opposition to Bank Charter",
+   "url": "https://www.moomoo.com/ja/news/post/1008670433",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DAVE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:02:36Z",
+   "news_id": 151577035,
+   "headline": "Southwest Airlines Offers Rebooking Options Following Cuban Airspace Closure",
+   "url": "https://www.barchart.com/story/news/9454480/travel-disruptions-deepen-in-the-caribbean-and-beyond-after-the-us-attacks-cuba",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LUV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:02:31Z",
+   "news_id": 151577034,
+   "headline": "Purcell & Lefkowitz LLP Announces Shareholder Investigation of Ionic Digital Inc.",
+   "url": "https://www.prnewswire.com/news-releases/shareholder-alert-purcell--lefkowitz-llp-announces-shareholder-investigation-of-ionic-digital-inc-nasdaq-iond-302975103.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IOND"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:02:29Z",
+   "news_id": 151577033,
+   "headline": "Applied Optoelectronics Shares Decline Amid Regulatory Speculation",
+   "url": "https://www.moomoo.com/hans/news/post/1008666886/us-stock-market-movement-optical-communication-stocks-fall-broadly-in",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AAOI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:02:26Z",
+   "news_id": 151577032,
+   "headline": "Western Digital Shares Decline Amid Broader Semiconductor Sector Sell-Off",
+   "url": "https://www.barchart.com/story/news/9454796/stocks-fall-on-chipmaker-weakness-and-geopolitical-risks",
+   "source": "fiscal.ai",
+   "symbols": [
+    "WDC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:02:25Z",
+   "news_id": 151577031,
+   "headline": "2invest AG Sells Stake in Skeena Resources Limited to Deutsche Balaton AG",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70477103-pta-adhoc-2invest-ag-verkauf-von-skeena-aktien-an-nahestehende-person-nach-111a-aktg-015.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SKE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:02:25Z",
+   "news_id": 151577030,
+   "headline": "Summary Notice to Stockholders of Amylyx Pharmaceuticals, Inc. Regarding Shareholder Derivative Settlement",
+   "url": "https://www.prnewswire.com/news-releases/summary-notice-to-stockholders-of-amylyx-pharmaceuticals-inc-as-of-december-4-2026-302974580.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AMLX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:02:22Z",
+   "news_id": 151577029,
+   "headline": "Lazard Served as Strategic Advisor to Conduent in $225 Million Receivables Sale Facility",
+   "url": "https://finviz.com/news/436557/conduent-announces-an-upsized-225-million-committed-receivables-sale-facility-bolstering-liquidity-and-cash-flow",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LAZ"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:02:22Z",
+   "news_id": 151577028,
+   "headline": "Fervo Energy Achieves Commercial Operation of GeoBlocks 2 and 3 at Cape Station",
+   "url": "https://www.globenewswire.com/news-release/2026/12/28/3427720/0/en/fervo-energy-hits-another-landmark-milestone-at-cape-station-declares-commercial-operation-of-geoblocks-2-and-3-ahead-of-schedule.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FRVO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:02:21Z",
+   "news_id": 151577027,
+   "headline": "Super Micro Computer Announces Plan to Increase Shares",
+   "url": "https://finviz.com/screener/stocks?v=320&s=n_majornews",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SMCI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:02:21Z",
+   "news_id": 151577026,
+   "headline": "Ordinary Energy to Launch Nationwide at Sprouts Farmers Market in February 2027",
+   "url": "https://www.bevnet.com/news/2026/most-read-bevnet-stories-2026/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SFM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:02:19Z",
+   "news_id": 151577025,
+   "headline": "Darden Restaurants Insiders Report Stock Sales",
+   "url": "https://www.marketscreener.com/news/darden-restaurants-insider-sold-shares-worth-870-321-according-to-a-recent-sec-filing-ce7959dbd08bf025",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DRI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:02:18Z",
+   "news_id": 151577024,
+   "headline": "NVRO Metals Reports Results of Demonstration Campaign on Greens Creek Mine Tailings",
+   "url": "https://ground.news/article/nvro-continuous-production-demonstration-campaign-success-confirmed-by-independent-laboratory-final-report-issued",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:02:17Z",
+   "news_id": 151577023,
+   "headline": "FTI Consulting Manages David Jones Restructuring and Store Closures",
+   "url": "https://michaelwest.com.au/end-of-an-era-shoppers-mourn-david-jones-closures-aap/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FCN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:02:16Z",
+   "news_id": 151577022,
+   "headline": "Canada Life Assurance Co. Discloses New Investment in TeraWulf Inc.",
+   "url": "https://insurancenewsnet.com/oarticle/canada-life-assurance-co-makes-new-investment-in-terawulf-inc-wulf",
+   "source": "fiscal.ai",
+   "symbols": [
+    "WULF"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:02:13Z",
+   "news_id": 151577021,
+   "headline": "Marvell Technology Shares Decline Following President Trump's Stance on Export Control Legislation",
+   "url": "https://www.marketscreener.com/news/ai-tech-stocks-fall-after-trump-says-he-would-allow-export-controls-act-to-pass-ce7959dbde8eff23",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MRVL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:02:12Z",
+   "news_id": 151577020,
+   "headline": "Citizens Financial Group Initiates Coverage on Fiserv, Inc.",
+   "url": "https://stockanalysis.com/quote/fra/FIV0/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CFG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:02:10Z",
+   "news_id": 151577019,
+   "headline": "Terreno Realty Corporation Acquires Industrial Property in the Bronx for $35.9 Million",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/terreno-realty-acquires-industrial-property-in-new-yorks-bronx-for-$35-9-mln-1036854599",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TRNO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:02:06Z",
+   "news_id": 151577018,
+   "headline": "Arm Holdings plc Shares Decline Amid New U.S. Legislation on AI Chip Exports",
+   "url": "https://www.barchart.com/story/news/9453889/stocks-retreat-on-china-chip-curbs-and-cuba-airstrike",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ARM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:02:02Z",
+   "news_id": 151577017,
+   "headline": "HII Mission Technologies Announces Leadership Updates",
+   "url": "https://www.quantisnow.com/insight/hii-mission-technologies-announces-leadership-updates-to-support-continued-growth-6841009",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HII"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:01:59Z",
+   "news_id": 151576728,
+   "headline": "Tractor Supply Company Placed on Five-Year Probation by California Regulators",
+   "url": "https://natlawreview.com/article/beyond-penalties-california-putting-pesticide-sellers-probation-significant",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TSCO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:01:56Z",
+   "news_id": 151576727,
+   "headline": "Pentagon Removes Chinese Competitor CXMT from Military-Support List",
+   "url": "https://www.barchart.com/story/news/9456597/what-to-know-about-the-pentagon-changes-sending-micron-stock-falling-today",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MU"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:01:55Z",
+   "news_id": 151576726,
+   "headline": "Kaskela Law LLC Announces Investigation into Ralph Lauren Corporation",
+   "url": "https://stockhouse.com/news/press-releases/2026/12/28/ralph-lauren-rl-stockholder-alert-kaskela-law-investigation-on-behalf-of-long",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:01:54Z",
+   "news_id": 151576725,
+   "headline": "Strategy Inc Pauses Bitcoin Accumulation and Repurchases Preferred Stock",
+   "url": "https://www.moomoo.com/news/post/1008672168/strategy-ends-eight-week-streak-of-bitcoin-accumulation-unrealized-losses",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MSTR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:01:51Z",
+   "news_id": 151576724,
+   "headline": "United Airlines Announces Date for Fourth-Quarter and Full-Year 2026 Financial Results Webcast",
+   "url": "https://investingnews.com/united-to-hold-webcast-of-fourth-quarter-and-full-year-2026-financial-results/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UAL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:01:50Z",
+   "news_id": 151576723,
+   "headline": "Sun Life Philippines Opens New Premier Suite at SM Seaside Cebu Arena",
+   "url": "https://www.manilatimes.net/2026/12/29/tmt-newswire/sun-life-opens-premier-suite-at-sm-seaside-cebu-arena/2498085",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SLF"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:01:50Z",
+   "news_id": 151576722,
+   "headline": "Astera Labs Executive Named as Featured Speaker for Digital Infrastructure World 2027",
+   "url": "https://www.morningstar.com/news/accesswire/1565557msn/digital-infrastructure-world-and-open-compute-project-foundation-unite-industry-leaders-to-advance-megawatt-scale-ai-infrastructure",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ALAB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:01:48Z",
+   "news_id": 151576721,
+   "headline": "Delta Air Lines Cancels Havana Flights and Reroutes Aircraft Following FAA Directive",
+   "url": "https://www.marketscreener.com/news/airlines-cancel-reroute-flights-following-strike-on-cuba-2nd-update-ce7959dbd08df720",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DAL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:01:47Z",
+   "news_id": 151576720,
+   "headline": "Carnival Corporation Responds to U.S. Military Strike Against Cuba",
+   "url": "https://www.marketscreener.com/news/cruise-airline-stocks-fall-after-u-s-strike-against-cuba-2nd-update-ce7959dbd180fe21",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CCL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:01:47Z",
+   "news_id": 151576719,
+   "headline": "Home Chef Partners with Gordon and Tilly Ramsay for Meal Kit Collaboration",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261228cg26273/home-chef-teams-up-with-father-daughter-duo-gordon-tilly-ramsay-to-bring-ramsay-style-meals-to-home-kitchens",
+   "source": "fiscal.ai",
+   "symbols": [
+    "KR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:01:44Z",
+   "news_id": 151576717,
+   "headline": "Potential FCC Regulatory Scrutiny of Optical Modules",
+   "url": "https://www.moomoo.com/news/post/1008666886/us-stock-market-movement-optical-communication-stocks-fall-broadly-in",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LITE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:01:43Z",
+   "news_id": 151576716,
+   "headline": "Disney+ Implements Stricter Household Verification and Travel Restrictions",
+   "url": "https://www.cgmagonline.com/news/disney-subscribers-streaming-restrictions/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DIS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:01:42Z",
+   "news_id": 151576715,
+   "headline": "Consumer Protection Agency Issues Warning to Meta Over 'Muse' AI Assistant",
+   "url": "https://www.finanzen.at/nachrichten/aktien/verbraucherzentrale-mahnt-meta-wegen-ki-assistent-muse-ab-1036854708",
+   "source": "fiscal.ai",
+   "symbols": [
+    "META"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:01:41Z",
+   "news_id": 151576714,
+   "headline": "Defense Stocks React to U.S. Strike on Cuba",
+   "url": "https://www.marketscreener.com/news/defense-stocks-unfazed-by-u-s-strike-on-cuba-ce7959dbd088f021",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LMT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:01:41Z",
+   "news_id": 151576713,
+   "headline": "SiMa.ai to Showcase Automotive AI Solutions Developed with Synopsys at CES 2027",
+   "url": "https://www.businesswire.com/newsroom/industry/automotive",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SNPS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:01:36Z",
+   "news_id": 151576712,
+   "headline": "Oracle Credit Default Swap Spreads Reach Record Highs",
+   "url": "https://www.moomoo.com/news/post/1008671471/us-stock-market-moves-oracle-orclus-drops-over-3-as",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ORCL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:01:34Z",
+   "news_id": 151576711,
+   "headline": "Netflix Cancels Original Series 'XO, Kitty' and 'Man on Fire'",
+   "url": "https://wjno.iheart.com/content/2026-12-28-netflix-quietly-cancels-two-popular-shows-in-a-surprise-holiday-move/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NFLX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T19:01:34Z",
+   "news_id": 151576710,
+   "headline": "Netflix Broadcasts Student-Created NFL Commercial",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261228ny27040/from-student-pitch-to-christmas-day-nfl-spot-born-in-aaf-competition-airs-worldwide-on-netflix",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NFLX"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -17933,16 +17928,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-26T17:07:27Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-26T17:22:27Z",
    "fetched": 0,
@@ -19934,10 +19919,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-28T19:07:21Z",
+   "fetched": 46,
+   "news": 40,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 4913
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-28T18:52:19Z",
+ "updated_at": "2026-12-28T19:07:21Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -19951,10 +19946,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 102085.67,
+  "equity": 102076.24,
   "cash": 76621.85,
   "last_equity": 97331.78481528972,
-  "buying_power": 359740.38
+  "buying_power": 359745.55
  },
  "pending": 0,
  "positions": [
@@ -19975,10 +19970,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.18,
-   "market_value": 5173.747599,
-   "unrealized_pl": 70.797462,
-   "unrealized_plpc": 0.01387,
+   "current_price": 6.21,
+   "market_value": 5198.862878,
+   "unrealized_pl": 95.912741,
+   "unrealized_plpc": 0.0188,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -19987,10 +19982,10 @@
    "crypto": false,
    "qty": 211.594941956,
    "avg_entry_price": 24.12,
-   "current_price": 23.555,
-   "market_value": 4984.118858,
-   "unrealized_pl": -119.551142,
-   "unrealized_plpc": -0.02342,
+   "current_price": 23.61,
+   "market_value": 4995.75658,
+   "unrealized_pl": -107.91342,
+   "unrealized_plpc": -0.02114,
    "opened_at": "2026-12-23T19:07:24Z",
    "note": null
   },
@@ -19999,10 +19994,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584439,
-   "current_price": 2.63,
-   "market_value": 5192.970541,
-   "unrealized_pl": 89.960811,
-   "unrealized_plpc": 0.01763,
+   "current_price": 2.61,
+   "market_value": 5153.48027,
+   "unrealized_pl": 50.47054,
+   "unrealized_plpc": 0.00989,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -20011,10 +20006,10 @@
    "crypto": false,
    "qty": 446.622377622,
    "avg_entry_price": 11.44,
-   "current_price": 11.535,
-   "market_value": 5151.789126,
-   "unrealized_pl": 42.429126,
-   "unrealized_plpc": 0.0083,
+   "current_price": 11.52,
+   "market_value": 5145.08979,
+   "unrealized_pl": 35.72979,
+   "unrealized_plpc": 0.00699,
    "opened_at": "2026-12-24T14:37:18Z",
    "note": null
   }
@@ -20114,7 +20109,7 @@
    },
    {
     "t": "2026-12-28T05:00:00Z",
-    "c": 738.305
+    "c": 738
    }
   ]
  },
