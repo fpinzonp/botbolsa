@@ -12963,42 +12963,13 @@
   {
    "t": "2026-12-28T08:22:22Z",
    "v": 102172.97
+  },
+  {
+   "t": "2026-12-28T08:37:26Z",
+   "v": 102188.04
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-24T14:03:15Z",
-   "news_id": 150892908,
-   "headline": "Viridian Metals Inc. Closes $1.5 Million Flow-Through Private Placement",
-   "url": "https://www.newswire.com/newsroom/en/metals-and-mining/viridian-metals-closes-1.5-million-flow-through-financing-to-accelerate-sedna-copper-pr-1564053",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VRDN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T14:03:12Z",
-   "news_id": 150892905,
-   "headline": "Citius Oncology, Inc. Reports Fiscal Year 2026 Financial Results",
-   "url": "https://www.prnewswire.com/news-releases/citius-oncology-inc-reports-fiscal-year-2026-financial-results-and-provides-business-update-302974550.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CTOR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T14:03:06Z",
-   "news_id": 150892896,
-   "headline": "Pixelworks, Inc. Officer Files Statement of Changes in Beneficial Ownership",
-   "url": "https://www.moomoo.com/hant/news/notice/307758084/pixelworks-4-statement-of-changes-in-beneficial-ownership-of-securities",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PXLW"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-24T14:02:58Z",
    "news_id": 150892889,
@@ -16292,6 +16263,39 @@
     "LAES"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-28T08:31:50Z",
+   "news_id": 151484152,
+   "headline": "UBS to Repay 1.25 Billion Euro Credit Suisse Bond",
+   "url": "https://www.finanznachrichten.de/nachrichten-index/europe-50.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UBS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T08:31:50Z",
+   "news_id": 151484118,
+   "headline": "Sumitomo Mitsui Financial Group Evaluates Potential Acquisition of Additional Shares in YES BANK",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/sumitomo-mitsui-financial-continues-to-consider-raising-stake-in-indias-yes-bank-1036853770",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SMFG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T08:31:44Z",
+   "news_id": 151484117,
+   "headline": "Ericsson Reports Share Buybacks for December 21–25, 2026",
+   "url": "https://www.manilatimes.net/2026/12/28/tmt-newswire/pr-newswire/share-buybacks-in-ericsson-during-the-period-december-21-december-25-2026/2498056",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ERIC"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -17657,16 +17661,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-26T06:37:17Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-26T06:52:23Z",
    "fetched": 0,
@@ -19656,10 +19650,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-28T08:37:26Z",
+   "fetched": 10,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 1000
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-28T08:22:22Z",
+ "updated_at": "2026-12-28T08:37:26Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -19673,10 +19677,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 102172.97,
+  "equity": 102188.04,
   "cash": 50932.75,
   "last_equity": 97331.78481528972,
-  "buying_power": 318769.48
+  "buying_power": 318811.68
  },
  "pending": 0,
  "positions": [
@@ -19769,10 +19773,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 39.63,
-   "market_value": 5252.938463,
-   "unrealized_pl": 148.628467,
-   "unrealized_plpc": 0.02912,
+   "current_price": 39.71,
+   "market_value": 5263.542427,
+   "unrealized_pl": 159.232431,
+   "unrealized_plpc": 0.0312,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -19793,10 +19797,10 @@
    "crypto": false,
    "qty": 446.622377622,
    "avg_entry_price": 11.44,
-   "current_price": 11.61,
-   "market_value": 5185.285804,
-   "unrealized_pl": 75.925804,
-   "unrealized_plpc": 0.01486,
+   "current_price": 11.62,
+   "market_value": 5189.752028,
+   "unrealized_pl": 80.392028,
+   "unrealized_plpc": 0.01573,
    "opened_at": "2026-12-24T14:37:18Z",
    "note": null
   }
