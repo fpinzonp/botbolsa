@@ -12979,53 +12979,13 @@
   {
    "t": "2026-12-28T09:22:17Z",
    "v": 102210.89
+  },
+  {
+   "t": "2026-12-28T09:37:22Z",
+   "v": 102172.06
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-24T14:02:56Z",
-   "news_id": 150892573,
-   "headline": "BRC Group Holdings, Inc. Launches Exchange Offers for Senior Notes",
-   "url": "https://www.heygotrade.com/en/news/brc-group-launches-note-exchange-offers/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RILY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T14:02:52Z",
-   "news_id": 150892884,
-   "headline": "Alico Chief Financial Officer Bradley Heine to Resign",
-   "url": "https://www.marketscreener.com/news/alico-chief-financial-officer-bradley-heine-to-resign-ce7959dbd88bfe23",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ALCO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T14:02:51Z",
-   "news_id": 150892883,
-   "headline": "Omdia Releases Research on Mainland China PC Market Performance for 3Q26",
-   "url": "https://www.newswire.co.kr/newsRead.php?no=1050290",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TTGT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T14:02:51Z",
-   "news_id": 150892570,
-   "headline": "Resources Connection, Inc. Announces Agreement to Sell Countsy Business",
-   "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612231605BIZWIRE_USPR_____20261223_BW860162",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RGP"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-24T14:02:50Z",
    "news_id": 150892568,
@@ -16308,6 +16268,50 @@
     "NMR"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-28T09:31:52Z",
+   "news_id": 151486615,
+   "headline": "ASE Technology Unit Signs NT$525 Million Facility Engineering Contracts",
+   "url": "https://www.marketscreener.com/news/ase-technology-unit-signs-nt-525-million-facility-engineering-contracts-ce7959dbdf81f724",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ASX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T09:31:47Z",
+   "news_id": 151486614,
+   "headline": "Marex Agrees to Acquire Institutional Digital Asset Platform Laser Digital",
+   "url": "https://markets.financialcontent.com/stocks/news",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MRX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T09:31:45Z",
+   "news_id": 151486613,
+   "headline": "Vodafone Group Plc Reports Cyberattack Affecting Customer Information",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/vodafone-reportedly-hit-by-cyberattack-affecting-fewer-than-25-000-customers-1036854077",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VOD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T09:31:37Z",
+   "news_id": 151486612,
+   "headline": "HSBC Holdings Repurchases Over 870,000 Shares",
+   "url": "https://www.finanznachrichten.de/nachrichten-index/europe-50.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HSBC"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -17673,16 +17677,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-26T07:37:20Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-26T07:52:19Z",
    "fetched": 0,
@@ -19672,10 +19666,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-28T09:37:22Z",
+   "fetched": 4,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 1059
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-28T09:22:17Z",
+ "updated_at": "2026-12-28T09:37:22Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -19689,10 +19693,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 102210.89,
+  "equity": 102172.06,
   "cash": 50932.75,
   "last_equity": 97331.78481528972,
-  "buying_power": 318875.66
+  "buying_power": 318766.95
  },
  "pending": 0,
  "positions": [
@@ -19701,10 +19705,10 @@
    "crypto": false,
    "qty": 31.654924336,
    "avg_entry_price": 161.24,
-   "current_price": 161.6,
-   "market_value": 5115.435773,
-   "unrealized_pl": 11.395773,
-   "unrealized_plpc": 0.00223,
+   "current_price": 161.5,
+   "market_value": 5112.27028,
+   "unrealized_pl": 8.23028,
+   "unrealized_plpc": 0.00161,
    "opened_at": "2026-12-23T14:37:23Z",
    "note": null
   },
@@ -19725,10 +19729,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 47.185,
-   "market_value": 5318.821223,
-   "unrealized_pl": 214.511211,
-   "unrealized_plpc": 0.04203,
+   "current_price": 47.18,
+   "market_value": 5318.257609,
+   "unrealized_pl": 213.947597,
+   "unrealized_plpc": 0.04192,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -19785,10 +19789,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 39.99,
-   "market_value": 5300.656299,
-   "unrealized_pl": 196.346303,
-   "unrealized_plpc": 0.03847,
+   "current_price": 39.86,
+   "market_value": 5283.424858,
+   "unrealized_pl": 179.114862,
+   "unrealized_plpc": 0.03509,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -19809,10 +19813,10 @@
    "crypto": false,
    "qty": 446.622377622,
    "avg_entry_price": 11.44,
-   "current_price": 11.62,
-   "market_value": 5189.752028,
-   "unrealized_pl": 80.392028,
-   "unrealized_plpc": 0.01573,
+   "current_price": 11.58,
+   "market_value": 5171.887133,
+   "unrealized_pl": 62.527133,
+   "unrealized_plpc": 0.01224,
    "opened_at": "2026-12-24T14:37:18Z",
    "note": null
   }
