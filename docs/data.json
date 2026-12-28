@@ -13051,251 +13051,13 @@
   {
    "t": "2026-12-28T13:52:17Z",
    "v": 102101.7
+  },
+  {
+   "t": "2026-12-28T14:07:25Z",
+   "v": 102113.39
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-24T14:31:32Z",
-   "news_id": 150903193,
-   "headline": "Robinhood Discloses Performance-Based Stock Incentive Package for CEO Vlad Tenev",
-   "url": "https://www.techflowpost.com/en-US/newsletter/151118/us-premarket-20261224-futures-rare-earth-crypto-christmas-eve",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HOOD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T14:31:31Z",
-   "news_id": 150903192,
-   "headline": "GE Vernova Receives Wall Street Downgrade",
-   "url": "https://www.moomoo.com/hans/news/post/1008511681/dow-jones-top-energy-headlines-at-7-am-et-oil",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GEV"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T14:31:25Z",
-   "news_id": 150903191,
-   "headline": "Ares Management to Acquire XPLR Infrastructure in Partnership with NextEra Energy",
-   "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NEE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T14:31:22Z",
-   "news_id": 150903190,
-   "headline": "Ares Management to Acquire XPLR Infrastructure for $11 per Unit in Cash",
-   "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ARES"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T14:31:16Z",
-   "news_id": 150903188,
-   "headline": "Micron Technology Completes $200 Million Equity Investment in Wolfspeed",
-   "url": "https://www.moomoo.com/hant/news/post/1008518859/micron-s-wolfspeed-deal-bolsters-its-ai-central-banker-ambitions",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MU"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T16:02:22Z",
-   "news_id": 150938776,
-   "headline": "Argus Adjusts Price Target on Cencora to $410 From $380",
-   "url": "https://www.marketscreener.com/news/argus-adjusts-price-target-on-cencora-to-410-from-380-ce7959dbd880fe27",
-   "source": "fiscal.ai",
-   "symbols": [
-    "COR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T16:01:55Z",
-   "news_id": 150938376,
-   "headline": "Okeanis Eco Tankers Corp. Announces Financial Calendar for 2026 and 2027",
-   "url": "https://www.quantisnow.com/insight/okeanis-eco-tankers-corp-financial-calendar-6840117",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ECO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T16:01:53Z",
-   "news_id": 150938375,
-   "headline": "Nasdaq Issues Non-Compliance Notification to Maison Solutions Inc.",
-   "url": "https://www.quantisnow.com/insight/maison-solutions-inc-receives-additional-nasdaq-notification-regarding-delayed-filing-6840562",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NDAQ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T16:01:53Z",
-   "news_id": 150938374,
-   "headline": "NVIDIA Joins Frontier Model Forum",
-   "url": "https://www.marketscreener.com/news/nvidia-spacex-join-frontier-model-forum-as-trump-administration-seeks-stronger-ai-safety-work-ce7959dbdb89f72d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NVDA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T16:01:41Z",
-   "news_id": 150938372,
-   "headline": "Wells Fargo Maintains Sell Rating on KB Home",
-   "url": "https://www.moomoo.com/news/post/1008515107/a-quick-look-at-today-s-ratings-for-kb-home",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WFC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T16:01:38Z",
-   "news_id": 150938371,
-   "headline": "Morgan Stanley Files Routine Dealing Disclosure for DCC Energy plc",
-   "url": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/rule-38-5_a-dcc-energy-plc/9943128",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T16:01:30Z",
-   "news_id": 150938370,
-   "headline": "Coca-Cola Launches Real-Time Caravan Tracking via Yandex Maps in Uzbekistan",
-   "url": "https://www.uzdaily.uz/en/yandex-maps-to-track-coca-colas-new-year-caravan-in-uzbekistan/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T16:01:25Z",
-   "news_id": 150938369,
-   "headline": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 with Significant Cost Efficiency",
-   "url": "https://www.techflowpost.com/en-US/newsletter/151121/jefferies-claude-opus-5-6-task-cost-down-88-percent",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ANT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T16:31:53Z",
-   "news_id": 150950378,
-   "headline": "Diageo India Opens Applications for 2027 World Class Bartending Competition",
-   "url": "https://www.prnewswire.com/in/news-releases/world-class-by-diageo-returns-in-2027-with-more-to-discover-across-south-asias-cocktail-scene-302974793.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DEO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T16:31:38Z",
-   "news_id": 150950377,
-   "headline": "Barclays Bank PLC Securities Admitted to Official List by FCA",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70464440-financial-conduct-authority-notice-of-admission-to-the-official-list-015.htm",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BCS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T17:31:30Z",
-   "news_id": 150975166,
-   "headline": "Shell Continues Share Buyback Program",
-   "url": "https://www.globenewswire.com/news-release/2026/12/24/3427227/0/en/transaction-in-own-shares.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SHEL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T17:31:30Z",
-   "news_id": 150975165,
-   "headline": "Shell Discloses PDMR Share Acquisitions",
-   "url": "https://www.globenewswire.com/news-release/2026/12/24/3427236/0/en/director-pdmr-shareholding.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SHEL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T17:31:30Z",
-   "news_id": 150975164,
-   "headline": "Former BP CEO Murray Auchincloss Reported to Join Mercuria",
-   "url": "https://www.finanzen.at/nachrichten/aktien/ft-mercuria-soll-ehemaligen-bp-chef-zum-verwaltungsratsprasidenten-machen-1036852850",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T18:01:46Z",
-   "news_id": 150988078,
-   "headline": "IHG Hotels & Resorts Unveils Lanna Heritage House at InterContinental Chiang Mai The Mae Ping",
-   "url": "https://www.superadrianme.com/media-outreach/awc-and-ihg-hotels-resorts-unveil-lanna-heritage-house-a-timeless-lanna-luxury-extension-at-intercontinental-chiang-mai-the-mae-ping-strengthening-chiang-mai-as-a-world-class-cultural-destination/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IHG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T19:02:31Z",
-   "news_id": 151014658,
-   "headline": "StoneX Analyst Forecasts Strong Christmas Weekend Box Office Performance",
-   "url": "https://www.moomoo.com/hant/news/post/1008527628/global-equities-roundup-market-talk",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SNEX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T19:02:30Z",
-   "news_id": 151014657,
-   "headline": "Ford Motor Warns Owners of Exhaust Fume Risks, Reverses Earlier Guidance",
-   "url": "https://www.marketscreener.com/news/ford-motor-warns-owners-of-exhaust-fume-risks-reverses-earlier-guidance-ce7959dbdb8af52c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "F"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T19:02:22Z",
-   "news_id": 151014656,
-   "headline": "Apollo Global Management in Talks to Sell $300 Million in Soccer Transfer Debt to Pimco",
-   "url": "https://www.marketscreener.com/news/apollo-in-talks-to-sell-300-million-in-soccer-transfer-debt-to-pimco-ce7959dbdb8dff20",
-   "source": "fiscal.ai",
-   "symbols": [
-    "APO"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-24T19:02:16Z",
    "news_id": 151014655,
@@ -16380,6 +16142,266 @@
     "HDB"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-28T14:03:53Z",
+   "news_id": 151507986,
+   "headline": "FullBeauty Urges Destination XL Shareholders to Vote 'FOR' Share Issuance Proposal",
+   "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DXLG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T14:03:34Z",
+   "news_id": 151507981,
+   "headline": "Tonix Pharmaceuticals Announces New Payer Coverage Agreement for TONMYA",
+   "url": "https://ir.tonixpharma.com/news-events/press-releases/detail/1655/tonix-pharmaceuticals-announces-another-major-payer",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TNXP"
+   ],
+   "signals": [
+    {
+     "symbol": "TNXP",
+     "action": "buy",
+     "confidence": 0.78,
+     "impact": "medium",
+     "rationale": "Nuevo acuerdo de cobertura con un PBM para TONMYA amplía el acceso a 16 M de vidas, lo que puede impulsar ingresos y el precio de la acción en el corto plazo.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-28T14:03:16Z",
+   "news_id": 151507978,
+   "headline": "Weight Watchers Expands Clinical Offerings with Access to Novo Nordisk's Glemway",
+   "url": "https://corporate.ww.com/news/news-details/2026/Weight-Watchers-Expands-Clinical-Offerings-with-Access-to-Novos-Newly-FDA-Approved-Glemway/default.aspx",
+   "source": "fiscal.ai",
+   "symbols": [
+    "WW"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T14:02:57Z",
+   "news_id": 151507823,
+   "headline": "Hagens Berman Sobol Shapiro LLP Announces Proposed Class Action Settlement Involving Humacyte, Inc.",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261228ph16250/hagens-berman-sobol-shapiro-llp-announces-proposed-class-action-settlement-on-behalf-of-purchasers-of-securities-of-humacyte-inc-huma",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HUMA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T14:02:43Z",
+   "news_id": 151507822,
+   "headline": "AI Infrastructure Acquisition Corp. Updates on Defense Platform Strategy",
+   "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/aiai-holdings-ceo-william-john-p.-rochon-provides-shareholder-let-1565650",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AIIA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T14:02:32Z",
+   "news_id": 151507821,
+   "headline": "Genesco Inc. to Present at 2027 ICR Conference",
+   "url": "https://ayondo.com/en/bwr/US3715321028/genesco/genesco-inc-to-present-at-2027-icr-conference-on-january-11-2027-20261227820200r1",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GCO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T14:02:26Z",
+   "news_id": 151507820,
+   "headline": "XPLR Infrastructure CFO Jessica Geoffroy Resigns; Brian Chung Named Successor",
+   "url": "https://www.marketscreener.com/news/xplr-infrastructure-cfo-jessica-geoffroy-resigns-brian-chung-named-successor-ce7959dbd188f424",
+   "source": "fiscal.ai",
+   "symbols": [
+    "XIFR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T14:02:20Z",
+   "news_id": 151507819,
+   "headline": "Krispy Kreme Launches New Caramel Cookie Crumble Original Glazed Cinnamon Roll",
+   "url": "https://www.businesswire.com/newsroom/industry/retail/restaurant-bar",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DNUT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T14:02:17Z",
+   "news_id": 151507818,
+   "headline": "Redwire Selected to Provide Onboard Computer for ESA's First Commercial In-Orbit Servicing Mission",
+   "url": "https://ayondo.com/en/market-news/newswire?isin=US5502491062",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RDW"
+   ],
+   "signals": [
+    {
+     "symbol": "RDW",
+     "action": "buy",
+     "confidence": 0.81,
+     "impact": "medium",
+     "rationale": "Redwire obtiene contrato con D‑Orbit para la misión ESA de servicio en órbita, un catalizador concreto que mejora su pipeline y puede generar un movimiento alcista inmediato.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-28T14:02:12Z",
+   "news_id": 151507816,
+   "headline": "Climb Bio to Present at 45th Annual J.P. Morgan Healthcare Conference",
+   "url": "https://www.globenewswire.com/news-release/2026/12/28/3427663/0/en/climb-bio-to-present-at-45th-annual-j-p-morgan-healthcare-conference.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CLYM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T14:02:11Z",
+   "news_id": 151507814,
+   "headline": "Service Properties Trust Announces New $525 Million Credit Facility",
+   "url": "https://www.businesswire.com/newsroom/industry/construction-property/reit",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SVC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T14:02:08Z",
+   "news_id": 151507813,
+   "headline": "Baunfire Wins Silver in December 2026 DesignRush Design Awards for SoundHound AI Website",
+   "url": "https://www.prnewswire.com/news-releases/baunfire-wins-silver-in-december-2026-designrush-design-awards-for-soundhound-ai-website-302975007.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SOUN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T14:02:05Z",
+   "news_id": 151507811,
+   "headline": "EagleBank Foundation Raises Over $533,000 at Annual Fight Against Cancer Golf Classic",
+   "url": "https://www.globenewswire.com/news-release/2026/12/28/3427623/11376/en/eaglebank-foundation-s-annual-fight-against-cancer-golf-classic-raises-over-533-000.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EGBN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T14:02:03Z",
+   "news_id": 151507810,
+   "headline": "Ironwood Pharmaceuticals Appoints Ted Myles as COO and CFO",
+   "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IRWD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T14:02:02Z",
+   "news_id": 151507808,
+   "headline": "CleanSpark Plans Strategic Shift for Sandersville Site",
+   "url": "https://www.moomoo.com/hant/news/post/1008649399",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CLSK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T14:01:57Z",
+   "news_id": 151507671,
+   "headline": "Lumexa Imaging Announces Participation in J.P. Morgan 2027 Healthcare Conference",
+   "url": "https://www.globenewswire.com/news-release/2026/12/28/3427654/0/en/lumexa-imaging-announces-participation-in-j-p-morgan-2027-healthcare-conference.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LMRI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T14:01:56Z",
+   "news_id": 151507670,
+   "headline": "InnovAge Holding Corp. Announces Participation at the 45th Annual J.P. Morgan Healthcare Conference",
+   "url": "https://www.globenewswire.com/news-release/2026/12/28/3427684/0/en/innovage-announces-participation-at-the-45th-annual-j-p-morgan-healthcare-conference.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "INNV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T14:01:55Z",
+   "news_id": 151507668,
+   "headline": "Barclays Adjusts Price Target on Pinnacle West Capital",
+   "url": "https://www.marketscreener.com/news/barclays-adjusts-price-target-on-pinnacle-west-capital-to-102-from-94-ce7959dbde8bf721",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BCS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T14:01:51Z",
+   "news_id": 151507667,
+   "headline": "Ultra Clean Holdings, Inc. to Present at 29th Annual Needham Growth Conference",
+   "url": "https://www.prnewswire.com/news-releases/ultra-clean-to-present-at-needham-growth-conference-302973907.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UCTT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T14:01:48Z",
+   "news_id": 151507665,
+   "headline": "BBVA Reports Progress on Share Buyback Program",
+   "url": "https://www.finanznachrichten.de/nachrichten-index/europe-50.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BBVA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T14:01:35Z",
+   "news_id": 151507662,
+   "headline": "Lloyds Banking Group Reorganises Corporate Banking Division",
+   "url": "https://news.europawire.eu/2026/12/28/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LYG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T14:01:34Z",
+   "news_id": 151507661,
+   "headline": "Weight Watchers Adds Novo Nordisk's Glemway to Clinical Program",
+   "url": "https://www.globenewswire.com/news-release/2026/12/28/3427679/0/en/weight-watchers-expands-clinical-offerings-with-access-to-novo-s-newly-fda-approved-glemway.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVO"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -17745,16 +17767,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-26T12:07:19Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-26T12:22:21Z",
    "fetched": 0,
@@ -19744,10 +19756,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-28T14:07:25Z",
+   "fetched": 48,
+   "news": 22,
+   "signals": 2,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 3165
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-28T13:52:17Z",
+ "updated_at": "2026-12-28T14:07:25Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -19761,22 +19783,22 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 102101.7,
+  "equity": 102113.39,
   "cash": 50932.75,
   "last_equity": 97331.78481528972,
-  "buying_power": 318569.94
+  "buying_power": 318602.66
  },
- "pending": 0,
+ "pending": 2,
  "positions": [
   {
    "symbol": "BA",
    "crypto": false,
    "qty": 31.654924336,
    "avg_entry_price": 161.24,
-   "current_price": 161.4,
-   "market_value": 5109.104788,
-   "unrealized_pl": 5.064788,
-   "unrealized_plpc": 0.00099,
+   "current_price": 161.78,
+   "market_value": 5121.133659,
+   "unrealized_pl": 17.093659,
+   "unrealized_plpc": 0.00335,
    "opened_at": "2026-12-23T14:37:23Z",
    "note": null
   },
@@ -19797,10 +19819,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 46.9426,
-   "market_value": 5291.497237,
-   "unrealized_pl": 187.187225,
-   "unrealized_plpc": 0.03667,
+   "current_price": 46.943,
+   "market_value": 5291.542326,
+   "unrealized_pl": 187.232314,
+   "unrealized_plpc": 0.03668,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -19833,10 +19855,10 @@
    "crypto": false,
    "qty": 5.901714681,
    "avg_entry_price": 864.885932,
-   "current_price": 827.0,
-   "market_value": 4880.718041,
-   "unrealized_pl": -223.591961,
-   "unrealized_plpc": -0.0438,
+   "current_price": 826.71,
+   "market_value": 4879.006544,
+   "unrealized_pl": -225.303458,
+   "unrealized_plpc": -0.04414,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -19857,10 +19879,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 39.95,
-   "market_value": 5295.354317,
-   "unrealized_pl": 191.044321,
-   "unrealized_plpc": 0.03743,
+   "current_price": 39.96,
+   "market_value": 5296.679813,
+   "unrealized_pl": 192.369817,
+   "unrealized_plpc": 0.03769,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
