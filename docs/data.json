@@ -12971,31 +12971,13 @@
   {
    "t": "2026-12-28T08:52:19Z",
    "v": 102193.34
+  },
+  {
+   "t": "2026-12-28T09:07:22Z",
+   "v": 102188.39
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-24T14:02:58Z",
-   "news_id": 150892889,
-   "headline": "Energy Services of America Corporation Insider Purchases Shares",
-   "url": "https://www.marketscreener.com/news/energy-services-of-america-insider-bought-shares-worth-865-000-according-to-a-recent-sec-filing-ce7959dade81f623",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ESOA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T14:02:58Z",
-   "news_id": 150892576,
-   "headline": "Zevia PBC Receives NYSE Notice Regarding Minimum Share Price Compliance",
-   "url": "https://ayondo.com/en/bwr/US98955K1043/zevia-pbc/zevia-receives-continued-listing-standard-notice-from-nyse-20261224163144r1",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ZVIA"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-24T14:02:56Z",
    "news_id": 150892573,
@@ -16300,6 +16282,28 @@
     "ERIC"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-28T09:02:03Z",
+   "news_id": 151485334,
+   "headline": "Cadeler plc Secures New Offshore Wind Foundation Installation Contract in Europe",
+   "url": "https://ayondo.com/en/bwr/US12738K1097/cadeler/cadeler-secures-significant-foundation-transport-and-installation-contract-with-undisclosed-client-20261227170319r1",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CDLR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T09:01:44Z",
+   "news_id": 151485290,
+   "headline": "Marex Agrees to Acquire Nomura Subsidiary Laser Digital",
+   "url": "https://www.manilatimes.net/tmt-newswire/globenewswire",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NMR"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -17665,16 +17669,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-26T07:07:20Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-26T07:22:39Z",
    "fetched": 0,
@@ -19664,10 +19658,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-28T09:07:22Z",
+   "fetched": 5,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 889
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-28T08:52:19Z",
+ "updated_at": "2026-12-28T09:07:22Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -19681,10 +19685,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 102193.34,
+  "equity": 102188.39,
   "cash": 50932.75,
   "last_equity": 97331.78481528972,
-  "buying_power": 318826.53
+  "buying_power": 318812.65
  },
  "pending": 0,
  "positions": [
@@ -19693,10 +19697,10 @@
    "crypto": false,
    "qty": 31.654924336,
    "avg_entry_price": 161.24,
-   "current_price": 161.6349,
-   "market_value": 5116.54053,
-   "unrealized_pl": 12.50053,
-   "unrealized_plpc": 0.00245,
+   "current_price": 161.43,
+   "market_value": 5110.054436,
+   "unrealized_pl": 6.014436,
+   "unrealized_plpc": 0.00118,
    "opened_at": "2026-12-23T14:37:23Z",
    "note": null
   },
@@ -19729,10 +19733,10 @@
    "crypto": false,
    "qty": 29.841040631,
    "avg_entry_price": 171.05,
-   "current_price": 172.36,
-   "market_value": 5143.401763,
-   "unrealized_pl": 39.091763,
-   "unrealized_plpc": 0.00766,
+   "current_price": 171.92,
+   "market_value": 5130.271705,
+   "unrealized_pl": 25.961705,
+   "unrealized_plpc": 0.00509,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -19777,10 +19781,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 39.75,
-   "market_value": 5268.844408,
-   "unrealized_pl": 164.534412,
-   "unrealized_plpc": 0.03223,
+   "current_price": 39.85,
+   "market_value": 5282.099363,
+   "unrealized_pl": 177.789367,
+   "unrealized_plpc": 0.03483,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -19789,10 +19793,10 @@
    "crypto": false,
    "qty": 211.594941956,
    "avg_entry_price": 24.12,
-   "current_price": 23.6,
-   "market_value": 4993.64063,
-   "unrealized_pl": -110.02937,
-   "unrealized_plpc": -0.02156,
+   "current_price": 23.48,
+   "market_value": 4968.249237,
+   "unrealized_pl": -135.420763,
+   "unrealized_plpc": -0.02653,
    "opened_at": "2026-12-23T19:07:24Z",
    "note": null
   },
@@ -19801,10 +19805,10 @@
    "crypto": false,
    "qty": 446.622377622,
    "avg_entry_price": 11.44,
-   "current_price": 11.62,
-   "market_value": 5189.752028,
-   "unrealized_pl": 80.392028,
-   "unrealized_plpc": 0.01573,
+   "current_price": 11.68,
+   "market_value": 5216.549371,
+   "unrealized_pl": 107.189371,
+   "unrealized_plpc": 0.02098,
    "opened_at": "2026-12-24T14:37:18Z",
    "note": null
   }
