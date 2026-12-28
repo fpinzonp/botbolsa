@@ -13115,31 +13115,13 @@
   {
    "t": "2026-12-28T17:52:26Z",
    "v": 101997.91
+  },
+  {
+   "t": "2026-12-28T18:07:30Z",
+   "v": 102040.51
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-24T22:31:56Z",
-   "news_id": 151112414,
-   "headline": "Ategrity Specialty Insurance Company Holdings Reports Financial Growth and Insider Share Acquisitions",
-   "url": "https://www.moomoo.com/hans/news/post/1008422020/here-s-why-we-think-ategrity-specialty-insurance-company-holdings",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ASIC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-24T22:31:55Z",
-   "news_id": 151112413,
-   "headline": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust",
-   "url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CSR"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-24T22:31:52Z",
    "news_id": 151112412,
@@ -16462,6 +16444,28 @@
     "ECX"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-28T18:01:45Z",
+   "news_id": 151560865,
+   "headline": "LivaNova PLC to Present at 45th Annual J.P. Morgan Healthcare Conference",
+   "url": "https://ayondo.com/en/bwr/GB00BYMT0J19/livanova/livanova-to-present-at-jp-morgan-healthcare-conference-in-january-20261228850488r1",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LIVN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-28T18:01:24Z",
+   "news_id": 151560864,
+   "headline": "BlackRock, Inc. Increases Voting Rights in SAP SE",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-sap-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036854623",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SAP"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -17917,16 +17921,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-26T16:07:21Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-26T16:22:25Z",
    "fetched": 0,
@@ -19918,10 +19912,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-28T18:07:30Z",
+   "fetched": 4,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 894
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-28T17:52:26Z",
+ "updated_at": "2026-12-28T18:07:30Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -19935,10 +19939,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101997.91,
+  "equity": 102040.51,
   "cash": 76621.85,
   "last_equity": 97331.78481528972,
-  "buying_power": 359526.22
+  "buying_power": 359630.51
  },
  "pending": 0,
  "positions": [
@@ -19959,10 +19963,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.1667,
-   "market_value": 5162.613158,
-   "unrealized_pl": 59.663021,
-   "unrealized_plpc": 0.01169,
+   "current_price": 6.165,
+   "market_value": 5161.189959,
+   "unrealized_pl": 58.239822,
+   "unrealized_plpc": 0.01141,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -19971,10 +19975,10 @@
    "crypto": false,
    "qty": 211.594941956,
    "avg_entry_price": 24.12,
-   "current_price": 23.485,
-   "market_value": 4969.307212,
-   "unrealized_pl": -134.362788,
-   "unrealized_plpc": -0.02633,
+   "current_price": 23.52,
+   "market_value": 4976.713035,
+   "unrealized_pl": -126.956965,
+   "unrealized_plpc": -0.02488,
    "opened_at": "2026-12-23T19:07:24Z",
    "note": null
   },
@@ -19983,10 +19987,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584439,
-   "current_price": 2.61,
-   "market_value": 5153.48027,
-   "unrealized_pl": 50.47054,
-   "unrealized_plpc": 0.00989,
+   "current_price": 2.6195,
+   "market_value": 5172.238149,
+   "unrealized_pl": 69.228419,
+   "unrealized_plpc": 0.01357,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -19995,10 +19999,10 @@
    "crypto": false,
    "qty": 446.622377622,
    "avg_entry_price": 11.44,
-   "current_price": 11.485,
-   "market_value": 5129.458007,
-   "unrealized_pl": 20.098007,
-   "unrealized_plpc": 0.00393,
+   "current_price": 11.525,
+   "market_value": 5147.322902,
+   "unrealized_pl": 37.962902,
+   "unrealized_plpc": 0.00743,
    "opened_at": "2026-12-24T14:37:18Z",
    "note": null
   }
@@ -20098,7 +20102,7 @@
    },
    {
     "t": "2026-12-28T05:00:00Z",
-    "c": 737.04
+    "c": 737.105
    }
   ]
  },
