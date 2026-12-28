@@ -13003,20 +13003,13 @@
   {
    "t": "2026-12-28T10:52:22Z",
    "v": 102150.22
+  },
+  {
+   "t": "2026-12-28T11:07:21Z",
+   "v": 102155.65
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-24T14:02:42Z",
-   "news_id": 150892557,
-   "headline": "B. Riley Adjusts Price Target for Aspen Aerogels",
-   "url": "https://www.marketscreener.com/news/b-riley-cuts-price-target-on-aspen-aerogels-to-8-from-9-keeps-buy-rating-ce7959dadc80fe20",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ASPN"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-24T14:02:41Z",
    "news_id": 150892556,
@@ -16332,6 +16325,17 @@
     "SKHY"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-28T11:01:46Z",
+   "news_id": 151491300,
+   "headline": "Toyota Chief Quality Officer Shinji Miyamoto to Retire",
+   "url": "https://www.moomoo.com/hans/news/post/1008650455/yomiuri-toyota-s-guardian-of-quality-stresses-never-ending-battle",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TM"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -17697,16 +17701,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-26T09:07:21Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-26T09:22:24Z",
    "fetched": 0,
@@ -19696,10 +19690,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-28T11:07:21Z",
+   "fetched": 6,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 795
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-28T10:52:22Z",
+ "updated_at": "2026-12-28T11:07:21Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -19713,10 +19717,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 102150.22,
+  "equity": 102155.65,
   "cash": 50932.75,
   "last_equity": 97331.78481528972,
-  "buying_power": 318705.77
+  "buying_power": 318720.99
  },
  "pending": 0,
  "positions": [
@@ -19749,10 +19753,10 @@
    "crypto": false,
    "qty": 112.722713212,
    "avg_entry_price": 45.282001,
-   "current_price": 47.02,
-   "market_value": 5300.221975,
-   "unrealized_pl": 195.911963,
-   "unrealized_plpc": 0.03838,
+   "current_price": 47.15,
+   "market_value": 5314.875928,
+   "unrealized_pl": 210.565916,
+   "unrealized_plpc": 0.04125,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -19761,10 +19765,10 @@
    "crypto": false,
    "qty": 29.841040631,
    "avg_entry_price": 171.05,
-   "current_price": 171.92,
-   "market_value": 5130.271705,
-   "unrealized_pl": 25.961705,
-   "unrealized_plpc": 0.00509,
+   "current_price": 171.5,
+   "market_value": 5117.738468,
+   "unrealized_pl": 13.428468,
+   "unrealized_plpc": 0.00263,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
@@ -19809,10 +19813,10 @@
    "crypto": false,
    "qty": 132.549544863,
    "avg_entry_price": 38.508695,
-   "current_price": 39.865,
-   "market_value": 5284.087606,
-   "unrealized_pl": 179.77761,
-   "unrealized_plpc": 0.03522,
+   "current_price": 39.89,
+   "market_value": 5287.401345,
+   "unrealized_pl": 183.091349,
+   "unrealized_plpc": 0.03587,
    "opened_at": "2026-12-21T14:37:19Z",
    "note": null
   },
