@@ -13363,64 +13363,13 @@
   {
    "t": "2026-12-29T09:22:17Z",
    "v": 102172.42
+  },
+  {
+   "t": "2026-12-29T09:37:19Z",
+   "v": 102180.38
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-27T02:01:54Z",
-   "news_id": 151430039,
-   "headline": "FDA Recall Notice for Regeneron's Libtayo",
-   "url": "https://www.recall411.com/states/CA.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "REGN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-27T02:01:49Z",
-   "news_id": 151430038,
-   "headline": "Security Firm Reports Potential Skimming Code on Lowe's Website",
-   "url": "https://fmcybersecurity.com/fr/ressources/cyberattaques/amerique-du-nord/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LOW"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-27T02:01:40Z",
-   "news_id": 151430037,
-   "headline": "Sentara Health to End In-Network Relationship with Anthem Blue Cross Blue Shield",
-   "url": "https://insurancenewsnet.com/oarticle/sentara-to-drop-anthem-insurance-amid-dispute-over-rising-healthcare-costs",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ELV"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-27T02:01:40Z",
-   "news_id": 151430036,
-   "headline": "Ontario Extends Drug Coverage Following Pfizer Product Discontinuation",
-   "url": "https://unpublished.ca/news-feed-item/2026-12-26/ontario-doctor-urges-permanent-drug-coverage-for-menopause-cream-after",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PFE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-27T14:05:39Z",
-   "news_id": 151446228,
-   "headline": "Bronstein, Gewirtz & Grossman, LLC Announces Investigation into Duolingo, Inc.",
-   "url": "https://stockhouse.com/news/press-releases/2026/12/27/bronstein-gewirtz-grossman-llc-is-investigating-duolingo-inc-duol-and-encourages",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DUOL"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-27T14:03:56Z",
    "news_id": 151446133,
@@ -16692,6 +16641,61 @@
     "BTG"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-29T09:32:43Z",
+   "news_id": 151708011,
+   "headline": "National Grid Submits New York State Requests for New York Rate Updates",
+   "url": "https://www.marketscreener.com/news/national-grid-submits-new-york-state-requests-for-new-york-rate-updates-ce7959d8d88ff523",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NGG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T09:32:13Z",
+   "news_id": 151708010,
+   "headline": "FinVolution Group Insider Executes Share Sale",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/finvolution-insider-verkaufte-aktien-im-wert-von-1-491-750-usd-laut-juengster-sec-meldung-ce7959dbd18af322",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FINV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T09:31:32Z",
+   "news_id": 151707878,
+   "headline": "Kingdom Holding Co. Divests Stake in Alibaba Group",
+   "url": "https://www.euro2day.gr/news/world/article/2386788/prigkipikes-polhseis-metohon-axias-dyo-dis-dolario.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BABA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T09:31:28Z",
+   "news_id": 151707877,
+   "headline": "Alkermes plc Announces CEO Presentation at 45th Annual J.P. Morgan Healthcare Conference",
+   "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ALKS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T09:31:21Z",
+   "news_id": 151707876,
+   "headline": "HSBC Bank Plc Announces Early Repurchase of Debt Securities",
+   "url": "https://www.businesswire.com/newsroom",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HSBC"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18157,16 +18161,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-27T07:37:21Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-27T07:52:19Z",
    "fetched": 0,
@@ -20158,10 +20152,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-29T09:37:19Z",
+   "fetched": 8,
+   "news": 5,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 1143
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-29T09:22:17Z",
+ "updated_at": "2026-12-29T09:37:19Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20175,10 +20179,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 102172.42,
+  "equity": 102180.38,
   "cash": 81616.73,
   "last_equity": 97235.29213196506,
-  "buying_power": 365929.74
+  "buying_power": 365952.01
  },
  "pending": 1,
  "positions": [
@@ -20199,10 +20203,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.16,
-   "market_value": 5157.004079,
-   "unrealized_pl": 54.053942,
-   "unrealized_plpc": 0.01059,
+   "current_price": 6.1695,
+   "market_value": 5164.957251,
+   "unrealized_pl": 62.007114,
+   "unrealized_plpc": 0.01215,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
