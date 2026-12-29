@@ -13499,20 +13499,13 @@
   {
    "t": "2026-12-29T17:52:21Z",
    "v": 101799.59
+  },
+  {
+   "t": "2026-12-29T18:07:24Z",
+   "v": 101739.17
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-28T19:01:55Z",
-   "news_id": 151576726,
-   "headline": "Kaskela Law LLC Announces Investigation into Ralph Lauren Corporation",
-   "url": "https://stockhouse.com/news/press-releases/2026/12/28/ralph-lauren-rl-stockholder-alert-kaskela-law-investigation-on-behalf-of-long",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RL"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-28T19:01:54Z",
    "news_id": 151576725,
@@ -16828,6 +16821,17 @@
     "LZM"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-29T18:02:56Z",
+   "news_id": 151870413,
+   "headline": "Ryanair Reports Over 214 Million Passengers in 2026",
+   "url": "https://www.marketscreener.com/news/ryanair-expects-214-million-passengers-in-fy26-ce7959d8d881fe21",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RYAAY"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18353,16 +18357,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-27T16:07:23Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-27T16:22:23Z",
    "fetched": 0,
@@ -20354,10 +20348,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-29T18:07:24Z",
+   "fetched": 3,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 808
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-29T17:52:21Z",
+ "updated_at": "2026-12-29T18:07:24Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20371,10 +20375,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101799.59,
+  "equity": 101739.17,
   "cash": 81108.67,
   "last_equity": 97235.29213196506,
-  "buying_power": 364149.76
+  "buying_power": 364012.18
  },
  "pending": 0,
  "positions": [
@@ -20407,10 +20411,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.195,
-   "market_value": 5186.305238,
-   "unrealized_pl": 83.355101,
-   "unrealized_plpc": 0.01633,
+   "current_price": 6.17,
+   "market_value": 5165.375839,
+   "unrealized_pl": 62.425702,
+   "unrealized_plpc": 0.01223,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -20419,10 +20423,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.74,
-   "market_value": 5410.167027,
-   "unrealized_pl": 306.837425,
-   "unrealized_plpc": 0.06012,
+   "current_price": 2.72,
+   "market_value": 5370.676757,
+   "unrealized_pl": 267.347155,
+   "unrealized_plpc": 0.05239,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   }
@@ -20526,7 +20530,7 @@
    },
    {
     "t": "2026-12-29T05:00:00Z",
-    "c": 736.06
+    "c": 735.89
    }
   ]
  },
