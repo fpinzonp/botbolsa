@@ -13371,64 +13371,13 @@
   {
    "t": "2026-12-29T09:52:19Z",
    "v": 102195.34
+  },
+  {
+   "t": "2026-12-29T10:07:26Z",
+   "v": 102195.17
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-27T14:03:56Z",
-   "news_id": 151446133,
-   "headline": "Bronstein, Gewirtz & Grossman, LLC Announces Investigation into Vital Farms, Inc.",
-   "url": "https://stockhouse.com/news/press-releases/2026/12/27/bronstein-gewirtz-grossman-llc-announces-an-investigation-against-vital-farms",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VITL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-27T14:03:44Z",
-   "news_id": 151446132,
-   "headline": "Investor Investigation Announced Following Auditor Resignation at Hub Group, Inc.",
-   "url": "https://stockhouse.com/news/press-releases/2026/12/27/bronstein-gewirtz-grossman-llc-encourages-hub-group-inc-hubg-investors-to",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HUBG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-27T14:03:34Z",
-   "news_id": 151446131,
-   "headline": "MarketWise, Inc. Declares Quarterly Dividend",
-   "url": "https://www.streetinsider.com/Press+Releases?before_id=27237842",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MKTW"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-27T14:03:32Z",
-   "news_id": 151446130,
-   "headline": "Silver Bow Mining Signs Definitive Agreements with Ocean Partners for US$88 Million Funding and Credit Support Package",
-   "url": "https://www.streetinsider.com/Press+Releases?before_id=27500080",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SBMT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-27T14:03:03Z",
-   "news_id": 151446126,
-   "headline": "Allogene Therapeutics Appoints Geoffrey Parker as Executive Vice President and Chief Financial Officer",
-   "url": "https://www.quantisnow.com/company/ALLO/leadership-updates",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ALLO"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-27T14:03:02Z",
    "news_id": 151446125,
@@ -16700,6 +16649,61 @@
     "HSBC"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-29T10:05:15Z",
+   "news_id": 151712360,
+   "headline": "JD.com in Discussions to Acquire Minority Stake in Magazine Luiza",
+   "url": "https://www.marketscreener.com/news/jd-com-in-discussion-to-acquire-minority-stake-in-brazilian-retailer-magazine-luiza-ce7959d8d88cfe25",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T10:01:45Z",
+   "news_id": 151711815,
+   "headline": "XPENG's XENITH Forms Strategic Partnership with SENIOR AUTO and JOYNEXT",
+   "url": "https://www.postregister.com/business/xpengs-xenith-forms-strategic-partnership-with-senior-auto-and-joynext-to-accelerate-the/article_eb054cec-1375-551a-ad94-4bf13dd4e0ed.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "XPEV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T10:01:33Z",
+   "news_id": 151711814,
+   "headline": "New Oriental to Report Second Quarter 2027 Financial Results on January 27, 2027",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261229cn27269/new-oriental-to-report-second-quarter-2027-financial-results-on-january-27-2027",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EDU"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T10:01:32Z",
+   "news_id": 151711813,
+   "headline": "Zhou Shen Releases Debut All-English Album 'SHEN' Worldwide",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261229cn27323/zhou-shen-releases-debut-all-english-album-shen-worldwide-embarking-on-a-new-musical-exploration-with-six-international-producers",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TME"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T10:01:25Z",
+   "news_id": 151711811,
+   "headline": "Kingdom Holding Company Divests Stake in Baidu, Inc.",
+   "url": "https://www.moomoo.com/hans/news/post/1008727939/kingdom-holding-sells-stakes-in-citigroup-meta-others-for-2",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BIDU"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18165,16 +18169,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-27T08:07:23Z",
-   "fetched": 7,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 1,
-   "tokens": 0
-  },
   {
    "t": "2026-12-27T08:22:20Z",
    "fetched": 0,
@@ -20166,10 +20160,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-29T10:07:26Z",
+   "fetched": 6,
+   "news": 5,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 1308
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-29T09:52:19Z",
+ "updated_at": "2026-12-29T10:07:26Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20183,10 +20187,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 102195.34,
+  "equity": 102195.17,
   "cash": 81616.73,
   "last_equity": 97235.29213196506,
-  "buying_power": 365962.31
+  "buying_power": 365961.84
  },
  "pending": 1,
  "positions": [
@@ -20207,10 +20211,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.1402,
-   "market_value": 5140.427994,
-   "unrealized_pl": 37.477857,
-   "unrealized_plpc": 0.00734,
+   "current_price": 6.14,
+   "market_value": 5140.260559,
+   "unrealized_pl": 37.310422,
+   "unrealized_plpc": 0.00731,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
