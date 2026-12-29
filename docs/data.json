@@ -13419,130 +13419,13 @@
   {
    "t": "2026-12-29T12:52:22Z",
    "v": 102103.42
+  },
+  {
+   "t": "2026-12-29T13:07:22Z",
+   "v": 102148.87
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-28T12:31:42Z",
-   "news_id": 151497344,
-   "headline": "Realtor.com Releases Study on Down Payment Savings Trends",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261228la26223/todays-down-payments-are-smaller-but-take-longer-to-save-for",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NWS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T12:31:42Z",
-   "news_id": 151497343,
-   "headline": "AMD Shares Decline Following President Trump's Decision on Chip Export Restrictions",
-   "url": "https://www.marketscreener.com/news/ai-tech-stocks-fall-after-trump-says-he-would-allow-export-controls-act-to-pass-ce7959dbde8eff23",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AMD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T12:31:30Z",
-   "news_id": 151497340,
-   "headline": "Amazon Reports Progress in Combating Fake Reviews",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/amazon-aktie-im-minus-konzern-meldet-erfolge-gegen-fake-rezensionen-1036853804",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AMZN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T13:02:17Z",
-   "news_id": 151500279,
-   "headline": "Delta Air Lines Faces Operational Restrictions Following FAA Cuba Airspace Notice",
-   "url": "https://www.moomoo.com/news/post/1008654282/update-cruise-line-airline-stocks-fall-pre-bell-after-us",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DAL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T13:02:17Z",
-   "news_id": 151500278,
-   "headline": "Delta Air Lines Implements Flexible Rebooking Policy Due to East Coast Winter Storm",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/delta-air-lines-aktie-fester-fluggesellschaft-bietet-kostenlose-umbuchung-wegen-sturm-an-der-ostkueste-1036854102",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DAL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T13:01:59Z",
-   "news_id": 151500159,
-   "headline": "Himalaya Shipping Ltd. Issues Shareholder Disclosure Notification",
-   "url": "https://live.euronext.com/en/markets/oslo/equities/company-news",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HSHP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T13:01:54Z",
-   "news_id": 151500154,
-   "headline": "EQT Consortium Increases Offer for Kakaku.com to JPY 3,751 Per Share",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/eqt-konsortium-erhoeht-angebot-fuer-kakaku-com-erneut-auf-3-751-jpy-je-aktie-ce7959dbde88f22d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EQT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T13:01:49Z",
-   "news_id": 151500150,
-   "headline": "Nasdaq Issues Non-Compliance Notice to ECARX Holdings Inc.",
-   "url": "https://www.prnewswire.com/news-releases/ecarx-announces-receipt-of-nasdaq-minimum-bid-price-notification-and-reaffirms-its-ai-native-compute-strategy-302975193.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NDAQ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T13:01:48Z",
-   "news_id": 151500149,
-   "headline": "Sandisk Corporation Shares Decline Following New U.S. Chip Export Legislation",
-   "url": "https://www.barchart.com/story/news/9451252/u-s-futures-slip-as-looming-chip-curbs-cuba-strike-sour-sentiment",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SNDK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T13:01:45Z",
-   "news_id": 151500148,
-   "headline": "TGS Awarded OBN Contract in West Africa",
-   "url": "https://live.euronext.com/en/markets/oslo/equities/company-news",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TGS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T13:01:27Z",
-   "news_id": 151500143,
-   "headline": "Credit Default Swap Prices for Meta Platforms and Other Tech Giants Reach New Highs",
-   "url": "https://www.moomoo.com/hans/news/post/1008652997/market-chatter-prices-of-credit-default-swaps-tied-to-bonds",
-   "source": "fiscal.ai",
-   "symbols": [
-    "META"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-28T13:31:24Z",
    "news_id": 151503881,
@@ -16748,6 +16631,127 @@
     "PANW"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-29T13:02:37Z",
+   "news_id": 151741073,
+   "headline": "Nasdaq Private Market Partners with Benzinga for Data Distribution",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261229de26729/benzinga-teams-up-with-nasdaq-private-market-to-distribute-private-company-data",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NDAQ"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T13:02:37Z",
+   "news_id": 151741072,
+   "headline": "Globaltech to Begin Trading on Nasdaq Capital Market",
+   "url": "https://www.marketscreener.com/news/globaltech-to-begin-trading-on-nasdaq-capital-market-ce7959d8db80f625",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NDAQ"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T13:02:10Z",
+   "news_id": 151741069,
+   "headline": "National Grid Sells US Onshore Renewables Business to Brookfield",
+   "url": "https://esgnews.com/carbon-news-brief-december-29-2026/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BAM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T13:02:02Z",
+   "news_id": 151741066,
+   "headline": "Dark Matter Technologies Announces Integration Between Salesforce and Empower LOS",
+   "url": "https://www.yourvalley.net/stories/dark-matter-technologies-connects-salesforce-and-empower-to-move-mortgage-leads-to-loans-without,753327",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CRM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T13:01:57Z",
+   "news_id": 151740832,
+   "headline": "ING Groep N.V. Provides Update on Share Buyback Programme",
+   "url": "https://www.globenewswire.com/news/banks-financial-services",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ING"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T13:01:53Z",
+   "news_id": 151740827,
+   "headline": "Carvana Announces Strategic Partnership with Slate Auto",
+   "url": "https://stockanalysis.com/private/slate-auto/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CVNA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T13:01:48Z",
+   "news_id": 151740820,
+   "headline": "Brookfield Renewable Announces Renewal of Normal Course Issuer Bids",
+   "url": "https://www.globenewswire.com/news-release/2026/12/29/3427972/0/en/brookfield-renewable-announces-renewal-of-normal-course-issuer-bids.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T13:01:45Z",
+   "news_id": 151740813,
+   "headline": "UBS Group AG Discloses 5.12% Stake in Renalytix",
+   "url": "https://www.investegate.co.uk/announcement/rns/renalytix-reg-s---renx/holding-s-in-company/9946564",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UBS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T13:01:41Z",
+   "news_id": 151740809,
+   "headline": "Freedom Bank Kazakhstan Receives Five Visa Awards",
+   "url": "https://www.globenewswire.com/news-release/2026/12/29/3427934/0/en/freedom-holding-s-bank-receives-five-visa-awards-for-card-issuance-tokenization-and-cross-border-payments.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FRHC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T13:01:40Z",
+   "news_id": 151740808,
+   "headline": "Goldman Sachs Releases Research on 2027 Outlook for Market Laggards",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/laggard-trade-warum-goldman-sachs-fuer-2027-auf-die-nachzuegler-schaut-1036854199",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T13:01:37Z",
+   "news_id": 151740806,
+   "headline": "The Coca-Cola Foundation and IUCN Vietnam Review Mekong Delta Sustainability Project Outcomes",
+   "url": "https://vir.com.vn/the-coca-cola-foundation-and-iucn-advance-nature-based-solutions-168085.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "KO"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18213,16 +18217,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-27T11:07:17Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-27T11:22:18Z",
    "fetched": 0,
@@ -20214,10 +20208,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-29T13:07:22Z",
+   "fetched": 39,
+   "news": 11,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 5,
+   "tokens": 1638
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-29T12:52:22Z",
+ "updated_at": "2026-12-29T13:07:22Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20231,10 +20235,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 102103.42,
+  "equity": 102148.87,
   "cash": 81616.73,
   "last_equity": 97235.29213196506,
-  "buying_power": 365747.28
+  "buying_power": 365863.78
  },
  "pending": 1,
  "positions": [
@@ -20255,10 +20259,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.1316,
-   "market_value": 5133.228281,
-   "unrealized_pl": 30.278144,
-   "unrealized_plpc": 0.00593,
+   "current_price": 6.1532,
+   "market_value": 5151.311282,
+   "unrealized_pl": 48.361145,
+   "unrealized_plpc": 0.00948,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -20267,10 +20271,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.6532,
-   "market_value": 5238.779254,
-   "unrealized_pl": 135.449652,
-   "unrealized_plpc": 0.02654,
+   "current_price": 2.66,
+   "market_value": 5252.205946,
+   "unrealized_pl": 148.876344,
+   "unrealized_plpc": 0.02917,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -20279,10 +20283,10 @@
    "crypto": false,
    "qty": 446.622377622,
    "avg_entry_price": 11.44,
-   "current_price": 11.5388,
-   "market_value": 5153.486291,
-   "unrealized_pl": 44.126291,
-   "unrealized_plpc": 0.00864,
+   "current_price": 11.57,
+   "market_value": 5167.420909,
+   "unrealized_pl": 58.060909,
+   "unrealized_plpc": 0.01136,
    "opened_at": "2026-12-24T14:37:18Z",
    "note": null
   }
