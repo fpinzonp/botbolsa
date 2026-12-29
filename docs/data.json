@@ -13343,6 +13343,10 @@
   {
    "t": "2026-12-29T08:07:22Z",
    "v": 102023.71
+  },
+  {
+   "t": "2026-12-29T08:22:22Z",
+   "v": 102050.95
   }
  ],
  "decisions": [
@@ -18138,16 +18142,6 @@
  ],
  "runs": [
   {
-   "t": "2026-12-27T06:22:21Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
-  {
    "t": "2026-12-27T06:37:18Z",
    "fetched": 0,
    "news": 0,
@@ -20138,10 +20132,20 @@
    "errors": [],
    "mismatched": 3,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-29T08:22:22Z",
+   "fetched": 1,
+   "news": 0,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 0
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-29T08:07:22Z",
+ "updated_at": "2026-12-29T08:22:22Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20155,10 +20159,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 102023.71,
-  "cash": 81617.61,
-  "last_equity": 97331.78481528972,
-  "buying_power": 365640.78
+  "equity": 102050.95,
+  "cash": 81616.73,
+  "last_equity": 97235.29213196506,
+  "buying_power": 365700.19
  },
  "pending": 1,
  "positions": [
@@ -20179,10 +20183,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.17,
-   "market_value": 5165.375839,
-   "unrealized_pl": 62.425702,
-   "unrealized_plpc": 0.01223,
+   "current_price": 6.18,
+   "market_value": 5173.747599,
+   "unrealized_pl": 70.797462,
+   "unrealized_plpc": 0.01387,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -20190,11 +20194,11 @@
    "symbol": "TNXP",
    "crypto": false,
    "qty": 1974.513513514,
-   "avg_entry_price": 2.584439,
-   "current_price": 2.58,
-   "market_value": 5094.244865,
-   "unrealized_pl": -8.764865,
-   "unrealized_plpc": -0.00172,
+   "avg_entry_price": 2.584601,
+   "current_price": 2.59,
+   "market_value": 5113.99,
+   "unrealized_pl": 10.660398,
+   "unrealized_plpc": 0.00209,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
