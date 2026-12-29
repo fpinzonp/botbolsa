@@ -13259,115 +13259,13 @@
   {
    "t": "2026-12-29T02:52:23Z",
    "v": 102073.26
+  },
+  {
+   "t": "2026-12-29T03:07:25Z",
+   "v": 102073.26
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-26T20:01:32Z",
-   "news_id": 151420157,
-   "headline": "Novartis Implements AI-Driven Speech-to-Text Governance Framework",
-   "url": "https://www.einpresswire.com/article/964937298/novartis-advances-ai-speech-to-text-governance-framework-to-support-data-driven-patient-support-operations",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NVS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-27T02:03:06Z",
-   "news_id": 151430072,
-   "headline": "Compass Diversified Holdings Board to Allow Shareholder Vote on ADW Capital Nominees",
-   "url": "https://www.streetinsider.com/Press+Releases?before_id=27511644",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CODI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-27T02:03:00Z",
-   "news_id": 151430070,
-   "headline": "Organigram Global Inc. Shareholders Approve Acquisition of Aurora Cannabis",
-   "url": "https://www.finanznachrichten.de/nachrichten-medien/business-wire.htm",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ACB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-27T02:02:44Z",
-   "news_id": 151430054,
-   "headline": "Insider Sale of Movado Group, Inc. Shares",
-   "url": "https://www.moomoo.com/hans/news/post/1008574118/don-t-ignore-the-insider-selling-in-movado-group",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MOV"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-27T02:02:25Z",
-   "news_id": 151430051,
-   "headline": "Dune: Part Three Secured for IMAX Theatrical Release",
-   "url": "https://www.manilatimes.net/2026/12/27/the-sunday-times/filipino-champions/2026-at-the-movies-a-fangirls-highs-oddities-and-one-big-humbug/2497696",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IMAX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-27T02:02:10Z",
-   "news_id": 151430050,
-   "headline": "Tenable Executives Share 2027 Cybersecurity Predictions",
-   "url": "https://www.manilatimes.net/2026/12/27/business/sunday-business-it/ai-cyber-risks-to-test-business-readiness-in-2027/2497688",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TENB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-27T02:02:10Z",
-   "news_id": 151430049,
-   "headline": "Tenable Holdings, Inc. Reported as Frontrunner to Acquire Startup Novee",
-   "url": "https://www.finanznachrichten.de/nachrichten-medien/ctech.htm",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TENB"
-   ],
-   "signals": [
-    {
-     "symbol": "TENB",
-     "action": "buy",
-     "confidence": 0.78,
-     "impact": "medium",
-     "rationale": "Tenable es el favorito en una licitación de $400 M para adquirir la startup Novee, lo que indica un potencial impulso de ingresos y posicionamiento tecnológico.",
-     "outcome": "En cola: mercado cerrado"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-27T02:02:08Z",
-   "news_id": 151430048,
-   "headline": "Uber Takes Delivery of First Lucid Robotaxis",
-   "url": "https://longbridge.com/news/309787665",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UBER"
-   ],
-   "signals": [
-    {
-     "symbol": "UBER",
-     "action": "buy",
-     "confidence": 0.65,
-     "impact": "medium",
-     "rationale": "Uber recibió su primera flota de robotaxis Lucid y planea lanzar el servicio en el próximo trimestre, lo que podría generar un aumento inmediato del entusiasmo del mercado.",
-     "outcome": "Ignorada: confianza 65% < 75%"
-    }
-   ]
-  },
   {
    "t": "2026-12-27T02:02:07Z",
    "news_id": 151430047,
@@ -16597,6 +16495,103 @@
     "CSCO"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-29T03:02:17Z",
+   "news_id": 151684900,
+   "headline": "L3Harris Awarded Additional US Marine Corps SATCOM Terminal Order",
+   "url": "https://www.streetinsider.com/Business+Wire?before_id=27456042",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LHX"
+   ],
+   "signals": [
+    {
+     "symbol": "LHX",
+     "action": "buy",
+     "confidence": 0.82,
+     "impact": "medium",
+     "rationale": "La orden adicional del Cuerpo de Marines de EE.UU. para terminales SATCOM es un catalizador concreto que incrementa los ingresos a corto plazo de L3Harris.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-29T03:02:13Z",
+   "news_id": 151684899,
+   "headline": "JPMorgan Chase Decreases Holdings in Liontown Resources",
+   "url": "https://www.marketscreener.com/news/liontown-says-jpmorgan-chase-reduces-stake-shares-fall-4-ce7959d8d98df22c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JPM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T03:01:56Z",
+   "news_id": 151684862,
+   "headline": "Nasdaq Halts Trading in Megan Holdings Limited",
+   "url": "https://www.nasdaq.com/press-release/nasdaq-halts-megan-holdings-limited-2026-12-29",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NDAQ"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T03:01:44Z",
+   "news_id": 151684861,
+   "headline": "Phillips 66 Awarded Strategic Petroleum Reserve Oil Loan",
+   "url": "https://energynow.com/2026/04/us-loans-8-5-million-barrels-of-spr-oil-in-second-batch-since-iran-war/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PSX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T03:01:43Z",
+   "news_id": 151684860,
+   "headline": "Morgan Stanley Deploys AI Agent for Financial Reconciliation",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/morgan-stanley-puts-ai-work-when-numbers-do-not-add-up/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T03:01:39Z",
+   "news_id": 151684859,
+   "headline": "Field Experiment Reveals AI's Impact on Employee Performance at Procter & Gamble",
+   "url": "https://www.heypinnacle.com/blog/ai-literacy",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T03:01:38Z",
+   "news_id": 151684858,
+   "headline": "President Trump Publicly Criticizes Chevron CEO Mike Wirth",
+   "url": "https://energynow.com/2026/08/trump-demands-lower-gas-prices-from-oil-companies-chides-chevron-ceo/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CVX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T03:01:34Z",
+   "news_id": 151684857,
+   "headline": "Higgsfield Integrates Meta's 'Muse Video 2' Model",
+   "url": "https://www.prnewswire.com/news-releases/higgsfield-launches-meta-muse-video-2-ai-video-with-native-audio-directed-by-image-video-and-audio-references-302975414.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "META"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18062,16 +18057,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-27T01:07:21Z",
-   "fetched": 1,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-27T01:22:24Z",
    "fetched": 0,
@@ -20063,10 +20048,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-29T03:07:25Z",
+   "fetched": 8,
+   "news": 8,
+   "signals": 1,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 1517
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-29T02:52:23Z",
+ "updated_at": "2026-12-29T03:07:25Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20085,7 +20080,7 @@
   "last_equity": 97331.78481528972,
   "buying_power": 365747.91
  },
- "pending": 0,
+ "pending": 1,
  "positions": [
   {
    "symbol": "IRDM",

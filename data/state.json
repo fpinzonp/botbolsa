@@ -1,14 +1,6 @@
 {
- "news_cursor": "2026-12-29T01:02:37Z",
+ "news_cursor": "2026-12-29T03:02:17Z",
  "seen_ids": [
-  150194618,
-  150194617,
-  150194616,
-  150194615,
-  150194614,
-  150194613,
-  150194612,
-  150194611,
   150194610,
   150194609,
   150194608,
@@ -2000,7 +1992,15 @@
   151681245,
   151681244,
   151681243,
-  151681242
+  151681242,
+  151684900,
+  151684899,
+  151684862,
+  151684861,
+  151684860,
+  151684859,
+  151684858,
+  151684857
  ],
  "opened_at": {
   "IRDM": "2026-12-16T14:37:17Z",
@@ -2008,7 +2008,40 @@
   "RDW": "2026-12-28T14:37:23Z",
   "TNXP": "2026-12-28T14:37:23Z"
  },
- "pending": [],
+ "pending": [
+  {
+   "news_id": 151684900,
+   "symbol": "LHX",
+   "action": "buy",
+   "confidence": 0.82,
+   "impact": "medium",
+   "rationale": "La orden adicional del Cuerpo de Marines de EE.UU. para terminales SATCOM es un catalizador concreto que incrementa los ingresos a corto plazo de L3Harris.",
+   "asset": {
+    "id": "ac11bc30-2788-40f7-9c87-e24734d4dfd9",
+    "class": "us_equity",
+    "exchange": "NYSE",
+    "symbol": "LHX",
+    "name": "L3Harris Technologies, Inc.",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-29T03:07:25Z",
+   "ref_price": 273.28
+  }
+ ],
  "inactive": {
   "IRDM": {
    "t": "2026-12-21T17:07:22Z",
