@@ -13387,53 +13387,13 @@
   {
    "t": "2026-12-29T10:52:23Z",
    "v": 102222.3
+  },
+  {
+   "t": "2026-12-29T11:07:23Z",
+   "v": 102206.06
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-27T14:03:02Z",
-   "news_id": 151446125,
-   "headline": "Stifel Maintains Buy Rating and Raises Price Target for Lexeo Therapeutics",
-   "url": "https://www.moomoo.com/options/LXEO261218P7000-US",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LXEO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-27T14:02:22Z",
-   "news_id": 151446088,
-   "headline": "The Metals Company CFO Craig Shesky Discusses Deep-Sea Mining Strategy on Bloomberg Television",
-   "url": "https://www.accessnewswire.com/newsroom/en/publishing-and-media/new-to-the-street-show-%23786-premieres-tonight-on-bloomberg-television-with-s-1565302",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TMC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-27T14:02:05Z",
-   "news_id": 151446087,
-   "headline": "Joby Aviation and Metropolis Announce Partnership to Develop 25 Vertiport Sites",
-   "url": "https://stockanalysis.com/private/metropolis/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JOBY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-27T14:02:01Z",
-   "news_id": 151446086,
-   "headline": "TeraWulf Announces Anthropic Lease at Justified Data Campus and Sale of Majority Interest in Abernathy Joint Venture to Fluidstack",
-   "url": "https://stockanalysis.com/private/fluidstack/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WULF"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-27T14:01:58Z",
    "news_id": 151446054,
@@ -16716,6 +16676,50 @@
     "BIDU"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-29T11:02:03Z",
+   "news_id": 151720185,
+   "headline": "Kingdom Holding Company Sells Stake in BHP Group Limited",
+   "url": "https://www.marketscreener.com/news/saudi-s-kingdom-holding-raises-2-1-billion-from-partial-sales-of-global-tech-mining-bank-stocks-ce7959d8d880f727",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BHP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T11:01:38Z",
+   "news_id": 151720038,
+   "headline": "VinFast Expands Electric Vehicle Lineup in Indonesia with Entry-Level Models",
+   "url": "https://www.media-outreach.com/news/indonesia/2026/12/29/510183/vinfast-widens-entry-points-for-first-time-ev-buyers-in-indonesia-with-e-motorcycles-from-rp17-5-million-and-the-vf-3-from-rp156-million/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VFS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T11:01:33Z",
+   "news_id": 151720037,
+   "headline": "Barclays PLC Reports Major Holding in Rightmove PLC",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70482453-rightmove-plc-holding-s-in-company-008.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BCS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T11:01:25Z",
+   "news_id": 151720033,
+   "headline": "SK Hynix Shifts NAND Flash Investment Strategy Toward Production Line Upgrades",
+   "url": "https://www.moomoo.com/news/post/1008736393/are-nand-prices-nearing-their-peak-samsung-and-sk-hynix",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SKHY"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18181,16 +18185,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-27T09:07:25Z",
-   "fetched": 1,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-27T09:22:23Z",
    "fetched": 0,
@@ -20182,10 +20176,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-29T11:07:23Z",
+   "fetched": 9,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 1059
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-29T10:52:23Z",
+ "updated_at": "2026-12-29T11:07:23Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20199,10 +20203,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 102222.3,
+  "equity": 102206.06,
   "cash": 81616.73,
   "last_equity": 97235.29213196506,
-  "buying_power": 366022.8
+  "buying_power": 365977.32
  },
  "pending": 1,
  "positions": [
@@ -20223,10 +20227,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.15,
-   "market_value": 5148.632319,
-   "unrealized_pl": 45.682182,
-   "unrealized_plpc": 0.00895,
+   "current_price": 6.1306,
+   "market_value": 5132.391105,
+   "unrealized_pl": 29.440968,
+   "unrealized_plpc": 0.00577,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
