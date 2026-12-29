@@ -13347,20 +13347,13 @@
   {
    "t": "2026-12-29T08:22:22Z",
    "v": 102050.95
+  },
+  {
+   "t": "2026-12-29T08:37:23Z",
+   "v": 102050.95
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-27T02:02:07Z",
-   "news_id": 151430047,
-   "headline": "Sentry Safety Solutions Receives HF Sinclair 2026 Contractor Innovation Award",
-   "url": "https://www.streetinsider.com/Press+Releases?before_id=27507086",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DINO"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-27T02:02:02Z",
    "news_id": 151430046,
@@ -16676,6 +16669,17 @@
     "META"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-29T08:32:04Z",
+   "news_id": 151700820,
+   "headline": "Equinor ASA: Share buy-back - fourth tranche for 2026",
+   "url": "https://www.manilatimes.net/tmt-newswire/globenewswire",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EQNR"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18141,16 +18145,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-27T06:37:18Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-27T06:52:21Z",
    "fetched": 0,
@@ -20142,10 +20136,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-29T08:37:23Z",
+   "fetched": 4,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 804
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-29T08:22:22Z",
+ "updated_at": "2026-12-29T08:37:23Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
