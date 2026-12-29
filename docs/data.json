@@ -13539,31 +13539,13 @@
   {
    "t": "2026-12-29T20:22:18Z",
    "v": 101697.16
+  },
+  {
+   "t": "2026-12-29T20:37:22Z",
+   "v": 101692.68
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-28T21:31:27Z",
-   "news_id": 151624254,
-   "headline": "Monness Crespi Hardt Analyst Issues Research Note on Apple's AI Strategy",
-   "url": "https://www.moomoo.com/news/post/1008674013/apple-s-ai-spending-strategy-helped-it-win-2026-a",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AAPL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T22:33:02Z",
-   "news_id": 151645431,
-   "headline": "Cass Information Systems Reports Cyber Attack",
-   "url": "https://www.moomoo.com/hans/news/post/1008627669",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CASS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-28T22:32:38Z",
    "news_id": 151645053,
@@ -16877,6 +16859,28 @@
     "AAPL"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-29T20:32:30Z",
+   "news_id": 151955063,
+   "headline": "IRSA Inversiones y Representaciones S.A. Reports Share Repurchase Details",
+   "url": "https://www.nasdaq.com/articles/irsa-inversiones-y-representaciones-sociedad-anonima-reports-share-repurchase-details",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IRS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T20:32:30Z",
+   "news_id": 151955062,
+   "headline": "IRSA Inversiones y Representaciones S.A. Reports Common Shares Acquisition",
+   "url": "https://www.nasdaq.com/articles/irsa-inversiones-y-representaciones-sociedad-anonima-reports-common-shares-acquisition-2",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IRS"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18412,16 +18416,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-27T18:37:36Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-27T18:52:21Z",
    "fetched": 0,
@@ -20413,10 +20407,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-29T20:37:22Z",
+   "fetched": 2,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 900
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-29T20:22:18Z",
+ "updated_at": "2026-12-29T20:37:22Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20430,10 +20434,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101697.16,
+  "equity": 101692.68,
   "cash": 76024.95,
   "last_equity": 97235.29213196506,
-  "buying_power": 351711.48
+  "buying_power": 351695.89
  },
  "pending": 0,
  "positions": [
@@ -20454,10 +20458,10 @@
    "crypto": false,
    "qty": 18.773535871,
    "avg_entry_price": 273.2,
-   "current_price": 273.435,
-   "market_value": 5133.341781,
-   "unrealized_pl": 4.411781,
-   "unrealized_plpc": 0.00086,
+   "current_price": 273.555,
+   "market_value": 5135.594605,
+   "unrealized_pl": 6.664605,
+   "unrealized_plpc": 0.0013,
    "opened_at": "2026-12-29T14:37:21Z",
    "note": null
   },
@@ -20466,10 +20470,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 252.54,
-   "market_value": 5114.910951,
-   "unrealized_pl": 31.190951,
-   "unrealized_plpc": 0.00614,
+   "current_price": 252.34,
+   "market_value": 5110.860178,
+   "unrealized_pl": 27.140178,
+   "unrealized_plpc": 0.00534,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -20478,10 +20482,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.165,
-   "market_value": 5161.189959,
-   "unrealized_pl": 58.239822,
-   "unrealized_plpc": 0.01141,
+   "current_price": 6.15,
+   "market_value": 5148.632319,
+   "unrealized_pl": 45.682182,
+   "unrealized_plpc": 0.00895,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -20490,10 +20494,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.685,
-   "market_value": 5301.568784,
-   "unrealized_pl": 198.239182,
-   "unrealized_plpc": 0.03885,
+   "current_price": 2.69,
+   "market_value": 5311.441351,
+   "unrealized_pl": 208.111749,
+   "unrealized_plpc": 0.04078,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   }
@@ -20597,7 +20601,7 @@
    },
    {
     "t": "2026-12-29T05:00:00Z",
-    "c": 736.23
+    "c": 736.37
    }
   ]
  },
