@@ -13547,42 +13547,13 @@
   {
    "t": "2026-12-29T20:52:42Z",
    "v": 101647.67
+  },
+  {
+   "t": "2026-12-29T21:07:43Z",
+   "v": 101572.53
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-28T22:32:38Z",
-   "news_id": 151645053,
-   "headline": "Hallador Energy CFO Todd Telesz to Resign",
-   "url": "https://www.marketscreener.com/news/hallador-energy-cfo-todd-telesz-to-resign-ce7959dbd080f020",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HNRG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T22:32:32Z",
-   "news_id": 151645052,
-   "headline": "Artesian Resources CFO Spacht to Retire in March; Finch Named Successor",
-   "url": "https://www.marketscreener.com/news/artesian-resources-cfo-spacht-to-retire-in-march-finch-named-successor-ce7959dbd08bff23",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ARTNA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T22:32:31Z",
-   "news_id": 151645050,
-   "headline": "Information Services Group, Inc. Names Steven Oakland to Board of Directors",
-   "url": "https://ayondo.com/en/market-news/newswire?isin=US4577301090",
-   "source": "fiscal.ai",
-   "symbols": [
-    "III"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-28T22:32:29Z",
    "news_id": 151645049,
@@ -16885,6 +16856,39 @@
     "IRS"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-29T21:01:51Z",
+   "news_id": 151972094,
+   "headline": "Enel Chile S.A. Secures $200 Million Loan from European Investment Bank",
+   "url": "https://esgnews.com/enel-chile-eib-loan-battery-storage-grid/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ENIC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T21:01:47Z",
+   "news_id": 151972093,
+   "headline": "IDB Invest Provides $7.4 Million Guarantee to Banco Santander Uruguay for Ecopark Project",
+   "url": "https://esgnews.com/aborgama-las-rosas-ecopark-idb-invest/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SAN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T21:01:31Z",
+   "news_id": 151972089,
+   "headline": "Chubb Names Zachary Korman Vice President, Underwriting Officer for AI Liability and Chairman, Global Cyber Insurance",
+   "url": "https://www.prnewswire.com/news-releases/chubb-names-zachary-korman-vice-president-underwriting-officer-for-ai-liability-and-chairman-global-cyber-insurance-302976043.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CB"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18420,16 +18424,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-27T19:07:24Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-27T19:22:22Z",
    "fetched": 0,
@@ -20421,11 +20415,21 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-29T21:07:43Z",
+   "fetched": 8,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 2,
+   "tokens": 1069
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-29T20:52:42Z",
- "market_open": true,
+ "updated_at": "2026-12-29T21:07:43Z",
+ "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
  "rules": {
@@ -20438,10 +20442,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101647.67,
+  "equity": 101572.53,
   "cash": 76024.95,
   "last_equity": 97235.29213196506,
-  "buying_power": 351607.78
+  "buying_power": 351470.31
  },
  "pending": 0,
  "positions": [
@@ -20462,10 +20466,10 @@
    "crypto": false,
    "qty": 18.773535871,
    "avg_entry_price": 273.2,
-   "current_price": 273.86,
-   "market_value": 5141.320534,
-   "unrealized_pl": 12.390534,
-   "unrealized_plpc": 0.00242,
+   "current_price": 273.84,
+   "market_value": 5140.945063,
+   "unrealized_pl": 12.015063,
+   "unrealized_plpc": 0.00234,
    "opened_at": "2026-12-29T14:37:21Z",
    "note": null
   },
@@ -20474,10 +20478,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 251.4299,
-   "market_value": 5092.427136,
-   "unrealized_pl": 8.707136,
-   "unrealized_plpc": 0.00171,
+   "current_price": 250.64,
+   "market_value": 5076.428609,
+   "unrealized_pl": -7.291391,
+   "unrealized_plpc": -0.00143,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -20486,10 +20490,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.135,
-   "market_value": 5136.074679,
-   "unrealized_pl": 33.124542,
-   "unrealized_plpc": 0.00649,
+   "current_price": 6.145,
+   "market_value": 5144.446439,
+   "unrealized_pl": 41.496302,
+   "unrealized_plpc": 0.00813,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -20498,10 +20502,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.68,
-   "market_value": 5291.696216,
-   "unrealized_pl": 188.366614,
-   "unrealized_plpc": 0.03691,
+   "current_price": 2.646,
+   "market_value": 5224.562757,
+   "unrealized_pl": 121.233155,
+   "unrealized_plpc": 0.02376,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   }
@@ -20605,7 +20609,7 @@
    },
    {
     "t": "2026-12-29T05:00:00Z",
-    "c": 736.14
+    "c": 736.21
    }
   ]
  },
