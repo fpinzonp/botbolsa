@@ -13475,42 +13475,13 @@
   {
    "t": "2026-12-29T16:22:28Z",
    "v": 101638.95
+  },
+  {
+   "t": "2026-12-29T16:37:24Z",
+   "v": 101559.26
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-28T19:02:13Z",
-   "news_id": 151577021,
-   "headline": "Marvell Technology Shares Decline Following President Trump's Stance on Export Control Legislation",
-   "url": "https://www.marketscreener.com/news/ai-tech-stocks-fall-after-trump-says-he-would-allow-export-controls-act-to-pass-ce7959dbde8eff23",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MRVL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T19:02:12Z",
-   "news_id": 151577020,
-   "headline": "Citizens Financial Group Initiates Coverage on Fiserv, Inc.",
-   "url": "https://stockanalysis.com/quote/fra/FIV0/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CFG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T19:02:10Z",
-   "news_id": 151577019,
-   "headline": "Terreno Realty Corporation Acquires Industrial Property in the Bronx for $35.9 Million",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/terreno-realty-acquires-industrial-property-in-new-yorks-bronx-for-$35-9-mln-1036854599",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TRNO"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-28T19:02:06Z",
    "news_id": 151577018,
@@ -16804,6 +16775,39 @@
     "GOOG"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-29T16:32:21Z",
+   "news_id": 151823893,
+   "headline": "Needham Adjusts Price Target on Pasqal Holding to $14 From $16, Maintains Buy Rating",
+   "url": "https://www.marketscreener.com/news/needham-adjusts-price-target-on-pasqal-holding-to-14-from-16-maintains-buy-rating-ce7959d8da89f325",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PSQL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T16:32:01Z",
+   "news_id": 151823888,
+   "headline": "Eni and partners express concerns over AI gigafactory project sustainability",
+   "url": "https://www.milanofinanza.it/news/tim-la-gigafactory-ai-in-italia-e-a-rischio-ma-per-gli-analisti-non-e-una-cattiva-notizia-202612291400265092",
+   "source": "fiscal.ai",
+   "symbols": [
+    "E"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T16:31:39Z",
+   "news_id": 151823397,
+   "headline": "Criteo Receives Shareholder Approval for Redomiciliation to the United States",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261229la27160/criteo-receives-shareholder-approval-for-redomiciliation-from-luxembourg-to-the-united-states",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CRTO"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18329,16 +18333,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-27T14:37:21Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-27T14:52:24Z",
    "fetched": 0,
@@ -20330,10 +20324,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-29T16:37:24Z",
+   "fetched": 17,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 1047
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-29T16:22:28Z",
+ "updated_at": "2026-12-29T16:37:24Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20347,10 +20351,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101638.95,
+  "equity": 101559.26,
   "cash": 81108.67,
   "last_equity": 97235.29213196506,
-  "buying_power": 363826.35
+  "buying_power": 363650.62
  },
  "pending": 0,
  "positions": [
@@ -20371,10 +20375,10 @@
    "crypto": false,
    "qty": 18.773535871,
    "avg_entry_price": 273.2,
-   "current_price": 273.06,
-   "market_value": 5126.301705,
-   "unrealized_pl": -2.628295,
-   "unrealized_plpc": -0.00051,
+   "current_price": 273.09,
+   "market_value": 5126.864911,
+   "unrealized_pl": -2.065089,
+   "unrealized_plpc": -0.0004,
    "opened_at": "2026-12-29T14:37:21Z",
    "note": null
   },
@@ -20383,10 +20387,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.2001,
-   "market_value": 5190.574836,
-   "unrealized_pl": 87.624699,
-   "unrealized_plpc": 0.01717,
+   "current_price": 6.175,
+   "market_value": 5169.561719,
+   "unrealized_pl": 66.611582,
+   "unrealized_plpc": 0.01305,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -20395,10 +20399,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.66,
-   "market_value": 5252.205946,
-   "unrealized_pl": 148.876344,
-   "unrealized_plpc": 0.02917,
+   "current_price": 2.63,
+   "market_value": 5192.970541,
+   "unrealized_pl": 89.640939,
+   "unrealized_plpc": 0.01757,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   }
@@ -20502,7 +20506,7 @@
    },
    {
     "t": "2026-12-29T05:00:00Z",
-    "c": 736.65
+    "c": 736.3
    }
   ]
  },
