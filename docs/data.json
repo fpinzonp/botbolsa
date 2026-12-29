@@ -13491,20 +13491,13 @@
   {
    "t": "2026-12-29T17:22:24Z",
    "v": 101768.12
+  },
+  {
+   "t": "2026-12-29T17:37:24Z",
+   "v": 101767.72
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-28T19:01:56Z",
-   "news_id": 151576727,
-   "headline": "Pentagon Removes Chinese Competitor CXMT from Military-Support List",
-   "url": "https://www.barchart.com/story/news/9456597/what-to-know-about-the-pentagon-changes-sending-micron-stock-falling-today",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MU"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-28T19:01:55Z",
    "news_id": 151576726,
@@ -16820,6 +16813,17 @@
     "ELPC"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-29T17:31:29Z",
+   "news_id": 151853814,
+   "headline": "Lifezone Metals Announces Exclusive Memorandum of Agreement with Lygend for US$831 Million Sale of its Stake in Kabanga Nickel Project",
+   "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612290711BIZWIRE_USPR_____20261228_BW587844",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LZM"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18345,16 +18349,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-27T15:37:17Z",
-   "fetched": 1,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-27T15:52:21Z",
    "fetched": 0,
@@ -20346,10 +20340,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-29T17:37:24Z",
+   "fetched": 15,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 875
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-29T17:22:24Z",
+ "updated_at": "2026-12-29T17:37:24Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20363,10 +20367,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101768.12,
+  "equity": 101767.72,
   "cash": 81108.67,
   "last_equity": 97235.29213196506,
-  "buying_power": 364140.63
+  "buying_power": 364092.12
  },
  "pending": 0,
  "positions": [
@@ -20387,10 +20391,10 @@
    "crypto": false,
    "qty": 18.773535871,
    "avg_entry_price": 273.2,
-   "current_price": 273.445,
-   "market_value": 5133.529516,
-   "unrealized_pl": 4.599516,
-   "unrealized_plpc": 0.0009,
+   "current_price": 273.39,
+   "market_value": 5132.496972,
+   "unrealized_pl": 3.566972,
+   "unrealized_plpc": 0.0007,
    "opened_at": "2026-12-29T14:37:21Z",
    "note": null
   },
@@ -20399,10 +20403,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.275,
-   "market_value": 5253.279317,
-   "unrealized_pl": 150.32918,
-   "unrealized_plpc": 0.02946,
+   "current_price": 6.205,
+   "market_value": 5194.676998,
+   "unrealized_pl": 91.726861,
+   "unrealized_plpc": 0.01798,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -20411,10 +20415,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.69,
-   "market_value": 5311.441351,
-   "unrealized_pl": 208.111749,
-   "unrealized_plpc": 0.04078,
+   "current_price": 2.72,
+   "market_value": 5370.676757,
+   "unrealized_pl": 267.347155,
+   "unrealized_plpc": 0.05239,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   }
@@ -20518,7 +20522,7 @@
    },
    {
     "t": "2026-12-29T05:00:00Z",
-    "c": 736.24
+    "c": 735.74
    }
   ]
  },
