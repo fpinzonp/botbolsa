@@ -13459,31 +13459,13 @@
   {
    "t": "2026-12-29T15:22:35Z",
    "v": 101835.77
+  },
+  {
+   "t": "2026-12-29T15:37:26Z",
+   "v": 101858.95
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-28T19:02:31Z",
-   "news_id": 151577034,
-   "headline": "Purcell & Lefkowitz LLP Announces Shareholder Investigation of Ionic Digital Inc.",
-   "url": "https://www.prnewswire.com/news-releases/shareholder-alert-purcell--lefkowitz-llp-announces-shareholder-investigation-of-ionic-digital-inc-nasdaq-iond-302975103.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IOND"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T19:02:29Z",
-   "news_id": 151577033,
-   "headline": "Applied Optoelectronics Shares Decline Amid Regulatory Speculation",
-   "url": "https://www.moomoo.com/hans/news/post/1008666886/us-stock-market-movement-optical-communication-stocks-fall-broadly-in",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AAOI"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-28T19:02:26Z",
    "news_id": 151577032,
@@ -16788,6 +16770,28 @@
     "GOOG"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-29T15:31:45Z",
+   "news_id": 151795244,
+   "headline": "Lesaka Technologies, Inc. Commences Share Repurchase Program",
+   "url": "https://www.globenewswire.com/news-release/2026/12/29/3427975/0/en/lesaka-commences-share-repurchase-program.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LSAK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T15:31:39Z",
+   "news_id": 151795243,
+   "headline": "BrainsWay Announces Strategic Collaboration and Multisystem Orders with Anchor Minds Health Solutions and Freedom Behavioral Health Solutions",
+   "url": "https://www.globenewswire.com/news-release/2026/12/29/3428008/17676/en/brainsway-announces-strategic-collaboration-and-multisystem-orders-with-anchor-minds-health-solutions-and-freedom-behavioral-health-solutions.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BWAY"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18313,16 +18317,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-27T13:37:21Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-27T13:52:22Z",
    "fetched": 0,
@@ -20314,10 +20308,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-29T15:37:26Z",
+   "fetched": 4,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 878
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-29T15:22:35Z",
+ "updated_at": "2026-12-29T15:37:26Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20331,10 +20335,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101835.77,
+  "equity": 101858.95,
   "cash": 81108.67,
   "last_equity": 97235.29213196506,
-  "buying_power": 364330.05
+  "buying_power": 364410.76
  },
  "pending": 0,
  "positions": [
@@ -20355,10 +20359,10 @@
    "crypto": false,
    "qty": 18.773535871,
    "avg_entry_price": 273.2,
-   "current_price": 274.15,
-   "market_value": 5146.764859,
-   "unrealized_pl": 17.834859,
-   "unrealized_plpc": 0.00348,
+   "current_price": 274.43,
+   "market_value": 5152.021449,
+   "unrealized_pl": 23.091449,
+   "unrealized_plpc": 0.0045,
    "opened_at": "2026-12-29T14:37:21Z",
    "note": null
   },
@@ -20367,10 +20371,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.34,
-   "market_value": 5307.695757,
-   "unrealized_pl": 204.74562,
-   "unrealized_plpc": 0.04012,
+   "current_price": 6.385,
+   "market_value": 5345.368676,
+   "unrealized_pl": 242.418539,
+   "unrealized_plpc": 0.04751,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -20379,10 +20383,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.69,
-   "market_value": 5311.441351,
-   "unrealized_pl": 208.111749,
-   "unrealized_plpc": 0.04078,
+   "current_price": 2.68,
+   "market_value": 5291.696216,
+   "unrealized_pl": 188.366614,
+   "unrealized_plpc": 0.03691,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   }
@@ -20486,7 +20490,7 @@
    },
    {
     "t": "2026-12-29T05:00:00Z",
-    "c": 736.8
+    "c": 737.37
    }
   ]
  },
