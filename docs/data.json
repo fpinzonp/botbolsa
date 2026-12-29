@@ -13411,339 +13411,13 @@
   {
    "t": "2026-12-29T12:22:18Z",
    "v": 102088.69
+  },
+  {
+   "t": "2026-12-29T12:37:18Z",
+   "v": 102104.85
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-28T09:31:45Z",
-   "news_id": 151486613,
-   "headline": "Vodafone Group Plc Reports Cyberattack Affecting Customer Information",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/vodafone-reportedly-hit-by-cyberattack-affecting-fewer-than-25-000-customers-1036854077",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VOD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T09:31:37Z",
-   "news_id": 151486612,
-   "headline": "HSBC Holdings Repurchases Over 870,000 Shares",
-   "url": "https://www.finanznachrichten.de/nachrichten-index/europe-50.htm",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HSBC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T10:02:26Z",
-   "news_id": 151488111,
-   "headline": "Equinor Hires Aker Solutions for Åsgard B Platform Upgrade",
-   "url": "https://www.marketscreener.com/news/equinor-hires-aker-solutions-for-asgard-b-platform-upgrade-ce7959dbdf8efe21",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EQNR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T10:02:11Z",
-   "news_id": 151488110,
-   "headline": "Class Action Lawsuit Filed Against Trip.com Group Limited",
-   "url": "https://www.newsfilecorp.com/release/330349/Kaplan-Fox-Encourages-Trip.com-Group-Limited-TCOM-Investors-Seeking-Recovery-to-Contact-the-Firm-Before-January-25-2027",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TCOM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T10:01:59Z",
-   "news_id": 151488057,
-   "headline": "SK hynix Commences Mass Production of 8-High HBM4E Memory",
-   "url": "https://www.marketscreener.com/news/sk-hynix-starts-mass-production-of-8-high-hbm4e-memory-for-ai-ce7959dbdf80f325",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SKHY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T10:01:59Z",
-   "news_id": 151488056,
-   "headline": "SK hynix Finalizes Branding and Development for Next-Generation 3D-Stacked DRAM",
-   "url": "https://www.moomoo.com/news/post/1008643513/sk-hynix-finalizes-shbm-technology-to-seize-the-next-high",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SKHY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T11:01:46Z",
-   "news_id": 151491300,
-   "headline": "Toyota Chief Quality Officer Shinji Miyamoto to Retire",
-   "url": "https://www.moomoo.com/hans/news/post/1008650455/yomiuri-toyota-s-guardian-of-quality-stresses-never-ending-battle",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T11:32:00Z",
-   "news_id": 151493178,
-   "headline": "NVIDIA Reorganizes Engineering Group Focused on AI Chip Testing",
-   "url": "https://www.marketscreener.com/news/nvidia-reorganizes-engineering-group-responsible-for-testing-ai-chips-ce7959dbde8af323",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NVDA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T11:31:55Z",
-   "news_id": 151493108,
-   "headline": "Google DeepMind Implements Gemini Safeguards Against Cryptographic Attacks",
-   "url": "https://www.marketscreener.com/news/google-adds-gemini-safeguards-to-prevent-ai-assisted-cryptographic-attacks-ce7959dbde89f524",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GOOG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T11:31:55Z",
-   "news_id": 151493107,
-   "headline": "Amazon Integrates AI Shopping Assistants on Platform",
-   "url": "https://www.marketscreener.com/news/amazon-allows-ai-shopping-assistants-onto-platform-for-first-time-ce7959dbde89f52d",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AMZN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T11:31:55Z",
-   "news_id": 151493106,
-   "headline": "Amazon AI Medical Assistant Security Vulnerability Reported",
-   "url": "https://www.moomoo.com/news/post/1008649739/security-risks-of-ai-agents-come-to-the-fore-amazon",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AMZN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T11:31:51Z",
-   "news_id": 151493104,
-   "headline": "BlackRock, Inc. Updates Voting Rights Position in Fresenius Medical Care AG",
-   "url": "https://www.placera.se/pressmeddelanden/fresenius-medical-care-fresenius-medical-care-ag-release-according-to-article-40-section-1-of-the-wphg-the-german-securities-trading-act-with-the-objective-of-europe-wide-distribution-20261228",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BLK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T11:31:51Z",
-   "news_id": 151493103,
-   "headline": "BlackRock, Inc. Reports Change in Voting Rights in Mercedes-Benz Group AG",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-mercedes-benz-group-ag-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036853813",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BLK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T11:31:51Z",
-   "news_id": 151493102,
-   "headline": "BlackRock, Inc. Discloses Voting Rights Change in Brenntag SE",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-brenntag-se-veroeffentlichung-gemass-%C2%A7-40-abs-1-wphg-mit-dem-ziel-der-europaweiten-verbreitung-1036854151",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BLK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T11:31:49Z",
-   "news_id": 151493101,
-   "headline": "Disney's 'Avengers: Doomsday' Leads Holiday Box Office with $118 Million",
-   "url": "https://www.moomoo.com/hans/news/post/1008646721/disney-s-avengers-doomsday-reportedly-holds-box-office-lead-with",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DIS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T11:31:35Z",
-   "news_id": 151493100,
-   "headline": "Cruise and Airline Stocks Decline Following U.S. Military Strike Against Cuba",
-   "url": "https://www.marketscreener.com/news/cruise-airline-stocks-fall-after-u-s-strike-against-cuba-ce7959dbde89f727",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RCL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T12:32:21Z",
-   "news_id": 151497445,
-   "headline": "Barclays Adjusts Price Target on Pinnacle West Capital to $102 From $94",
-   "url": "https://www.marketscreener.com/news/barclays-adjusts-price-target-on-pinnacle-west-capital-to-102-from-94-ce7959dbde8bf721",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PNW"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T12:32:11Z",
-   "news_id": 151497444,
-   "headline": "Wedbush Raises Price Target on Dianthus Therapeutics to $132 From $122",
-   "url": "https://www.marketscreener.com/news/wedbush-raises-price-target-on-dianthus-therapeutics-to-132-from-122-keeps-outperform-rating-ce7959dbde8ff726",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DNTH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T12:32:08Z",
-   "news_id": 151497443,
-   "headline": "Coherent Corp. Subsidiary Announces $45 Million Investment in Vietnam",
-   "url": "https://vir.com.vn/ho-chi-minh-city-lures-22-billion-in-fdi-in-2026-168017.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "COHR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T12:32:07Z",
-   "news_id": 151497442,
-   "headline": "ACM Research Reports Q3 2026 Performance and Maintains Full-Year Guidance",
-   "url": "https://www.moomoo.com/ja/news/post/1008647817/highlights-from-acm-research-shanghai-s-earnings-call-q4-equipment",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ACMR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T12:32:06Z",
-   "news_id": 151497441,
-   "headline": "Anthropic, PBC Announces Granting of Subscription Rights",
-   "url": "https://www.tradegatebsx.com/finanz-nachrichten-detail.php?id=20261228001131",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ANT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T12:32:04Z",
-   "news_id": 151497440,
-   "headline": "NeoGenomics to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
-   "url": "https://finviz.com/news/436494/neogenomics-to-participate-in-the-45th-annual-jp-morgan-healthcare-conference",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NEO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T12:31:57Z",
-   "news_id": 151497353,
-   "headline": "StoneX Forecasts Gold Price Potential to Reach $4,700 by End of 2027",
-   "url": "https://www.moomoo.com/hans/news/post/1008638784",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SNEX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T12:31:57Z",
-   "news_id": 151497352,
-   "headline": "The GEO Group, Inc. Appoints David Meehan as President and Chief Operating Officer",
-   "url": "https://finviz.com/news/436492/the-geo-group-appoints-david-meehan-as-president-and-chief-operating-officer",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GEO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T12:31:53Z",
-   "news_id": 151497351,
-   "headline": "Carnival Corporation Shares Decline Following U.S. Airstrikes in Cuba",
-   "url": "https://www.marketscreener.com/news/cruise-airline-stocks-fall-after-u-s-strike-against-cuba-ce7959dbde89f727",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CCL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T12:31:50Z",
-   "news_id": 151497350,
-   "headline": "Bechtle Wins Dataport Framework Contract with HP Inc. as Technology Partner",
-   "url": "https://www.finanzen.net/nachricht/aktien/bechtle-gewinnt-hardware-ausschreibung-von-dataport-16134569",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HPQ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T12:31:48Z",
-   "news_id": 151497349,
-   "headline": "2026 Year-End Analysis of Bitmine Immersion Technologies' Crypto Treasury Performance",
-   "url": "https://www.moomoo.com/hans/news/post/1008649395",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BMNR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T12:31:47Z",
-   "news_id": 151497347,
-   "headline": "Norwegian Cruise Line Holdings Shares Decline Following U.S. Airstrikes in Cuba",
-   "url": "https://www.marketscreener.com/news/cruise-airline-stocks-fall-after-u-s-strike-against-cuba-ce7959dbde89f727",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NCLH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T12:31:46Z",
-   "news_id": 151497346,
-   "headline": "Texas Instruments Shares Decline Following President Trump's Decision on Chip Export Legislation",
-   "url": "https://www.marketscreener.com/news/ai-tech-stocks-fall-after-trump-says-he-would-allow-export-controls-act-to-pass-ce7959dbde8eff23",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TXN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T12:31:44Z",
-   "news_id": 151497345,
-   "headline": "Baker Hughes Announces Dates for Fourth-quarter and Full-year 2026 Earnings Release and Webcast",
-   "url": "https://investors.bakerhughes.com/news/press-releases/news-details/2026/Baker-Hughes-Announces-Dates-for-Fourth-quarter-and-Full-year-2026-Earnings-Release-and-Webcast/default.aspx",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BKR"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-28T12:31:42Z",
    "news_id": 151497344,
@@ -16740,6 +16414,336 @@
     "BABA"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-29T12:32:53Z",
+   "news_id": 151734859,
+   "headline": "Citigroup Adjusts Price Target on Ionis Pharmaceuticals to $65 From $100",
+   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-ionis-pharmaceuticals-to-65-from-100-keeps-buy-rating-ce7959d8db8cf324",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IONS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:32:44Z",
+   "news_id": 151734858,
+   "headline": "Raymond James Adjusts Price Target on Broadridge Financial Solutions to $260 From $230",
+   "url": "https://www.marketscreener.com/news/raymond-james-adjusts-price-target-on-broadridge-financial-solutions-to-260-from-230-ce7959d8d880f227",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:32:42Z",
+   "news_id": 151734857,
+   "headline": "Frontera Energy and Excelerate Energy Finalize Agreements for Puerto Bahía LNG Project",
+   "url": "https://www.newswire.ca/news-releases/frontera-and-excelerate-finalize-agreements-to-secure-fsru-deployments-for-the-puerto-bahia-regasification-project-868763540.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:32:32Z",
+   "news_id": 151734856,
+   "headline": "Raymond James Adjusts Price Target on Broadridge Financial Solutions",
+   "url": "https://www.marketscreener.com/news/raymond-james-adjusts-price-target-on-broadridge-financial-solutions-to-260-from-230-ce7959d8d880f227",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RJF"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:32:27Z",
+   "news_id": 151734855,
+   "headline": "Citigroup Adjusts Price Target on Ionis Pharmaceuticals",
+   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-ionis-pharmaceuticals-to-65-from-100-keeps-buy-rating-ce7959d8db8cf324",
+   "source": "fiscal.ai",
+   "symbols": [
+    "C"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:32:26Z",
+   "news_id": 151734854,
+   "headline": "IDEAYA Biosciences Announces First-Patient-In for Phase 1 Combination Study of IDE849 and IDE161",
+   "url": "https://www.wboc.com/online_features/press_releases/ideaya-biosciences-announces-first-patient-in-for-phase-1-combination-study-of-ide849-dll3-top1/article_d1743070-3a60-53d8-a483-6d54b0dbfa96.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IDYA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:32:26Z",
+   "news_id": 151734853,
+   "headline": "Liberty Global Agrees to Sell 56.8% Stake in Wyre to Ardian",
+   "url": "https://www.globenewswire.com/news-release/2026/12/29/3427977/34554/en/liberty-global-announces-sale-of-stake-in-wyre.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LBTYA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:32:17Z",
+   "news_id": 151734852,
+   "headline": "Axogen, Inc. to Participate in the J.P. Morgan 2027 Healthcare Conference",
+   "url": "https://www.globenewswire.com/news-release/2026/12/29/3427971/0/en/axogen-inc-to-participate-in-the-j-p-morgan-2027-healthcare-conference.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AXGN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:32:09Z",
+   "news_id": 151734851,
+   "headline": "BTIG Lowers Coinbase Global Price Target to $170",
+   "url": "https://www.marketscreener.com/news/btig-adjusts-price-target-on-coinbase-global-to-170-from-240-ce7959d8db8afe27",
+   "source": "fiscal.ai",
+   "symbols": [
+    "COIN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:32:09Z",
+   "news_id": 151734850,
+   "headline": "UBS Adjusts Price Target on Generac Holdings Inc. to $360 from $340",
+   "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-generac-to-360-from-340-ce7959d8d880f126",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GNRC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:32:06Z",
+   "news_id": 151734848,
+   "headline": "Kingdom Holding Company Divests Stake in Lyft, Inc.",
+   "url": "https://www.moomoo.com/news/post/1008727939/kingdom-holding-sells-stakes-in-citigroup-meta-others-for-2",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LYFT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:32:05Z",
+   "news_id": 151734847,
+   "headline": "NOV Inc. Announces Fourth Quarter and Full Year 2026 Earnings Conference Call",
+   "url": "https://finviz.com/news/436687/nov-announces-fourth-quarter-and-full-year-2026-earnings-conference-call",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NOV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:32:03Z",
+   "news_id": 151734846,
+   "headline": "Repligen Corporation to Participate in the J.P. Morgan 2027 Healthcare Conference",
+   "url": "https://www.globenewswire.com/news-release/2026/12/29/3427970/24603/en/repligen-corporation-to-present-at-j-p-morgan-2027-healthcare-conference.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RGEN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:32:02Z",
+   "news_id": 151734845,
+   "headline": "Brookfield Renewable Announces Renewal of Normal Course Issuer Bids",
+   "url": "https://www.globenewswire.com/news-release/2026/12/29/3427972/0/en/brookfield-renewable-announces-renewal-of-normal-course-issuer-bids.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BEP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:31:57Z",
+   "news_id": 151734654,
+   "headline": "Investigation into Modexus Solutions, Inc. Sale to Samsung Electronics",
+   "url": "https://finviz.com/news/436684/are-rsvr-nus-mod-rxo-obtaining-fair-deals-for-their-shareholders",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MOD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:31:57Z",
+   "news_id": 151734653,
+   "headline": "Zimmer Biomet to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+   "url": "https://www.prnewswire.com/news-releases/health-latest-news/health-latest-news-list/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ZBH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:31:57Z",
+   "news_id": 151734652,
+   "headline": "Nike Launches 'Year of the Sheep' Chinese New Year Campaign",
+   "url": "https://www.moomoo.com/hans/news/post/1008722595",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NKE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:31:56Z",
+   "news_id": 151734651,
+   "headline": "10x Genomics Insider Benjamin J. Hindson Sells Shares",
+   "url": "https://www.moomoo.com/news/post/1008728646/10x-genomics-insider-sold-shares-worth-365934-according-to-a",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TXG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:31:56Z",
+   "news_id": 151734650,
+   "headline": "RHONDOS Releases PowerConnect 9.3 for SAP Solutions with Enhanced Dynatrace Integration",
+   "url": "https://cioinfluence.com/machine-learning/rhondos-launches-powerconnect-9-3-for-sap-solutions-with-43-new-security-checks-and-deeper-s-4hana-observability/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:31:54Z",
+   "news_id": 151734648,
+   "headline": "Jefferies Financial Group Inc. Discloses Major Holding in BlackRock Smaller Companies Trust Plc",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70482993-blackrock-smaller-companies-trust-plc-holding-s-in-company-008.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JEF"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:31:54Z",
+   "news_id": 151734647,
+   "headline": "Evercore ISI Projects 2027 Capital Expenditures for Top Tech Firms to Exceed $1.5 Trillion",
+   "url": "https://www.moomoo.com/hans/stock/SPCX-US/news",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EVR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:31:53Z",
+   "news_id": 151734646,
+   "headline": "Janus Living, Inc. Declares Dividend",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70480371-dividendenbekanntmachungen-29-12-2026-035.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JAN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:31:51Z",
+   "news_id": 151734645,
+   "headline": "Small Businesses Seek Improved Communication Regarding Spectrum Security Shield",
+   "url": "https://www.openpr.com/news/4725397/small-businesses-seek-clearer-answers-when-spectrum-security",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CHTR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:31:50Z",
+   "news_id": 151734644,
+   "headline": "Snowflake Chief Revenue Officer Reports Insider Share Sale",
+   "url": "https://www.moomoo.com/hans/news/post/1008728514/snowflake-insider-sold-shares-worth-4922075-according-to-a-recent",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SNOW"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:31:48Z",
+   "news_id": 151734643,
+   "headline": "Rivian Commercial Van Outfitted as Ice Cream Truck",
+   "url": "https://cleantechnica.com/2026/12/29/electric-float-rose-bowl-parade-evs-lcftra/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RIVN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:31:47Z",
+   "news_id": 151734641,
+   "headline": "Banco Bradesco S.A. Announces Ex-Dividend Date for Preferred Shares",
+   "url": "https://www.moomoo.com/hant/news/post/1008690239/bank-bradesco-sa-prefer-share-ads-to-go-ex-dividend",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BBD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:31:44Z",
+   "news_id": 151734640,
+   "headline": "Hyatt Regency Penang Opens in Malaysia",
+   "url": "https://www.abcbourse.com/marches/sp-500--les-actions-a-suivre-mardi-citigroup-tesla-hyatt-meta-uber-lyft_708184",
+   "source": "fiscal.ai",
+   "symbols": [
+    "H"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:31:37Z",
+   "news_id": 151734639,
+   "headline": "Applied Materials Secures $65 Million Equipment Purchase Order from Truly Opto-Electronics",
+   "url": "https://www.moomoo.com/hans/news/post/1008726530",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AMAT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:31:33Z",
+   "news_id": 151734638,
+   "headline": "Natera, Inc. to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
+   "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NTRA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T12:31:32Z",
+   "news_id": 151734637,
+   "headline": "Jefferies Survey Indicates Strong Cybersecurity Budget Growth for 2027",
+   "url": "https://www.moomoo.com/hans/news/post/1008746843",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PANW"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18205,16 +18209,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-27T10:37:20Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-27T10:52:22Z",
    "fetched": 0,
@@ -20206,10 +20200,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-29T12:37:18Z",
+   "fetched": 33,
+   "news": 30,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 4162
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-29T12:22:18Z",
+ "updated_at": "2026-12-29T12:37:18Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20223,10 +20227,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 102088.69,
+  "equity": 102104.85,
   "cash": 81616.73,
   "last_equity": 97235.29213196506,
-  "buying_power": 365710.92
+  "buying_power": 365749.06
  },
  "pending": 1,
  "positions": [
@@ -20247,10 +20251,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.11,
-   "market_value": 5115.14528,
-   "unrealized_pl": 12.195143,
-   "unrealized_plpc": 0.00239,
+   "current_price": 6.13,
+   "market_value": 5131.888799,
+   "unrealized_pl": 28.938662,
+   "unrealized_plpc": 0.00567,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -20259,10 +20263,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.6501,
-   "market_value": 5232.658262,
-   "unrealized_pl": 129.32866,
-   "unrealized_plpc": 0.02534,
+   "current_price": 2.6546,
+   "market_value": 5241.543573,
+   "unrealized_pl": 138.213971,
+   "unrealized_plpc": 0.02708,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -20271,10 +20275,10 @@
    "crypto": false,
    "qty": 446.622377622,
    "avg_entry_price": 11.44,
-   "current_price": 11.56,
-   "market_value": 5162.954685,
-   "unrealized_pl": 53.594685,
-   "unrealized_plpc": 0.01049,
+   "current_price": 11.5388,
+   "market_value": 5153.486291,
+   "unrealized_pl": 44.126291,
+   "unrealized_plpc": 0.00864,
    "opened_at": "2026-12-24T14:37:18Z",
    "note": null
   }
