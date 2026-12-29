@@ -13483,42 +13483,13 @@
   {
    "t": "2026-12-29T16:52:22Z",
    "v": 101612.46
+  },
+  {
+   "t": "2026-12-29T17:07:44Z",
+   "v": 101715.11
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-28T19:02:06Z",
-   "news_id": 151577018,
-   "headline": "Arm Holdings plc Shares Decline Amid New U.S. Legislation on AI Chip Exports",
-   "url": "https://www.barchart.com/story/news/9453889/stocks-retreat-on-china-chip-curbs-and-cuba-airstrike",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ARM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T19:02:02Z",
-   "news_id": 151577017,
-   "headline": "HII Mission Technologies Announces Leadership Updates",
-   "url": "https://www.quantisnow.com/insight/hii-mission-technologies-announces-leadership-updates-to-support-continued-growth-6841009",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HII"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T19:01:59Z",
-   "news_id": 151576728,
-   "headline": "Tractor Supply Company Placed on Five-Year Probation by California Regulators",
-   "url": "https://natlawreview.com/article/beyond-penalties-california-putting-pesticide-sellers-probation-significant",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TSCO"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-28T19:01:56Z",
    "news_id": 151576727,
@@ -16812,6 +16783,39 @@
     "CRTO"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-29T17:01:57Z",
+   "news_id": 151838211,
+   "headline": "Embraer Jet Involved in Fatal Accident in Nigeria",
+   "url": "https://www.marketscreener.com/news/embraer-jet-crash-in-nigeria-leaves-four-dead-one-survivor-ce7959d8db8ef127",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EMBJ"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T17:01:57Z",
+   "news_id": 151838210,
+   "headline": "All Nippon Airways to Deploy SES Connectivity on Embraer E190-E2 Fleet",
+   "url": "https://www.abcbourse.com/marches/ses-a-seduit-la-compagnie-all-nippon-airways-avec-ses-services-de-connectivite-e_708188",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EMBJ"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-29T17:01:38Z",
+   "news_id": 151838197,
+   "headline": "Copel Reports Replacement of Over 4,000 Utility Poles Following Storm Damage",
+   "url": "https://salvadorpress.com.br/noticia/43932/temporais-afetam-mais-de-4-mil-postes-no-pr",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ELPC"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18337,16 +18341,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-27T15:07:21Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-27T15:22:21Z",
    "fetched": 0,
@@ -20338,10 +20332,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-29T17:07:44Z",
+   "fetched": 27,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 1025
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-29T16:52:22Z",
+ "updated_at": "2026-12-29T17:07:44Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20355,10 +20359,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101612.46,
+  "equity": 101715.11,
   "cash": 81108.67,
   "last_equity": 97235.29213196506,
-  "buying_power": 363798.44
+  "buying_power": 363992.2
  },
  "pending": 0,
  "positions": [
@@ -20379,10 +20383,10 @@
    "crypto": false,
    "qty": 18.773535871,
    "avg_entry_price": 273.2,
-   "current_price": 273.62,
-   "market_value": 5136.814885,
-   "unrealized_pl": 7.884885,
-   "unrealized_plpc": 0.00154,
+   "current_price": 273.52,
+   "market_value": 5134.937531,
+   "unrealized_pl": 6.007531,
+   "unrealized_plpc": 0.00117,
    "opened_at": "2026-12-29T14:37:21Z",
    "note": null
   },
@@ -20391,10 +20395,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.225,
-   "market_value": 5211.420518,
-   "unrealized_pl": 108.470381,
-   "unrealized_plpc": 0.02126,
+   "current_price": 6.21,
+   "market_value": 5198.862878,
+   "unrealized_pl": 95.912741,
+   "unrealized_plpc": 0.0188,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -20403,10 +20407,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.6307,
-   "market_value": 5194.3527,
-   "unrealized_pl": 91.023098,
-   "unrealized_plpc": 0.01784,
+   "current_price": 2.69,
+   "market_value": 5311.441351,
+   "unrealized_pl": 208.111749,
+   "unrealized_plpc": 0.04078,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   }
@@ -20510,7 +20514,7 @@
    },
    {
     "t": "2026-12-29T05:00:00Z",
-    "c": 736.75
+    "c": 736.14
    }
   ]
  },
