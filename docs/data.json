@@ -13355,20 +13355,13 @@
   {
    "t": "2026-12-29T08:52:21Z",
    "v": 102070.7
+  },
+  {
+   "t": "2026-12-29T09:07:19Z",
+   "v": 102069.69
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-27T02:02:02Z",
-   "news_id": 151430046,
-   "headline": "Residents File Lawsuit Against Ares Management-Owned GLP Japan",
-   "url": "https://www.manilatimes.net/2026/12/27/business/tokyo-suburb-residents-want-data-center-project-stopped/2497728",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ARES"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-27T02:01:54Z",
    "news_id": 151430039,
@@ -16684,6 +16677,17 @@
     "EQNR"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-29T09:02:07Z",
+   "news_id": 151704304,
+   "headline": "Partners at BTG Appointed as Joint Administrators for Hybrid Air Vehicles",
+   "url": "https://cargonewswire.com/airlander-10-developer-hybrid-air-vehicles-enters-administration-amid-funding-shortfall/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BTG"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18149,16 +18153,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-27T07:07:30Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-27T07:22:23Z",
    "fetched": 0,
@@ -20150,10 +20144,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-29T09:07:19Z",
+   "fetched": 7,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 807
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-29T08:52:21Z",
+ "updated_at": "2026-12-29T09:07:19Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20167,10 +20171,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 102070.7,
+  "equity": 102069.69,
   "cash": 81616.73,
   "last_equity": 97235.29213196506,
-  "buying_power": 365739.68
+  "buying_power": 365736.87
  },
  "pending": 1,
  "positions": [
@@ -20191,10 +20195,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.18,
-   "market_value": 5173.747599,
-   "unrealized_pl": 70.797462,
-   "unrealized_plpc": 0.01387,
+   "current_price": 6.1788,
+   "market_value": 5172.742987,
+   "unrealized_pl": 69.79285,
+   "unrealized_plpc": 0.01368,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
