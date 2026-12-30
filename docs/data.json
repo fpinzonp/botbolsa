@@ -13859,31 +13859,13 @@
   {
    "t": "2026-12-30T16:22:21Z",
    "v": 101658.05
+  },
+  {
+   "t": "2026-12-30T16:37:25Z",
+   "v": 101490.59
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-29T14:31:46Z",
-   "news_id": 151767754,
-   "headline": "AECOM Co-Hosts Heavy-Lift Drone Demonstration in Hong Kong",
-   "url": "https://www.chinadailyasia.com/article/644953",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ACM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T14:31:41Z",
-   "news_id": 151767752,
-   "headline": "Zoetis to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
-   "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ZTS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-29T14:31:38Z",
    "news_id": 151767750,
@@ -17242,6 +17224,28 @@
     "CI"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-30T16:32:41Z",
+   "news_id": 152209078,
+   "headline": "Notice Convening the Extraordinary General Meeting of Oatly Group AB (publ)",
+   "url": "https://ayondo.com/en/market-news/newswire?isin=KYG0136M1197",
+   "source": "fiscal.ai",
+   "symbols": [
+    "OTLY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T16:32:06Z",
+   "news_id": 152209070,
+   "headline": "Invesco Ltd. Reduces Holding in Coca-Cola Europacific Partners plc",
+   "url": "https://www.investegate.co.uk/announcement/rns/coca-cola-europacific-partners-di---ccep/holding-s-in-company/9948835",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CCEP"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18807,18 +18811,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-28T14:37:23Z",
-   "fetched": 35,
-   "news": 33,
-   "signals": 0,
-   "orders": 9,
-   "errors": [
-    "Órdenes aún pendientes al guardar el dashboard"
-   ],
-   "mismatched": 2,
-   "tokens": 4592
-  },
   {
    "t": "2026-12-28T14:52:20Z",
    "fetched": 0,
@@ -20808,10 +20800,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-30T16:37:25Z",
+   "fetched": 15,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 2,
+   "tokens": 903
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-30T16:22:21Z",
+ "updated_at": "2026-12-30T16:37:25Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20825,10 +20827,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101658.05,
+  "equity": 101490.59,
   "cash": 60753.56,
   "last_equity": 96661.4867029979,
-  "buying_power": 333142.76
+  "buying_power": 332778.07
  },
  "pending": 0,
  "positions": [
@@ -20837,10 +20839,10 @@
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1371.51,
-   "market_value": 5063.336048,
-   "unrealized_pl": -27.013951,
-   "unrealized_plpc": -0.00531,
+   "current_price": 1371.2,
+   "market_value": 5062.191591,
+   "unrealized_pl": -28.158408,
+   "unrealized_plpc": -0.00553,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -20861,10 +20863,10 @@
    "crypto": false,
    "qty": 159.372260488,
    "avg_entry_price": 31.94,
-   "current_price": 31.84,
-   "market_value": 5074.412774,
-   "unrealized_pl": -15.937226,
-   "unrealized_plpc": -0.00313,
+   "current_price": 31.71,
+   "market_value": 5053.69438,
+   "unrealized_pl": -36.65562,
+   "unrealized_plpc": -0.0072,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -20873,10 +20875,10 @@
    "crypto": false,
    "qty": 18.773535871,
    "avg_entry_price": 273.2,
-   "current_price": 274.635,
-   "market_value": 5155.870024,
-   "unrealized_pl": 26.940024,
-   "unrealized_plpc": 0.00525,
+   "current_price": 274.625,
+   "market_value": 5155.682289,
+   "unrealized_pl": 26.752289,
+   "unrealized_plpc": 0.00522,
    "opened_at": "2026-12-29T14:37:21Z",
    "note": null
   },
@@ -20885,10 +20887,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 256.41,
-   "market_value": 5193.293407,
-   "unrealized_pl": 109.573407,
-   "unrealized_plpc": 0.02155,
+   "current_price": 256.75,
+   "market_value": 5200.179721,
+   "unrealized_pl": 116.459721,
+   "unrealized_plpc": 0.02291,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -20897,10 +20899,10 @@
    "crypto": false,
    "qty": 190.00933184,
    "avg_entry_price": 26.79,
-   "current_price": 26.66,
-   "market_value": 5065.648787,
-   "unrealized_pl": -24.701213,
-   "unrealized_plpc": -0.00485,
+   "current_price": 26.635,
+   "market_value": 5060.898554,
+   "unrealized_pl": -29.451446,
+   "unrealized_plpc": -0.00579,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -20909,10 +20911,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.02,
-   "market_value": 5039.799441,
-   "unrealized_pl": -63.150696,
-   "unrealized_plpc": -0.01238,
+   "current_price": 6.0112,
+   "market_value": 5032.432292,
+   "unrealized_pl": -70.517845,
+   "unrealized_plpc": -0.01382,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -20921,10 +20923,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.71,
-   "market_value": 5350.931622,
-   "unrealized_pl": 247.60202,
-   "unrealized_plpc": 0.04852,
+   "current_price": 2.6388,
+   "market_value": 5210.346259,
+   "unrealized_pl": 107.016657,
+   "unrealized_plpc": 0.02097,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   }
@@ -21032,7 +21034,7 @@
    },
    {
     "t": "2026-12-30T05:00:00Z",
-    "c": 732.37
+    "c": 731.78
    }
   ]
  },
