@@ -13771,42 +13771,13 @@
   {
    "t": "2026-12-30T10:52:18Z",
    "v": 101640.64
+  },
+  {
+   "t": "2026-12-30T11:07:22Z",
+   "v": 101630.64
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-29T10:05:15Z",
-   "news_id": 151712360,
-   "headline": "JD.com in Discussions to Acquire Minority Stake in Magazine Luiza",
-   "url": "https://www.marketscreener.com/news/jd-com-in-discussion-to-acquire-minority-stake-in-brazilian-retailer-magazine-luiza-ce7959d8d88cfe25",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T10:01:45Z",
-   "news_id": 151711815,
-   "headline": "XPENG's XENITH Forms Strategic Partnership with SENIOR AUTO and JOYNEXT",
-   "url": "https://www.postregister.com/business/xpengs-xenith-forms-strategic-partnership-with-senior-auto-and-joynext-to-accelerate-the/article_eb054cec-1375-551a-ad94-4bf13dd4e0ed.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "XPEV"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T10:01:33Z",
-   "news_id": 151711814,
-   "headline": "New Oriental to Report Second Quarter 2027 Financial Results on January 27, 2027",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261229cn27269/new-oriental-to-report-second-quarter-2027-financial-results-on-january-27-2027",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EDU"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-29T10:01:32Z",
    "news_id": 151711813,
@@ -17163,6 +17134,39 @@
     "SKHY"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-30T11:01:39Z",
+   "news_id": 152122034,
+   "headline": "Toyota, Honda, and Hyundai Outpace Detroit Automakers in US Sales",
+   "url": "https://www.milanofinanza.it/news/auto-sorpasso-storico-negli-usa-toyota-honda-e-hyundai-vendono-piu-di-stellantis-gm-e-ford-202612301041089985",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T11:01:33Z",
+   "news_id": 152122033,
+   "headline": "Sony Updates PlayStation Privacy Policy to Include AI Training",
+   "url": "https://techmeme.com/index.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SONY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T11:01:22Z",
+   "news_id": 152122031,
+   "headline": "Shell plc Reports Share Buyback Transactions",
+   "url": "https://www.poppress.de/de/shell-aktie-konzern-kauft-weitere-eigene-aktien-zur-einziehung-56725/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHEL"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18698,16 +18702,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-28T09:07:22Z",
-   "fetched": 5,
-   "news": 2,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 1,
-   "tokens": 889
-  },
   {
    "t": "2026-12-28T09:22:17Z",
    "fetched": 0,
@@ -20699,10 +20693,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-30T11:07:22Z",
+   "fetched": 5,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 990
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-30T10:52:18Z",
+ "updated_at": "2026-12-30T11:07:22Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20716,10 +20720,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101640.64,
+  "equity": 101630.64,
   "cash": 76024.61,
   "last_equity": 96661.4867029979,
-  "buying_power": 351612.5
+  "buying_power": 351585.94
  },
  "pending": 4,
  "positions": [
@@ -20752,10 +20756,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 251.06,
-   "market_value": 5084.935232,
-   "unrealized_pl": 1.215232,
-   "unrealized_plpc": 0.00024,
+   "current_price": 251.0,
+   "market_value": 5083.72,
+   "unrealized_pl": 0.0,
+   "unrealized_plpc": 0.0,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -20764,10 +20768,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.16,
-   "market_value": 5157.004079,
-   "unrealized_pl": 54.053942,
-   "unrealized_plpc": 0.01059,
+   "current_price": 6.1495,
+   "market_value": 5148.213731,
+   "unrealized_pl": 45.263594,
+   "unrealized_plpc": 0.00887,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
