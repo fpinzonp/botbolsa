@@ -1,15 +1,6 @@
 {
- "news_cursor": "2026-12-30T01:02:12Z",
+ "news_cursor": "2026-12-30T03:01:56Z",
  "seen_ids": [
-  150828988,
-  150828987,
-  150828986,
-  150828985,
-  150828984,
-  150828983,
-  150828982,
-  150828981,
-  150828980,
   150828979,
   150828978,
   150828977,
@@ -2000,7 +1991,16 @@
   152086253,
   152086252,
   152086251,
-  152086250
+  152086250,
+  152089752,
+  152089751,
+  152089750,
+  152089749,
+  152089748,
+  152089747,
+  152089746,
+  152089745,
+  152089744
  ],
  "opened_at": {
   "IRDM": "2026-12-16T14:37:17Z",
@@ -2041,6 +2041,71 @@
    },
    "t": "2026-12-29T22:37:18Z",
    "ref_price": 7.51
+  },
+  {
+   "news_id": 152089749,
+   "symbol": "PFE",
+   "action": "buy",
+   "confidence": 0.75,
+   "impact": "medium",
+   "rationale": "El acuerdo para producir una vacuna neumocócica de 20 valencias en América Latina representa un nuevo contrato significativo que podría impulsar los ingresos de Pfizer en el corto plazo.",
+   "asset": {
+    "id": "b0940983-b0c6-42f1-97d5-b1b580e4431b",
+    "class": "us_equity",
+    "exchange": "NYSE",
+    "symbol": "PFE",
+    "name": "Pfizer Inc.",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "has_options_extended_hours",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-30T03:07:27Z",
+   "ref_price": 26.67
+  },
+  {
+   "news_id": 152089746,
+   "symbol": "MDLN",
+   "action": "sell",
+   "confidence": 0.8,
+   "impact": "medium",
+   "rationale": "La carta de advertencia de la FDA por violaciones de fabricación es un catalizador negativo que suele generar caídas de precio y riesgos regulatorios.",
+   "asset": {
+    "id": "60b7dff9-83ce-4253-b1cd-1cc803f64441",
+    "class": "us_equity",
+    "exchange": "NASDAQ",
+    "symbol": "MDLN",
+    "name": "Medline Inc. Class A common stock",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-30T03:07:27Z",
+   "ref_price": 41.02
   }
  ],
  "inactive": {
