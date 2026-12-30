@@ -13923,20 +13923,13 @@
   {
    "t": "2026-12-30T20:22:22Z",
    "v": 101610.33
+  },
+  {
+   "t": "2026-12-30T20:37:21Z",
+   "v": 101698.13
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-29T19:01:48Z",
-   "news_id": 151902167,
-   "headline": "Equitable Holdings to be Replaced in S&P MidCap 400 Index",
-   "url": "https://www.moomoo.com/hans/news/post/1008748538/amd-intel-sandisk-spacex-ionq-flex-and-more-stocks-that",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EQH"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-29T19:01:43Z",
    "news_id": 151902166,
@@ -17315,6 +17308,17 @@
     "AMZN"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-30T20:31:46Z",
+   "news_id": 152316178,
+   "headline": "Nexa Resources S.A. Projects 6% Increase in 2026 Consolidated Zinc Production",
+   "url": "https://www.allpennystocks.com/newswires/9623527/can-nexa-maintain-its-zinc-production-momentum-in-upcoming-quarters",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NEXA"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18890,16 +18894,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-28T18:37:25Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-28T18:52:19Z",
    "fetched": 0,
@@ -20889,10 +20883,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-30T20:37:21Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 844
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-30T20:22:22Z",
+ "updated_at": "2026-12-30T20:37:21Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20906,10 +20910,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101610.33,
+  "equity": 101698.13,
   "cash": 55668.99,
   "last_equity": 96661.4867029979,
-  "buying_power": 326910.82
+  "buying_power": 327178.89
  },
  "pending": 0,
  "positions": [
@@ -20918,10 +20922,10 @@
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1367.395,
-   "market_value": 5048.144305,
-   "unrealized_pl": -42.205694,
-   "unrealized_plpc": -0.00829,
+   "current_price": 1372.2,
+   "market_value": 5065.883388,
+   "unrealized_pl": -24.466611,
+   "unrealized_plpc": -0.00481,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -20930,10 +20934,10 @@
    "crypto": false,
    "qty": 95.449033226,
    "avg_entry_price": 53.27,
-   "current_price": 53.17,
-   "market_value": 5075.025097,
-   "unrealized_pl": -9.544903,
-   "unrealized_plpc": -0.00188,
+   "current_price": 53.43,
+   "market_value": 5099.841845,
+   "unrealized_pl": 15.271845,
+   "unrealized_plpc": 0.003,
    "opened_at": "2026-12-30T19:07:18Z",
    "note": null
   },
@@ -20954,10 +20958,10 @@
    "crypto": false,
    "qty": 159.372260488,
    "avg_entry_price": 31.94,
-   "current_price": 32.13,
-   "market_value": 5120.630729,
-   "unrealized_pl": 30.280729,
-   "unrealized_plpc": 0.00595,
+   "current_price": 32.2,
+   "market_value": 5131.786788,
+   "unrealized_pl": 41.436788,
+   "unrealized_plpc": 0.00814,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -20966,10 +20970,10 @@
    "crypto": false,
    "qty": 18.773535871,
    "avg_entry_price": 273.2,
-   "current_price": 274.33,
-   "market_value": 5150.144095,
-   "unrealized_pl": 21.214095,
-   "unrealized_plpc": 0.00414,
+   "current_price": 274.6793,
+   "market_value": 5156.701692,
+   "unrealized_pl": 27.771692,
+   "unrealized_plpc": 0.00541,
    "opened_at": "2026-12-29T14:37:21Z",
    "note": null
   },
@@ -20978,10 +20982,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 259.53,
-   "market_value": 5256.485464,
-   "unrealized_pl": 172.765464,
-   "unrealized_plpc": 0.03398,
+   "current_price": 259.59,
+   "market_value": 5257.700696,
+   "unrealized_pl": 173.980696,
+   "unrealized_plpc": 0.03422,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -20990,10 +20994,10 @@
    "crypto": false,
    "qty": 190.00933184,
    "avg_entry_price": 26.79,
-   "current_price": 26.535,
-   "market_value": 5041.89762,
-   "unrealized_pl": -48.45238,
-   "unrealized_plpc": -0.00952,
+   "current_price": 26.565,
+   "market_value": 5047.5979,
+   "unrealized_pl": -42.7521,
+   "unrealized_plpc": -0.0084,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21002,10 +21006,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.015,
-   "market_value": 5035.613561,
-   "unrealized_pl": -67.336576,
-   "unrealized_plpc": -0.0132,
+   "current_price": 6.075,
+   "market_value": 5085.84412,
+   "unrealized_pl": -17.106017,
+   "unrealized_plpc": -0.00335,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -21014,10 +21018,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.66,
-   "market_value": 5252.205946,
-   "unrealized_pl": 148.876344,
-   "unrealized_plpc": 0.02917,
+   "current_price": 2.645,
+   "market_value": 5222.588243,
+   "unrealized_pl": 119.258641,
+   "unrealized_plpc": 0.02337,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   }
@@ -21125,7 +21129,7 @@
    },
    {
     "t": "2026-12-30T05:00:00Z",
-    "c": 728.72
+    "c": 729.605
    }
   ]
  },
