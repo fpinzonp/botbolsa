@@ -13915,64 +13915,13 @@
   {
    "t": "2026-12-30T19:52:22Z",
    "v": 101408.58
+  },
+  {
+   "t": "2026-12-30T20:07:18Z",
+   "v": 101397.88
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-29T19:01:54Z",
-   "news_id": 151902173,
-   "headline": "Toll Brothers Implements Price Reductions and Incentives on Arizona Inventory",
-   "url": "https://www.newswire.com/newsroom/en/real-estate/arizona-builders-are-cutting-prices-on-finished-homes-and-investors-are-buying-below-replacem-1565306",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TOL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T19:01:54Z",
-   "news_id": 151902172,
-   "headline": "Life Time Unveils Updated Burr Ridge Sport & Racquet in Chicago's Western Suburbs",
-   "url": "https://www.prnewswire.com/news-releases/general-business-latest-news/corporate-expansion-list/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LTH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T19:01:54Z",
-   "news_id": 151902171,
-   "headline": "Corebridge Financial's Acquisition of Equitable Holdings Cited in S&P Index Rebalancing",
-   "url": "https://www.stifel.wallst.com/research/company/companyNews.asp?symbol=SPGI&docKey=100-362p1291-1",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CRBG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T19:01:53Z",
-   "news_id": 151902170,
-   "headline": "Niron Magnetics to Showcase Rare-Earth-Free Actuation Technology Developed with Moog at CES 2027",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261229cg27233/niron-magnetics-to-showcase-rare-earth-free-motors-actuators-and-speakers-at-ces-2027",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MOG.A"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T19:01:49Z",
-   "news_id": 151902168,
-   "headline": "Invesco Ltd. Files Form 8.3 Public Dealing Disclosure Regarding Prologis Inc.",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70484807-invesco-ltd-invesco-ltd-form-8-3-prologis-inc-public-dealing-disclosure-008.htm",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IVZ"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-29T19:01:48Z",
    "news_id": 151902167,
@@ -17307,6 +17256,61 @@
     "NU"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-30T20:01:46Z",
+   "news_id": 152301596,
+   "headline": "Darden Restaurants Expands Food Delivery Partnership with Uber",
+   "url": "https://tv.pymnts.com/detail/video/6410255839112/olive-garden-parent-expands-uber-partnership-as-sales-rise-6",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UBER"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T20:01:43Z",
+   "news_id": 152301595,
+   "headline": "Formycon and Zydus Lifesciences Announce Licensing Agreement for Keytruda Biosimilar in Europe",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-formycon-vergibt-an-zydus-exklusive-rechte-fuer-keytruda-biosimilar-kandidaten-fyb206-in-21-europaischen-markten-1036856849",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MRK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T20:01:43Z",
+   "news_id": 152301594,
+   "headline": "New Details Emerge Regarding Meta's 'Project Vellum' AI Training Initiative",
+   "url": "https://www.moomoo.com/news/post/1008790542/inside-meta-s-billion-dollar-push-to-gobble-up-the",
+   "source": "fiscal.ai",
+   "symbols": [
+    "META"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T20:01:31Z",
+   "news_id": 152301593,
+   "headline": "Tesla Reports Near-Sellout of Megapack Energy Storage for 2027",
+   "url": "https://teslanewswire.com/section/energy",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TSLA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T20:01:23Z",
+   "news_id": 152301592,
+   "headline": "Quantum X Labs Validates Encryption Technology via Amazon Braket",
+   "url": "https://www.morningstar.com/news/globe-newswire/9903301/quantum-x-labs-validates-quantum-encryption-using-rigetti-technology-amid-us-government-push-to-address-emerging-quantum-cybersecurity-threats",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AMZN"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18882,16 +18886,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-28T18:07:30Z",
-   "fetched": 4,
-   "news": 2,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 894
-  },
   {
    "t": "2026-12-28T18:22:22Z",
    "fetched": 0,
@@ -20881,10 +20875,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-30T20:07:18Z",
+   "fetched": 6,
+   "news": 5,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 1297
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-30T19:52:22Z",
+ "updated_at": "2026-12-30T20:07:18Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20898,10 +20902,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101408.58,
+  "equity": 101397.88,
   "cash": 55668.99,
   "last_equity": 96661.4867029979,
-  "buying_power": 322430.48
+  "buying_power": 322419.95
  },
  "pending": 0,
  "positions": [
@@ -20910,10 +20914,10 @@
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1364.905,
-   "market_value": 5038.951731,
-   "unrealized_pl": -51.398268,
-   "unrealized_plpc": -0.0101,
+   "current_price": 1363.3199,
+   "market_value": 5033.099864,
+   "unrealized_pl": -57.250135,
+   "unrealized_plpc": -0.01125,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -20922,10 +20926,10 @@
    "crypto": false,
    "qty": 95.449033226,
    "avg_entry_price": 53.27,
-   "current_price": 52.95,
-   "market_value": 5054.026309,
-   "unrealized_pl": -30.543691,
-   "unrealized_plpc": -0.00601,
+   "current_price": 53.07,
+   "market_value": 5065.480193,
+   "unrealized_pl": -19.089807,
+   "unrealized_plpc": -0.00375,
    "opened_at": "2026-12-30T19:07:18Z",
    "note": null
   },
@@ -20946,10 +20950,10 @@
    "crypto": false,
    "qty": 159.372260488,
    "avg_entry_price": 31.94,
-   "current_price": 31.885,
-   "market_value": 5081.584526,
-   "unrealized_pl": -8.765474,
-   "unrealized_plpc": -0.00172,
+   "current_price": 31.925,
+   "market_value": 5087.959416,
+   "unrealized_pl": -2.390584,
+   "unrealized_plpc": -0.00047,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -20958,10 +20962,10 @@
    "crypto": false,
    "qty": 18.773535871,
    "avg_entry_price": 273.2,
-   "current_price": 274.06,
-   "market_value": 5145.075241,
-   "unrealized_pl": 16.145241,
-   "unrealized_plpc": 0.00315,
+   "current_price": 274.015,
+   "market_value": 5144.230432,
+   "unrealized_pl": 15.300432,
+   "unrealized_plpc": 0.00298,
    "opened_at": "2026-12-29T14:37:21Z",
    "note": null
   },
@@ -20970,10 +20974,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 258.945,
-   "market_value": 5244.636954,
-   "unrealized_pl": 160.916954,
-   "unrealized_plpc": 0.03165,
+   "current_price": 258.48,
+   "market_value": 5235.218907,
+   "unrealized_pl": 151.498907,
+   "unrealized_plpc": 0.0298,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -20982,10 +20986,10 @@
    "crypto": false,
    "qty": 190.00933184,
    "avg_entry_price": 26.79,
-   "current_price": 26.5769,
-   "market_value": 5049.859011,
-   "unrealized_pl": -40.490989,
-   "unrealized_plpc": -0.00795,
+   "current_price": 26.565,
+   "market_value": 5047.5979,
+   "unrealized_pl": -42.7521,
+   "unrealized_plpc": -0.0084,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -20994,10 +20998,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 5.945,
-   "market_value": 4977.011242,
-   "unrealized_pl": -125.938895,
-   "unrealized_plpc": -0.02468,
+   "current_price": 5.985,
+   "market_value": 5010.498281,
+   "unrealized_pl": -92.451856,
+   "unrealized_plpc": -0.01812,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -21006,10 +21010,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.6271,
-   "market_value": 5187.244451,
-   "unrealized_pl": 83.914849,
-   "unrealized_plpc": 0.01644,
+   "current_price": 2.605,
+   "market_value": 5143.607703,
+   "unrealized_pl": 40.278101,
+   "unrealized_plpc": 0.00789,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   }
@@ -21117,7 +21121,7 @@
    },
    {
     "t": "2026-12-30T05:00:00Z",
-    "c": 728.35
+    "c": 727.74
    }
   ]
  },
