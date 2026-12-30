@@ -13747,75 +13747,13 @@
   {
    "t": "2026-12-30T09:22:23Z",
    "v": 101642.94
+  },
+  {
+   "t": "2026-12-30T09:37:21Z",
+   "v": 101642.94
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-29T03:01:39Z",
-   "news_id": 151684859,
-   "headline": "Field Experiment Reveals AI's Impact on Employee Performance at Procter & Gamble",
-   "url": "https://www.heypinnacle.com/blog/ai-literacy",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T03:01:38Z",
-   "news_id": 151684858,
-   "headline": "President Trump Publicly Criticizes Chevron CEO Mike Wirth",
-   "url": "https://energynow.com/2026/08/trump-demands-lower-gas-prices-from-oil-companies-chides-chevron-ceo/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CVX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T03:01:34Z",
-   "news_id": 151684857,
-   "headline": "Higgsfield Integrates Meta's 'Muse Video 2' Model",
-   "url": "https://www.prnewswire.com/news-releases/higgsfield-launches-meta-muse-video-2-ai-video-with-native-audio-directed-by-image-video-and-audio-references-302975414.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "META"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T08:32:04Z",
-   "news_id": 151700820,
-   "headline": "Equinor ASA: Share buy-back - fourth tranche for 2026",
-   "url": "https://www.manilatimes.net/tmt-newswire/globenewswire",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EQNR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T09:02:07Z",
-   "news_id": 151704304,
-   "headline": "Partners at BTG Appointed as Joint Administrators for Hybrid Air Vehicles",
-   "url": "https://cargonewswire.com/airlander-10-developer-hybrid-air-vehicles-enters-administration-amid-funding-shortfall/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BTG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T09:32:43Z",
-   "news_id": 151708011,
-   "headline": "National Grid Submits New York State Requests for New York Rate Updates",
-   "url": "https://www.marketscreener.com/news/national-grid-submits-new-york-state-requests-for-new-york-rate-updates-ce7959d8d88ff523",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NGG"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-29T09:32:13Z",
    "news_id": 151708010,
@@ -17130,6 +17068,72 @@
     "KNOP"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-30T09:32:14Z",
+   "news_id": 152111048,
+   "headline": "Lufax Reports Wider 2026 Loss and Plans to Scale Back Lending",
+   "url": "https://www.marketscreener.com/news/lufax-sees-wider-2026-loss-plans-to-scale-back-lending-ce7959d8dd80f127",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LU"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T09:32:01Z",
+   "news_id": 152111047,
+   "headline": "Himax Technologies Announces New Front-lit LCoS Microdisplay and Integrated Tcon Solution for AR Glasses",
+   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428391/8267/en/himax-to-showcase-new-front-lit-lcos-microdisplay-and-integrated-lcos-tcon-solution-at-ces-2027-driving-display-innovation-for-ar-glasses.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HIMX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T09:31:53Z",
+   "news_id": 152110928,
+   "headline": "Zhihu Inc. Announces Share Repurchase Activity",
+   "url": "https://www.moomoo.com/hans/news/post/1008737725/zhihu-w-02390-repurchased-approximately-132000-shares-for-about-usd",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ZH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T09:31:36Z",
+   "news_id": 152110925,
+   "headline": "Pony AI Inc. Announces PonyPilot Robotaxi App Surpasses 2 Million Registered Users",
+   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428385/0/en/pony-ai-inc-s-ponypilot-tops-2-million-registered-users-in-china.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PONY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T09:31:35Z",
+   "news_id": 152110924,
+   "headline": "HSBC Holdings plc Announces Share Buyback Disclosure",
+   "url": "https://www.moomoo.com/ja/news/post/1008835842/hsbc-holdings-00005-hk-repurchased-249600-shares-in-hong-kong",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HSBC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T09:31:32Z",
+   "news_id": 152110923,
+   "headline": "Taiwan Semiconductor Manufacturing Plans 25% Boost in 2027 Capital Outlays",
+   "url": "https://www.marketscreener.com/news/taiwan-semiconductor-manufacturing-plans-25-boost-in-2027-capital-outlays-ce7959d8df8efe20",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TSM"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18665,16 +18669,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-28T07:37:38Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-28T07:52:16Z",
    "fetched": 0,
@@ -20666,10 +20660,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-30T09:37:21Z",
+   "fetched": 8,
+   "news": 6,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 1265
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-30T09:22:23Z",
+ "updated_at": "2026-12-30T09:37:21Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
