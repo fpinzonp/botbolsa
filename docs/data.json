@@ -13611,130 +13611,13 @@
   {
    "t": "2026-12-30T00:52:21Z",
    "v": 101624.29
+  },
+  {
+   "t": "2026-12-30T01:07:23Z",
+   "v": 101643.85
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-28T23:01:40Z",
-   "news_id": 151656020,
-   "headline": "Former FirstEnergy Manager Sues Over Alleged Secret No-Hire Agreement",
-   "url": "https://nextinhr.com/hr-news/firstenergy-former-manager-lawsuit-no-hire-agreement",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T23:01:39Z",
-   "news_id": 151656019,
-   "headline": "Update on RealPage Antitrust Litigation Settlement",
-   "url": "https://nspirewire.com/article/realpage-rent-pricing-settlements-top-460-million-as-four-more-landlords-agree-to-100-6-million-in-deals",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CPT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T23:01:39Z",
-   "news_id": 151656018,
-   "headline": "TD SYNNEX Faces Financial Performance Scrutiny Ahead of Fiscal Fourth-Quarter Report",
-   "url": "https://finviz.com/news/436609/td-synnex-faces-a-cash-test-as-hives-hyperscaler-ramp-meets-a-higher-profit-bar",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SNX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T23:01:37Z",
-   "news_id": 151656017,
-   "headline": "Rivian Automotive Surpassed in 2027 Consumer Reports Owner Satisfaction Survey",
-   "url": "https://www.moomoo.com/hant/news/post/1008676762",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RIVN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T23:01:35Z",
-   "news_id": 151656016,
-   "headline": "Waters Corporation to Present at the J.P. Morgan 2027 Healthcare Conference",
-   "url": "https://www.prnewswire.com/news-releases/waters-corporation-to-present-at-the-jp-morgan-2027-healthcare-conference-on-tuesday-january-12-2027-302975398.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WAT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T00:03:04Z",
-   "news_id": 151680835,
-   "headline": "Users Report Access Issues with BARD Program Due to Cloudflare Security Check",
-   "url": "https://www.einnews.com/pr_news/965302340/bard-is-down-error-message",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NET"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T00:02:17Z",
-   "news_id": 151680828,
-   "headline": "Lockheed Martin Wins $100 Million US Navy Contract for F-35 Software Upgrades",
-   "url": "https://www.marketscreener.com/news/lockheed-martin-wins-100-million-us-navy-contract-for-f-35-software-upgrades-ce7959d8d989f126",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LMT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T00:01:55Z",
-   "news_id": 151680826,
-   "headline": "BlackRock, Inc. Files Voting Rights Disclosure Regarding SAP SE",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-sap-se-veroeffentlichung-gemass-%C2%A7-40-abs-1-wphg-mit-dem-ziel-der-europaweiten-verbreitung-1036854622",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BLK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T00:01:52Z",
-   "news_id": 151680822,
-   "headline": "Airbnb Officer Brian Chesky Files Notice of Proposed Stock Sale",
-   "url": "https://www.moomoo.com/news/flash/1008681065/form-144-airbnb-abnbus-officer-proposes-to-sell-19-99",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ABNB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T00:01:50Z",
-   "news_id": 151680823,
-   "headline": "S&P Dow Jones Indices Announces Changes to S&P 500, S&P MidCap 400, and S&P SmallCap 600",
-   "url": "https://press.spglobal.com/2026-12-28-C-O-R-R-E-C-T-I-O-N-S-P-Dow-Jones-Indices",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SPGI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T01:02:09Z",
-   "news_id": 151681282,
-   "headline": "Yatsen Holding Limited Files Form 4 SEC Filing",
-   "url": "https://www.streetinsider.com/SEC+Filings?before_id=27515344",
-   "source": "fiscal.ai",
-   "symbols": [
-    "YSG"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-29T01:01:48Z",
    "news_id": 151681253,
@@ -16976,6 +16859,127 @@
      "outcome": "Ignorada: confianza 60% < 75%"
     }
    ]
+  },
+  {
+   "t": "2026-12-30T01:02:12Z",
+   "news_id": 152086292,
+   "headline": "JPMorgan Chase Reduces Stake in Elsight",
+   "url": "https://www.marketscreener.com/news/elsight-says-jpmorgan-chase-ceases-to-be-a-substantial-shareholder-ce7959d8dd81f122",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JPM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T01:02:08Z",
+   "news_id": 152086291,
+   "headline": "Petrobras P-82 Platform Arrives at Búzios Field",
+   "url": "https://www.bnamericas.com/en/news/petrobras-platform-p-82-buzios-10-arrives-at-the-buzios-field",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PBR.A"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T01:02:04Z",
+   "news_id": 152086289,
+   "headline": "ChipMOS Technologies Signs NT$1.68 Billion Construction Contract",
+   "url": "https://www.marketscreener.com/news/chipmos-technologies-signs-50-9-million-construction-contract-ce7959d8da88f624",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IMOS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T01:02:04Z",
+   "news_id": 152086288,
+   "headline": "ChipMOS Technologies to Invest in JTRON Technology Corporation",
+   "url": "https://www.prnewswire.com/news-releases/chipmos-announces-participation-in-jtron-technologys-private-placement-as-semiconductor-test-demand-outpaces-capacity-302975694.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IMOS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T01:01:47Z",
+   "news_id": 152086260,
+   "headline": "Tuya Inc. Grants Restricted Share Units to Employees",
+   "url": "https://www.moomoo.com/news/post/1008735678/tuya-inc-w-02391-grants-54000-restricted-share-units",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TUYA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T01:01:45Z",
+   "news_id": 152086259,
+   "headline": "Baozun Inc. Repurchases 59,700 Shares",
+   "url": "https://www.moomoo.com/news/post/1008735475/baozun-e-commerce-w-09991-repurchased-59700-shares-for-approximately",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BZUN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T01:01:37Z",
+   "news_id": 152086254,
+   "headline": "Airbnb Officer Brian Chesky Proposes Sale of Common Stock",
+   "url": "https://www.moomoo.com/news/flash/1008778655/form-144-airbnb-abnbus-officer-proposes-to-sell-17-88",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ABNB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T01:01:36Z",
+   "news_id": 152086253,
+   "headline": "Morgan Stanley Releases Annual Hedge Fund Industry Report",
+   "url": "https://www.futunn.com/en/options/SMMT261224C31500-US/news",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T01:01:31Z",
+   "news_id": 152086252,
+   "headline": "Noah Holdings' ArkOS Launches Business Banking Accounts",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261229cn27348/noahs-us-fintech-platform-arkos-launches-access-to-business-banking-accounts-through-a-us-bank-partner-helping-companies-go-global-and-manage-funds-worldwide",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NOAH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T01:01:23Z",
+   "news_id": 152086251,
+   "headline": "Wells Fargo Maintains Buy Rating on Royal Caribbean",
+   "url": "https://www.moomoo.com/news/post/1008737617/wells-fargo-maintains-royal-caribbean-rclus-with-buy-rating-maintains",
+   "source": "fiscal.ai",
+   "symbols": [
+    "WFC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T01:01:19Z",
+   "news_id": 152086250,
+   "headline": "Yorkville Ives Reiterates Outperform Rating on Apple",
+   "url": "https://www.barchart.com/story/news/9470445/why-yorkville-ives-is-still-bullish-on-apple-stock-for-2027",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AAPL"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18511,16 +18515,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-27T23:07:17Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-27T23:22:21Z",
    "fetched": 0,
@@ -20512,10 +20506,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-30T01:07:23Z",
+   "fetched": 22,
+   "news": 11,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 1706
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-30T00:52:21Z",
+ "updated_at": "2026-12-30T01:07:23Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20529,10 +20533,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101624.29,
+  "equity": 101643.85,
   "cash": 76024.95,
   "last_equity": 97235.29213196506,
-  "buying_power": 351577.1
+  "buying_power": 351625.78
  },
  "pending": 1,
  "positions": [
@@ -20565,10 +20569,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 250.6492,
-   "market_value": 5076.614944,
-   "unrealized_pl": -7.105056,
-   "unrealized_plpc": -0.0014,
+   "current_price": 250.9,
+   "market_value": 5081.694613,
+   "unrealized_pl": -2.025387,
+   "unrealized_plpc": -0.0004,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -20577,10 +20581,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.15,
-   "market_value": 5148.632319,
-   "unrealized_pl": 45.682182,
-   "unrealized_plpc": 0.00895,
+   "current_price": 6.1673,
+   "market_value": 5163.115464,
+   "unrealized_pl": 60.165327,
+   "unrealized_plpc": 0.01179,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
