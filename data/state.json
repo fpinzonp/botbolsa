@@ -1,11 +1,6 @@
 {
- "news_cursor": "2026-12-30T09:32:14Z",
+ "news_cursor": "2026-12-30T10:02:13Z",
  "seen_ids": [
-  150860422,
-  150860421,
-  150860420,
-  150860419,
-  150860418,
   150860417,
   150860416,
   150860415,
@@ -2000,7 +1995,12 @@
   152110926,
   152110925,
   152110924,
-  152110923
+  152110923,
+  152114655,
+  152114654,
+  152114653,
+  152114530,
+  152114529
  ],
  "opened_at": {
   "IRDM": "2026-12-16T14:37:17Z",
@@ -2106,6 +2106,38 @@
    },
    "t": "2026-12-30T03:07:27Z",
    "ref_price": 41.02
+  },
+  {
+   "news_id": 152114655,
+   "symbol": "ASML",
+   "action": "buy",
+   "confidence": 0.93,
+   "impact": "high",
+   "rationale": "Orden de compra de equipos DUV por ~9.3 billones KRW es un fuerte catalizador de ingresos para ASML y supera expectativas del mercado.",
+   "asset": {
+    "id": "6082378d-ba94-4bb7-a49e-ebe714131ca8",
+    "class": "us_equity",
+    "exchange": "NASDAQ",
+    "symbol": "ASML",
+    "name": "ASML Holding N.V. New York Registry Shares",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-30T10:07:20Z",
+   "ref_price": 1376.75
   }
  ],
  "inactive": {

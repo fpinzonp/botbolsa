@@ -13755,53 +13755,13 @@
   {
    "t": "2026-12-30T09:52:18Z",
    "v": 101634.57
+  },
+  {
+   "t": "2026-12-30T10:07:20Z",
+   "v": 101613.23
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-29T09:32:13Z",
-   "news_id": 151708010,
-   "headline": "FinVolution Group Insider Executes Share Sale",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/finvolution-insider-verkaufte-aktien-im-wert-von-1-491-750-usd-laut-juengster-sec-meldung-ce7959dbd18af322",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FINV"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T09:31:32Z",
-   "news_id": 151707878,
-   "headline": "Kingdom Holding Co. Divests Stake in Alibaba Group",
-   "url": "https://www.euro2day.gr/news/world/article/2386788/prigkipikes-polhseis-metohon-axias-dyo-dis-dolario.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BABA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T09:31:28Z",
-   "news_id": 151707877,
-   "headline": "Alkermes plc Announces CEO Presentation at 45th Annual J.P. Morgan Healthcare Conference",
-   "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ALKS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T09:31:21Z",
-   "news_id": 151707876,
-   "headline": "HSBC Bank Plc Announces Early Repurchase of Debt Securities",
-   "url": "https://www.businesswire.com/newsroom",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HSBC"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-29T10:05:15Z",
    "news_id": 151712360,
@@ -17138,6 +17098,59 @@
     "TSM"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-30T10:02:13Z",
+   "news_id": 152114655,
+   "headline": "SK Hynix to Purchase DUV Lithography Equipment from ASML for 9.31 Trillion KRW",
+   "url": "https://www.marketscreener.com/news/sk-hynix-to-buy-asml-deep-ultraviolet-scanners-for-eur6-5-billion-ce7959d8df8ef520",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ASML"
+   ],
+   "signals": [
+    {
+     "symbol": "ASML",
+     "action": "buy",
+     "confidence": 0.93,
+     "impact": "high",
+     "rationale": "Orden de compra de equipos DUV por ~9.3 billones KRW es un fuerte catalizador de ingresos para ASML y supera expectativas del mercado.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-30T10:02:09Z",
+   "news_id": 152114653,
+   "headline": "Chunghwa Telecom Receives 12th World Branding Award",
+   "url": "https://world.storm.mg/articles/1196070",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CHT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T10:01:33Z",
+   "news_id": 152114530,
+   "headline": "XPeng Reaches 100,000 Overseas Vehicle Deliveries in 2026",
+   "url": "https://www.quantisnow.com/insight/xpengs-100000th-overseas-delivery-of-2026-sees-a-returning-customer-6842973",
+   "source": "fiscal.ai",
+   "symbols": [
+    "XPEV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T10:01:18Z",
+   "news_id": 152114529,
+   "headline": "SK Hynix to Purchase Nearly $7 Billion in DUV Lithography Equipment from ASML",
+   "url": "https://www.marketscreener.com/news/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce7959d8df80f723",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SKHY"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18673,16 +18686,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-28T08:07:22Z",
-   "fetched": 13,
-   "news": 1,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 807
-  },
   {
    "t": "2026-12-28T08:22:22Z",
    "fetched": 0,
@@ -20674,10 +20677,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-30T10:07:20Z",
+   "fetched": 5,
+   "news": 4,
+   "signals": 1,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 1381
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-30T09:52:18Z",
+ "updated_at": "2026-12-30T10:07:20Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20691,12 +20704,12 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101634.57,
+  "equity": 101613.23,
   "cash": 76024.61,
   "last_equity": 96661.4867029979,
-  "buying_power": 351572.64
+  "buying_power": 351543.52
  },
- "pending": 3,
+ "pending": 4,
  "positions": [
   {
    "symbol": "IRDM",
@@ -20727,10 +20740,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 252.0,
-   "market_value": 5103.973864,
-   "unrealized_pl": 20.253864,
-   "unrealized_plpc": 0.00398,
+   "current_price": 250.74,
+   "market_value": 5078.453995,
+   "unrealized_pl": -5.266005,
+   "unrealized_plpc": -0.00104,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -20739,10 +20752,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.13,
-   "market_value": 5131.888799,
-   "unrealized_pl": 28.938662,
-   "unrealized_plpc": 0.00567,
+   "current_price": 6.135,
+   "market_value": 5136.074679,
+   "unrealized_pl": 33.124542,
+   "unrealized_plpc": 0.00649,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
