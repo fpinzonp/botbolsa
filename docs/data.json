@@ -13947,20 +13947,13 @@
   {
    "t": "2026-12-30T21:52:23Z",
    "v": 101658.26
+  },
+  {
+   "t": "2026-12-30T22:07:41Z",
+   "v": 101706.31
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-29T20:01:20Z",
-   "news_id": 151936923,
-   "headline": "Johnson & Johnson Moves Forward with $5.5 Billion Talc Settlement",
-   "url": "https://www.marketscreener.com/news/j-j-moves-forward-with-5-5-billion-settlement-over-talc-lawsuits-ce7959d8dd8af423",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JNJ"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-29T20:01:13Z",
    "news_id": 151936922,
@@ -17339,6 +17332,17 @@
     "TSLA"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-30T22:01:35Z",
+   "news_id": 152360680,
+   "headline": "TD Cowen Maintains Hold Rating and Raises Price Target for Everest Group, Ltd.",
+   "url": "https://www.moomoo.com/hans/news/post/1008862663/td-cowen-maintains-everest-group-egus-with-hold-rating-raises",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EG"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18914,16 +18918,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-28T20:07:21Z",
-   "fetched": 8,
-   "news": 8,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 1506
-  },
   {
    "t": "2026-12-28T20:22:20Z",
    "fetched": 0,
@@ -20913,10 +20907,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-30T22:07:41Z",
+   "fetched": 2,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 807
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-30T21:52:23Z",
+ "updated_at": "2026-12-30T22:07:41Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20930,10 +20934,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101658.26,
+  "equity": 101706.31,
   "cash": 55668.99,
   "last_equity": 96661.4867029979,
-  "buying_power": 327103.32
+  "buying_power": 327225.97
  },
  "pending": 0,
  "positions": [
@@ -20942,10 +20946,10 @@
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1365.96,
-   "market_value": 5042.846577,
-   "unrealized_pl": -47.503422,
-   "unrealized_plpc": -0.00933,
+   "current_price": 1368.0,
+   "market_value": 5050.377842,
+   "unrealized_pl": -39.972157,
+   "unrealized_plpc": -0.00785,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -20978,10 +20982,10 @@
    "crypto": false,
    "qty": 159.372260488,
    "avg_entry_price": 31.94,
-   "current_price": 32.0499,
-   "market_value": 5107.865011,
-   "unrealized_pl": 17.515011,
-   "unrealized_plpc": 0.00344,
+   "current_price": 32.21,
+   "market_value": 5133.38051,
+   "unrealized_pl": 43.03051,
+   "unrealized_plpc": 0.00845,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21002,10 +21006,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 259.38,
-   "market_value": 5253.447385,
-   "unrealized_pl": 169.727385,
-   "unrealized_plpc": 0.03339,
+   "current_price": 259.57,
+   "market_value": 5257.295619,
+   "unrealized_pl": 173.575619,
+   "unrealized_plpc": 0.03414,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -21014,10 +21018,10 @@
    "crypto": false,
    "qty": 190.00933184,
    "avg_entry_price": 26.79,
-   "current_price": 26.5557,
-   "market_value": 5045.830814,
-   "unrealized_pl": -44.519186,
-   "unrealized_plpc": -0.00875,
+   "current_price": 26.5666,
+   "market_value": 5047.901915,
+   "unrealized_pl": -42.448085,
+   "unrealized_plpc": -0.00834,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21038,10 +21042,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.6254,
-   "market_value": 5183.887778,
-   "unrealized_pl": 80.558176,
-   "unrealized_plpc": 0.01579,
+   "current_price": 2.63,
+   "market_value": 5192.970541,
+   "unrealized_pl": 89.640939,
+   "unrealized_plpc": 0.01757,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   }
