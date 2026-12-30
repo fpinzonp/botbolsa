@@ -13803,64 +13803,13 @@
   {
    "t": "2026-12-30T12:52:25Z",
    "v": 101735.45
+  },
+  {
+   "t": "2026-12-30T13:07:25Z",
+   "v": 101724.35
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-29T12:31:56Z",
-   "news_id": 151734651,
-   "headline": "10x Genomics Insider Benjamin J. Hindson Sells Shares",
-   "url": "https://www.moomoo.com/news/post/1008728646/10x-genomics-insider-sold-shares-worth-365934-according-to-a",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TXG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T12:31:56Z",
-   "news_id": 151734650,
-   "headline": "RHONDOS Releases PowerConnect 9.3 for SAP Solutions with Enhanced Dynatrace Integration",
-   "url": "https://cioinfluence.com/machine-learning/rhondos-launches-powerconnect-9-3-for-sap-solutions-with-43-new-security-checks-and-deeper-s-4hana-observability/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T12:31:54Z",
-   "news_id": 151734648,
-   "headline": "Jefferies Financial Group Inc. Discloses Major Holding in BlackRock Smaller Companies Trust Plc",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70482993-blackrock-smaller-companies-trust-plc-holding-s-in-company-008.htm",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JEF"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T12:31:54Z",
-   "news_id": 151734647,
-   "headline": "Evercore ISI Projects 2027 Capital Expenditures for Top Tech Firms to Exceed $1.5 Trillion",
-   "url": "https://www.moomoo.com/hans/stock/SPCX-US/news",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EVR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T12:31:53Z",
-   "news_id": 151734646,
-   "headline": "Janus Living, Inc. Declares Dividend",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70480371-dividendenbekanntmachungen-29-12-2026-035.htm",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JAN"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-29T12:31:51Z",
    "news_id": 151734645,
@@ -17195,6 +17144,61 @@
     "PANW"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-30T13:02:35Z",
+   "news_id": 152140498,
+   "headline": "Schouw & Co. Concludes Share Buy-Back Programme",
+   "url": "https://www.manilatimes.net/2026/12/30/tmt-newswire/globenewswire/schouw-co-share-buy-back-programme-week-52-2026/2499051",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SCHO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T13:01:57Z",
+   "news_id": 152140289,
+   "headline": "Datadog Receives Analyst Coverage Updates from Mizuho and Morningstar",
+   "url": "https://www.moomoo.com/ja/news/post/1008851925/succeed-or-fail-by-ai-software-leader-datadog-up-43",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DDOG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T13:01:49Z",
+   "news_id": 152140284,
+   "headline": "Sumitomo Mitsui Banking Corporation to Acquire Controlling Stake in Yes Bank",
+   "url": "https://www.marketscreener.com/news/sumitomo-mitsui-to-take-control-of-india-s-yes-bank-ce7959d8de8df427",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SMFG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T13:01:25Z",
+   "news_id": 152140281,
+   "headline": "TC Energy Corporation Announces Ex-Dividend Date",
+   "url": "https://www.moomoo.com/hans/news/post/1008791372/tc-energy-corporation-to-go-ex-dividend-on-december-31st",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TRP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T13:01:19Z",
+   "news_id": 152140280,
+   "headline": "UBS Appointed as Primary Dealer for Greek Government Bonds for 2027",
+   "url": "https://www.euro2day.gr/news/market/article/2387010/oi-vasikoi-diapragmateytes-sthn-agora-omologon-gia.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UBS"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18730,16 +18734,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-28T11:07:21Z",
-   "fetched": 6,
-   "news": 1,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 795
-  },
   {
    "t": "2026-12-28T11:22:43Z",
    "fetched": 0,
@@ -20731,10 +20725,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-30T13:07:25Z",
+   "fetched": 24,
+   "news": 5,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 2,
+   "tokens": 1212
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-30T12:52:25Z",
+ "updated_at": "2026-12-30T13:07:25Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20748,10 +20752,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101735.45,
+  "equity": 101724.35,
   "cash": 76024.61,
   "last_equity": 96661.4867029979,
-  "buying_power": 351808.94
+  "buying_power": 351773.0
  },
  "pending": 4,
  "positions": [
@@ -20784,10 +20788,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 251.3,
-   "market_value": 5089.796159,
-   "unrealized_pl": 6.076159,
-   "unrealized_plpc": 0.0012,
+   "current_price": 251.5,
+   "market_value": 5093.846932,
+   "unrealized_pl": 10.126932,
+   "unrealized_plpc": 0.00199,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -20796,10 +20800,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.1731,
-   "market_value": 5167.971084,
-   "unrealized_pl": 65.020947,
-   "unrealized_plpc": 0.01274,
+   "current_price": 6.155,
+   "market_value": 5152.818199,
+   "unrealized_pl": 49.868062,
+   "unrealized_plpc": 0.00977,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
