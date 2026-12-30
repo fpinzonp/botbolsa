@@ -13731,31 +13731,13 @@
   {
    "t": "2026-12-30T08:22:18Z",
    "v": 101655.1
+  },
+  {
+   "t": "2026-12-30T08:37:22Z",
+   "v": 101649.01
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-29T03:01:56Z",
-   "news_id": 151684862,
-   "headline": "Nasdaq Halts Trading in Megan Holdings Limited",
-   "url": "https://www.nasdaq.com/press-release/nasdaq-halts-megan-holdings-limited-2026-12-29",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NDAQ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T03:01:44Z",
-   "news_id": 151684861,
-   "headline": "Phillips 66 Awarded Strategic Petroleum Reserve Oil Loan",
-   "url": "https://energynow.com/2026/04/us-loans-8-5-million-barrels-of-spr-oil-in-second-batch-since-iran-war/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PSX"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-29T03:01:43Z",
    "news_id": 151684860,
@@ -17114,6 +17096,28 @@
     "MSFT"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-30T08:32:02Z",
+   "news_id": 152104825,
+   "headline": "Stellantis to Sell 49% Stake in StarPlus Energy Joint Venture to Samsung SDI",
+   "url": "https://www.marketscreener.com/news/stellantis-to-sell-49-stake-in-battery-manufacturing-jv-to-samsung-sdi-ce7959d8df8cf72c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "STLA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T08:31:58Z",
+   "news_id": 152104732,
+   "headline": "Autoliv Retires Repurchased Shares, Decreases Number of Issued Shares",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261230hs27761/autoliv-retires-repurchased-shares-decreases-number-of-issued-shares",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ALV"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18649,16 +18653,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-28T06:37:21Z",
-   "fetched": 1,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-28T06:52:28Z",
    "fetched": 0,
@@ -20650,10 +20644,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-30T08:37:22Z",
+   "fetched": 6,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 899
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-30T08:22:18Z",
+ "updated_at": "2026-12-30T08:37:22Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20667,10 +20671,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101655.1,
+  "equity": 101649.01,
   "cash": 76024.61,
   "last_equity": 96661.4867029979,
-  "buying_power": 351615.53
+  "buying_power": 351605.8
  },
  "pending": 3,
  "positions": [
@@ -20703,10 +20707,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 252.6004,
-   "market_value": 5116.134285,
-   "unrealized_pl": 32.414285,
-   "unrealized_plpc": 0.00638,
+   "current_price": 252.3,
+   "market_value": 5110.050024,
+   "unrealized_pl": 26.330024,
+   "unrealized_plpc": 0.00518,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
