@@ -13831,6 +13831,10 @@
   {
    "t": "2026-12-30T14:37:25Z",
    "v": 101799.32
+  },
+  {
+   "t": "2026-12-30T14:52:23Z",
+   "v": 101936.61
   }
  ],
  "decisions": [
@@ -18780,16 +18784,6 @@
  ],
  "runs": [
   {
-   "t": "2026-12-28T12:52:21Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
-  {
    "t": "2026-12-28T13:07:24Z",
    "fetched": 31,
    "news": 8,
@@ -20780,10 +20774,20 @@
    "errors": [],
    "mismatched": 1,
    "tokens": 5035
+  },
+  {
+   "t": "2026-12-30T14:52:23Z",
+   "fetched": 0,
+   "news": 0,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 0
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-30T14:37:25Z",
+ "updated_at": "2026-12-30T14:52:23Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20797,10 +20801,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101799.32,
+  "equity": 101936.61,
   "cash": 60753.56,
   "last_equity": 96661.4867029979,
-  "buying_power": 333480.35
+  "buying_power": 333814.32
  },
  "pending": 0,
  "positions": [
@@ -20809,10 +20813,10 @@
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1377.9101,
-   "market_value": 5086.963916,
-   "unrealized_pl": -3.386083,
-   "unrealized_plpc": -0.00067,
+   "current_price": 1376.265,
+   "market_value": 5080.890541,
+   "unrealized_pl": -9.459458,
+   "unrealized_plpc": -0.00186,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -20833,10 +20837,10 @@
    "crypto": false,
    "qty": 159.372260488,
    "avg_entry_price": 31.94,
-   "current_price": 31.925,
-   "market_value": 5087.959416,
-   "unrealized_pl": -2.390584,
-   "unrealized_plpc": -0.00047,
+   "current_price": 32.27,
+   "market_value": 5142.942846,
+   "unrealized_pl": 52.592846,
+   "unrealized_plpc": 0.01033,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -20845,10 +20849,10 @@
    "crypto": false,
    "qty": 18.773535871,
    "avg_entry_price": 273.2,
-   "current_price": 274.59,
-   "market_value": 5155.025215,
-   "unrealized_pl": 26.095215,
-   "unrealized_plpc": 0.00509,
+   "current_price": 275.085,
+   "market_value": 5164.318115,
+   "unrealized_pl": 35.388115,
+   "unrealized_plpc": 0.0069,
    "opened_at": "2026-12-29T14:37:21Z",
    "note": null
   },
@@ -20857,10 +20861,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 260.095,
-   "market_value": 5267.928898,
-   "unrealized_pl": 184.208898,
-   "unrealized_plpc": 0.03624,
+   "current_price": 264.77,
+   "market_value": 5362.615715,
+   "unrealized_pl": 278.895715,
+   "unrealized_plpc": 0.05486,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -20869,10 +20873,10 @@
    "crypto": false,
    "qty": 190.00933184,
    "avg_entry_price": 26.79,
-   "current_price": 26.785,
-   "market_value": 5089.399953,
-   "unrealized_pl": -0.950047,
-   "unrealized_plpc": -0.00019,
+   "current_price": 26.7,
+   "market_value": 5073.24916,
+   "unrealized_pl": -17.10084,
+   "unrealized_plpc": -0.00336,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -20881,10 +20885,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.075,
-   "market_value": 5085.84412,
-   "unrealized_pl": -17.106017,
-   "unrealized_plpc": -0.00335,
+   "current_price": 6.175,
+   "market_value": 5169.561719,
+   "unrealized_pl": 66.611582,
+   "unrealized_plpc": 0.01305,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -20893,10 +20897,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.69,
-   "market_value": 5311.441351,
-   "unrealized_pl": 208.111749,
-   "unrealized_plpc": 0.04078,
+   "current_price": 2.65,
+   "market_value": 5232.460811,
+   "unrealized_pl": 129.131209,
+   "unrealized_plpc": 0.0253,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   }
@@ -21004,7 +21008,7 @@
    },
    {
     "t": "2026-12-30T05:00:00Z",
-    "c": 736.14
+    "c": 736.135
    }
   ]
  },
