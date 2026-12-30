@@ -13931,53 +13931,13 @@
   {
    "t": "2026-12-30T20:52:20Z",
    "v": 101813.91
+  },
+  {
+   "t": "2026-12-30T21:07:37Z",
+   "v": 101820.88
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-29T19:01:43Z",
-   "news_id": 151902166,
-   "headline": "Unilever PLC Announces Routine Directors' Dealings",
-   "url": "https://www.investegate.co.uk/announcement/rns/unilever--ulvr/director-pdmr-shareholding/9947210",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T19:01:42Z",
-   "news_id": 151902165,
-   "headline": "PepsiCo Foundation Reports 2026 Social Impact Metrics",
-   "url": "https://www.accessnewswire.com/newsroom/en/food-and-beverage-products/meet-the-pepsico-associates-powering-social-impact-in-2026-1566164",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PEP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T19:01:42Z",
-   "news_id": 151902164,
-   "headline": "Marriott International Names Hotel Thaynes Opening Hotel of the Year",
-   "url": "https://www.einpresswire.com/article/965345548/hotel-thaynes-park-city-a-tribute-portfolio-hotel-named-marriott-s-opening-hotel-of-the-year",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MAR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T19:01:41Z",
-   "news_id": 151902163,
-   "headline": "Zoom Names Carahsoft 2026 Distributor Partner of the Year",
-   "url": "https://www.globenewswire.com/news-release/2026/12/29/3428152/0/en/zoom-names-carahsoft-2026-distributor-partner-of-the-year.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ZM"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-29T19:01:40Z",
    "news_id": 151902162,
@@ -17323,6 +17283,50 @@
     "NEXA"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-30T21:02:08Z",
+   "news_id": 152331285,
+   "headline": "Eni and Seri Industrial JV Secures €385 Million in Incentives for Italian Gigafactory",
+   "url": "https://www.marketscreener.com/news/eni-seri-industrial-jv-secures-eur385-million-in-incentives-for-italian-gigafactory-ce7959d8d08bf324",
+   "source": "fiscal.ai",
+   "symbols": [
+    "E"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T21:01:54Z",
+   "news_id": 152330792,
+   "headline": "Court Orders Sabesp to Normalize Water Supply in Taubaté",
+   "url": "https://www.nitronewsbrasil.com.br/meio-ambiente/2026/12/justica-determina-que-sabesp-normalize-fornecimento-de-agua-em-taubate/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SBS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T21:01:46Z",
+   "news_id": 152330791,
+   "headline": "AM Best Places Credit Ratings of ASSA Compañía de Seguros S.A. Under Review Following Chubb Acquisition Announcement",
+   "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612301337BIZWIRE_USPR_____20261230_BW565975",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T21:01:44Z",
+   "news_id": 152330789,
+   "headline": "Spotify Expands Two-Factor Authentication Features",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/spotify-technology-sa.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SPOT"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18898,16 +18902,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-28T19:07:21Z",
-   "fetched": 46,
-   "news": 40,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 1,
-   "tokens": 4913
-  },
   {
    "t": "2026-12-28T19:22:18Z",
    "fetched": 0,
@@ -20897,11 +20891,21 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-30T21:07:37Z",
+   "fetched": 6,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 1107
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-30T20:52:20Z",
- "market_open": true,
+ "updated_at": "2026-12-30T21:07:37Z",
+ "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
  "rules": {
@@ -20914,10 +20918,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101813.91,
+  "equity": 101820.88,
   "cash": 55668.99,
   "last_equity": 96661.4867029979,
-  "buying_power": 327440.97
+  "buying_power": 327434.0
  },
  "pending": 0,
  "positions": [
@@ -20926,10 +20930,10 @@
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1371.235,
-   "market_value": 5062.320804,
-   "unrealized_pl": -28.029195,
-   "unrealized_plpc": -0.00551,
+   "current_price": 1370.3162,
+   "market_value": 5058.928781,
+   "unrealized_pl": -31.421218,
+   "unrealized_plpc": -0.00617,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -20938,10 +20942,10 @@
    "crypto": false,
    "qty": 95.449033226,
    "avg_entry_price": 53.27,
-   "current_price": 53.215,
-   "market_value": 5079.320303,
-   "unrealized_pl": -5.249697,
-   "unrealized_plpc": -0.00103,
+   "current_price": 53.35,
+   "market_value": 5092.205923,
+   "unrealized_pl": 7.635923,
+   "unrealized_plpc": 0.0015,
    "opened_at": "2026-12-30T19:07:18Z",
    "note": null
   },
@@ -20962,10 +20966,10 @@
    "crypto": false,
    "qty": 159.372260488,
    "avg_entry_price": 31.94,
-   "current_price": 32.265,
-   "market_value": 5142.145985,
-   "unrealized_pl": 51.795985,
-   "unrealized_plpc": 0.01018,
+   "current_price": 32.31,
+   "market_value": 5149.317736,
+   "unrealized_pl": 58.967736,
+   "unrealized_plpc": 0.01158,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -20974,10 +20978,10 @@
    "crypto": false,
    "qty": 18.773535871,
    "avg_entry_price": 273.2,
-   "current_price": 275.69,
-   "market_value": 5175.676104,
-   "unrealized_pl": 46.746104,
-   "unrealized_plpc": 0.00911,
+   "current_price": 275.91,
+   "market_value": 5179.806282,
+   "unrealized_pl": 50.876282,
+   "unrealized_plpc": 0.00992,
    "opened_at": "2026-12-29T14:37:21Z",
    "note": null
   },
@@ -20986,10 +20990,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 258.245,
-   "market_value": 5230.459248,
-   "unrealized_pl": 146.739248,
-   "unrealized_plpc": 0.02886,
+   "current_price": 259.01,
+   "market_value": 5245.953455,
+   "unrealized_pl": 162.233455,
+   "unrealized_plpc": 0.03191,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -20998,10 +21002,10 @@
    "crypto": false,
    "qty": 190.00933184,
    "avg_entry_price": 26.79,
-   "current_price": 26.615,
-   "market_value": 5057.098367,
-   "unrealized_pl": -33.251633,
-   "unrealized_plpc": -0.00653,
+   "current_price": 26.57,
+   "market_value": 5048.547947,
+   "unrealized_pl": -41.802053,
+   "unrealized_plpc": -0.00821,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21010,10 +21014,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.0867,
-   "market_value": 5095.639079,
-   "unrealized_pl": -7.311058,
-   "unrealized_plpc": -0.00143,
+   "current_price": 6.0501,
+   "market_value": 5064.998438,
+   "unrealized_pl": -37.951699,
+   "unrealized_plpc": -0.00744,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -21022,10 +21026,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.705,
-   "market_value": 5341.059054,
-   "unrealized_pl": 237.729452,
-   "unrealized_plpc": 0.04658,
+   "current_price": 2.71,
+   "market_value": 5350.931622,
+   "unrealized_pl": 247.60202,
+   "unrealized_plpc": 0.04852,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   }
@@ -21133,7 +21137,7 @@
    },
    {
     "t": "2026-12-30T05:00:00Z",
-    "c": 730.3
+    "c": 729.58
    }
   ]
  },
