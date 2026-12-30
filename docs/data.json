@@ -13787,31 +13787,13 @@
   {
    "t": "2026-12-30T11:52:21Z",
    "v": 101652.22
+  },
+  {
+   "t": "2026-12-30T12:07:22Z",
+   "v": 101651.99
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-29T11:32:09Z",
-   "news_id": 151724595,
-   "headline": "Kingdom Holding Company Divests Stake in Uber Technologies, Inc.",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/kingdom-holding-verkauft-beteiligungen-an-citigroup-meta-und-weiteren-unternehmen-fuer-2-07-mrd-usd-ce7959d8d88ef525",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UBER"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T11:31:58Z",
-   "news_id": 151724433,
-   "headline": "NRC Accepts Xcel Energy's Prairie Island License Renewal Application",
-   "url": "https://mlq.ai/news/nrc-dockets-xcels-bid-to-run-prairie-island-reactors-into-the-2050s/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "XEL"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-29T11:31:53Z",
    "news_id": 151724432,
@@ -17179,6 +17161,28 @@
     "AMZN"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-30T12:01:31Z",
+   "news_id": 152130263,
+   "headline": "CSN Receives Payment for Cimentos Transaction and Faces Rating Downgrade",
+   "url": "https://www.marketscreener.com/news/csn-will-receive-5-53-billion-reais-from-the-csn-cimentos-transaction-with-merry-fip-with-a-possibl-ce7959d8de8cf126",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SID"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T12:01:27Z",
+   "news_id": 152130261,
+   "headline": "ICICI Bank to Discontinue SMS Alerts for Low-Value Transactions",
+   "url": "https://www.varindia.com/news/rbi-changes-sms-alert-rules-for-upi-transactions-up-to-rs-500",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IBN"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18714,16 +18718,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-28T10:07:18Z",
-   "fetched": 6,
-   "news": 4,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 1120
-  },
   {
    "t": "2026-12-28T10:22:20Z",
    "fetched": 0,
@@ -20715,10 +20709,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-30T12:07:22Z",
+   "fetched": 4,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 915
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-30T11:52:21Z",
+ "updated_at": "2026-12-30T12:07:22Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20732,10 +20736,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101652.22,
+  "equity": 101651.99,
   "cash": 76024.61,
   "last_equity": 96661.4867029979,
-  "buying_power": 351630.5
+  "buying_power": 351630.64
  },
  "pending": 4,
  "positions": [
@@ -20768,10 +20772,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 252.53,
-   "market_value": 5114.708413,
-   "unrealized_pl": 30.988413,
-   "unrealized_plpc": 0.0061,
+   "current_price": 251.62,
+   "market_value": 5096.277396,
+   "unrealized_pl": 12.557396,
+   "unrealized_plpc": 0.00247,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -20780,10 +20784,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.1701,
-   "market_value": 5165.459556,
-   "unrealized_pl": 62.509419,
-   "unrealized_plpc": 0.01225,
+   "current_price": 6.16,
+   "market_value": 5157.004079,
+   "unrealized_pl": 54.053942,
+   "unrealized_plpc": 0.01059,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -20792,10 +20796,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.6565,
-   "market_value": 5245.295149,
-   "unrealized_pl": 141.965547,
-   "unrealized_plpc": 0.02782,
+   "current_price": 2.67,
+   "market_value": 5271.951081,
+   "unrealized_pl": 168.621479,
+   "unrealized_plpc": 0.03304,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   }
