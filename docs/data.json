@@ -13843,20 +13843,13 @@
   {
    "t": "2026-12-30T15:22:25Z",
    "v": 102000.24
+  },
+  {
+   "t": "2026-12-30T15:37:35Z",
+   "v": 101723.16
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-29T14:31:51Z",
-   "news_id": 151768196,
-   "headline": "Digi Power X Secures $21.4 Million Customer Deposit for NVIDIA GPU Deployment",
-   "url": "https://www.marketscreener.com/news/digi-power-x-secures-21-4-million-customer-deposit-for-nvidia-gpu-deployment-ce7959d8da89f222",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NVDA"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-29T14:31:51Z",
    "news_id": 151767759,
@@ -17226,6 +17219,17 @@
     "MSFT"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-30T15:31:58Z",
+   "news_id": 152185444,
+   "headline": "Deutsche Bank Appointed as Primary Dealer for Greek Government Bonds in 2027",
+   "url": "https://www.euro2day.gr/news/market/article/2387010/oi-vasikoi-diapragmateytes-sthn-agora-omologon-gia.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DB"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18791,16 +18795,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-28T13:37:18Z",
-   "fetched": 2,
-   "news": 1,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 797
-  },
   {
    "t": "2026-12-28T13:52:17Z",
    "fetched": 0,
@@ -20792,10 +20786,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-30T15:37:35Z",
+   "fetched": 5,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 802
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-30T15:22:25Z",
+ "updated_at": "2026-12-30T15:37:35Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20809,10 +20813,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 102000.24,
+  "equity": 101723.16,
   "cash": 60753.56,
   "last_equity": 96661.4867029979,
-  "buying_power": 334033.55
+  "buying_power": 333352.64
  },
  "pending": 0,
  "positions": [
@@ -20821,10 +20825,10 @@
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1375.965,
-   "market_value": 5079.783002,
-   "unrealized_pl": -10.566997,
-   "unrealized_plpc": -0.00208,
+   "current_price": 1369.34,
+   "market_value": 5055.324849,
+   "unrealized_pl": -35.02515,
+   "unrealized_plpc": -0.00688,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -20845,10 +20849,10 @@
    "crypto": false,
    "qty": 159.372260488,
    "avg_entry_price": 31.94,
-   "current_price": 32.5794,
-   "market_value": 5192.252623,
-   "unrealized_pl": 101.902623,
-   "unrealized_plpc": 0.02002,
+   "current_price": 32.3027,
+   "market_value": 5148.154319,
+   "unrealized_pl": 57.804319,
+   "unrealized_plpc": 0.01136,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -20857,10 +20861,10 @@
    "crypto": false,
    "qty": 18.773535871,
    "avg_entry_price": 273.2,
-   "current_price": 275.66,
-   "market_value": 5175.112898,
-   "unrealized_pl": 46.182898,
-   "unrealized_plpc": 0.009,
+   "current_price": 274.645,
+   "market_value": 5156.057759,
+   "unrealized_pl": 27.127759,
+   "unrealized_plpc": 0.00529,
    "opened_at": "2026-12-29T14:37:21Z",
    "note": null
   },
@@ -20869,10 +20873,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 259.675,
-   "market_value": 5259.422275,
-   "unrealized_pl": 175.702275,
-   "unrealized_plpc": 0.03456,
+   "current_price": 258.2,
+   "market_value": 5229.547824,
+   "unrealized_pl": 145.827824,
+   "unrealized_plpc": 0.02869,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -20881,10 +20885,10 @@
    "crypto": false,
    "qty": 190.00933184,
    "avg_entry_price": 26.79,
-   "current_price": 26.745,
-   "market_value": 5081.79958,
-   "unrealized_pl": -8.55042,
-   "unrealized_plpc": -0.00168,
+   "current_price": 26.755,
+   "market_value": 5083.699673,
+   "unrealized_pl": -6.650327,
+   "unrealized_plpc": -0.00131,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -20893,10 +20897,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.165,
-   "market_value": 5161.189959,
-   "unrealized_pl": 58.239822,
-   "unrealized_plpc": 0.01141,
+   "current_price": 6.0603,
+   "market_value": 5073.537633,
+   "unrealized_pl": -29.412504,
+   "unrealized_plpc": -0.00576,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -20905,10 +20909,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.7024,
-   "market_value": 5335.925319,
-   "unrealized_pl": 232.595717,
-   "unrealized_plpc": 0.04558,
+   "current_price": 2.665,
+   "market_value": 5262.078514,
+   "unrealized_pl": 158.748912,
+   "unrealized_plpc": 0.03111,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   }
@@ -21016,7 +21020,7 @@
    },
    {
     "t": "2026-12-30T05:00:00Z",
-    "c": 736.55
+    "c": 733.28
    }
   ]
  },
