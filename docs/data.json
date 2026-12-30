@@ -13851,75 +13851,13 @@
   {
    "t": "2026-12-30T15:52:19Z",
    "v": 101836.16
+  },
+  {
+   "t": "2026-12-30T16:07:24Z",
+   "v": 101667.63
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-29T14:31:51Z",
-   "news_id": 151767759,
-   "headline": "Andrew Pickett Law Launches Safe Ride Home Campaign Featuring Lyft",
-   "url": "https://www.einpresswire.com/article/965335628/andrew-pickett-law-launches-second-annual-safe-ride-home-campaign-sponsoring-10-000-in-lyft-rides-this-new-year-s-eve",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LYFT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T14:31:50Z",
-   "news_id": 151768194,
-   "headline": "Hancock Whitney Corporation to Announce Fourth Quarter 2026 Financial Results and Host Conference Call January 19",
-   "url": "https://www.businesswire.com/newsroom/industry/professional-services/banking",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HWC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T14:31:50Z",
-   "news_id": 151767758,
-   "headline": "Atlantic Union Bankshares Corporation Announces Fourth Quarter and Full Year 2026 Earnings Webcast",
-   "url": "https://www.businesswire.com/newsroom/industry/professional-services/banking",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AUB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T14:31:49Z",
-   "news_id": 151767757,
-   "headline": "SoFi Securities LLC Announces Monthly Distributions for SoFi Social 50 Income ETF (SFYI)",
-   "url": "https://www.globenewswire.com/news-release/2026/12/29/3428005/0/en/sofi-announces-monthly-distributions-on-sfyi-2-00.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SOFI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T14:31:48Z",
-   "news_id": 151767756,
-   "headline": "Davis Air Conditioning and Heating Adopts ServiceTitan Max Package",
-   "url": "https://www.globenewswire.com/news-release/2026/12/29/3428036/0/en/davis-air-conditioning-and-heating-coaches-technicians-in-real-time-and-scores-every-sales-call-with-servicetitan-max-package.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TTAN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T14:31:47Z",
-   "news_id": 151767755,
-   "headline": "Expanded Class Action Lawsuit Filed Against lululemon athletica inc.",
-   "url": "https://www.prnewswire.com/news-releases/lulu-stock-news-bfa-law-files-expanded-securities-fraud-class-action-against-lululemon-extending-class-period-back-to-december-6-2024-302975484.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LULU"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-29T14:31:46Z",
    "news_id": 151767754,
@@ -17234,6 +17172,72 @@
     "DB"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-30T16:03:58Z",
+   "news_id": 152197663,
+   "headline": "Intel CEO Hints at Potential Acquisition of Startup Chip Firm",
+   "url": "https://www.marketscreener.com/news/intel-ceo-hints-at-acquisition-of-startup-chip-firm-the-information-reports-ce7959d8d18ff520",
+   "source": "fiscal.ai",
+   "symbols": [
+    "INTC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T16:02:26Z",
+   "news_id": 152197269,
+   "headline": "Procter & Gamble Acquires Skincare Brand Drmtlgy",
+   "url": "https://www.milanofinanza.it/fashion/procter-gamble-rileva-la-label-di-skincare-drmtlgy-202612301137257872",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T16:02:02Z",
+   "news_id": 152197266,
+   "headline": "Manulife Investments Announces 2026 Annual Reinvested Distributions for ETFs and Mutual Funds",
+   "url": "https://www.newswire.ca/news-releases/manulife-investments-announces-final-reinvested-capital-gains-distributions-for-manulife-exchange-traded-funds-and-etf-series-of-manulife-funds-891374378.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MFC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T16:02:01Z",
+   "news_id": 152197265,
+   "headline": "Meta Chief AI Officer Apologizes for Remarks at Private Event",
+   "url": "https://www.barchart.com/story/news/9480319/meta-ai-chief-apologizes-for-using-a-slur-at-a-private-event",
+   "source": "fiscal.ai",
+   "symbols": [
+    "META"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T16:01:52Z",
+   "news_id": 152196877,
+   "headline": "Humana Faces Ongoing Class Action Litigation Over Website Tracking Practices",
+   "url": "https://insurancenewsnet.com/oarticle/suits-showing-health-insurance-portal-may-not-be-so-private",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HUM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T16:01:49Z",
+   "news_id": 152196876,
+   "headline": "Cigna Faces Ongoing Class Action Lawsuit Over Data Privacy Allegations",
+   "url": "https://insurancenewsnet.com/oarticle/suits-showing-health-insurance-portal-may-not-be-so-private",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CI"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18799,16 +18803,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-28T14:07:25Z",
-   "fetched": 48,
-   "news": 22,
-   "signals": 2,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 1,
-   "tokens": 3165
-  },
   {
    "t": "2026-12-28T14:22:27Z",
    "fetched": 0,
@@ -20800,10 +20794,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-30T16:07:24Z",
+   "fetched": 12,
+   "news": 6,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 2,
+   "tokens": 1251
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-30T15:52:19Z",
+ "updated_at": "2026-12-30T16:07:24Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20817,10 +20821,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101836.16,
+  "equity": 101667.63,
   "cash": 60753.56,
   "last_equity": 96661.4867029979,
-  "buying_power": 333619.56
+  "buying_power": 333207.98
  },
  "pending": 0,
  "positions": [
@@ -20829,10 +20833,10 @@
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1373.59,
-   "market_value": 5071.014985,
-   "unrealized_pl": -19.335014,
-   "unrealized_plpc": -0.0038,
+   "current_price": 1371.26,
+   "market_value": 5062.413099,
+   "unrealized_pl": -27.9369,
+   "unrealized_plpc": -0.00549,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -20853,10 +20857,10 @@
    "crypto": false,
    "qty": 159.372260488,
    "avg_entry_price": 31.94,
-   "current_price": 32.33,
-   "market_value": 5152.505182,
-   "unrealized_pl": 62.155182,
-   "unrealized_plpc": 0.01221,
+   "current_price": 32.01,
+   "market_value": 5101.506058,
+   "unrealized_pl": 11.156058,
+   "unrealized_plpc": 0.00219,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -20865,10 +20869,10 @@
    "crypto": false,
    "qty": 18.773535871,
    "avg_entry_price": 273.2,
-   "current_price": 274.92,
-   "market_value": 5161.220482,
-   "unrealized_pl": 32.290482,
-   "unrealized_plpc": 0.0063,
+   "current_price": 274.965,
+   "market_value": 5162.065291,
+   "unrealized_pl": 33.135291,
+   "unrealized_plpc": 0.00646,
    "opened_at": "2026-12-29T14:37:21Z",
    "note": null
   },
@@ -20877,10 +20881,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 258.9363,
-   "market_value": 5244.460745,
-   "unrealized_pl": 160.740745,
-   "unrealized_plpc": 0.03162,
+   "current_price": 255.6759,
+   "market_value": 5178.425045,
+   "unrealized_pl": 94.705045,
+   "unrealized_plpc": 0.01863,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -20889,10 +20893,10 @@
    "crypto": false,
    "qty": 190.00933184,
    "avg_entry_price": 26.79,
-   "current_price": 26.725,
-   "market_value": 5077.999393,
-   "unrealized_pl": -12.350607,
-   "unrealized_plpc": -0.00243,
+   "current_price": 26.655,
+   "market_value": 5064.69874,
+   "unrealized_pl": -25.65126,
+   "unrealized_plpc": -0.00504,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -20901,10 +20905,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.107,
-   "market_value": 5112.633752,
-   "unrealized_pl": 9.683615,
-   "unrealized_plpc": 0.0019,
+   "current_price": 6.04,
+   "market_value": 5056.542961,
+   "unrealized_pl": -46.407176,
+   "unrealized_plpc": -0.00909,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -20913,10 +20917,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.685,
-   "market_value": 5301.568784,
-   "unrealized_pl": 198.239182,
-   "unrealized_plpc": 0.03885,
+   "current_price": 2.7,
+   "market_value": 5331.186486,
+   "unrealized_pl": 227.856884,
+   "unrealized_plpc": 0.04465,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   }
@@ -21024,7 +21028,7 @@
    },
    {
     "t": "2026-12-30T05:00:00Z",
-    "c": 733.91
+    "c": 733.17
    }
   ]
  },
