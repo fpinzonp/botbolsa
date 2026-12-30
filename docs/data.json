@@ -13739,20 +13739,13 @@
   {
    "t": "2026-12-30T08:52:24Z",
    "v": 101635.44
+  },
+  {
+   "t": "2026-12-30T09:07:28Z",
+   "v": 101668.93
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-29T03:01:43Z",
-   "news_id": 151684860,
-   "headline": "Morgan Stanley Deploys AI Agent for Financial Reconciliation",
-   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/morgan-stanley-puts-ai-work-when-numbers-do-not-add-up/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-29T03:01:39Z",
    "news_id": 151684859,
@@ -17122,6 +17115,17 @@
     "ALV"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-30T09:02:10Z",
+   "news_id": 152107671,
+   "headline": "KNOT Offshore Partners LP Announces Results of 2026 Annual Meeting",
+   "url": "https://ayondo.com/en/market-news/newswire?isin=IE00BDFC6Q91",
+   "source": "fiscal.ai",
+   "symbols": [
+    "KNOP"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18657,16 +18661,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-28T07:07:23Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-28T07:22:22Z",
    "fetched": 0,
@@ -20658,10 +20652,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-30T09:07:28Z",
+   "fetched": 18,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 2,
+   "tokens": 811
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-30T08:52:24Z",
+ "updated_at": "2026-12-30T09:07:28Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20675,10 +20679,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101635.44,
+  "equity": 101668.93,
   "cash": 76024.61,
   "last_equity": 96661.4867029979,
-  "buying_power": 351584.09
+  "buying_power": 351677.85
  },
  "pending": 3,
  "positions": [
@@ -20723,10 +20727,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.14,
-   "market_value": 5140.260559,
-   "unrealized_pl": 37.310422,
-   "unrealized_plpc": 0.00731,
+   "current_price": 6.18,
+   "market_value": 5173.747599,
+   "unrealized_pl": 70.797462,
+   "unrealized_plpc": 0.01387,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
