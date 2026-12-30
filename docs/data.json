@@ -13595,42 +13595,13 @@
   {
    "t": "2026-12-29T23:52:22Z",
    "v": 101676.21
+  },
+  {
+   "t": "2026-12-30T00:07:22Z",
+   "v": 101670.92
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-28T23:01:44Z",
-   "news_id": 151656023,
-   "headline": "Goldman Sachs Maintains Buy Rating and Raises Price Target for Hyatt Hotels Corporation",
-   "url": "https://www.moomoo.com/news/post/1008661207/despite-underperforming-hilton-and-marriott-hyatt-has-become-the-top",
-   "source": "fiscal.ai",
-   "symbols": [
-    "H"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T23:01:44Z",
-   "news_id": 151656022,
-   "headline": "UDR, Inc. Agrees to $50 Million Settlement in RealPage Antitrust Litigation",
-   "url": "https://nspirewire.com/article/realpage-rent-pricing-settlements-top-460-million-as-four-more-landlords-agree-to-100-6-million-in-deals",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UDR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-28T23:01:40Z",
-   "news_id": 151656021,
-   "headline": "Dominion, Appalachian Power and FirstEnergy Report Significant Outages",
-   "url": "https://www.moomoo.com/news/post/1008677777/dominion-appalachian-power-and-firstenergy-report-significant-outages",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FE"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-28T23:01:40Z",
    "news_id": 151656020,
@@ -16942,6 +16913,57 @@
     "VTRS"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-30T00:02:10Z",
+   "news_id": 152085836,
+   "headline": "IBM to Collaborate with State of California on Quantum Innovation",
+   "url": "https://www.newswire.ca/news-releases/ibm-to-collaborate-with-state-of-california-to-advance-its-quantum-ecosystem-800038900.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IBM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T00:02:09Z",
+   "news_id": 152085835,
+   "headline": "RTX's Raytheon Awarded Contract Worth Up to $137.4 Million",
+   "url": "https://www.marketscreener.com/news/rtx-s-raytheon-awarded-up-to-137-4-million-contract-ce7959d8dd80f320",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RTX"
+   ],
+   "signals": [
+    {
+     "symbol": "RTX",
+     "action": "buy",
+     "confidence": 0.65,
+     "impact": "medium",
+     "rationale": "La adjudicación de un contrato de defensa de $137.4 M muestra demanda sostenida y puede impulsar el precio de RTX en el corto plazo.",
+     "outcome": "Ignorada: confianza 65% < 75%"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-30T00:01:25Z",
+   "news_id": 152085825,
+   "headline": "Lockheed Martin Awarded $69.8 Million US Army Contract for AH-64 Apache Support",
+   "url": "https://www.moomoo.com/hans/news/post/1008783111/lockheed-martin-awarded-69-8-million-us-army-contract-for",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LMT"
+   ],
+   "signals": [
+    {
+     "symbol": "LMT",
+     "action": "buy",
+     "confidence": 0.6,
+     "impact": "medium",
+     "rationale": "El nuevo contrato de $69.8 M para soporte del helicóptero Apache refuerza los ingresos de defensa de Lockheed y puede generar un movimiento positivo.",
+     "outcome": "Ignorada: confianza 60% < 75%"
+    }
+   ]
   }
  ],
  "trades": [
@@ -18477,16 +18499,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-27T22:07:21Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-27T22:22:22Z",
    "fetched": 0,
@@ -20478,10 +20490,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-30T00:07:22Z",
+   "fetched": 7,
+   "news": 3,
+   "signals": 2,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 3,
+   "tokens": 1180
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-29T23:52:22Z",
+ "updated_at": "2026-12-30T00:07:22Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20495,10 +20517,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101676.21,
+  "equity": 101670.92,
   "cash": 76024.95,
   "last_equity": 97235.29213196506,
-  "buying_power": 351683.87
+  "buying_power": 351665.35
  },
  "pending": 1,
  "positions": [
@@ -20531,10 +20553,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 250.2879,
-   "market_value": 5069.297223,
-   "unrealized_pl": -14.422777,
-   "unrealized_plpc": -0.00284,
+   "current_price": 250.44,
+   "market_value": 5072.377836,
+   "unrealized_pl": -11.342164,
+   "unrealized_plpc": -0.00223,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -20543,10 +20565,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.15,
-   "market_value": 5148.632319,
-   "unrealized_pl": 45.682182,
-   "unrealized_plpc": 0.00895,
+   "current_price": 6.14,
+   "market_value": 5140.260559,
+   "unrealized_pl": 37.310422,
+   "unrealized_plpc": 0.00731,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
