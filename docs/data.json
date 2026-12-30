@@ -13867,75 +13867,13 @@
   {
    "t": "2026-12-30T16:52:22Z",
    "v": 101555.96
+  },
+  {
+   "t": "2026-12-30T17:07:32Z",
+   "v": 101529.77
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-29T14:31:38Z",
-   "news_id": 151767750,
-   "headline": "Interactive Brokers Group to Host Fourth Quarter Earnings Conference Call",
-   "url": "https://www.businesswire.com/newsroom/industry/professional-services/banking",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IBKR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T14:31:35Z",
-   "news_id": 151767749,
-   "headline": "SS&C ALPS Funds Announces Strategy and Index Changes for DTEC ETF",
-   "url": "https://businessnewsthisweek.com/business/dtec-etf-adopts-new-bloomberg-index/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SSNC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T14:31:32Z",
-   "news_id": 151767748,
-   "headline": "Google Labs Develops \"CC\" AI Project",
-   "url": "https://www.moomoo.com/hans/news/post/1008751349/get-the-elephant-moving-google-googlus-leverages-small-teams-for",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GOOG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T15:31:45Z",
-   "news_id": 151795244,
-   "headline": "Lesaka Technologies, Inc. Commences Share Repurchase Program",
-   "url": "https://www.globenewswire.com/news-release/2026/12/29/3427975/0/en/lesaka-commences-share-repurchase-program.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LSAK"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T15:31:39Z",
-   "news_id": 151795243,
-   "headline": "BrainsWay Announces Strategic Collaboration and Multisystem Orders with Anchor Minds Health Solutions and Freedom Behavioral Health Solutions",
-   "url": "https://www.globenewswire.com/news-release/2026/12/29/3428008/17676/en/brainsway-announces-strategic-collaboration-and-multisystem-orders-with-anchor-minds-health-solutions-and-freedom-behavioral-health-solutions.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BWAY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-29T16:02:14Z",
-   "news_id": 151809591,
-   "headline": "Starbucks Developing New Food Options to Attract More Customers",
-   "url": "https://www.marketscreener.com/news/starbucks-developing-new-food-options-to-attract-more-customers-ce7959d8da8ff520",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SBUX"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-29T16:01:53Z",
    "news_id": 151809588,
@@ -17250,6 +17188,72 @@
     "CCEP"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-30T17:02:32Z",
+   "news_id": 152221337,
+   "headline": "Stellantis to Sell 49% Stake in Battery Manufacturing JV to Samsung SDI",
+   "url": "https://www.marketscreener.com/news/stellantis-to-sell-49-stake-in-battery-manufacturing-jv-to-samsung-sdi-ce7959d8df8cf72c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "STLA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T17:01:48Z",
+   "news_id": 152220917,
+   "headline": "Sabesp Addresses Pipeline Leak Affecting Water Supply in São Paulo Metropolitan Region",
+   "url": "https://jornaldebarueri.com.br/cotidiano/vazamento-adutora-sabesp-barueri-regiao",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SBS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T17:01:48Z",
+   "news_id": 152220916,
+   "headline": "São Paulo Government Establishes Task Force to Monitor Water Supply During New Year's Eve",
+   "url": "https://noticiasdaspraias.com/2026/12/30/sabesp-realiza-forca-tarefa-24-horas-por-dia-para-evitar-falta-de-agua-no-litoral-norte/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SBS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T17:01:44Z",
+   "news_id": 152220914,
+   "headline": "TGS Secures Ocean Bottom Node (OBN) Contract in Latin America",
+   "url": "https://www.marinetechnologynews.com/news/lines-seismic-campaign-latin-668468",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TGS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T17:01:42Z",
+   "news_id": 152220913,
+   "headline": "Petrobras Updates Diversity Targets for Leadership Roles",
+   "url": "https://esgnews.com/petrobras-strengthens-dei-commitment/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PBR.A"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-30T17:01:42Z",
+   "news_id": 152220912,
+   "headline": "Petrobras-led Mero Oil Field Reaches 800,000 Barrels Per Day Production",
+   "url": "https://www.bnamericas.com/en/news/output-at-brazils-mero-oil-field-tops-800000bd",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PBR.A"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18815,16 +18819,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-28T15:07:24Z",
-   "fetched": 1,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-28T15:22:20Z",
    "fetched": 0,
@@ -20814,10 +20808,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-30T17:07:32Z",
+   "fetched": 12,
+   "news": 6,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 1388
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-30T16:52:22Z",
+ "updated_at": "2026-12-30T17:07:32Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20831,10 +20835,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101555.96,
+  "equity": 101529.77,
   "cash": 60753.56,
   "last_equity": 96661.4867029979,
-  "buying_power": 332952.79
+  "buying_power": 332871.54
  },
  "pending": 0,
  "positions": [
@@ -20843,10 +20847,10 @@
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1373.07,
-   "market_value": 5069.095251,
-   "unrealized_pl": -21.254748,
-   "unrealized_plpc": -0.00418,
+   "current_price": 1371.16,
+   "market_value": 5062.043919,
+   "unrealized_pl": -28.30608,
+   "unrealized_plpc": -0.00556,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -20867,10 +20871,10 @@
    "crypto": false,
    "qty": 159.372260488,
    "avg_entry_price": 31.94,
-   "current_price": 31.81,
-   "market_value": 5069.631606,
-   "unrealized_pl": -20.718394,
-   "unrealized_plpc": -0.00407,
+   "current_price": 31.93,
+   "market_value": 5088.756277,
+   "unrealized_pl": -1.593723,
+   "unrealized_plpc": -0.00031,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -20879,10 +20883,10 @@
    "crypto": false,
    "qty": 18.773535871,
    "avg_entry_price": 273.2,
-   "current_price": 274.25,
-   "market_value": 5148.642213,
-   "unrealized_pl": 19.712213,
-   "unrealized_plpc": 0.00384,
+   "current_price": 274.59,
+   "market_value": 5155.025215,
+   "unrealized_pl": 26.095215,
+   "unrealized_plpc": 0.00509,
    "opened_at": "2026-12-29T14:37:21Z",
    "note": null
   },
@@ -20891,10 +20895,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 256.69,
-   "market_value": 5198.964489,
-   "unrealized_pl": 115.244489,
-   "unrealized_plpc": 0.02267,
+   "current_price": 257.34,
+   "market_value": 5212.129501,
+   "unrealized_pl": 128.409501,
+   "unrealized_plpc": 0.02526,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -20903,10 +20907,10 @@
    "crypto": false,
    "qty": 190.00933184,
    "avg_entry_price": 26.79,
-   "current_price": 26.625,
-   "market_value": 5058.99846,
-   "unrealized_pl": -31.35154,
-   "unrealized_plpc": -0.00616,
+   "current_price": 26.615,
+   "market_value": 5057.098367,
+   "unrealized_pl": -33.251633,
+   "unrealized_plpc": -0.00653,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -20915,10 +20919,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.06,
-   "market_value": 5073.28648,
-   "unrealized_pl": -29.663657,
-   "unrealized_plpc": -0.00581,
+   "current_price": 6.005,
+   "market_value": 5027.241801,
+   "unrealized_pl": -75.708336,
+   "unrealized_plpc": -0.01484,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -20927,10 +20931,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.645,
-   "market_value": 5222.588243,
-   "unrealized_pl": 119.258641,
-   "unrealized_plpc": 0.02337,
+   "current_price": 2.64,
+   "market_value": 5212.715676,
+   "unrealized_pl": 109.386074,
+   "unrealized_plpc": 0.02143,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   }
@@ -21038,7 +21042,7 @@
    },
    {
     "t": "2026-12-30T05:00:00Z",
-    "c": 731.94
+    "c": 731.44
    }
   ]
  },
