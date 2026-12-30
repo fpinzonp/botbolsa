@@ -13907,20 +13907,13 @@
   {
    "t": "2026-12-30T19:22:21Z",
    "v": 101513.2
+  },
+  {
+   "t": "2026-12-30T19:37:22Z",
+   "v": 101442.46
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-29T19:01:55Z",
-   "news_id": 151902174,
-   "headline": "Wells Fargo Forecasts S&P 500 to Reach 8,200-8,400 Points in 2027",
-   "url": "https://www.avanza.se/nyheter.html?a=%2Fnyheter%2Fbasketprofilen-om-christer-gardells-drag-en-chock-2026-12-29",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WFC"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-29T19:01:54Z",
    "news_id": 151902173,
@@ -17299,6 +17292,17 @@
     "CME"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-30T19:32:16Z",
+   "news_id": 152287671,
+   "headline": "Nu Holdings Insider Executes Stock Sale",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/nu-holdings-insider-verkaufte-laut-aktueller-sec-mitteilung-aktien-im-wert-von-3-363-mio-usd-ce7959d8df80fe26",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NU"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -18874,16 +18878,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-28T17:37:24Z",
-   "fetched": 3,
-   "news": 2,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 877
-  },
   {
    "t": "2026-12-28T17:52:26Z",
    "fetched": 0,
@@ -20873,10 +20867,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-30T19:37:22Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 790
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-30T19:22:21Z",
+ "updated_at": "2026-12-30T19:37:22Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20890,10 +20894,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101513.2,
+  "equity": 101442.46,
   "cash": 55668.99,
   "last_equity": 96661.4867029979,
-  "buying_power": 322663.04
+  "buying_power": 322512.01
  },
  "pending": 0,
  "positions": [
@@ -20902,10 +20906,10 @@
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1366.2176,
-   "market_value": 5043.797583,
-   "unrealized_pl": -46.552416,
-   "unrealized_plpc": -0.00915,
+   "current_price": 1362.72,
+   "market_value": 5030.885155,
+   "unrealized_pl": -59.464844,
+   "unrealized_plpc": -0.01168,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -20914,10 +20918,10 @@
    "crypto": false,
    "qty": 95.449033226,
    "avg_entry_price": 53.27,
-   "current_price": 53.02,
-   "market_value": 5060.707742,
-   "unrealized_pl": -23.862258,
-   "unrealized_plpc": -0.00469,
+   "current_price": 53.1,
+   "market_value": 5068.343664,
+   "unrealized_pl": -16.226336,
+   "unrealized_plpc": -0.00319,
    "opened_at": "2026-12-30T19:07:18Z",
    "note": null
   },
@@ -20938,10 +20942,10 @@
    "crypto": false,
    "qty": 159.372260488,
    "avg_entry_price": 31.94,
-   "current_price": 31.94,
-   "market_value": 5090.35,
-   "unrealized_pl": 0.0,
-   "unrealized_plpc": 0.0,
+   "current_price": 31.895,
+   "market_value": 5083.178248,
+   "unrealized_pl": -7.171752,
+   "unrealized_plpc": -0.00141,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -20950,10 +20954,10 @@
    "crypto": false,
    "qty": 18.773535871,
    "avg_entry_price": 273.2,
-   "current_price": 274.16,
-   "market_value": 5146.952594,
-   "unrealized_pl": 18.022594,
-   "unrealized_plpc": 0.00351,
+   "current_price": 274.02,
+   "market_value": 5144.324299,
+   "unrealized_pl": 15.394299,
+   "unrealized_plpc": 0.003,
    "opened_at": "2026-12-29T14:37:21Z",
    "note": null
   },
@@ -20962,10 +20966,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 259.065,
-   "market_value": 5247.067417,
-   "unrealized_pl": 163.347417,
-   "unrealized_plpc": 0.03213,
+   "current_price": 258.34,
+   "market_value": 5232.383366,
+   "unrealized_pl": 148.663366,
+   "unrealized_plpc": 0.02924,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -20974,10 +20978,10 @@
    "crypto": false,
    "qty": 190.00933184,
    "avg_entry_price": 26.79,
-   "current_price": 26.62,
-   "market_value": 5058.048414,
-   "unrealized_pl": -32.301586,
-   "unrealized_plpc": -0.00635,
+   "current_price": 26.6,
+   "market_value": 5054.248227,
+   "unrealized_pl": -36.101773,
+   "unrealized_plpc": -0.00709,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -20986,10 +20990,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 5.965,
-   "market_value": 4993.754762,
-   "unrealized_pl": -109.195375,
-   "unrealized_plpc": -0.0214,
+   "current_price": 5.955,
+   "market_value": 4985.383002,
+   "unrealized_pl": -117.567135,
+   "unrealized_plpc": -0.02304,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -20998,10 +21002,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.655,
-   "market_value": 5242.333378,
-   "unrealized_pl": 139.003776,
-   "unrealized_plpc": 0.02724,
+   "current_price": 2.64,
+   "market_value": 5212.715676,
+   "unrealized_pl": 109.386074,
+   "unrealized_plpc": 0.02143,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   }
@@ -21109,7 +21113,7 @@
    },
    {
     "t": "2026-12-30T05:00:00Z",
-    "c": 727.975
+    "c": 727.14
    }
   ]
  },
