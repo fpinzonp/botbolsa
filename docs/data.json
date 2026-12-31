@@ -14339,282 +14339,13 @@
   {
    "t": "2026-12-31T22:22:23Z",
    "v": 100977.45
+  },
+  {
+   "t": "2026-12-31T22:37:16Z",
+   "v": 100892.39
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-30T21:31:23Z",
-   "news_id": 152345584,
-   "headline": "PNC Reports Progress in Transition to Post-Quantum Cryptography",
-   "url": "https://www.pymnts.com/cybersecurity/2026/cryptography-firms-flooded-with-requests-after-ai-warnings/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PNC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T21:31:11Z",
-   "news_id": 152345583,
-   "headline": "Tesla Texas Solar Factory Expected to Reach Volume Production Within 12 Months",
-   "url": "https://teslanewswire.com/section/energy",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TSLA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T22:01:35Z",
-   "news_id": 152360680,
-   "headline": "TD Cowen Maintains Hold Rating and Raises Price Target for Everest Group, Ltd.",
-   "url": "https://www.moomoo.com/hans/news/post/1008862663/td-cowen-maintains-everest-group-egus-with-hold-rating-raises",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T22:32:39Z",
-   "news_id": 152376394,
-   "headline": "Colony Bankcorp Expects Higher Pre-tax Gain After Amendment to Sale-Leaseback Agreement",
-   "url": "https://www.marketscreener.com/news/colony-bankcorp-expects-higher-pre-tax-gain-after-amendment-to-sale-leaseback-agreement-ce7959d8d08ef324",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CBAN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T22:32:24Z",
-   "news_id": 152376391,
-   "headline": "Forge Nano Receives $250 Million Conditional Loan Commitment from U.S. Department of Defense",
-   "url": "https://www.marketscreener.com/news/forge-nano-gets-250-million-conditional-loan-commitment-from-defense-department-ce7959d8d08bf220",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NANO"
-   ],
-   "signals": [
-    {
-     "symbol": "NANO",
-     "action": "buy",
-     "confidence": 0.75,
-     "impact": "medium",
-     "rationale": "La obtención de un compromiso de préstamo condicional de $250 M del Departamento de Defensa EE. UU. es un catalizador positivo que puede mejorar la liquidez y el desarrollo de productos de Forge Nano.",
-     "outcome": "En cola: mercado cerrado"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-30T22:32:13Z",
-   "news_id": 152376390,
-   "headline": "Ceribell Insider Sells Shares",
-   "url": "https://www.moomoo.com/hans/news/post/1008805654",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CBLL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T22:32:12Z",
-   "news_id": 152376389,
-   "headline": "Alico, Inc. to Participate at 29th Annual ICR Conference",
-   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428653/8911/en/alico-to-participate-at-29th-annual-icr-conference.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ALCO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T22:32:09Z",
-   "news_id": 152376386,
-   "headline": "Treace Medical Concepts to Present at 45th Annual J.P. Morgan Healthcare Conference",
-   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428655/0/en/treace-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TMCI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T22:32:07Z",
-   "news_id": 152376385,
-   "headline": "El Pollo Loco Launches Health and Fitness-Focused January Campaign",
-   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428626/31831/en/el-pollo-loco-emerges-as-the-unlikely-accountability-partner-to-help-fans-keep-their-resolutions-this-year.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LOCO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T22:32:06Z",
-   "news_id": 152376384,
-   "headline": "Stitch Fix, Inc. to Participate in 2027 ICR Conference",
-   "url": "https://www.businesswire.com/newsroom/industry/retail/online-retail",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SFIX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T22:32:04Z",
-   "news_id": 152376382,
-   "headline": "Adtran Holdings, Inc. Releases Voting Rights Announcement",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-adtran-holdings-inc-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036856846",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ADTN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T22:32:02Z",
-   "news_id": 152376381,
-   "headline": "Backblaze to Participate in the 29th Annual Needham Growth Conference",
-   "url": "https://www.businesswire.com/newsroom/industry/technology/security",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BLZE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T22:32:02Z",
-   "news_id": 152376380,
-   "headline": "ZoomInfo Pays $11 Million to Terminate Office Lease",
-   "url": "https://www.finanznachrichten.de/nachrichten-medien/ctech.htm",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GTM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T22:32:01Z",
-   "news_id": 152376379,
-   "headline": "Atlas Energy Solutions Expands Cost Reimbursement Agreement and Upsizes Bridge Facility",
-   "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AESI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T22:32:01Z",
-   "news_id": 152376378,
-   "headline": "Hub Group Receives Nasdaq Listing Extension and Appoints New Independent Auditor",
-   "url": "https://www.quantisnow.com/insight/hub-group-inc-filed-sec-form-8-k-changes-in-registrants-6843809",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HUBG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T22:32:01Z",
-   "news_id": 152376377,
-   "headline": "Financial Institutions, Inc. Schedules Fourth Quarter and Full Year 2026 Earnings Release",
-   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428652/9870/en/financial-institutions-inc-schedules-fourth-quarter-and-full-year-2026-earnings-release-and-conference-call.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FISI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T22:31:58Z",
-   "news_id": 152375851,
-   "headline": "Financial Institutions, Inc. Announces Fourth Quarter and Full Year 2026 Earnings Release Date",
-   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428652/9870/en/financial-institutions-inc-schedules-fourth-quarter-and-full-year-2026-earnings-release-and-conference-call.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FSBC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T22:31:58Z",
-   "news_id": 152375850,
-   "headline": "Progress Software Releases State of AI Engineering 2026 Report",
-   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428527/0/en/ai-adoption-is-outpacing-governance-as-organizations-scale-ai-engineering-according-to-new-progress-software-report.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PRGS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T22:31:57Z",
-   "news_id": 152375849,
-   "headline": "Savara Provides U.K. Regulatory Update on Molgramostim MAA",
-   "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SVRA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T22:31:57Z",
-   "news_id": 152375848,
-   "headline": "Peoples Bancorp Inc. to Announce Fourth Quarter 2026 Earnings and Conduct Conference Call",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261230cl27914/peoples-bancorp-inc-to-announce-4th-quarter-2026-earnings-and-conduct-conference-call-on-january-26-2027",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PEBO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T22:31:57Z",
-   "news_id": 152375847,
-   "headline": "SI-BONE, Inc. to Participate in the J.P. Morgan 45th Annual Healthcare Conference",
-   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428657/0/en/si-bone-to-present-at-j-p-morgan-45th-annual-healthcare-conference-on-january-13-2027.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SIBN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T22:31:54Z",
-   "news_id": 152375846,
-   "headline": "First Mid Bancshares Receives Federal Reserve Bank of Chicago Approval for Evergreen Merger",
-   "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612301212RTRSNEWSCOMBINED_FWN48508M_1",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FMBH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T22:31:52Z",
-   "news_id": 152375845,
-   "headline": "CEO and President Laurence Penn Purchases 10,000 Shares of Ellington Financial",
-   "url": "https://www.energystockchannel.com/video/202612/wednesday-12-30-insider-buying-report-borr-efc-borr-efc-20261230insiderBORRE/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EFC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T22:31:51Z",
-   "news_id": 152375844,
-   "headline": "Weis Markets Recalls Snowfox Brand Product",
-   "url": "https://www.recall411.com/states/CA.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "WMK"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-30T22:31:49Z",
    "news_id": 152375843,
@@ -17686,6 +17417,270 @@
     "HSBC"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-31T22:32:43Z",
+   "news_id": 152798397,
+   "headline": "Insider Sells $20 Million in The Elmet Group Co. Shares",
+   "url": "https://www.marketscreener.com/news/elmet-group-insider-sold-shares-worth-20-000-000-according-to-a-recent-sec-filing-ce7959d9d88ef421",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ELMT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T22:32:25Z",
+   "news_id": 152798395,
+   "headline": "Gran Tierra Energy Inc. Appoints Murray Suey to Board of Directors",
+   "url": "https://www.globenewswire.com/news-release/2026/12/31/3428955/0/en/gran-tierra-energy-inc-announces-appointment-of-new-director.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GTE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T22:32:25Z",
+   "news_id": 152798394,
+   "headline": "Bronstein, Gewirtz & Grossman, LLC Announces Investigation into O-I Glass, Inc.",
+   "url": "https://stockhouse.com/news/press-releases/2026/12/31/bronstein-gewirtz-grossman-llc-is-investigating-o-i-glass-inc-oi-and-encourages",
+   "source": "fiscal.ai",
+   "symbols": [
+    "OI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T22:32:24Z",
+   "news_id": 152798393,
+   "headline": "Nvidia-Backed Starcloud Receives FCC Approval for Orbital Data Centers",
+   "url": "https://www.marketscreener.com/news/nvidia-backed-starcloud-gets-us-fcc-approval-for-orbital-data-centers-ce7959d9da81f027",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NVDA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T22:32:21Z",
+   "news_id": 152798391,
+   "headline": "Freedom Broker Announces Price Target for The Andersons, Inc.",
+   "url": "https://www.moomoo.com/hans/news/post/1008948561",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ANDE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T22:32:19Z",
+   "news_id": 152798390,
+   "headline": "Abbott and Omada Health Announce Partnership for Type 2 Diabetes Care",
+   "url": "https://caribbeannewsglobal.com/category/news/page/832/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "OMDA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T22:32:18Z",
+   "news_id": 152798389,
+   "headline": "Adtran Holdings, Inc. Publishes New Total Number of Voting Rights",
+   "url": "https://www.tradegatebsx.com/finanz-nachrichten-detail.php?id=20261231002785",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ADTN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T22:32:17Z",
+   "news_id": 152798387,
+   "headline": "Carter's Launches 'From Santa with Love' Virtual Experience with Cameo",
+   "url": "https://stockanalysis.com/private/cameo/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CRI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T22:32:16Z",
+   "news_id": 152798385,
+   "headline": "Republic Airways Awards Scholarships Through National Gay Pilots Association Program",
+   "url": "https://www.einpresswire.com/article/965889235/ngpa-awards-over-535-000-in-2026-scholarships-passing-3-million-since-1998",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RJET"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T22:32:16Z",
+   "news_id": 152798384,
+   "headline": "Sweetgreen Insider Executes Stock Sale",
+   "url": "https://ch.marketscreener.com/boerse-nachrichten/insider-von-sweetgreen-verkaufte-aktien-im-wert-von-521-872-usd-laut-aktuellem-sec-bericht-ce7959d9d88ef525",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T22:32:14Z",
+   "news_id": 152798383,
+   "headline": "Webull Recognized as Most Popular Investment Platform in 2026 TrustFinance Awards",
+   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428524/0/en/trustfinance-announces-2026-awards-winners-across-forex-crypto-and-financial-services.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BULL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T22:32:13Z",
+   "news_id": 152798382,
+   "headline": "Sierra Bancorp Dividend Announcement",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70494734-dividendenbekanntmachungen-31-12-2026-035.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BSRR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T22:32:13Z",
+   "news_id": 152798381,
+   "headline": "Freedom Capital Markets Initiates Coverage of AVITA Medical with Buy Rating",
+   "url": "https://www.moomoo.com/news/post/1008891322/freedom-capital-markets-initiates-avita-medical-rcelus-with-buy-rating",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RCEL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T22:32:12Z",
+   "news_id": 152798380,
+   "headline": "Commerce.com, Inc. Board Rejects Unsolicited Acquisition Proposal from Rezolve Ai",
+   "url": "https://www.wboc.com/online_features/press_releases/commerce-com-board-of-directors-comments-on-unsolicited-proposal-from-rezolve-ai/article_9b8f4701-5f01-5ee9-8d28-e414ffb16624.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CMRC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T22:32:12Z",
+   "news_id": 152798379,
+   "headline": "University of Phoenix Releases Analysis of Student and Alumni Representation at Fortune 500 Companies",
+   "url": "https://www.prnewswire.com/news-releases/policy-public-interest-latest-news/policy-public-interest-latest-news-list/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PXED"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T22:32:11Z",
+   "news_id": 152798378,
+   "headline": "Bronstein, Gewirtz & Grossman, LLC Initiates Investigation into Power Solutions International, Inc.",
+   "url": "https://stockhouse.com/news/press-releases/2026/12/31/bronstein-gewirtz-grossman-llc-initiates-an-investigation-into-allegatio10",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PSIX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T22:32:10Z",
+   "news_id": 152798377,
+   "headline": "Sandisk Corporation Schedules Fiscal Second Quarter 2027 Earnings Conference Call",
+   "url": "https://ayondo.com/en/market-news/newswire?isin=CA77929Q4051",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SNDK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T22:32:07Z",
+   "news_id": 152798374,
+   "headline": "BitGo Confirms Client Assets Secure Following Bittensor Network Incident",
+   "url": "https://www.newswire.ca/news-releases/xtao-confirms-treasury-holdings-unaffected-by-bittensor-security-incident-854388623.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BTGO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T22:32:06Z",
+   "news_id": 152798373,
+   "headline": "First Bank Announces Fourth Quarter 2026 Earnings Conference Call",
+   "url": "https://www.globenewswire.com/news-release/2026/12/31/3428928/0/en/first-bank-announces-fourth-quarter-2026-earnings-conference-call.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FRBA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T22:32:04Z",
+   "news_id": 152798372,
+   "headline": "Citigroup Adjusts Price Target on JPMorgan Chase & Co.",
+   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-jpmorgan-to-332-from-350-ce7959d9db89f225",
+   "source": "fiscal.ai",
+   "symbols": [
+    "C"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T22:32:03Z",
+   "news_id": 152798371,
+   "headline": "Sarepta Therapeutics Announces Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
+   "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SRPT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T22:31:44Z",
+   "news_id": 152797761,
+   "headline": "BlackRock, Inc. Discloses 8.68% Interest in DCC Energy PLC",
+   "url": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/form-8-3-dcc-energy-plc/9951412",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BLK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T22:31:40Z",
+   "news_id": 152797760,
+   "headline": "John Hancock Financial Opportunities Fund Declares Quarterly Distribution",
+   "url": "https://www.prnewswire.com/news-releases/john-hancock-financial-opportunities-fund-notice-to-shareholders--sources-of-distribution-under-section-19a-302976534.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MFC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T22:31:33Z",
+   "news_id": 152797758,
+   "headline": "Apple Reportedly Agrees to Higher DRAM Costs Amid AI Infrastructure Competition",
+   "url": "https://www.barchart.com/story/news/9497884/apple-is-paying-up-for-memory-chips-heres-why-its-services-business-matters-more-than-ever",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AAPL"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19301,16 +19296,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-29T20:37:22Z",
-   "fetched": 2,
-   "news": 2,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 900
-  },
   {
    "t": "2026-12-29T20:52:42Z",
    "fetched": 0,
@@ -21300,10 +21285,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-31T22:37:16Z",
+   "fetched": 32,
+   "news": 24,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 3,
+   "tokens": 2908
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-31T22:22:23Z",
+ "updated_at": "2026-12-31T22:37:16Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -21317,10 +21312,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 100977.45,
+  "equity": 100892.39,
   "cash": 55277.4,
   "last_equity": 96880.38142908651,
-  "buying_power": 324718.18
+  "buying_power": 324547.03
  },
  "pending": 0,
  "positions": [
@@ -21389,10 +21384,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 254.9,
-   "market_value": 5162.710072,
-   "unrealized_pl": 78.990072,
-   "unrealized_plpc": 0.01554,
+   "current_price": 254.86,
+   "market_value": 5161.899917,
+   "unrealized_pl": 78.179917,
+   "unrealized_plpc": 0.01538,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -21401,10 +21396,10 @@
    "crypto": false,
    "qty": 190.00933184,
    "avg_entry_price": 26.79,
-   "current_price": 26.36,
-   "market_value": 5008.645987,
-   "unrealized_pl": -81.704013,
-   "unrealized_plpc": -0.01605,
+   "current_price": 26.351,
+   "market_value": 5006.935903,
+   "unrealized_pl": -83.414097,
+   "unrealized_plpc": -0.01639,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21425,10 +21420,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.7,
-   "market_value": 5331.186486,
-   "unrealized_pl": 227.856884,
-   "unrealized_plpc": 0.04465,
+   "current_price": 2.6582,
+   "market_value": 5248.651822,
+   "unrealized_pl": 145.32222,
+   "unrealized_plpc": 0.02848,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   }
