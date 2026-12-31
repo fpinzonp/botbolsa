@@ -14207,20 +14207,13 @@
   {
    "t": "2026-12-31T14:07:14Z",
    "v": 101706.31
+  },
+  {
+   "t": "2026-12-31T14:22:17Z",
+   "v": 101661.65
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-30T14:31:48Z",
-   "news_id": 152162904,
-   "headline": "Interactive Strength Inc. Acquires STEPR, Expanding Retail Presence",
-   "url": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/trnr-completes-acquisition-of-stepr-increasing-2026-pro-forma-revenue-1567094",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DKS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-30T14:31:48Z",
    "news_id": 152162903,
@@ -17572,6 +17565,17 @@
     "WWW"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-31T14:07:04Z",
+   "news_id": 152517218,
+   "headline": "Wedbush Adjusts Price Target on TScan Therapeutics to $5 From $1, Maintains Neutral Rating",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/tscan-therapeutics-inc-wedbush-bekraeftigt-seine-neutrale-bewertung-ce7959d8d180f027",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TCRX"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19147,16 +19151,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-29T12:22:18Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-29T12:37:18Z",
    "fetched": 33,
@@ -21146,10 +21140,20 @@
    "errors": [],
    "mismatched": 11,
    "tokens": 5362
+  },
+  {
+   "t": "2026-12-31T14:22:17Z",
+   "fetched": 43,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 8,
+   "tokens": 827
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-31T14:07:14Z",
+ "updated_at": "2026-12-31T14:22:17Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -21163,10 +21167,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101706.31,
+  "equity": 101661.65,
   "cash": 55668.98,
   "last_equity": 96880.38142908651,
-  "buying_power": 327152.31
+  "buying_power": 327010.27
  },
  "pending": 4,
  "positions": [
@@ -21175,10 +21179,10 @@
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1369.0,
-   "market_value": 5054.069638,
-   "unrealized_pl": -36.280361,
-   "unrealized_plpc": -0.00713,
+   "current_price": 1369.15,
+   "market_value": 5054.623408,
+   "unrealized_pl": -35.726591,
+   "unrealized_plpc": -0.00702,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21187,10 +21191,10 @@
    "crypto": false,
    "qty": 95.449033226,
    "avg_entry_price": 53.27,
-   "current_price": 53.2837,
-   "market_value": 5085.877652,
-   "unrealized_pl": 1.307652,
-   "unrealized_plpc": 0.00026,
+   "current_price": 53.01,
+   "market_value": 5059.753251,
+   "unrealized_pl": -24.816749,
+   "unrealized_plpc": -0.00488,
    "opened_at": "2026-12-30T19:07:18Z",
    "note": null
   },
@@ -21211,10 +21215,10 @@
    "crypto": false,
    "qty": 159.372260488,
    "avg_entry_price": 31.94,
-   "current_price": 32.25,
-   "market_value": 5139.755401,
-   "unrealized_pl": 49.405401,
-   "unrealized_plpc": 0.00971,
+   "current_price": 32.18,
+   "market_value": 5128.599343,
+   "unrealized_pl": 38.249343,
+   "unrealized_plpc": 0.00751,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21235,10 +21239,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 259.35,
-   "market_value": 5252.839769,
-   "unrealized_pl": 169.119769,
-   "unrealized_plpc": 0.03327,
+   "current_price": 260.05,
+   "market_value": 5267.017474,
+   "unrealized_pl": 183.297474,
+   "unrealized_plpc": 0.03606,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -21247,10 +21251,10 @@
    "crypto": false,
    "qty": 190.00933184,
    "avg_entry_price": 26.79,
-   "current_price": 26.5091,
-   "market_value": 5036.976379,
-   "unrealized_pl": -53.373621,
-   "unrealized_plpc": -0.01049,
+   "current_price": 26.48,
+   "market_value": 5031.447107,
+   "unrealized_pl": -58.902893,
+   "unrealized_plpc": -0.01157,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21259,10 +21263,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.02,
-   "market_value": 5039.799441,
-   "unrealized_pl": -63.150696,
-   "unrealized_plpc": -0.01238,
+   "current_price": 6.0002,
+   "market_value": 5023.223356,
+   "unrealized_pl": -79.726781,
+   "unrealized_plpc": -0.01562,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
