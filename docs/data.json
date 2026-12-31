@@ -14091,20 +14091,13 @@
   {
    "t": "2026-12-31T06:52:19Z",
    "v": 101982.88
+  },
+  {
+   "t": "2026-12-31T07:07:22Z",
+   "v": 101909.08
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-30T09:31:32Z",
-   "news_id": 152110923,
-   "headline": "Taiwan Semiconductor Manufacturing Plans 25% Boost in 2027 Capital Outlays",
-   "url": "https://www.marketscreener.com/news/taiwan-semiconductor-manufacturing-plans-25-boost-in-2027-capital-outlays-ce7959d8df8efe20",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TSM"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-30T10:02:13Z",
    "news_id": 152114655,
@@ -17465,6 +17458,17 @@
     "RY"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-31T07:01:49Z",
+   "news_id": 152442646,
+   "headline": "Mobilicom Successfully Demonstrates SwarmiX Pro with Global Tier-1 Defense Partner",
+   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428459/0/en/mobilicom-successfully-demonstrates-swarmix-pro-with-tier-1-defense-partner-highlighting-early-product-traction.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MOB"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19040,16 +19044,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-29T05:07:21Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-29T05:22:20Z",
    "fetched": 0,
@@ -21039,10 +21033,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-31T07:07:22Z",
+   "fetched": 18,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 811
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-31T06:52:19Z",
+ "updated_at": "2026-12-31T07:07:22Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -21056,10 +21060,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101982.88,
+  "equity": 101909.08,
   "cash": 55668.99,
   "last_equity": 96661.4867029979,
-  "buying_power": 327760.02
+  "buying_power": 327577.16
  },
  "pending": 4,
  "positions": [
@@ -21080,10 +21084,10 @@
    "crypto": false,
    "qty": 95.449033226,
    "avg_entry_price": 53.27,
-   "current_price": 54.09,
-   "market_value": 5162.838207,
-   "unrealized_pl": 78.268207,
-   "unrealized_plpc": 0.01539,
+   "current_price": 53.7,
+   "market_value": 5125.613084,
+   "unrealized_pl": 41.043084,
+   "unrealized_plpc": 0.00807,
    "opened_at": "2026-12-30T19:07:18Z",
    "note": null
   },
@@ -21128,10 +21132,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 264.26,
-   "market_value": 5352.286244,
-   "unrealized_pl": 268.566244,
-   "unrealized_plpc": 0.05283,
+   "current_price": 263.2804,
+   "market_value": 5332.445558,
+   "unrealized_pl": 248.725558,
+   "unrealized_plpc": 0.04893,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -21152,10 +21156,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.07,
-   "market_value": 5081.65824,
-   "unrealized_pl": -21.291897,
-   "unrealized_plpc": -0.00417,
+   "current_price": 6.05,
+   "market_value": 5064.91472,
+   "unrealized_pl": -38.035417,
+   "unrealized_plpc": -0.00745,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
