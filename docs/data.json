@@ -14243,84 +14243,13 @@
   {
    "t": "2026-12-31T16:22:23Z",
    "v": 100831.99
+  },
+  {
+   "t": "2026-12-31T16:37:24Z",
+   "v": 100643.26
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-30T19:02:20Z",
-   "news_id": 152273293,
-   "headline": "Revolution Medicines Receives Favorable French Reimbursement Recommendation for Rasonque",
-   "url": "https://www.marketscreener.com/news/revolution-medicines-rasonque-gets-favorable-french-reimbursement-recommendation-ce7959d8d180f327",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RVMD"
-   ],
-   "signals": [
-    {
-     "symbol": "RVMD",
-     "action": "buy",
-     "confidence": 0.7,
-     "impact": "medium",
-     "rationale": "Revolution Medicines recibió una recomendación de reembolso favorable en Francia para Rasonque, lo que podría impulsar ventas y el precio de la acción en el corto plazo.",
-     "outcome": "Ignorada: confianza 70% < 75%"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-30T19:02:14Z",
-   "news_id": 152273292,
-   "headline": "Anthropic Revokes Claude Access for SpaceX and Tesla Engineers",
-   "url": "https://www.moomoo.com/stock/ANT-US?chain_id=Name1K9-3FXPhg.1ljae4g&global_content=%7B%22promote_id%22%3A%22%22%2C%22sub_promote_id%22%3A64%2C%22subpromote_id%22%3A%22%22%2C%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Fsh-hiew-103474971%22%7D",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ANT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T19:02:11Z",
-   "news_id": 152273290,
-   "headline": "FDA Extends Review of Cogent Biosciences' Bezuclastinib New Drug Application",
-   "url": "https://www.marketscreener.com/news/fda-extends-review-of-cogent-biosciences-cell-disorder-drug-application-ce7959d8d08df722",
-   "source": "fiscal.ai",
-   "symbols": [
-    "COGT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T19:02:07Z",
-   "news_id": 152273288,
-   "headline": "Fulton Financial Corporation Declares Dividend",
-   "url": "https://www.moomoo.com/hant/news/post/1008790820/fulton-financial-to-go-ex-dividend-on-december-31st-2026",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FULT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T19:02:07Z",
-   "news_id": 152273287,
-   "headline": "Palomar Holdings Files Rule 10b5-1 Insider Stock Sales",
-   "url": "https://insurancenewsnet.com/oarticle/palomar-holdings-files-rule-10b5-1-insider-stock-sales-december-2026",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PLMR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T19:02:07Z",
-   "news_id": 152273286,
-   "headline": "Manulife Investment Management Finalizes Financing for MBTA Fairmount Line Trains",
-   "url": "https://www.prnewswire.com/news-releases/new-battery-electric-trains-for-bostons-fairmount-line-302976549.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MFC"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-30T19:02:05Z",
    "news_id": 152273285,
@@ -17608,6 +17537,72 @@
     "JPM"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-31T16:32:17Z",
+   "news_id": 152591071,
+   "headline": "BP and ConocoPhillips to Rejoin Western US Oil Lobbying Group",
+   "url": "https://www.marketscreener.com/news/bp-conocophillips-to-rejoin-western-us-oil-lobbying-group-ce7959d9da8df722",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T16:32:15Z",
+   "news_id": 152591070,
+   "headline": "FM and Carlyle Announce Voluntary Takeover Bid for GPI S.p.A. to Delist from Euronext Milan",
+   "url": "https://www.milanofinanza.it/news/gpi-opa-di-manzana-e-carlyle-a-15-05-euro-il-gruppo-della-sanita-trentina-verso-il-delisting-202612311225048189",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GPI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T16:31:56Z",
+   "news_id": 152590538,
+   "headline": "TotalEnergies and BP Face Potential Delays for European Offshore Wind Projects",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/bp-und-totalenergies-projekte-fuer-offshore-windparks-in-europa-drohen-verzoegerungen-und-absagen-ce7959d9d880ff2d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TTE"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T16:31:46Z",
+   "news_id": 152590536,
+   "headline": "SEALSQ Announces Advances in Common Criteria Security Certification Programs",
+   "url": "https://www.wboc.com/online_features/press_releases/sealsq-and-icalps-achieve-key-common-criteria-certification-milestones-publish-full-post-quantum-certification-roadmap/article_c0c88263-402b-5b01-9004-6384faf79d0f.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LAES"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T16:31:43Z",
+   "news_id": 152590534,
+   "headline": "HDFC Bank Infinia Credit Card Holders Granted Visa Documentation Waiver for South Korea",
+   "url": "https://htsyndication.com/mint/article/travelling-to-south-korea--these-3-credit-cards-can-save-you-from-submitting-itr-for-visa-from-january-4/107556954",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HDB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T16:31:42Z",
+   "news_id": 152590533,
+   "headline": "ICICI Bank Reports Technical Outage Affecting Digital Services",
+   "url": "https://www.varindia.com/news/icici-bank-outage-sparks-cyberattack-fears-bank-blames-technical-glitch",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IBN"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19200,19 +19195,19 @@
    "news_id": 152428221,
    "crypto": false,
    "status": "enviada"
+  },
+  {
+   "t": "2026-12-31T16:37:24Z",
+   "symbol": "RDW",
+   "side": "close",
+   "reason": "Stop loss (-4.2%)",
+   "notional": 0.0,
+   "news_id": null,
+   "crypto": false,
+   "status": "enviada"
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-29T14:37:21Z",
-   "fetched": 36,
-   "news": 30,
-   "signals": 0,
-   "orders": 4,
-   "errors": [],
-   "mismatched": 4,
-   "tokens": 4227
-  },
   {
    "t": "2026-12-29T14:52:23Z",
    "fetched": 0,
@@ -21202,10 +21197,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-31T16:37:24Z",
+   "fetched": 15,
+   "news": 6,
+   "signals": 0,
+   "orders": 1,
+   "errors": [],
+   "mismatched": 2,
+   "tokens": 1313
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-31T16:22:23Z",
+ "updated_at": "2026-12-31T16:37:24Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -21219,10 +21224,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 100831.99,
-  "cash": 45507.98,
+  "equity": 100643.26,
+  "cash": 50397.09,
   "last_equity": 96880.38142908651,
-  "buying_power": 308877.81
+  "buying_power": 318206.3
  },
  "pending": 0,
  "positions": [
@@ -21231,10 +21236,10 @@
    "crypto": false,
    "qty": 45.749662314,
    "avg_entry_price": 111.05,
-   "current_price": 110.42,
-   "market_value": 5051.677713,
-   "unrealized_pl": -28.822287,
-   "unrealized_plpc": -0.00567,
+   "current_price": 110.31,
+   "market_value": 5046.64525,
+   "unrealized_pl": -33.85475,
+   "unrealized_plpc": -0.00666,
    "opened_at": "2026-12-31T14:37:34Z",
    "note": null
   },
@@ -21243,10 +21248,10 @@
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1350.935,
-   "market_value": 4987.377332,
-   "unrealized_pl": -102.972667,
-   "unrealized_plpc": -0.02023,
+   "current_price": 1347.22,
+   "market_value": 4973.662307,
+   "unrealized_pl": -116.687692,
+   "unrealized_plpc": -0.02292,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21255,10 +21260,10 @@
    "crypto": false,
    "qty": 95.449033226,
    "avg_entry_price": 53.27,
-   "current_price": 52.31,
-   "market_value": 4992.938928,
-   "unrealized_pl": -91.631072,
-   "unrealized_plpc": -0.01802,
+   "current_price": 52.01,
+   "market_value": 4964.304218,
+   "unrealized_pl": -120.265782,
+   "unrealized_plpc": -0.02365,
    "opened_at": "2026-12-30T19:07:18Z",
    "note": null
   },
@@ -21279,10 +21284,10 @@
    "crypto": false,
    "qty": 159.372260488,
    "avg_entry_price": 31.94,
-   "current_price": 31.3799,
-   "market_value": 5001.085597,
-   "unrealized_pl": -89.264403,
-   "unrealized_plpc": -0.01754,
+   "current_price": 31.22,
+   "market_value": 4975.601972,
+   "unrealized_pl": -114.748028,
+   "unrealized_plpc": -0.02254,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21291,10 +21296,10 @@
    "crypto": false,
    "qty": 18.773535871,
    "avg_entry_price": 273.2,
-   "current_price": 272.46,
-   "market_value": 5115.037583,
-   "unrealized_pl": -13.892417,
-   "unrealized_plpc": -0.00271,
+   "current_price": 271.6669,
+   "market_value": 5100.148292,
+   "unrealized_pl": -28.781708,
+   "unrealized_plpc": -0.00561,
    "opened_at": "2026-12-29T14:37:21Z",
    "note": null
   },
@@ -21303,10 +21308,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 253.07,
-   "market_value": 5125.645499,
-   "unrealized_pl": 41.925499,
-   "unrealized_plpc": 0.00825,
+   "current_price": 251.105,
+   "market_value": 5085.846656,
+   "unrealized_pl": 2.126656,
+   "unrealized_plpc": 0.00042,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -21315,23 +21320,11 @@
    "crypto": false,
    "qty": 190.00933184,
    "avg_entry_price": 26.79,
-   "current_price": 26.355,
-   "market_value": 5007.695941,
-   "unrealized_pl": -82.654059,
-   "unrealized_plpc": -0.01624,
+   "current_price": 26.315,
+   "market_value": 5000.095567,
+   "unrealized_pl": -90.254433,
+   "unrealized_plpc": -0.01773,
    "opened_at": "2026-12-30T14:37:25Z",
-   "note": null
-  },
-  {
-   "symbol": "RDW",
-   "crypto": false,
-   "qty": 837.175986842,
-   "avg_entry_price": 6.095433,
-   "current_price": 5.865,
-   "market_value": 4910.037163,
-   "unrealized_pl": -192.912974,
-   "unrealized_plpc": -0.0378,
-   "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
   {
@@ -21339,10 +21332,10 @@
    "crypto": false,
    "qty": 24.389131582,
    "avg_entry_price": 208.31,
-   "current_price": 207.36,
-   "market_value": 5057.330325,
-   "unrealized_pl": -23.169675,
-   "unrealized_plpc": -0.00456,
+   "current_price": 206.75,
+   "market_value": 5042.452955,
+   "unrealized_pl": -38.047045,
+   "unrealized_plpc": -0.00749,
    "opened_at": "2026-12-31T14:37:34Z",
    "note": null
   },
@@ -21351,10 +21344,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.59,
-   "market_value": 5113.99,
-   "unrealized_pl": 10.660398,
-   "unrealized_plpc": 0.00209,
+   "current_price": 2.581,
+   "market_value": 5096.219378,
+   "unrealized_pl": -7.110224,
+   "unrealized_plpc": -0.00139,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   }
@@ -21466,7 +21459,7 @@
    },
    {
     "t": "2026-12-31T05:00:00Z",
-    "c": 722.195
+    "c": 721.12
    }
   ]
  },
