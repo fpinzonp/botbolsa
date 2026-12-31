@@ -14139,42 +14139,13 @@
   {
    "t": "2026-12-31T09:52:34Z",
    "v": 101909.01
+  },
+  {
+   "t": "2026-12-31T10:07:22Z",
+   "v": 101946.83
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-30T11:33:41Z",
-   "news_id": 152126227,
-   "headline": "Citigroup Adjusts Price Target on American Express to $340 From $335",
-   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-american-express-to-340-from-335-ce7959d8de8bf323",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AXP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T11:32:20Z",
-   "news_id": 152126083,
-   "headline": "Rosenblatt Adjusts Price Target on DoorDash to $200 From $210",
-   "url": "https://www.marketscreener.com/news/rosenblatt-adjusts-price-target-on-doordash-to-200-from-210-ce7959d8de8af724",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DASH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T11:32:19Z",
-   "news_id": 152126082,
-   "headline": "Rosenblatt Adjusts Price Target on Uber Technologies to $90 From $95",
-   "url": "https://www.marketscreener.com/news/rosenblatt-adjusts-price-target-on-uber-technologies-to-90-from-95-ce7959d8de8bf321",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UBER"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-30T11:32:18Z",
    "news_id": 152126081,
@@ -17504,6 +17475,39 @@
     "HSBC"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-31T10:02:00Z",
+   "news_id": 152463904,
+   "headline": "Eni Plenitude Acquires Acea Energia and Stake in Umbria Energy",
+   "url": "https://www.milanofinanza.it/news/m-a-da-recordati-a-iveco-operazioni-per-74-miliardi-in-italia-nel-2026-i-big-deal-pesano-il-70-202612301605461658",
+   "source": "fiscal.ai",
+   "symbols": [
+    "E"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T10:01:55Z",
+   "news_id": 152463729,
+   "headline": "Li Auto Affiliate Exercises 200 Million Yuan Subscription Rights in MHX Technology",
+   "url": "https://www.marketscreener.com/news/li-auto-says-hangzhou-jingtao-affiliate-exercises-additional-200-million-yuan-subscription-rights-in-ce7959d9d88cf227",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T10:01:48Z",
+   "news_id": 152463728,
+   "headline": "Toyota Supported Legislation Restricting Chinese Vehicles in the US",
+   "url": "https://www.marketscreener.com/news/trump-reportedly-signs-china-vehicle-ban-into-law-ce7959d9d881fe20",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TM"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19079,16 +19083,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-29T08:07:22Z",
-   "fetched": 57,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 3,
-   "tokens": 0
-  },
   {
    "t": "2026-12-29T08:22:22Z",
    "fetched": 1,
@@ -21078,10 +21072,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-31T10:07:22Z",
+   "fetched": 5,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 985
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-31T09:52:34Z",
+ "updated_at": "2026-12-31T10:07:22Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -21095,10 +21099,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101909.01,
+  "equity": 101946.83,
   "cash": 55668.98,
   "last_equity": 96880.38142908651,
-  "buying_power": 327559.47
+  "buying_power": 327660.52
  },
  "pending": 4,
  "positions": [
@@ -21107,10 +21111,10 @@
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1368.72,
-   "market_value": 5053.035935,
-   "unrealized_pl": -37.314064,
-   "unrealized_plpc": -0.00733,
+   "current_price": 1371.58,
+   "market_value": 5063.594474,
+   "unrealized_pl": -26.755525,
+   "unrealized_plpc": -0.00526,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21167,10 +21171,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 264.0,
-   "market_value": 5347.020239,
-   "unrealized_pl": 263.300239,
-   "unrealized_plpc": 0.05179,
+   "current_price": 264.2,
+   "market_value": 5351.071012,
+   "unrealized_pl": 267.351012,
+   "unrealized_plpc": 0.05259,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -21179,10 +21183,10 @@
    "crypto": false,
    "qty": 190.00933184,
    "avg_entry_price": 26.79,
-   "current_price": 26.53,
-   "market_value": 5040.947574,
-   "unrealized_pl": -49.402426,
-   "unrealized_plpc": -0.00971,
+   "current_price": 26.52,
+   "market_value": 5039.04748,
+   "unrealized_pl": -51.30252,
+   "unrealized_plpc": -0.01008,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21191,10 +21195,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.05,
-   "market_value": 5064.91472,
-   "unrealized_pl": -38.035417,
-   "unrealized_plpc": -0.00745,
+   "current_price": 6.08,
+   "market_value": 5090.03,
+   "unrealized_pl": -12.920137,
+   "unrealized_plpc": -0.00253,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
