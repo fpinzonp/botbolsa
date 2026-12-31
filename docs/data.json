@@ -14331,31 +14331,13 @@
   {
    "t": "2026-12-31T21:52:18Z",
    "v": 100958.41
+  },
+  {
+   "t": "2026-12-31T22:07:42Z",
+   "v": 100965.1
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-30T21:31:37Z",
-   "news_id": 152345586,
-   "headline": "Ecosense Expands Retail Availability of Radon Detectors at The Home Depot Canada",
-   "url": "https://www.einpresswire.com/article/965737431/ecosense-celebrates-global-expansion-radon-awareness-and-consumer-access-milestones-in-2026",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T21:31:29Z",
-   "news_id": 152345585,
-   "headline": "Elevance Health Faces Ongoing Class Action Lawsuits Regarding Data Privacy",
-   "url": "https://insurancenewsnet.com/oarticle/suits-showing-health-insurance-portal-may-not-be-so-private",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ELV"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-30T21:31:23Z",
    "news_id": 152345584,
@@ -17678,6 +17660,28 @@
     "NVDA"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-31T22:01:48Z",
+   "news_id": 152779636,
+   "headline": "Lloyds Banking Group Declines to Submit Final Bid for Aldermore",
+   "url": "https://citiadr.factsetdigitalsolutions.com/news/global_story.idms?type=scrolling&ID_NEWS=1171368961",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LYG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T22:01:22Z",
+   "news_id": 152779635,
+   "headline": "HSBC Holdings plc Announces Total Voting Rights",
+   "url": "https://www.finanznachrichten.de/nachrichten-index/europe-50.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HSBC"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19293,16 +19297,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-29T20:07:23Z",
-   "fetched": 6,
-   "news": 5,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 1,
-   "tokens": 1188
-  },
   {
    "t": "2026-12-29T20:22:18Z",
    "fetched": 0,
@@ -21292,10 +21286,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-31T22:07:42Z",
+   "fetched": 2,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 882
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-31T21:52:18Z",
+ "updated_at": "2026-12-31T22:07:42Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -21309,10 +21313,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 100958.41,
+  "equity": 100965.1,
   "cash": 55277.4,
   "last_equity": 96880.38142908651,
-  "buying_power": 324666.57
+  "buying_power": 324683.61
  },
  "pending": 0,
  "positions": [
@@ -21333,10 +21337,10 @@
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1355.0,
-   "market_value": 5002.384485,
-   "unrealized_pl": -87.965514,
-   "unrealized_plpc": -0.01728,
+   "current_price": 1353.6,
+   "market_value": 4997.21597,
+   "unrealized_pl": -93.134029,
+   "unrealized_plpc": -0.0183,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21357,10 +21361,10 @@
    "crypto": false,
    "qty": 159.372260488,
    "avg_entry_price": 31.94,
-   "current_price": 31.5345,
-   "market_value": 5025.724548,
-   "unrealized_pl": -64.625452,
-   "unrealized_plpc": -0.0127,
+   "current_price": 31.5881,
+   "market_value": 5034.266902,
+   "unrealized_pl": -56.083098,
+   "unrealized_plpc": -0.01102,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21381,10 +21385,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 254.83,
-   "market_value": 5161.292301,
-   "unrealized_pl": 77.572301,
-   "unrealized_plpc": 0.01526,
+   "current_price": 254.9,
+   "market_value": 5162.710072,
+   "unrealized_pl": 78.990072,
+   "unrealized_plpc": 0.01554,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -21393,10 +21397,10 @@
    "crypto": false,
    "qty": 190.00933184,
    "avg_entry_price": 26.79,
-   "current_price": 26.34,
-   "market_value": 5004.845801,
-   "unrealized_pl": -85.504199,
-   "unrealized_plpc": -0.0168,
+   "current_price": 26.35,
+   "market_value": 5006.745894,
+   "unrealized_pl": -83.604106,
+   "unrealized_plpc": -0.01642,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
