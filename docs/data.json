@@ -14147,20 +14147,13 @@
   {
    "t": "2026-12-31T10:22:20Z",
    "v": 101944.12
+  },
+  {
+   "t": "2026-12-31T10:37:38Z",
+   "v": 101863.72
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-30T11:32:18Z",
-   "news_id": 152126081,
-   "headline": "S&P Global Surpasses 2025 Office and Travel Sustainability Targets",
-   "url": "https://esgnews.com/corporate-sustainability-brief-december-29-2026/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SPGI"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-30T11:32:17Z",
    "news_id": 152126079,
@@ -17512,6 +17505,17 @@
     "TM"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-31T10:31:26Z",
+   "news_id": 152468980,
+   "headline": "Banco Santander Announces Adjustment to Exchange Ratio for Santander Brasil Offer",
+   "url": "https://www.businesswire.com/newsroom",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BSBR"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19087,16 +19091,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-29T08:37:23Z",
-   "fetched": 4,
-   "news": 1,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 804
-  },
   {
    "t": "2026-12-29T08:52:21Z",
    "fetched": 0,
@@ -21086,10 +21080,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-31T10:37:38Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 842
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-31T10:22:20Z",
+ "updated_at": "2026-12-31T10:37:38Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -21103,10 +21107,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101944.12,
+  "equity": 101863.72,
   "cash": 55668.98,
   "last_equity": 96880.38142908651,
-  "buying_power": 327652.92
+  "buying_power": 327427.8
  },
  "pending": 4,
  "positions": [
@@ -21115,10 +21119,10 @@
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1370.33,
-   "market_value": 5058.979728,
-   "unrealized_pl": -31.370271,
-   "unrealized_plpc": -0.00616,
+   "current_price": 1368.8,
+   "market_value": 5053.331279,
+   "unrealized_pl": -37.01872,
+   "unrealized_plpc": -0.00727,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21151,10 +21155,10 @@
    "crypto": false,
    "qty": 159.372260488,
    "avg_entry_price": 31.94,
-   "current_price": 32.35,
-   "market_value": 5155.692627,
-   "unrealized_pl": 65.342627,
-   "unrealized_plpc": 0.01284,
+   "current_price": 32.0911,
+   "market_value": 5114.431149,
+   "unrealized_pl": 24.081149,
+   "unrealized_plpc": 0.00473,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21199,10 +21203,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.08,
-   "market_value": 5090.03,
-   "unrealized_pl": -12.920137,
-   "unrealized_plpc": -0.00253,
+   "current_price": 6.04,
+   "market_value": 5056.542961,
+   "unrealized_pl": -46.407176,
+   "unrealized_plpc": -0.00909,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
