@@ -14195,20 +14195,13 @@
   {
    "t": "2026-12-31T13:22:23Z",
    "v": 101641.16
+  },
+  {
+   "t": "2026-12-31T13:37:19Z",
+   "v": 101689.74
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-30T14:03:01Z",
-   "news_id": 152153446,
-   "headline": "Maran Capital Management Urges Board Changes at Pure Cycle Corporation",
-   "url": "https://www.morningstar.com/news/accesswire/1566157msn/maran-capital-urges-pure-cycle-shareholders-to-elect-five-independent-directors-to-restore-accountability-and-unlock-shareholder-value",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PCYO"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-30T14:02:59Z",
    "news_id": 152153443,
@@ -17560,6 +17553,17 @@
     "NVDA"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-31T13:31:22Z",
+   "news_id": 152506917,
+   "headline": "ICICI Bank Joins South Korea Visa Waiver Program for Premium Cardholders",
+   "url": "https://htsyndication.com/mint/article/travelling-to-south-korea--these-3-credit-cards-can-save-you-from-submitting-itr-for-visa-from-january-4/107556954",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IBN"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19135,16 +19139,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-29T11:37:20Z",
-   "fetched": 22,
-   "news": 21,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 1,
-   "tokens": 2552
-  },
   {
    "t": "2026-12-29T11:52:22Z",
    "fetched": 0,
@@ -21134,10 +21128,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-31T13:37:19Z",
+   "fetched": 2,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 809
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-31T13:22:23Z",
+ "updated_at": "2026-12-31T13:37:19Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -21151,10 +21155,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101641.16,
+  "equity": 101689.74,
   "cash": 55668.98,
   "last_equity": 96880.38142908651,
-  "buying_power": 322986.13
+  "buying_power": 327096.28
  },
  "pending": 4,
  "positions": [
@@ -21163,10 +21167,10 @@
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1365.0,
-   "market_value": 5039.302452,
-   "unrealized_pl": -51.047547,
-   "unrealized_plpc": -0.01003,
+   "current_price": 1367.91,
+   "market_value": 5050.04558,
+   "unrealized_pl": -40.304419,
+   "unrealized_plpc": -0.00792,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21175,10 +21179,10 @@
    "crypto": false,
    "qty": 95.449033226,
    "avg_entry_price": 53.27,
-   "current_price": 53.28,
-   "market_value": 5085.52449,
-   "unrealized_pl": 0.95449,
-   "unrealized_plpc": 0.00019,
+   "current_price": 53.15,
+   "market_value": 5073.116116,
+   "unrealized_pl": -11.453884,
+   "unrealized_plpc": -0.00225,
    "opened_at": "2026-12-30T19:07:18Z",
    "note": null
   },
@@ -21199,10 +21203,10 @@
    "crypto": false,
    "qty": 159.372260488,
    "avg_entry_price": 31.94,
-   "current_price": 32.25,
-   "market_value": 5139.755401,
-   "unrealized_pl": 49.405401,
-   "unrealized_plpc": 0.00971,
+   "current_price": 32.24,
+   "market_value": 5138.161678,
+   "unrealized_pl": 47.811678,
+   "unrealized_plpc": 0.00939,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21223,10 +21227,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 259.4,
-   "market_value": 5253.852462,
-   "unrealized_pl": 170.132462,
-   "unrealized_plpc": 0.03347,
+   "current_price": 260.39,
+   "market_value": 5273.903788,
+   "unrealized_pl": 190.183788,
+   "unrealized_plpc": 0.03741,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -21235,10 +21239,10 @@
    "crypto": false,
    "qty": 190.00933184,
    "avg_entry_price": 26.79,
-   "current_price": 26.54,
-   "market_value": 5042.847667,
-   "unrealized_pl": -47.502333,
-   "unrealized_plpc": -0.00933,
+   "current_price": 26.53,
+   "market_value": 5040.947574,
+   "unrealized_pl": -49.402426,
+   "unrealized_plpc": -0.00971,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21247,10 +21251,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 5.97,
-   "market_value": 4997.940641,
-   "unrealized_pl": -105.009496,
-   "unrealized_plpc": -0.02058,
+   "current_price": 6.01,
+   "market_value": 5031.427681,
+   "unrealized_pl": -71.522456,
+   "unrealized_plpc": -0.01402,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -21259,10 +21263,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.67,
-   "market_value": 5271.951081,
-   "unrealized_pl": 168.621479,
-   "unrealized_plpc": 0.03304,
+   "current_price": 2.6701,
+   "market_value": 5272.148532,
+   "unrealized_pl": 168.81893,
+   "unrealized_plpc": 0.03308,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   }
