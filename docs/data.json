@@ -14259,20 +14259,13 @@
   {
    "t": "2026-12-31T17:22:18Z",
    "v": 100621.91
+  },
+  {
+   "t": "2026-12-31T17:37:21Z",
+   "v": 100568.39
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-30T19:01:59Z",
-   "news_id": 152272821,
-   "headline": "Corebridge Financial and Equitable Holdings to Merge in $22 Billion Deal",
-   "url": "https://insurancenewsnet.com/innarticle/2026-top-5-annuity-stories-regulation-private-equity-and-big-sales",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EQH"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-30T19:01:59Z",
    "news_id": 152272820,
@@ -17606,6 +17599,17 @@
     "PBR.A"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-31T17:31:27Z",
+   "news_id": 152622798,
+   "headline": "Rezolve AI Announces Preliminary 2026 Financial Results and Strategic Growth Outlook",
+   "url": "https://www.globenewswire.com/news-release/2026/12/31/3428861/0/en/rezolve-ai-expects-exit-arr-of-approximately-500-million-as-2026-revenue-grows-more-than-sixfold-positioning-company-for-profitable-growth-in-2027.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RZLV"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19211,16 +19215,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-29T15:37:26Z",
-   "fetched": 4,
-   "news": 2,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 878
-  },
   {
    "t": "2026-12-29T15:52:26Z",
    "fetched": 0,
@@ -21210,10 +21204,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-31T17:37:21Z",
+   "fetched": 12,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 2,
+   "tokens": 813
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-31T17:22:18Z",
+ "updated_at": "2026-12-31T17:37:21Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -21227,10 +21231,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 100621.91,
+  "equity": 100568.39,
   "cash": 50397.09,
   "last_equity": 96880.38142908651,
-  "buying_power": 318155.01
+  "buying_power": 317971.22
  },
  "pending": 0,
  "positions": [
@@ -21239,10 +21243,10 @@
    "crypto": false,
    "qty": 45.749662314,
    "avg_entry_price": 111.05,
-   "current_price": 110.44,
-   "market_value": 5052.592706,
-   "unrealized_pl": -27.907294,
-   "unrealized_plpc": -0.00549,
+   "current_price": 110.445,
+   "market_value": 5052.821454,
+   "unrealized_pl": -27.678546,
+   "unrealized_plpc": -0.00545,
    "opened_at": "2026-12-31T14:37:34Z",
    "note": null
   },
@@ -21251,10 +21255,10 @@
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1348.99,
-   "market_value": 4980.196787,
-   "unrealized_pl": -110.153212,
-   "unrealized_plpc": -0.02164,
+   "current_price": 1345.92,
+   "market_value": 4968.862971,
+   "unrealized_pl": -121.487028,
+   "unrealized_plpc": -0.02387,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21263,10 +21267,10 @@
    "crypto": false,
    "qty": 95.449033226,
    "avg_entry_price": 53.27,
-   "current_price": 51.73,
-   "market_value": 4937.578489,
-   "unrealized_pl": -146.991511,
-   "unrealized_plpc": -0.02891,
+   "current_price": 51.5,
+   "market_value": 4915.625211,
+   "unrealized_pl": -168.944789,
+   "unrealized_plpc": -0.03323,
    "opened_at": "2026-12-30T19:07:18Z",
    "note": null
   },
@@ -21287,10 +21291,10 @@
    "crypto": false,
    "qty": 159.372260488,
    "avg_entry_price": 31.94,
-   "current_price": 31.2501,
-   "market_value": 4980.399077,
-   "unrealized_pl": -109.950923,
-   "unrealized_plpc": -0.0216,
+   "current_price": 31.08,
+   "market_value": 4953.289856,
+   "unrealized_pl": -137.060144,
+   "unrealized_plpc": -0.02693,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21299,10 +21303,10 @@
    "crypto": false,
    "qty": 18.773535871,
    "avg_entry_price": 273.2,
-   "current_price": 271.17,
-   "market_value": 5090.819722,
-   "unrealized_pl": -38.110278,
-   "unrealized_plpc": -0.00743,
+   "current_price": 270.87,
+   "market_value": 5085.187661,
+   "unrealized_pl": -43.742339,
+   "unrealized_plpc": -0.00853,
    "opened_at": "2026-12-29T14:37:21Z",
    "note": null
   },
@@ -21311,10 +21315,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 249.52,
-   "market_value": 5053.74428,
-   "unrealized_pl": -29.97572,
-   "unrealized_plpc": -0.0059,
+   "current_price": 251.56,
+   "market_value": 5095.062164,
+   "unrealized_pl": 11.342164,
+   "unrealized_plpc": 0.00223,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -21323,10 +21327,10 @@
    "crypto": false,
    "qty": 190.00933184,
    "avg_entry_price": 26.79,
-   "current_price": 26.305,
-   "market_value": 4998.195474,
-   "unrealized_pl": -92.154526,
-   "unrealized_plpc": -0.0181,
+   "current_price": 26.3,
+   "market_value": 4997.245427,
+   "unrealized_pl": -93.104573,
+   "unrealized_plpc": -0.01829,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21335,10 +21339,10 @@
    "crypto": false,
    "qty": 24.389131582,
    "avg_entry_price": 208.31,
-   "current_price": 206.5,
-   "market_value": 5036.355672,
-   "unrealized_pl": -44.144328,
-   "unrealized_plpc": -0.00869,
+   "current_price": 206.15,
+   "market_value": 5027.819476,
+   "unrealized_pl": -52.680524,
+   "unrealized_plpc": -0.01037,
    "opened_at": "2026-12-31T14:37:34Z",
    "note": null
   },
@@ -21347,10 +21351,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.6,
-   "market_value": 5133.735135,
-   "unrealized_pl": 30.405533,
-   "unrealized_plpc": 0.00596,
+   "current_price": 2.5901,
+   "market_value": 5114.187451,
+   "unrealized_pl": 10.857849,
+   "unrealized_plpc": 0.00213,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   }
@@ -21462,7 +21466,7 @@
    },
    {
     "t": "2026-12-31T05:00:00Z",
-    "c": 720.69
+    "c": 719.93
    }
   ]
  },
