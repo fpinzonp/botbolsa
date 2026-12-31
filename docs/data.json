@@ -14267,20 +14267,13 @@
   {
    "t": "2026-12-31T17:52:17Z",
    "v": 100573.31
+  },
+  {
+   "t": "2026-12-31T18:07:17Z",
+   "v": 100618.94
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-30T19:01:59Z",
-   "news_id": 152272820,
-   "headline": "Delta Air Lines Offers Travel Flexibility for Caribbean Destinations",
-   "url": "https://www.manilatimes.net/2026/12/31/news/national/flights-disrupted-after-attack-on-cuba/2499191",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DAL"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-30T19:01:57Z",
    "news_id": 152272818,
@@ -17614,6 +17607,17 @@
     "RZLV"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-31T18:01:30Z",
+   "news_id": 152639428,
+   "headline": "Banco Santander, S.A. Confirms Hybrid Instrument Redemption Following Mobico Acquisition",
+   "url": "https://www.investegate.co.uk/announcement/rns/mobico-group--mcg/hybrid-election/9951493",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SAN"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19219,16 +19223,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-29T16:07:22Z",
-   "fetched": 14,
-   "news": 11,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 2,
-   "tokens": 1686
-  },
   {
    "t": "2026-12-29T16:22:28Z",
    "fetched": 0,
@@ -21218,10 +21212,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-31T18:07:17Z",
+   "fetched": 4,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 808
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-31T17:52:17Z",
+ "updated_at": "2026-12-31T18:07:17Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -21235,10 +21239,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 100573.31,
+  "equity": 100618.94,
   "cash": 50397.09,
   "last_equity": 96880.38142908651,
-  "buying_power": 317981.76
+  "buying_power": 318131.19
  },
  "pending": 0,
  "positions": [
@@ -21247,10 +21251,10 @@
    "crypto": false,
    "qty": 45.749662314,
    "avg_entry_price": 111.05,
-   "current_price": 110.2,
-   "market_value": 5041.612787,
-   "unrealized_pl": -38.887213,
-   "unrealized_plpc": -0.00765,
+   "current_price": 110.44,
+   "market_value": 5052.592706,
+   "unrealized_pl": -27.907294,
+   "unrealized_plpc": -0.00549,
    "opened_at": "2026-12-31T14:37:34Z",
    "note": null
   },
@@ -21259,10 +21263,10 @@
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1345.13,
-   "market_value": 4965.946452,
-   "unrealized_pl": -124.403547,
-   "unrealized_plpc": -0.02444,
+   "current_price": 1347.4614,
+   "market_value": 4974.553507,
+   "unrealized_pl": -115.796492,
+   "unrealized_plpc": -0.02275,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21271,10 +21275,10 @@
    "crypto": false,
    "qty": 95.449033226,
    "avg_entry_price": 53.27,
-   "current_price": 51.37,
-   "market_value": 4903.216837,
-   "unrealized_pl": -181.353163,
-   "unrealized_plpc": -0.03567,
+   "current_price": 51.47,
+   "market_value": 4912.76174,
+   "unrealized_pl": -171.80826,
+   "unrealized_plpc": -0.03379,
    "opened_at": "2026-12-30T19:07:18Z",
    "note": null
   },
@@ -21295,10 +21299,10 @@
    "crypto": false,
    "qty": 159.372260488,
    "avg_entry_price": 31.94,
-   "current_price": 31.145,
-   "market_value": 4963.649053,
-   "unrealized_pl": -126.700947,
-   "unrealized_plpc": -0.02489,
+   "current_price": 31.245,
+   "market_value": 4979.586279,
+   "unrealized_pl": -110.763721,
+   "unrealized_plpc": -0.02176,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21307,10 +21311,10 @@
    "crypto": false,
    "qty": 18.773535871,
    "avg_entry_price": 273.2,
-   "current_price": 271.0,
-   "market_value": 5087.628221,
-   "unrealized_pl": -41.301779,
-   "unrealized_plpc": -0.00805,
+   "current_price": 271.7107,
+   "market_value": 5100.970573,
+   "unrealized_pl": -27.959427,
+   "unrealized_plpc": -0.00545,
    "opened_at": "2026-12-29T14:37:21Z",
    "note": null
   },
@@ -21319,10 +21323,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 249.7499,
-   "market_value": 5058.400644,
-   "unrealized_pl": -25.319356,
-   "unrealized_plpc": -0.00498,
+   "current_price": 249.3,
+   "market_value": 5049.28843,
+   "unrealized_pl": -34.43157,
+   "unrealized_plpc": -0.00677,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -21343,10 +21347,10 @@
    "crypto": false,
    "qty": 24.389131582,
    "avg_entry_price": 208.31,
-   "current_price": 206.27,
-   "market_value": 5030.746171,
-   "unrealized_pl": -49.753829,
-   "unrealized_plpc": -0.00979,
+   "current_price": 206.67,
+   "market_value": 5040.501824,
+   "unrealized_pl": -39.998176,
+   "unrealized_plpc": -0.00787,
    "opened_at": "2026-12-31T14:37:34Z",
    "note": null
   },
@@ -21355,10 +21359,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.62,
-   "market_value": 5173.225405,
-   "unrealized_pl": 69.895803,
-   "unrealized_plpc": 0.0137,
+   "current_price": 2.6132,
+   "market_value": 5159.798714,
+   "unrealized_pl": 56.469112,
+   "unrealized_plpc": 0.01107,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   }
@@ -21470,7 +21474,7 @@
    },
    {
     "t": "2026-12-31T05:00:00Z",
-    "c": 719.16
+    "c": 720.06
    }
   ]
  },
