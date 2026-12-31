@@ -14251,62 +14251,13 @@
   {
    "t": "2026-12-31T16:52:20Z",
    "v": 100629.71
+  },
+  {
+   "t": "2026-12-31T17:07:16Z",
+   "v": 100641.7
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-30T19:02:05Z",
-   "news_id": 152273285,
-   "headline": "Trial Scheduled in GMO Internet Group Lawsuit Against Whinstone",
-   "url": "https://finviz.com/news/436962/big-in-japan-absent-from-trial-gmo-internet-seeks-half-a-billion-in-damages-but-ceo-refuses-court-appearance",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RIOT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T19:02:02Z",
-   "news_id": 152273284,
-   "headline": "STAG Industrial, Inc. Dividend Schedule Announcement",
-   "url": "https://www.moomoo.com/ja/news/post/1008790901/stag-industrial-inc-to-go-ex-dividend-on-december-31st",
-   "source": "fiscal.ai",
-   "symbols": [
-    "STAG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T19:02:02Z",
-   "news_id": 152273283,
-   "headline": "Hut 8 Corp. Beacon Point Project Receives Key ERCOT Grid Classification",
-   "url": "https://www.cantechletter.com/2026/12/why-this-analyst-loves-hut-8-stock/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HUT"
-   ],
-   "signals": [
-    {
-     "symbol": "HUT",
-     "action": "buy",
-     "confidence": 0.75,
-     "impact": "medium",
-     "rationale": "El proyecto Beacon Point de Hut 8 fue clasificado como 'Base Load' por ERCOT, facilitando financiamiento y respaldando un posible aumento del valor de la acción.",
-     "outcome": "Compra $5,085 · enviada"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-30T19:02:01Z",
-   "news_id": 152273282,
-   "headline": "Marriott International Expands AI-Powered Room Assignment Platform",
-   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/marriott-lets-ai-assign-the-rooms-next-it-wants-to-sell-the-view/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MAR"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-30T19:01:59Z",
    "news_id": 152272821,
@@ -17607,6 +17558,50 @@
     "IBN"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-31T17:01:56Z",
+   "news_id": 152607074,
+   "headline": "SABESP Reports Record Sanitation Investments and Social Tariff Expansion",
+   "url": "https://jornalcomunicacaoativa.com.br/2026/12/investimento-historico-no-saneamento-de-sp-e-acompanhado-por-avancos-sociais-e-tarifa-abaixo-do-que-seria-cobrado-com-a-sabesp-estatal/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SBS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T17:01:50Z",
+   "news_id": 152606534,
+   "headline": "EQT Portfolio Company Cerba HealthCare to Change Ownership",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70498345-eqt-portfolio-company-cerba-healthcare-to-change-ownership-008.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EQT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T17:01:45Z",
+   "news_id": 152606533,
+   "headline": "Copel Implements Satellite Communication for Service Vehicles",
+   "url": "https://www.minutorural.com.br/noticia/22750/copel-instala-comunicacao-via-satelite-em-1-280-veiculos-para-agilizar-atendimento-no-parana",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ELPC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T17:01:40Z",
+   "news_id": 152606531,
+   "headline": "Petrobras Concludes Acquisition of Stake in Jubarte Shared Reservoir",
+   "url": "https://www.bnamericas.com/pt/noticias/petrobras-conclui-a-aquisicao-de-parte-do-ring-fence-de-argonauta-e-amplia-presenca-na-bacia-de-campos",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PBR.A"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19212,16 +19207,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-29T15:07:25Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-29T15:22:35Z",
    "fetched": 0,
@@ -21211,10 +21196,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-31T17:07:16Z",
+   "fetched": 9,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 1150
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-31T16:52:20Z",
+ "updated_at": "2026-12-31T17:07:16Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -21228,10 +21223,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 100629.71,
+  "equity": 100641.7,
   "cash": 50397.09,
   "last_equity": 96880.38142908651,
-  "buying_power": 318171.4
+  "buying_power": 318214.31
  },
  "pending": 0,
  "positions": [
@@ -21240,10 +21235,10 @@
    "crypto": false,
    "qty": 45.749662314,
    "avg_entry_price": 111.05,
-   "current_price": 110.35,
-   "market_value": 5048.475236,
-   "unrealized_pl": -32.024764,
-   "unrealized_plpc": -0.0063,
+   "current_price": 110.41,
+   "market_value": 5051.220216,
+   "unrealized_pl": -29.279784,
+   "unrealized_plpc": -0.00576,
    "opened_at": "2026-12-31T14:37:34Z",
    "note": null
   },
@@ -21252,10 +21247,10 @@
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1346.545,
-   "market_value": 4971.170344,
-   "unrealized_pl": -119.179655,
-   "unrealized_plpc": -0.02341,
+   "current_price": 1348.6201,
+   "market_value": 4978.831192,
+   "unrealized_pl": -111.518807,
+   "unrealized_plpc": -0.02191,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21264,10 +21259,10 @@
    "crypto": false,
    "qty": 95.449033226,
    "avg_entry_price": 53.27,
-   "current_price": 52.01,
-   "market_value": 4964.304218,
-   "unrealized_pl": -120.265782,
-   "unrealized_plpc": -0.02365,
+   "current_price": 51.88,
+   "market_value": 4951.895844,
+   "unrealized_pl": -132.674156,
+   "unrealized_plpc": -0.02609,
    "opened_at": "2026-12-30T19:07:18Z",
    "note": null
   },
@@ -21288,10 +21283,10 @@
    "crypto": false,
    "qty": 159.372260488,
    "avg_entry_price": 31.94,
-   "current_price": 31.225,
-   "market_value": 4976.398834,
-   "unrealized_pl": -113.951166,
-   "unrealized_plpc": -0.02239,
+   "current_price": 31.295,
+   "market_value": 4987.554892,
+   "unrealized_pl": -102.795108,
+   "unrealized_plpc": -0.02019,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21300,10 +21295,10 @@
    "crypto": false,
    "qty": 18.773535871,
    "avg_entry_price": 273.2,
-   "current_price": 271.4,
-   "market_value": 5095.137635,
-   "unrealized_pl": -33.792365,
-   "unrealized_plpc": -0.00659,
+   "current_price": 271.74,
+   "market_value": 5101.520638,
+   "unrealized_pl": -27.409362,
+   "unrealized_plpc": -0.00534,
    "opened_at": "2026-12-29T14:37:21Z",
    "note": null
   },
@@ -21312,10 +21307,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 251.37,
-   "market_value": 5091.21393,
-   "unrealized_pl": 7.49393,
-   "unrealized_plpc": 0.00147,
+   "current_price": 251.31,
+   "market_value": 5089.998698,
+   "unrealized_pl": 6.278698,
+   "unrealized_plpc": 0.00124,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -21324,10 +21319,10 @@
    "crypto": false,
    "qty": 190.00933184,
    "avg_entry_price": 26.79,
-   "current_price": 26.315,
-   "market_value": 5000.095567,
-   "unrealized_pl": -90.254433,
-   "unrealized_plpc": -0.01773,
+   "current_price": 26.32,
+   "market_value": 5001.045614,
+   "unrealized_pl": -89.304386,
+   "unrealized_plpc": -0.01754,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21336,10 +21331,10 @@
    "crypto": false,
    "qty": 24.389131582,
    "avg_entry_price": 208.31,
-   "current_price": 206.66,
-   "market_value": 5040.257933,
-   "unrealized_pl": -40.242067,
-   "unrealized_plpc": -0.00792,
+   "current_price": 206.93,
+   "market_value": 5046.842998,
+   "unrealized_pl": -33.657002,
+   "unrealized_plpc": -0.00662,
    "opened_at": "2026-12-31T14:37:34Z",
    "note": null
   },
@@ -21348,10 +21343,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.575,
-   "market_value": 5084.372297,
-   "unrealized_pl": -18.957305,
-   "unrealized_plpc": -0.00371,
+   "current_price": 2.57,
+   "market_value": 5074.49973,
+   "unrealized_pl": -28.829872,
+   "unrealized_plpc": -0.00565,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   }
@@ -21463,7 +21458,7 @@
    },
    {
     "t": "2026-12-31T05:00:00Z",
-    "c": 720.86
+    "c": 721.34
    }
   ]
  },
