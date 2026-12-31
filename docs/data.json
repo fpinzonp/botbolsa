@@ -14131,42 +14131,13 @@
   {
    "t": "2026-12-31T09:22:21Z",
    "v": 101870.04
+  },
+  {
+   "t": "2026-12-31T09:37:33Z",
+   "v": 101909.18
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-30T11:01:39Z",
-   "news_id": 152122034,
-   "headline": "Toyota, Honda, and Hyundai Outpace Detroit Automakers in US Sales",
-   "url": "https://www.milanofinanza.it/news/auto-sorpasso-storico-negli-usa-toyota-honda-e-hyundai-vendono-piu-di-stellantis-gm-e-ford-202612301041089985",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T11:01:33Z",
-   "news_id": 152122033,
-   "headline": "Sony Updates PlayStation Privacy Policy to Include AI Training",
-   "url": "https://techmeme.com/index.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SONY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T11:01:22Z",
-   "news_id": 152122031,
-   "headline": "Shell plc Reports Share Buyback Transactions",
-   "url": "https://www.poppress.de/de/shell-aktie-konzern-kauft-weitere-eigene-aktien-zur-einziehung-56725/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SHEL"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-30T11:33:41Z",
    "news_id": 152126227,
@@ -17496,6 +17467,39 @@
     "BORR"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-31T09:32:00Z",
+   "news_id": 152458795,
+   "headline": "Zhihu Inc. Reports Share Repurchase Transaction",
+   "url": "https://www.moomoo.com/ja/news/post/1008843345/zhihu-w-02390-hk-repurchased-139413-class-a-ordinary-shares",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ZH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T09:31:29Z",
+   "news_id": 152458622,
+   "headline": "Youku Announces Worldwide Premiere of Sci-Fi Drama 'We Live in Nanjing'",
+   "url": "https://www.newswire.ca/news-releases/photos/photos-list/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BABA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T09:31:19Z",
+   "news_id": 152458620,
+   "headline": "HSBC Holdings Repurchases 1.15 Million Shares",
+   "url": "https://www.finanznachrichten.de/nachrichten-index/europe-50.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HSBC"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19071,16 +19075,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-29T07:37:23Z",
-   "fetched": 0,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-29T07:52:21Z",
    "fetched": 0,
@@ -21070,10 +21064,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-31T09:37:33Z",
+   "fetched": 7,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 2,
+   "tokens": 996
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-31T09:22:21Z",
+ "updated_at": "2026-12-31T09:37:33Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -21087,10 +21091,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101870.04,
+  "equity": 101909.18,
   "cash": 55668.98,
   "last_equity": 96880.38142908651,
-  "buying_power": 327462.51
+  "buying_power": 327572.1
  },
  "pending": 4,
  "positions": [
@@ -21099,10 +21103,10 @@
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1365.45,
-   "market_value": 5040.96376,
-   "unrealized_pl": -49.386239,
-   "unrealized_plpc": -0.0097,
+   "current_price": 1366.78,
+   "market_value": 5045.87385,
+   "unrealized_pl": -44.476149,
+   "unrealized_plpc": -0.00874,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21111,10 +21115,10 @@
    "crypto": false,
    "qty": 95.449033226,
    "avg_entry_price": 53.27,
-   "current_price": 53.13,
-   "market_value": 5071.207135,
-   "unrealized_pl": -13.362865,
-   "unrealized_plpc": -0.00263,
+   "current_price": 53.29,
+   "market_value": 5086.478981,
+   "unrealized_pl": 1.908981,
+   "unrealized_plpc": 0.00038,
    "opened_at": "2026-12-30T19:07:18Z",
    "note": null
   },
@@ -21135,10 +21139,10 @@
    "crypto": false,
    "qty": 159.372260488,
    "avg_entry_price": 31.94,
-   "current_price": 32.3,
-   "market_value": 5147.724014,
-   "unrealized_pl": 57.374014,
-   "unrealized_plpc": 0.01127,
+   "current_price": 32.42,
+   "market_value": 5166.848685,
+   "unrealized_pl": 76.498685,
+   "unrealized_plpc": 0.01503,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21183,10 +21187,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.06,
-   "market_value": 5073.28648,
-   "unrealized_pl": -29.663657,
-   "unrealized_plpc": -0.00581,
+   "current_price": 6.0598,
+   "market_value": 5073.119045,
+   "unrealized_pl": -29.831092,
+   "unrealized_plpc": -0.00585,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
