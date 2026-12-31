@@ -14155,20 +14155,13 @@
   {
    "t": "2026-12-31T10:52:21Z",
    "v": 101869.96
+  },
+  {
+   "t": "2026-12-31T11:07:21Z",
+   "v": 101871.74
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-30T11:32:17Z",
-   "news_id": 152126079,
-   "headline": "Citigroup Adjusts Price Target on Bank of America",
-   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-bank-of-america-to-57-from-60-ce7959d8de8bf322",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BAC"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-30T11:32:11Z",
    "news_id": 152126078,
@@ -17520,6 +17513,17 @@
     "BSBR"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-31T11:02:04Z",
+   "news_id": 152474439,
+   "headline": "BP and TotalEnergies Offshore Wind Projects in Europe Face Potential Delays or Cancellation",
+   "url": "https://www.marketscreener.com/news/bp-totalenergies-offshore-wind-projects-in-europe-poised-to-face-delays-cancellation-ce7959d9d880ff2d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BP"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19095,16 +19099,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-29T09:07:19Z",
-   "fetched": 7,
-   "news": 1,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 807
-  },
   {
    "t": "2026-12-29T09:22:17Z",
    "fetched": 0,
@@ -21094,10 +21088,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-31T11:07:21Z",
+   "fetched": 2,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 803
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-31T10:52:21Z",
+ "updated_at": "2026-12-31T11:07:21Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -21111,10 +21115,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101869.96,
+  "equity": 101871.74,
   "cash": 55668.98,
   "last_equity": 96880.38142908651,
-  "buying_power": 327445.28
+  "buying_power": 327467.28
  },
  "pending": 4,
  "positions": [
@@ -21123,10 +21127,10 @@
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1366.47,
-   "market_value": 5044.729393,
-   "unrealized_pl": -45.620606,
-   "unrealized_plpc": -0.00896,
+   "current_price": 1368.01,
+   "market_value": 5050.41476,
+   "unrealized_pl": -39.935239,
+   "unrealized_plpc": -0.00785,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21183,10 +21187,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 264.2,
-   "market_value": 5351.071012,
-   "unrealized_pl": 267.351012,
-   "unrealized_plpc": 0.05259,
+   "current_price": 263.5,
+   "market_value": 5336.893307,
+   "unrealized_pl": 253.173307,
+   "unrealized_plpc": 0.0498,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -21195,10 +21199,10 @@
    "crypto": false,
    "qty": 190.00933184,
    "avg_entry_price": 26.79,
-   "current_price": 26.52,
-   "market_value": 5039.04748,
-   "unrealized_pl": -51.30252,
-   "unrealized_plpc": -0.01008,
+   "current_price": 26.53,
+   "market_value": 5040.947574,
+   "unrealized_pl": -49.402426,
+   "unrealized_plpc": -0.00971,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21207,10 +21211,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.06,
-   "market_value": 5073.28648,
-   "unrealized_pl": -29.663657,
-   "unrealized_plpc": -0.00581,
+   "current_price": 6.07,
+   "market_value": 5081.65824,
+   "unrealized_pl": -21.291897,
+   "unrealized_plpc": -0.00417,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
