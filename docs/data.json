@@ -14107,29 +14107,13 @@
   {
    "t": "2026-12-31T07:52:24Z",
    "v": 101900.87
+  },
+  {
+   "t": "2026-12-31T08:07:19Z",
+   "v": 101923.11
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-30T10:02:13Z",
-   "news_id": 152114655,
-   "headline": "SK Hynix to Purchase DUV Lithography Equipment from ASML for 9.31 Trillion KRW",
-   "url": "https://www.marketscreener.com/news/sk-hynix-to-buy-asml-deep-ultraviolet-scanners-for-eur6-5-billion-ce7959d8df8ef520",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ASML"
-   ],
-   "signals": [
-    {
-     "symbol": "ASML",
-     "action": "buy",
-     "confidence": 0.93,
-     "impact": "high",
-     "rationale": "Orden de compra de equipos DUV por ~9.3 billones KRW es un fuerte catalizador de ingresos para ASML y supera expectativas del mercado.",
-     "outcome": "Compra $5,090 · enviada"
-    }
-   ]
-  },
   {
    "t": "2026-12-30T10:02:09Z",
    "news_id": 152114653,
@@ -17481,6 +17465,17 @@
     "MOB"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-31T08:02:10Z",
+   "news_id": 152446440,
+   "headline": "MoonLake Immunotherapeutics to Establish New Office in Miami",
+   "url": "https://www.negociosmagazine.com/al-menos-21-empresas-trasladaron-sus-sedes-a-south-florida-durante-2026-consolidando-el-atractivo-corporativo-de-la-region/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MLTX"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19056,16 +19051,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-29T06:07:24Z",
-   "fetched": 2,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-29T06:22:17Z",
    "fetched": 0,
@@ -21055,10 +21040,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-31T08:07:19Z",
+   "fetched": 59,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 7,
+   "tokens": 799
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-31T07:52:24Z",
+ "updated_at": "2026-12-31T08:07:19Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -21072,10 +21067,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101900.87,
+  "equity": 101923.11,
   "cash": 55668.99,
   "last_equity": 96661.4867029979,
-  "buying_power": 327526.26
+  "buying_power": 327583.18
  },
  "pending": 4,
  "positions": [
@@ -21084,10 +21079,10 @@
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1359.45,
-   "market_value": 5018.81298,
-   "unrealized_pl": -71.537019,
-   "unrealized_plpc": -0.01405,
+   "current_price": 1366.94,
+   "market_value": 5046.464537,
+   "unrealized_pl": -43.885462,
+   "unrealized_plpc": -0.00862,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21120,10 +21115,10 @@
    "crypto": false,
    "qty": 159.372260488,
    "avg_entry_price": 31.94,
-   "current_price": 32.35,
-   "market_value": 5155.692627,
-   "unrealized_pl": 65.342627,
-   "unrealized_plpc": 0.01284,
+   "current_price": 32.3,
+   "market_value": 5147.724014,
+   "unrealized_pl": 57.374014,
+   "unrealized_plpc": 0.01127,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21144,10 +21139,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 264.43,
-   "market_value": 5355.729401,
-   "unrealized_pl": 272.009401,
-   "unrealized_plpc": 0.05351,
+   "current_price": 264.65,
+   "market_value": 5360.185251,
+   "unrealized_pl": 276.465251,
+   "unrealized_plpc": 0.05438,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -21156,10 +21151,10 @@
    "crypto": false,
    "qty": 190.00933184,
    "avg_entry_price": 26.79,
-   "current_price": 26.56,
-   "market_value": 5046.647854,
-   "unrealized_pl": -43.702146,
-   "unrealized_plpc": -0.00859,
+   "current_price": 26.55,
+   "market_value": 5044.74776,
+   "unrealized_pl": -45.60224,
+   "unrealized_plpc": -0.00896,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
