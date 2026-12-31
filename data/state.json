@@ -1,14 +1,6 @@
 {
- "news_cursor": "2026-12-30T23:05:26Z",
+ "news_cursor": "2026-12-31T00:03:24Z",
  "seen_ids": [
-  151193100,
-  151193099,
-  151196826,
-  151196825,
-  151196824,
-  151196823,
-  151196822,
-  151200698,
   151200697,
   151204764,
   151204630,
@@ -2000,7 +1992,15 @@
   152392144,
   152392143,
   152392142,
-  152392141
+  152392141,
+  152427756,
+  152427748,
+  152427747,
+  152427746,
+  152427745,
+  152427741,
+  152427740,
+  152427739
  ],
  "opened_at": {
   "IRDM": "2026-12-16T14:37:17Z",
@@ -2043,6 +2043,38 @@
    },
    "t": "2026-12-30T22:37:17Z",
    "ref_price": 5.225
+  },
+  {
+   "news_id": 152427756,
+   "symbol": "LMT",
+   "action": "buy",
+   "confidence": 0.78,
+   "impact": "medium",
+   "rationale": "La modificación del contrato con la Fuerza Aérea de EE.UU. representa un flujo de ingresos adicional y refuerza la posición de Lockheed en defensa, lo que suele impulsar su acción a corto plazo.",
+   "asset": {
+    "id": "6ae1929e-adcd-4de1-9647-25763c8a4548",
+    "class": "us_equity",
+    "exchange": "NYSE",
+    "symbol": "LMT",
+    "name": "Lockheed Martin Corp.",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2026-12-31T00:07:40Z",
+   "ref_price": 634.41
   }
  ],
  "inactive": {
