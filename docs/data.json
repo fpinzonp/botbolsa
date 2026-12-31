@@ -13995,157 +13995,13 @@
   {
    "t": "2026-12-31T00:52:35Z",
    "v": 101836.79
+  },
+  {
+   "t": "2026-12-31T01:07:17Z",
+   "v": 101837.94
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-30T01:01:19Z",
-   "news_id": 152086250,
-   "headline": "Yorkville Ives Reiterates Outperform Rating on Apple",
-   "url": "https://www.barchart.com/story/news/9470445/why-yorkville-ives-is-still-bullish-on-apple-stock-for-2027",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AAPL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T03:01:56Z",
-   "news_id": 152089752,
-   "headline": "Datadog Officer Alexis Le-Quoc Sells $9.69 Million in Common Stock",
-   "url": "https://www.moomoo.com/news/post/1008780326/datadog-ddogus-officer-sells-us-9-69-million-in-common",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DDOG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T03:01:56Z",
-   "news_id": 152089751,
-   "headline": "Mizuho Securities Names Bloom Energy as Top Technology Sector Pick for 2027",
-   "url": "https://www.moomoo.com/news/post/1008785997/ai-investment-focus-shifts-to-power-mizuho-names-bloom-energy",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T03:01:53Z",
-   "news_id": 152089750,
-   "headline": "ExxonMobil Commences Oil Production at Liza Field in Guyana",
-   "url": "https://caribbeannewsglobal.com/category/news/caribbean-news/page/749/?filter_by=popular7",
-   "source": "fiscal.ai",
-   "symbols": [
-    "XOM"
-   ],
-   "signals": [
-    {
-     "symbol": "XOM",
-     "action": "buy",
-     "confidence": 0.6,
-     "impact": "low",
-     "rationale": "El inicio de producción en el campo Liza de Guyana aumenta la oferta de crudo y refuerza la guía de producción, pero el efecto en el precio es limitado.",
-     "outcome": "Ignorada: confianza 60% < 75%"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-30T03:01:44Z",
-   "news_id": 152089749,
-   "headline": "Pfizer Partners with PAHO, Argentina, and Sinergium for Regional Vaccine Production",
-   "url": "https://caribbeannewsglobal.com/category/caribbean-news/page/251/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PFE"
-   ],
-   "signals": [
-    {
-     "symbol": "PFE",
-     "action": "buy",
-     "confidence": 0.75,
-     "impact": "medium",
-     "rationale": "El acuerdo para producir una vacuna neumocócica de 20 valencias en América Latina representa un nuevo contrato significativo que podría impulsar los ingresos de Pfizer en el corto plazo.",
-     "outcome": "Compra $5,090 · enviada"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-30T03:01:39Z",
-   "news_id": 152089748,
-   "headline": "Federal Court Injunction Impacts Perpetual Stock Contracts Including Costco",
-   "url": "https://www.moomoo.com/news/post/1008797078/us-judge-freezes-cftc-authorization-perpetual-stock-contracts-on-coinbase",
-   "source": "fiscal.ai",
-   "symbols": [
-    "COST"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T03:01:38Z",
-   "news_id": 152089747,
-   "headline": "MICROIP and AQLS Inc. to Launch Fully Integrated AI UAV System Globally at CES 2027",
-   "url": "https://www.prnewswire.com/news-releases/microip-and-aqls-inc-to-launch-fully-integrated-ai-uav-system-globally-at-ces-2027-302975946.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TXN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T03:01:29Z",
-   "news_id": 152089746,
-   "headline": "Medline Inc. Receives FDA Warning Letter Regarding Manufacturing Violations",
-   "url": "https://www.moomoo.com/news/post/1008773286/medline-shares-fall-after-us-fda-warning-letter-cites-drug",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MDLN"
-   ],
-   "signals": [
-    {
-     "symbol": "MDLN",
-     "action": "sell",
-     "confidence": 0.8,
-     "impact": "medium",
-     "rationale": "La carta de advertencia de la FDA por violaciones de fabricación es un catalizador negativo que suele generar caídas de precio y riesgos regulatorios.",
-     "outcome": "Sin acción: no hay posición abierta"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-30T03:01:22Z",
-   "news_id": 152089745,
-   "headline": "FedEx Sponsors 'Free Admission for the Next Generation' Initiative at the National Center for Civil and Human Rights",
-   "url": "https://www.newswire.com/newsroom/en/business-and-professional-services/national-center-for-civil-and-human-rights-offers-six-months-of-free-a-1566020",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FDX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T03:01:18Z",
-   "news_id": 152089744,
-   "headline": "Microsoft Included in Barron's 'Forgotten Forty' List for 2027",
-   "url": "https://www.moomoo.com/news/post/1008733779/microsoft-joins-the-forgotten-forty-and-what-else-to-buy",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MSFT"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T08:32:02Z",
-   "news_id": 152104825,
-   "headline": "Stellantis to Sell 49% Stake in StarPlus Energy Joint Venture to Samsung SDI",
-   "url": "https://www.marketscreener.com/news/stellantis-to-sell-49-stake-in-battery-manufacturing-jv-to-samsung-sdi-ce7959d8df8cf72c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "STLA"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-30T08:31:58Z",
    "news_id": 152104732,
@@ -17378,6 +17234,145 @@
     "XOM"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-31T01:02:11Z",
+   "news_id": 152428268,
+   "headline": "Analog Devices Completes Acquisition of Stratacache's Eugene, Oregon Fabrication Facility",
+   "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612301835BIZWIRE_USPR_____20261230_BW544761",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ADI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T01:02:05Z",
+   "news_id": 152428265,
+   "headline": "TPH Research Projects Above-Midcycle Profitability for US Oil Refiners in 2027",
+   "url": "https://www.marketscreener.com/news/oil-refiners-poised-for-above-midcycle-profitability-in-2027-amid-supply-disruptions-tph-says-ce7959d8d08cf12c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VLO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T01:02:04Z",
+   "news_id": 152428264,
+   "headline": "ChipMOS Secures NT$24.0 Billion Syndicated Credit Facility",
+   "url": "https://www.prnewswire.com/news-releases/chipmos-secures-nt24-0-billion-syndicated-credit-facility-to-support-long-term-growth-302976170.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IMOS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T01:01:59Z",
+   "news_id": 152428236,
+   "headline": "Netflix Draws Record Christmas NFL Audience",
+   "url": "https://www.marketscreener.com/news/netflix-draws-record-christmas-nfl-audience-ce7959d9d98cf725",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NFLX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T01:01:54Z",
+   "news_id": 152428231,
+   "headline": "RTX's Raytheon Wins $548.5 Million US Navy Contract",
+   "url": "https://www.marketscreener.com/news/rtx-s-raytheon-wins-548-5-million-us-navy-contract-ce7959d9d98af62c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RTX"
+   ],
+   "signals": [
+    {
+     "symbol": "RTX",
+     "action": "buy",
+     "confidence": 0.88,
+     "impact": "medium",
+     "rationale": "El contrato de $548.5 M con la Marina de EE.UU. es un catalizador positivo significativo para el segmento Raytheon de RTX.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-31T01:01:52Z",
+   "news_id": 152428227,
+   "headline": "EHang Obtains First eVTOL Air Operator Certificate Outside China in Sri Lanka",
+   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428549/0/en/ehang-obtains-first-evtol-air-operator-certificate-outside-china-in-sri-lanka-advancing-commercial-operations-of-its-global-fast-track-program.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "EH"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T01:01:51Z",
+   "news_id": 152428225,
+   "headline": "Blackstone Entities Provide $275 Million Credit Facility to ContextLogic Holdings",
+   "url": "https://www.quantisnow.com/insight/contextlogic-inc-filed-sec-form-8-k-regulation-fd-disclosure-other-6843749",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T01:01:51Z",
+   "news_id": 152428224,
+   "headline": "Tesla Extends China Purchase Incentives",
+   "url": "https://longbridge.com/en/news/310074756",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TSLA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T01:01:45Z",
+   "news_id": 152428223,
+   "headline": "iQIYI Premieres First Full-Length Hybrid AI Multi-Season Drama",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261230cn27771/iqiyi-advances-ai-assisted-long-form-storytelling-with-the-premiere-of-immortals-over-mortal-love",
+   "source": "fiscal.ai",
+   "symbols": [
+    "IQ"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T01:01:43Z",
+   "news_id": 152428222,
+   "headline": "Yiren Digital Reports Third Quarter 2026 Unaudited Financial Results",
+   "url": "https://www.prnewswire.com/news-releases/yiren-digital-reports-third-quarter-2026-unaudited-financial-results-302975107.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "YRD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T01:01:38Z",
+   "news_id": 152428221,
+   "headline": "Abbott Laboratories Shares Rise Following CMS Reimbursement Update for Cologuard Plus",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-new-york-schluss-schwacher-vorletzter-handelstag-2026-1036856899",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ABT"
+   ],
+   "signals": [
+    {
+     "symbol": "ABT",
+     "action": "buy",
+     "confidence": 0.8,
+     "impact": "medium",
+     "rationale": "El aumento de reembolso de CMS para Cologuard Plus mejora el potencial de ingresos de Abbott, impulsando su acción.",
+     "outcome": "En cola: mercado cerrado"
+    }
+   ]
   }
  ],
  "trades": [
@@ -18953,16 +18948,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-28T23:07:23Z",
-   "fetched": 35,
-   "news": 34,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 4526
-  },
   {
    "t": "2026-12-28T23:22:21Z",
    "fetched": 0,
@@ -20952,10 +20937,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-31T01:07:17Z",
+   "fetched": 26,
+   "news": 11,
+   "signals": 2,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 2055
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-31T00:52:35Z",
+ "updated_at": "2026-12-31T01:07:17Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -20969,22 +20964,22 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101836.79,
+  "equity": 101837.94,
   "cash": 55668.99,
   "last_equity": 96661.4867029979,
-  "buying_power": 327470.3
+  "buying_power": 327463.37
  },
- "pending": 2,
+ "pending": 4,
  "positions": [
   {
    "symbol": "ASML",
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1367.5,
-   "market_value": 5048.531943,
-   "unrealized_pl": -41.818056,
-   "unrealized_plpc": -0.00822,
+   "current_price": 1367.0,
+   "market_value": 5046.686045,
+   "unrealized_pl": -43.663954,
+   "unrealized_plpc": -0.00858,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -20993,10 +20988,10 @@
    "crypto": false,
    "qty": 95.449033226,
    "avg_entry_price": 53.27,
-   "current_price": 53.79,
-   "market_value": 5134.203497,
-   "unrealized_pl": 49.633497,
-   "unrealized_plpc": 0.00976,
+   "current_price": 53.49,
+   "market_value": 5105.568787,
+   "unrealized_pl": 20.998787,
+   "unrealized_plpc": 0.00413,
    "opened_at": "2026-12-30T19:07:18Z",
    "note": null
   },
@@ -21017,10 +21012,10 @@
    "crypto": false,
    "qty": 159.372260488,
    "avg_entry_price": 31.94,
-   "current_price": 32.2508,
-   "market_value": 5139.882899,
-   "unrealized_pl": 49.532899,
-   "unrealized_plpc": 0.00973,
+   "current_price": 32.31,
+   "market_value": 5149.317736,
+   "unrealized_pl": 58.967736,
+   "unrealized_plpc": 0.01158,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21041,10 +21036,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 260.0,
-   "market_value": 5266.004781,
-   "unrealized_pl": 182.284781,
-   "unrealized_plpc": 0.03586,
+   "current_price": 260.4175,
+   "market_value": 5274.460769,
+   "unrealized_pl": 190.740769,
+   "unrealized_plpc": 0.03752,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -21053,10 +21048,10 @@
    "crypto": false,
    "qty": 190.00933184,
    "avg_entry_price": 26.79,
-   "current_price": 26.58,
-   "market_value": 5050.44804,
-   "unrealized_pl": -39.90196,
-   "unrealized_plpc": -0.00784,
+   "current_price": 26.61,
+   "market_value": 5056.14832,
+   "unrealized_pl": -34.20168,
+   "unrealized_plpc": -0.00672,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21065,10 +21060,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.04,
-   "market_value": 5056.542961,
-   "unrealized_pl": -46.407176,
-   "unrealized_plpc": -0.00909,
+   "current_price": 6.0496,
+   "market_value": 5064.57985,
+   "unrealized_pl": -38.370287,
+   "unrealized_plpc": -0.00752,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
