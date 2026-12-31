@@ -14171,31 +14171,13 @@
   {
    "t": "2026-12-31T11:52:25Z",
    "v": 101849.68
+  },
+  {
+   "t": "2026-12-31T12:07:22Z",
+   "v": 101816.22
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-30T12:32:30Z",
-   "news_id": 152134879,
-   "headline": "Oruka Therapeutics Insider Sells Shares Worth Over $1 Million",
-   "url": "https://www.marketscreener.com/news/oruka-therapeutics-insider-sold-shares-worth-1-053-042-according-to-a-recent-sec-filing-ce7959d8df80f021",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ORKA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T12:32:29Z",
-   "news_id": 152134878,
-   "headline": "Cenovus Energy Receives Grant for CO2 Sequestration Study",
-   "url": "https://esgnews.com/canada-clean-fuels-fund-western-canada-projects/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CVE"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-30T12:32:25Z",
    "news_id": 152134876,
@@ -17536,6 +17518,28 @@
     "TSLA"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-31T12:02:07Z",
+   "news_id": 152485759,
+   "headline": "Inter & Co Director Sells $5.41 Million in Common Stock",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/inter-co-insider-verkauft-laut-aktueller-sec-meldung-aktien-im-wert-von-5-411-299-usd-ce7959d8d080f02d",
+   "source": "fiscal.ai",
+   "symbols": [
+    "INTR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T12:01:38Z",
+   "news_id": 152485557,
+   "headline": "Enlight Renewable Energy Acquires 300 MW Wind Project in Romania",
+   "url": "https://www.manilatimes.net/globenewswire",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ENLT"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19111,16 +19115,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-29T10:07:26Z",
-   "fetched": 6,
-   "news": 5,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 1,
-   "tokens": 1308
-  },
   {
    "t": "2026-12-29T10:22:23Z",
    "fetched": 0,
@@ -21110,10 +21104,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-31T12:07:22Z",
+   "fetched": 4,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 906
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-31T11:52:25Z",
+ "updated_at": "2026-12-31T12:07:22Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -21127,10 +21131,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 101849.68,
+  "equity": 101816.22,
   "cash": 55668.98,
   "last_equity": 96880.38142908651,
-  "buying_power": 327428.11
+  "buying_power": 327384.72
  },
  "pending": 4,
  "positions": [
@@ -21139,10 +21143,10 @@
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1367.9,
-   "market_value": 5050.008662,
-   "unrealized_pl": -40.341337,
-   "unrealized_plpc": -0.00793,
+   "current_price": 1367.83,
+   "market_value": 5049.750236,
+   "unrealized_pl": -40.599763,
+   "unrealized_plpc": -0.00798,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21151,10 +21155,10 @@
    "crypto": false,
    "qty": 95.449033226,
    "avg_entry_price": 53.27,
-   "current_price": 53.29,
-   "market_value": 5086.478981,
-   "unrealized_pl": 1.908981,
-   "unrealized_plpc": 0.00038,
+   "current_price": 53.14,
+   "market_value": 5072.161626,
+   "unrealized_pl": -12.408374,
+   "unrealized_plpc": -0.00244,
    "opened_at": "2026-12-30T19:07:18Z",
    "note": null
   },
@@ -21175,10 +21179,10 @@
    "crypto": false,
    "qty": 159.372260488,
    "avg_entry_price": 31.94,
-   "current_price": 32.231,
-   "market_value": 5136.727328,
-   "unrealized_pl": 46.377328,
-   "unrealized_plpc": 0.00911,
+   "current_price": 32.43,
+   "market_value": 5168.442408,
+   "unrealized_pl": 78.092408,
+   "unrealized_plpc": 0.01534,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21199,10 +21203,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 262.57,
-   "market_value": 5318.057213,
-   "unrealized_pl": 234.337213,
-   "unrealized_plpc": 0.0461,
+   "current_price": 260.5,
+   "market_value": 5276.131713,
+   "unrealized_pl": 192.411713,
+   "unrealized_plpc": 0.03785,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -21211,10 +21215,10 @@
    "crypto": false,
    "qty": 190.00933184,
    "avg_entry_price": 26.79,
-   "current_price": 26.53,
-   "market_value": 5040.947574,
-   "unrealized_pl": -49.402426,
-   "unrealized_plpc": -0.00971,
+   "current_price": 26.5284,
+   "market_value": 5040.643559,
+   "unrealized_pl": -49.706441,
+   "unrealized_plpc": -0.00976,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21223,10 +21227,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 6.04,
-   "market_value": 5056.542961,
-   "unrealized_pl": -46.407176,
-   "unrealized_plpc": -0.00909,
+   "current_price": 6.03,
+   "market_value": 5048.171201,
+   "unrealized_pl": -54.778936,
+   "unrealized_plpc": -0.01073,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
