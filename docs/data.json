@@ -14299,53 +14299,13 @@
   {
    "t": "2026-12-31T19:52:18Z",
    "v": 100766.77
+  },
+  {
+   "t": "2026-12-31T20:07:17Z",
+   "v": 100760.97
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-30T21:02:08Z",
-   "news_id": 152331285,
-   "headline": "Eni and Seri Industrial JV Secures €385 Million in Incentives for Italian Gigafactory",
-   "url": "https://www.marketscreener.com/news/eni-seri-industrial-jv-secures-eur385-million-in-incentives-for-italian-gigafactory-ce7959d8d08bf324",
-   "source": "fiscal.ai",
-   "symbols": [
-    "E"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T21:01:54Z",
-   "news_id": 152330792,
-   "headline": "Court Orders Sabesp to Normalize Water Supply in Taubaté",
-   "url": "https://www.nitronewsbrasil.com.br/meio-ambiente/2026/12/justica-determina-que-sabesp-normalize-fornecimento-de-agua-em-taubate/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SBS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T21:01:46Z",
-   "news_id": 152330791,
-   "headline": "AM Best Places Credit Ratings of ASSA Compañía de Seguros S.A. Under Review Following Chubb Acquisition Announcement",
-   "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612301337BIZWIRE_USPR_____20261230_BW565975",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T21:01:44Z",
-   "news_id": 152330789,
-   "headline": "Spotify Expands Two-Factor Authentication Features",
-   "url": "https://www.finanznachrichten.de/nachrichten-aktien/spotify-technology-sa.htm",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SPOT"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-30T21:32:16Z",
    "news_id": 152346092,
@@ -17646,6 +17606,50 @@
     "META"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-31T20:02:00Z",
+   "news_id": 152708786,
+   "headline": "BP Joint Venture Reviews German Offshore Wind Project Rights",
+   "url": "https://citiadr.factsetdigitalsolutions.com/news/global_story.idms?type=scrolling&ID_NEWS=1171368961",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T20:01:36Z",
+   "news_id": 152708194,
+   "headline": "Shell plc Announces Continued Share Buy-Back Program Activity",
+   "url": "https://www.globenewswire.com/news-release/2026/12/31/3428767/0/en/transaction-in-own-shares.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SHEL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T20:01:35Z",
+   "news_id": 152708193,
+   "headline": "Tesla Cybercab Order Agreement Includes Resale and Buyback Restrictions",
+   "url": "https://www.nottesla.com/reported-cybercab-order-deal-bars-resale-without-written-approval/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TSLA"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T20:01:35Z",
+   "news_id": 152708192,
+   "headline": "Temporary Purchase Processing Issues Reported for Claude iOS App",
+   "url": "https://www.moomoo.com/ja/stock/ANT-US/news",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ANT"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19261,16 +19265,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-29T18:07:24Z",
-   "fetched": 3,
-   "news": 1,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 1,
-   "tokens": 808
-  },
   {
    "t": "2026-12-29T18:22:20Z",
    "fetched": 0,
@@ -21260,10 +21254,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-31T20:07:17Z",
+   "fetched": 4,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 1092
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-31T19:52:18Z",
+ "updated_at": "2026-12-31T20:07:17Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -21277,10 +21281,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 100766.77,
+  "equity": 100760.97,
   "cash": 55277.4,
   "last_equity": 96880.38142908651,
-  "buying_power": 324255.18
+  "buying_power": 324266.53
  },
  "pending": 0,
  "positions": [
@@ -21289,10 +21293,10 @@
    "crypto": false,
    "qty": 45.749662314,
    "avg_entry_price": 111.05,
-   "current_price": 110.52,
-   "market_value": 5056.252679,
-   "unrealized_pl": -24.247321,
-   "unrealized_plpc": -0.00477,
+   "current_price": 110.23,
+   "market_value": 5042.985277,
+   "unrealized_pl": -37.514723,
+   "unrealized_plpc": -0.00738,
    "opened_at": "2026-12-31T14:37:34Z",
    "note": null
   },
@@ -21301,10 +21305,10 @@
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1349.845,
-   "market_value": 4983.353273,
-   "unrealized_pl": -106.996726,
-   "unrealized_plpc": -0.02102,
+   "current_price": 1350.89,
+   "market_value": 4987.211201,
+   "unrealized_pl": -103.138798,
+   "unrealized_plpc": -0.02026,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21325,10 +21329,10 @@
    "crypto": false,
    "qty": 159.372260488,
    "avg_entry_price": 31.94,
-   "current_price": 31.2445,
-   "market_value": 4979.506593,
-   "unrealized_pl": -110.843407,
-   "unrealized_plpc": -0.02178,
+   "current_price": 31.375,
+   "market_value": 5000.304673,
+   "unrealized_pl": -90.045327,
+   "unrealized_plpc": -0.01769,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21337,10 +21341,10 @@
    "crypto": false,
    "qty": 18.773535871,
    "avg_entry_price": 273.2,
-   "current_price": 272.255,
-   "market_value": 5111.189009,
-   "unrealized_pl": -17.740991,
-   "unrealized_plpc": -0.00346,
+   "current_price": 272.54,
+   "market_value": 5116.539466,
+   "unrealized_pl": -12.390534,
+   "unrealized_plpc": -0.00242,
    "opened_at": "2026-12-29T14:37:21Z",
    "note": null
   },
@@ -21349,10 +21353,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 252.7852,
-   "market_value": 5119.877199,
-   "unrealized_pl": 36.157199,
-   "unrealized_plpc": 0.00711,
+   "current_price": 252.4427,
+   "market_value": 5112.94025,
+   "unrealized_pl": 29.22025,
+   "unrealized_plpc": 0.00575,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -21361,10 +21365,10 @@
    "crypto": false,
    "qty": 190.00933184,
    "avg_entry_price": 26.79,
-   "current_price": 26.2901,
-   "market_value": 4995.364335,
-   "unrealized_pl": -94.985665,
-   "unrealized_plpc": -0.01866,
+   "current_price": 26.305,
+   "market_value": 4998.195474,
+   "unrealized_pl": -92.154526,
+   "unrealized_plpc": -0.0181,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21373,10 +21377,10 @@
    "crypto": false,
    "qty": 24.389131582,
    "avg_entry_price": 208.31,
-   "current_price": 206.8882,
-   "market_value": 5045.823533,
-   "unrealized_pl": -34.676467,
-   "unrealized_plpc": -0.00683,
+   "current_price": 207.12,
+   "market_value": 5051.476933,
+   "unrealized_pl": -29.023067,
+   "unrealized_plpc": -0.00571,
    "opened_at": "2026-12-31T14:37:34Z",
    "note": null
   },
@@ -21385,10 +21389,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.6522,
-   "market_value": 5236.804741,
-   "unrealized_pl": 133.475139,
-   "unrealized_plpc": 0.02615,
+   "current_price": 2.64,
+   "market_value": 5212.715676,
+   "unrealized_pl": 109.386074,
+   "unrealized_plpc": 0.02143,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   }
@@ -21500,7 +21504,7 @@
    },
    {
     "t": "2026-12-31T05:00:00Z",
-    "c": 721.36
+    "c": 722.12
    }
   ]
  },
