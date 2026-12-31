@@ -14235,53 +14235,13 @@
   {
    "t": "2026-12-31T15:52:19Z",
    "v": 100878.6
+  },
+  {
+   "t": "2026-12-31T16:07:34Z",
+   "v": 100876.19
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-30T19:02:26Z",
-   "news_id": 152273298,
-   "headline": "Leerink Partners Adjusts Price Target on Quest Diagnostics to $305 From $265",
-   "url": "https://www.marketscreener.com/news/leerink-partners-adjusts-price-target-on-quest-diagnostics-to-305-from-265-ce7959d8d088f722",
-   "source": "fiscal.ai",
-   "symbols": [
-    "DGX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T19:02:24Z",
-   "news_id": 152273296,
-   "headline": "Leerink Partners Adjusts Price Target on Labcorp Holdings",
-   "url": "https://www.marketscreener.com/news/leerink-partners-adjusts-price-target-on-labcorp-holdings-to-442-from-410-ce7959d8d089f421",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T19:02:22Z",
-   "news_id": 152273295,
-   "headline": "Strategy Inc. CEO Acknowledges Over-Leverage in Bitcoin Treasury Strategy",
-   "url": "https://www.barchart.com/story/news/9482846/strategys-ceo-says-it-bought-too-much-bitcoin-now-a-6-billion-debt-cliff-looms",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MSTR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T19:02:22Z",
-   "news_id": 152273294,
-   "headline": "Brookfield Acquires National Grid's US Onshore Renewables Business",
-   "url": "https://esgnews.com/supply-chain-brief-december-29-2026/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BBUC"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-30T19:02:20Z",
    "news_id": 152273293,
@@ -17600,6 +17560,50 @@
     "UBS"
    ],
    "signals": []
+  },
+  {
+   "t": "2026-12-31T16:01:54Z",
+   "news_id": 152574991,
+   "headline": "BlackRock, Inc. Files Major Holdings Notification for LEG Immobilien SE",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-leg-immobilien-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036857600",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BLK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T16:01:46Z",
+   "news_id": 152574990,
+   "headline": "S&P Global Energy Publishes 2026 Energy Storage Inverter (PCS) Report",
+   "url": "https://www.prnewswire.com/news-releases/kehua-tech-ranks-no-1-in-global-pcs-750-kw-shipments-among-chinese-brands-reinforcing-its-strength-in-utility-scale-energy-storage-302976910.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SPGI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T16:01:40Z",
+   "news_id": 152574988,
+   "headline": "Brookfield Asset Management Participates in CDK Global Recapitalization",
+   "url": "https://www.businesswire.com/newsroom",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BAM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2026-12-31T16:01:37Z",
+   "news_id": 152574987,
+   "headline": "J.P. Morgan Asset Management Announces Final December 2026 Distributions for JPMorgan ETFs",
+   "url": "https://www.globenewswire.com/news-release/2026/12/31/3428888/0/fr/jpmorgan-annonce-des-distributions-en-esp%C3%A8ces-pour-les-fnb-jpmorgan.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "JPM"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19195,16 +19199,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-29T14:07:37Z",
-   "fetched": 179,
-   "news": 40,
-   "signals": 2,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 11,
-   "tokens": 5311
-  },
   {
    "t": "2026-12-29T14:22:31Z",
    "fetched": 0,
@@ -21194,10 +21188,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2026-12-31T16:07:34Z",
+   "fetched": 5,
+   "news": 4,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 1082
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-31T15:52:19Z",
+ "updated_at": "2026-12-31T16:07:34Z",
  "market_open": true,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -21211,10 +21215,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 100878.6,
+  "equity": 100876.19,
   "cash": 45507.98,
   "last_equity": 96880.38142908651,
-  "buying_power": 308971.97
+  "buying_power": 308974.64
  },
  "pending": 0,
  "positions": [
@@ -21223,10 +21227,10 @@
    "crypto": false,
    "qty": 45.749662314,
    "avg_entry_price": 111.05,
-   "current_price": 110.57,
-   "market_value": 5058.540162,
-   "unrealized_pl": -21.959838,
-   "unrealized_plpc": -0.00432,
+   "current_price": 110.5,
+   "market_value": 5055.337686,
+   "unrealized_pl": -25.162314,
+   "unrealized_plpc": -0.00495,
    "opened_at": "2026-12-31T14:37:34Z",
    "note": null
   },
@@ -21235,10 +21239,10 @@
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1353.14,
-   "market_value": 4995.517743,
-   "unrealized_pl": -94.832256,
-   "unrealized_plpc": -0.01863,
+   "current_price": 1350.995,
+   "market_value": 4987.598839,
+   "unrealized_pl": -102.75116,
+   "unrealized_plpc": -0.02019,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21247,10 +21251,10 @@
    "crypto": false,
    "qty": 95.449033226,
    "avg_entry_price": 53.27,
-   "current_price": 52.13,
-   "market_value": 4975.758102,
-   "unrealized_pl": -108.811898,
-   "unrealized_plpc": -0.0214,
+   "current_price": 52.23,
+   "market_value": 4985.303005,
+   "unrealized_pl": -99.266995,
+   "unrealized_plpc": -0.01952,
    "opened_at": "2026-12-30T19:07:18Z",
    "note": null
   },
@@ -21271,10 +21275,10 @@
    "crypto": false,
    "qty": 159.372260488,
    "avg_entry_price": 31.94,
-   "current_price": 31.3744,
-   "market_value": 5000.209049,
-   "unrealized_pl": -90.140951,
-   "unrealized_plpc": -0.01771,
+   "current_price": 31.4,
+   "market_value": 5004.288979,
+   "unrealized_pl": -86.061021,
+   "unrealized_plpc": -0.01691,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21283,10 +21287,10 @@
    "crypto": false,
    "qty": 18.773535871,
    "avg_entry_price": 273.2,
-   "current_price": 273.2325,
-   "market_value": 5129.54014,
-   "unrealized_pl": 0.61014,
-   "unrealized_plpc": 0.00012,
+   "current_price": 273.04,
+   "market_value": 5125.926234,
+   "unrealized_pl": -3.003766,
+   "unrealized_plpc": -0.00059,
    "opened_at": "2026-12-29T14:37:21Z",
    "note": null
   },
@@ -21295,10 +21299,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 255.54,
-   "market_value": 5175.672545,
-   "unrealized_pl": 91.952545,
-   "unrealized_plpc": 0.01809,
+   "current_price": 254.395,
+   "market_value": 5152.48187,
+   "unrealized_pl": 68.76187,
+   "unrealized_plpc": 0.01353,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -21307,10 +21311,10 @@
    "crypto": false,
    "qty": 190.00933184,
    "avg_entry_price": 26.79,
-   "current_price": 26.38,
-   "market_value": 5012.446174,
-   "unrealized_pl": -77.903826,
-   "unrealized_plpc": -0.0153,
+   "current_price": 26.36,
+   "market_value": 5008.645987,
+   "unrealized_pl": -81.704013,
+   "unrealized_plpc": -0.01605,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21319,10 +21323,10 @@
    "crypto": false,
    "qty": 837.175986842,
    "avg_entry_price": 6.095433,
-   "current_price": 5.865,
-   "market_value": 4910.037163,
-   "unrealized_pl": -192.912974,
-   "unrealized_plpc": -0.0378,
+   "current_price": 5.8571,
+   "market_value": 4903.423473,
+   "unrealized_pl": -199.526664,
+   "unrealized_plpc": -0.0391,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   },
@@ -21331,10 +21335,10 @@
    "crypto": false,
    "qty": 24.389131582,
    "avg_entry_price": 208.31,
-   "current_price": 207.77,
-   "market_value": 5067.329869,
-   "unrealized_pl": -13.170131,
-   "unrealized_plpc": -0.00259,
+   "current_price": 207.88,
+   "market_value": 5070.012673,
+   "unrealized_pl": -10.487327,
+   "unrealized_plpc": -0.00206,
    "opened_at": "2026-12-31T14:37:34Z",
    "note": null
   },
@@ -21343,10 +21347,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.575,
-   "market_value": 5084.372297,
-   "unrealized_pl": -18.957305,
-   "unrealized_plpc": -0.00371,
+   "current_price": 2.59,
+   "market_value": 5113.99,
+   "unrealized_pl": 10.660398,
+   "unrealized_plpc": 0.00209,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   }
@@ -21458,7 +21462,7 @@
    },
    {
     "t": "2026-12-31T05:00:00Z",
-    "c": 723.025
+    "c": 722.78
    }
   ]
  },
