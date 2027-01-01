@@ -14707,31 +14707,13 @@
   {
    "t": "2027-01-01T21:22:22Z",
    "v": 101072.32
+  },
+  {
+   "t": "2027-01-01T21:37:20Z",
+   "v": 101072.32
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-31T11:31:48Z",
-   "news_id": 152479614,
-   "headline": "Booking Holdings Advances AI Strategy to Enhance Traveler Experience",
-   "url": "https://www.pymnts.com/connectedeconomy/2026/ai-puts-the-next-sale-up-for-grabs/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BKNG"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T11:31:48Z",
-   "news_id": 152479613,
-   "headline": "Plumbers' Welfare Fund Files Lawsuit Against The Cigna Group and Express Scripts",
-   "url": "https://insurancenewsnet.com/innarticle/2026-top-5-health-stories-medicare-agents-struggle-lawsuits-pile-up",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CI"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-31T11:31:47Z",
    "news_id": 152479612,
@@ -18018,6 +18000,28 @@
     "JPM"
    ],
    "signals": []
+  },
+  {
+   "t": "2027-01-01T21:31:38Z",
+   "news_id": 152948678,
+   "headline": "US Imposes 15% Tariff on Refined Copper Imports",
+   "url": "https://goachronicle.com/us-imposes-15-tariff-on-refined-copper-imports/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SCCO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T21:31:28Z",
+   "news_id": 152948677,
+   "headline": "Synopsys and Rohde & Schwarz Collaborate on Automotive and Satellite Testing Solutions",
+   "url": "https://www.newswiretoday.com/news/187474/Rohde-and-Schwarz-At-CES-2027-Innovative-Test-Solutions-for-Data-Centers-Automotive-Robotics-and-Satellite-Communications/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SNPS"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19633,16 +19637,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-30T19:37:22Z",
-   "fetched": 1,
-   "news": 1,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 790
-  },
   {
    "t": "2026-12-30T19:52:22Z",
    "fetched": 0,
@@ -21632,10 +21626,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2027-01-01T21:37:20Z",
+   "fetched": 2,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 902
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2027-01-01T21:22:22Z",
+ "updated_at": "2027-01-01T21:37:20Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
