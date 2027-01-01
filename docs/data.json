@@ -14651,20 +14651,13 @@
   {
    "t": "2027-01-01T17:52:16Z",
    "v": 101072.32
+  },
+  {
+   "t": "2027-01-01T18:07:19Z",
+   "v": 101072.32
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-31T10:01:55Z",
-   "news_id": 152463729,
-   "headline": "Li Auto Affiliate Exercises 200 Million Yuan Subscription Rights in MHX Technology",
-   "url": "https://www.marketscreener.com/news/li-auto-says-hangzhou-jingtao-affiliate-exercises-additional-200-million-yuan-subscription-rights-in-ce7959d9d88cf227",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LI"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-31T10:01:48Z",
    "news_id": 152463728,
@@ -17962,6 +17955,17 @@
     "PFE"
    ],
    "signals": []
+  },
+  {
+   "t": "2027-01-01T18:02:08Z",
+   "news_id": 152916051,
+   "headline": "Manchester United Agrees to Club-Record Sleeve Sponsorship Deal with SumUp",
+   "url": "https://stockanalysis.com/private/sumup/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MANU"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19577,16 +19581,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-30T16:07:24Z",
-   "fetched": 12,
-   "news": 6,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 2,
-   "tokens": 1251
-  },
   {
    "t": "2026-12-30T16:22:21Z",
    "fetched": 0,
@@ -21576,10 +21570,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2027-01-01T18:07:19Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 817
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2027-01-01T17:52:16Z",
+ "updated_at": "2027-01-01T18:07:19Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
