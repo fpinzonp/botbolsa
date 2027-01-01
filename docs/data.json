@@ -14587,280 +14587,13 @@
   {
    "t": "2027-01-01T13:52:15Z",
    "v": 101072.32
+  },
+  {
+   "t": "2027-01-01T14:07:20Z",
+   "v": 101072.32
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-31T00:02:06Z",
-   "news_id": 152427746,
-   "headline": "Goldman Sachs Reduces Stake in Ingenia Communities Group",
-   "url": "https://www.marketscreener.com/news/ingenia-communities-group-says-goldman-sachs-reduces-stake-ce7959d9d988f124",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T00:02:06Z",
-   "news_id": 152427745,
-   "headline": "Competitive Landscape Shifts Impacting Micron Technology",
-   "url": "https://www.barchart.com/story/news/9482175/micron-stock-737-earnings-growth-and-still-selling-off-wall-street-sees-solid-upside",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MU"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T00:01:40Z",
-   "news_id": 152427739,
-   "headline": "Guyana Receives $400 Million Payment from ExxonMobil for Flaring",
-   "url": "https://caribbeannewsglobal.com/category/tie-business/eco-energy/page/38/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "XOM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T01:02:11Z",
-   "news_id": 152428268,
-   "headline": "Analog Devices Completes Acquisition of Stratacache's Eugene, Oregon Fabrication Facility",
-   "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612301835BIZWIRE_USPR_____20261230_BW544761",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ADI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T01:02:05Z",
-   "news_id": 152428265,
-   "headline": "TPH Research Projects Above-Midcycle Profitability for US Oil Refiners in 2027",
-   "url": "https://www.marketscreener.com/news/oil-refiners-poised-for-above-midcycle-profitability-in-2027-amid-supply-disruptions-tph-says-ce7959d8d08cf12c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "VLO"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T01:02:04Z",
-   "news_id": 152428264,
-   "headline": "ChipMOS Secures NT$24.0 Billion Syndicated Credit Facility",
-   "url": "https://www.prnewswire.com/news-releases/chipmos-secures-nt24-0-billion-syndicated-credit-facility-to-support-long-term-growth-302976170.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IMOS"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T01:01:59Z",
-   "news_id": 152428236,
-   "headline": "Netflix Draws Record Christmas NFL Audience",
-   "url": "https://www.marketscreener.com/news/netflix-draws-record-christmas-nfl-audience-ce7959d9d98cf725",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NFLX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T01:01:54Z",
-   "news_id": 152428231,
-   "headline": "RTX's Raytheon Wins $548.5 Million US Navy Contract",
-   "url": "https://www.marketscreener.com/news/rtx-s-raytheon-wins-548-5-million-us-navy-contract-ce7959d9d98af62c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RTX"
-   ],
-   "signals": [
-    {
-     "symbol": "RTX",
-     "action": "buy",
-     "confidence": 0.88,
-     "impact": "medium",
-     "rationale": "El contrato de $548.5 M con la Marina de EE.UU. es un catalizador positivo significativo para el segmento Raytheon de RTX.",
-     "outcome": "Compra $5,081 · enviada"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-31T01:01:52Z",
-   "news_id": 152428227,
-   "headline": "EHang Obtains First eVTOL Air Operator Certificate Outside China in Sri Lanka",
-   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428549/0/en/ehang-obtains-first-evtol-air-operator-certificate-outside-china-in-sri-lanka-advancing-commercial-operations-of-its-global-fast-track-program.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "EH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T01:01:51Z",
-   "news_id": 152428225,
-   "headline": "Blackstone Entities Provide $275 Million Credit Facility to ContextLogic Holdings",
-   "url": "https://www.quantisnow.com/insight/contextlogic-inc-filed-sec-form-8-k-regulation-fd-disclosure-other-6843749",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BX"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T01:01:51Z",
-   "news_id": 152428224,
-   "headline": "Tesla Extends China Purchase Incentives",
-   "url": "https://longbridge.com/en/news/310074756",
-   "source": "fiscal.ai",
-   "symbols": [
-    "TSLA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T01:01:45Z",
-   "news_id": 152428223,
-   "headline": "iQIYI Premieres First Full-Length Hybrid AI Multi-Season Drama",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261230cn27771/iqiyi-advances-ai-assisted-long-form-storytelling-with-the-premiere-of-immortals-over-mortal-love",
-   "source": "fiscal.ai",
-   "symbols": [
-    "IQ"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T01:01:43Z",
-   "news_id": 152428222,
-   "headline": "Yiren Digital Reports Third Quarter 2026 Unaudited Financial Results",
-   "url": "https://www.prnewswire.com/news-releases/yiren-digital-reports-third-quarter-2026-unaudited-financial-results-302975107.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "YRD"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T01:01:38Z",
-   "news_id": 152428221,
-   "headline": "Abbott Laboratories Shares Rise Following CMS Reimbursement Update for Cologuard Plus",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-new-york-schluss-schwacher-vorletzter-handelstag-2026-1036856899",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ABT"
-   ],
-   "signals": [
-    {
-     "symbol": "ABT",
-     "action": "buy",
-     "confidence": 0.8,
-     "impact": "medium",
-     "rationale": "El aumento de reembolso de CMS para Cologuard Plus mejora el potencial de ingresos de Abbott, impulsando su acción.",
-     "outcome": "Compra $5,081 · enviada"
-    }
-   ]
-  },
-  {
-   "t": "2026-12-31T03:02:13Z",
-   "news_id": 152432363,
-   "headline": "BNY Mellon Investment Adviser Announces Fund Distributions and Rebranding",
-   "url": "https://ayondo.com/en/bwr/US09662E1091/bny-mellon-strategic-municipal-bond-fund/bny-mellon-municipal-bond-closed-end-funds-declare-distributions-20261230671261r1",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BNY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T03:02:13Z",
-   "news_id": 152432362,
-   "headline": "BNY Mellon Insider Reports Share Sale in SEC Filing",
-   "url": "https://www.marketscreener.com/news/bank-of-new-york-mellon-insider-sold-shares-worth-499-783-according-to-a-recent-sec-filing-ce7959d9d988ff25",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BNY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T03:02:05Z",
-   "news_id": 152432361,
-   "headline": "Brookfield Subordinates $1.2 Billion CDK Debt for 2.5-Year Extension",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/brookfield-stellt-cdk-schulden-ueber-1-2-mrd-usd-nachrangig-und-verlaengert-laufzeit-um-2-5-jahre-ce7959d9d98cf520",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T03:01:44Z",
-   "news_id": 152432321,
-   "headline": "Nucor Enters Agreement with Helion for 500 Megawatt Fusion Power Plant",
-   "url": "https://stockanalysis.com/private/helion-energy/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NUE"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T03:01:42Z",
-   "news_id": 152432320,
-   "headline": "JPMorgan Chase & Co. Discloses Change in Shareholding in Vistry Group",
-   "url": "https://www.investegate.co.uk/announcement/rns/vistry-group--vty/holding-s-in-company/9949335",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JPM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T03:01:42Z",
-   "news_id": 152432319,
-   "headline": "JPMorgan Chase & Co. Discloses Change in Shareholding in Burberry Group",
-   "url": "https://www.investegate.co.uk/announcement/rns/burberry-group--brby/holding-s-in-company/9948500",
-   "source": "fiscal.ai",
-   "symbols": [
-    "JPM"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T03:01:42Z",
-   "news_id": 152432318,
-   "headline": "RBC Bahamas Achieves Over 85% Efficiency in Transactions Through Digitization",
-   "url": "https://caribbeannewsglobal.com/category/tie-business/technology-ai/page/146/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "RY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T07:01:49Z",
-   "news_id": 152442646,
-   "headline": "Mobilicom Successfully Demonstrates SwarmiX Pro with Global Tier-1 Defense Partner",
-   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428459/0/en/mobilicom-successfully-demonstrates-swarmix-pro-with-tier-1-defense-partner-highlighting-early-product-traction.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MOB"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T08:02:10Z",
-   "news_id": 152446440,
-   "headline": "MoonLake Immunotherapeutics to Establish New Office in Miami",
-   "url": "https://www.negociosmagazine.com/al-menos-21-empresas-trasladaron-sus-sedes-a-south-florida-durante-2026-consolidando-el-atractivo-corporativo-de-la-region/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MLTX"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-31T08:31:31Z",
    "news_id": 152449985,
@@ -17916,6 +17649,259 @@
     "SHOP"
    ],
    "signals": []
+  },
+  {
+   "t": "2027-01-01T14:06:35Z",
+   "news_id": 152883278,
+   "headline": "HC Wainwright Adjusts Price Target on Seres Therapeutics",
+   "url": "https://www.marketscreener.com/news/hc-wainwright-adjusts-price-target-on-seres-therapeutics-to-6-from-12-keeps-buy-rating-ce7959d9db81f22c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MCRB"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T14:06:17Z",
+   "news_id": 152883277,
+   "headline": "Insider Sale of Optimum Communications, Inc. Shares",
+   "url": "https://www.marketscreener.com/news/optimum-communications-insider-sold-shares-worth-5-910-187-according-to-a-recent-sec-filing-ce7959d9d88ef527",
+   "source": "fiscal.ai",
+   "symbols": [
+    "OPTU"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T14:05:36Z",
+   "news_id": 152883140,
+   "headline": "Adicet Bio Reports Inducement Grant under Nasdaq Listing Rule 5635(c)(4)",
+   "url": "https://www.businesswire.com/newsroom/industry/health/biotechnology",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ACET"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T14:05:04Z",
+   "news_id": 152883130,
+   "headline": "Seer, Inc. Announces Final Results of Modified Dutch Auction Tender Offer",
+   "url": "https://www.globenewswire.com/news-release/2026/12/31/3428944/0/en/seer-inc-announces-final-results-of-modified-dutch-auction-tender-offer.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SEER"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T14:04:46Z",
+   "news_id": 152883020,
+   "headline": "Apyx Medical Initiated at Buy by Freedom Broker",
+   "url": "https://www.moomoo.com/hans/news/post/1008947553",
+   "source": "fiscal.ai",
+   "symbols": [
+    "APYX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T14:04:44Z",
+   "news_id": 152883019,
+   "headline": "Travelzoo Ranked Number One in Germany for Travel Offers in 2026",
+   "url": "https://www.prnewswire.com/news-releases/travelzoo-ranks-number-1-in-germany-several-times-in-2026-302977097.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TZOO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T14:04:19Z",
+   "news_id": 152883014,
+   "headline": "Bronstein, Gewirtz & Grossman, LLC Announces Investigation into Cogent Communications Holdings, Inc.",
+   "url": "https://www.accessnewswire.com/newsroom/en/business-and-professional-services/cogent-communications-holdings-inc.-ccoi-investigation-bronstein-1567177",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CCOI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T14:04:16Z",
+   "news_id": 152883012,
+   "headline": "GoPro Postpones Special Meeting of Stockholders Regarding Starman Optical Merger",
+   "url": "https://news.futunn.com/hk/post/1008711123/gopro-postpones-stockholders-meeting-to-february-18-2027-sets-new",
+   "source": "fiscal.ai",
+   "symbols": [
+    "GPRO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T14:04:15Z",
+   "news_id": 152883011,
+   "headline": "Arbor Realty Trust Receives NYSE Continued Listing Standards Notice",
+   "url": "https://www.globenewswire.com/news-release/2026/12/31/3428951/0/en/arbor-realty-trust-receives-nyse-continued-listing-standards-notice.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ABR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T14:04:11Z",
+   "news_id": 152883010,
+   "headline": "Digi Power X Inc. Issues Shareholder Letter Detailing 2026 AI Infrastructure Transition and Financial Disclosures",
+   "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/digi-power-x-issues-shareholder-letter-2026-accomplishments-finan-1567745",
+   "source": "fiscal.ai",
+   "symbols": [
+    "DGXX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T14:04:00Z",
+   "news_id": 152883007,
+   "headline": "Richmond Mutual Bancorporation Reports Securities Losses and Write-Down",
+   "url": "https://www.finanznachrichten.de/nachrichten-medien/investing-com-deutsch.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RMBI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T14:03:58Z",
+   "news_id": 152882916,
+   "headline": "TRG Latin America Acquisitions Corp. Announces Pricing of $200 Million Initial Public Offering",
+   "url": "https://www.streetinsider.com/Globe+Newswire?before_id=26062490",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TRGS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T14:03:45Z",
+   "news_id": 152882915,
+   "headline": "BCB Bancorp, Inc. Completes Reincorporation to Delaware",
+   "url": "https://www.globenewswire.com/news-release/2026/12/31/3428889/34673/en/bcb-bancorp-inc-announces-completion-of-reincorporation-from-new-jersey-to-delaware.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BCBP"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T14:03:28Z",
+   "news_id": 152882914,
+   "headline": "Plumas Bancorp Dividend Declaration",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70494734-dividendenbekanntmachungen-31-12-2026-035.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PLBC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T14:03:23Z",
+   "news_id": 152882913,
+   "headline": "ASP Isotopes Inc. Enters Second Amendment to Merger Agreement with ENDRA Life Sciences",
+   "url": "https://www.moomoo.com/ja/news/notice/1008982706/current-report",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ASPI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T14:03:21Z",
+   "news_id": 152882912,
+   "headline": "Unity Bancorp, Inc. Chairman of the Board Exercises Stock Options",
+   "url": "https://www.streetinsider.com/SEC+Filings?before_id=27523796",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UNTY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T14:03:14Z",
+   "news_id": 152882909,
+   "headline": "Colony Bankcorp, Inc. Dividend Declaration",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70494734-dividendenbekanntmachungen-31-12-2026-035.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CBAN"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T14:03:11Z",
+   "news_id": 152882908,
+   "headline": "Third Coast Bancshares Price Target Announced at $48.00/Share by Freedom Broker",
+   "url": "https://www.moomoo.com/hans/news/post/1008978693",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TCBX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T14:03:05Z",
+   "news_id": 152882907,
+   "headline": "Vitesse Energy CFO James P. Henderson Purchases 10,000 Shares",
+   "url": "https://www.energystockchannel.com/video/202612/thursday-12-31-insider-buying-report-vts-ofg-vts-ofg-20261231insiderVTSOF/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "VTS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T14:02:54Z",
+   "news_id": 152882826,
+   "headline": "Bronstein, Gewirtz & Grossman, LLC Announces Investigation into New Era Energy & Digital, Inc.",
+   "url": "https://stockhouse.com/news/press-releases/2026/12/31/new-era-energy-digital-inc-f-k-a-new-era-helium-inc-nuai-investigation-bronstein",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NUAI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T14:02:41Z",
+   "news_id": 152882823,
+   "headline": "Heritage Insurance Holdings, Inc. Price Target Announced by Freedom Broker",
+   "url": "https://www.moomoo.com/hans/news/post/1008978693",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HRTG"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T14:02:30Z",
+   "news_id": 152882822,
+   "headline": "MetroCity Bankshares, Inc. Dividend Announcement",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70494734-dividendenbekanntmachungen-31-12-2026-035.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MCBS"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T14:02:27Z",
+   "news_id": 152882821,
+   "headline": "Wall Street Analysts Update Ratings and Price Targets for Savara Inc.",
+   "url": "https://www.moomoo.com/ja/news/post/1008958756/a-quick-look-at-today-s-ratings-for-savara-svraus",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SVRA"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19531,16 +19517,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-30T12:07:22Z",
-   "fetched": 4,
-   "news": 2,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 915
-  },
   {
    "t": "2026-12-30T12:22:23Z",
    "fetched": 0,
@@ -21530,10 +21506,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2027-01-01T14:07:20Z",
+   "fetched": 58,
+   "news": 23,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 2,
+   "tokens": 2800
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2027-01-01T13:52:15Z",
+ "updated_at": "2027-01-01T14:07:20Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
