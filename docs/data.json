@@ -14379,31 +14379,13 @@
   {
    "t": "2027-01-01T00:52:30Z",
    "v": 100827.08
+  },
+  {
+   "t": "2027-01-01T01:07:24Z",
+   "v": 100987.05
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-30T23:02:09Z",
-   "news_id": 152392742,
-   "headline": "PBF Energy Management to Participate in Upcoming Industry Conferences",
-   "url": "https://www.prnewswire.com/news-releases/pbf-energy-to-participate-in-industry-conferences-302976634.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PBF"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T23:02:09Z",
-   "news_id": 152392741,
-   "headline": "PBF Energy to Release Fourth Quarter 2026 Earnings Results",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261230ny28135/pbf-energy-to-release-fourth-quarter-2026-earnings-results",
-   "source": "fiscal.ai",
-   "symbols": [
-    "PBF"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-30T23:02:08Z",
    "news_id": 152392739,
@@ -17717,6 +17699,28 @@
     "CVS"
    ],
    "signals": []
+  },
+  {
+   "t": "2027-01-01T01:02:01Z",
+   "news_id": 152856586,
+   "headline": "Pony AI Inc. Issues Shares Following RSU Vesting and Option Exercise",
+   "url": "https://www.moomoo.com/stock/02026-HK/news",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PONY"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T01:01:58Z",
+   "news_id": 152856577,
+   "headline": "Yatsen Holding Limited Form 4 Filing",
+   "url": "https://www.streetinsider.com/SEC+Filings?before_id=27525080",
+   "source": "fiscal.ai",
+   "symbols": [
+    "YSG"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19332,16 +19336,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-29T23:07:20Z",
-   "fetched": 24,
-   "news": 19,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 1,
-   "tokens": 2433
-  },
   {
    "t": "2026-12-29T23:22:25Z",
    "fetched": 0,
@@ -21331,10 +21325,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2027-01-01T01:07:24Z",
+   "fetched": 9,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 896
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2027-01-01T00:52:30Z",
+ "updated_at": "2027-01-01T01:07:24Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -21348,10 +21352,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 100827.08,
+  "equity": 100987.05,
   "cash": 55277.4,
   "last_equity": 96880.38142908651,
-  "buying_power": 324435.91
+  "buying_power": 324749.73
  },
  "pending": 0,
  "positions": [
@@ -21372,10 +21376,10 @@
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1357.4767,
-   "market_value": 5011.527958,
-   "unrealized_pl": -78.822041,
-   "unrealized_plpc": -0.01548,
+   "current_price": 1354.5,
+   "market_value": 5000.538587,
+   "unrealized_pl": -89.811412,
+   "unrealized_plpc": -0.01764,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21420,10 +21424,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 255.04,
-   "market_value": 5165.545613,
-   "unrealized_pl": 81.825613,
-   "unrealized_plpc": 0.0161,
+   "current_price": 254.7077,
+   "market_value": 5158.815253,
+   "unrealized_pl": 75.095253,
+   "unrealized_plpc": 0.01477,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -21432,10 +21436,10 @@
    "crypto": false,
    "qty": 190.00933184,
    "avg_entry_price": 26.79,
-   "current_price": 26.36,
-   "market_value": 5008.645987,
-   "unrealized_pl": -81.704013,
-   "unrealized_plpc": -0.01605,
+   "current_price": 26.37,
+   "market_value": 5010.546081,
+   "unrealized_pl": -79.803919,
+   "unrealized_plpc": -0.01568,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21444,10 +21448,10 @@
    "crypto": false,
    "qty": 24.389131582,
    "avg_entry_price": 208.31,
-   "current_price": 207.4686,
-   "market_value": 5059.978985,
-   "unrealized_pl": -20.521015,
-   "unrealized_plpc": -0.00404,
+   "current_price": 207.39,
+   "market_value": 5058.061999,
+   "unrealized_pl": -22.438001,
+   "unrealized_plpc": -0.00442,
    "opened_at": "2026-12-31T14:37:34Z",
    "note": null
   },
@@ -21456,10 +21460,10 @@
    "crypto": false,
    "qty": 1974.513513514,
    "avg_entry_price": 2.584601,
-   "current_price": 2.61,
-   "market_value": 5153.48027,
-   "unrealized_pl": 50.150668,
-   "unrealized_plpc": 0.00983,
+   "current_price": 2.7,
+   "market_value": 5331.186486,
+   "unrealized_pl": 227.856884,
+   "unrealized_plpc": 0.04465,
    "opened_at": "2026-12-28T14:37:23Z",
    "note": null
   }
