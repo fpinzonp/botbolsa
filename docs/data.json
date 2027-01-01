@@ -14731,42 +14731,13 @@
   {
    "t": "2027-01-01T22:52:41Z",
    "v": 101072.32
+  },
+  {
+   "t": "2027-01-01T23:07:17Z",
+   "v": 101072.32
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-31T12:32:38Z",
-   "news_id": 152491873,
-   "headline": "Citigroup Adjusts Price Target on KeyCorp to $19 From $22",
-   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-keycorp-to-19-from-22-ce7959d9db89f22c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KEY"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T12:32:35Z",
-   "news_id": 152491872,
-   "headline": "Citigroup Adjusts Price Target on Cullen/Frost Bankers to $120 From $145",
-   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-cullen-frost-bankers-to-120-from-145-keeps-sell-rating-ce7959d9db8df025",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CFR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T12:32:34Z",
-   "news_id": 152491871,
-   "headline": "Citigroup Adjusts Price Target on Fifth Third Bancorp to $57 From $63",
-   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-fifth-third-bancorp-to-57-from-63-ce7959d9db89ff2c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "C"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-31T12:32:34Z",
    "news_id": 152491870,
@@ -18069,6 +18040,39 @@
     "BLK"
    ],
    "signals": []
+  },
+  {
+   "t": "2027-01-01T23:02:00Z",
+   "news_id": 152964021,
+   "headline": "ProWood Announces Alliance with NHCA to Support Home Developers",
+   "url": "https://www.wboc.com/online_features/press_releases/prowood-backs-the-next-generation-of-home-developers-commits-to-filling-critical-knowledge-and-training/article_802688a1-0f4f-58ab-a607-553a41f629b2.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "UFPI"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T23:01:54Z",
+   "news_id": 152963839,
+   "headline": "Lazard Acts as Financial Adviser to EKF Diagnostics Holdings Plc Regarding Potential Acquisition",
+   "url": "https://pressreleasehub.pa.media/article/ekf-diagnostics-statement-re-press-speculation-92602.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LAZ"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T23:01:50Z",
+   "news_id": 152963837,
+   "headline": "Jindilli Farms Launches Macadamia Cooking Oil at Sprouts Farmers Market",
+   "url": "https://startupcpg.com/startup-cpg-newswire-jindilli-farms-brings-australian-macadamia-cooking-oil-to-sprouts-farmers-market-nationwide-2/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "SFM"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19684,16 +19688,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-30T21:07:37Z",
-   "fetched": 6,
-   "news": 4,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 1,
-   "tokens": 1107
-  },
   {
    "t": "2026-12-30T21:22:19Z",
    "fetched": 0,
@@ -21683,10 +21677,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2027-01-01T23:07:17Z",
+   "fetched": 4,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 1003
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2027-01-01T22:52:41Z",
+ "updated_at": "2027-01-01T23:07:17Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
