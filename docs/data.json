@@ -14539,20 +14539,13 @@
   {
    "t": "2027-01-01T10:52:14Z",
    "v": 101072.32
+  },
+  {
+   "t": "2027-01-01T11:07:38Z",
+   "v": 101072.32
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-30T23:01:55Z",
-   "news_id": 152392159,
-   "headline": "Enliven Therapeutics Announces First Patient Dosed in the ENABLE-2 Pivotal Phase 3 Trial of Relcobatinib",
-   "url": "https://www.prnewswire.com/news-releases/enliven-therapeutics-announces-first-patient-dosed-in-the-enable-2-pivotal-phase-3-trial-of-relcobatinib-elvn-001-in-patients-with-previously-treated-chronic-myeloid-leukemia-302976651.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ELVN"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-30T23:01:54Z",
    "news_id": 152392158,
@@ -17877,6 +17870,17 @@
     "LI"
    ],
    "signals": []
+  },
+  {
+   "t": "2027-01-01T11:01:23Z",
+   "news_id": 152871690,
+   "headline": "Toyota Warns Against Proposed 35% Tariff on Canadian Vehicle Imports",
+   "url": "https://www.commondreams.org/news/trump-canada-auto-tariffs",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TM"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19492,16 +19496,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-30T09:07:28Z",
-   "fetched": 18,
-   "news": 1,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 2,
-   "tokens": 811
-  },
   {
    "t": "2026-12-30T09:22:23Z",
    "fetched": 0,
@@ -21491,10 +21485,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2027-01-01T11:07:38Z",
+   "fetched": 2,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 805
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2027-01-01T10:52:14Z",
+ "updated_at": "2027-01-01T11:07:38Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
