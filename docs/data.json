@@ -14619,20 +14619,13 @@
   {
    "t": "2027-01-01T15:52:19Z",
    "v": 101072.32
+  },
+  {
+   "t": "2027-01-01T16:07:17Z",
+   "v": 101072.32
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-31T10:02:00Z",
-   "news_id": 152463904,
-   "headline": "Eni Plenitude Acquires Acea Energia and Stake in Umbria Energy",
-   "url": "https://www.milanofinanza.it/news/m-a-da-recordati-a-iveco-operazioni-per-74-miliardi-in-italia-nel-2026-i-big-deal-pesano-il-70-202612301605461658",
-   "source": "fiscal.ai",
-   "symbols": [
-    "E"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-31T10:01:55Z",
    "news_id": 152463729,
@@ -17930,6 +17923,17 @@
     "CGNT"
    ],
    "signals": []
+  },
+  {
+   "t": "2027-01-01T16:02:15Z",
+   "news_id": 152898848,
+   "headline": "Pfizer and Other Major Drugmakers Submit Feedback on Proposed US China Biotech Curbs",
+   "url": "https://www.moomoo.com/stock/NVS-US?chain_id=Name1K9-3FXPhg.1ljf8qg&global_content=%7B%22promote_id%22%3A%22%22%2C%22sub_promote_id%22%3A64%2C%22subpromote_id%22%3A%22%22%2C%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2F73089187%22%7D",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PFE"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19545,16 +19549,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-30T14:07:19Z",
-   "fetched": 125,
-   "news": 40,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 4,
-   "tokens": 5222
-  },
   {
    "t": "2026-12-30T14:22:22Z",
    "fetched": 0,
@@ -21544,10 +21538,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2027-01-01T16:07:17Z",
+   "fetched": 2,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 831
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2027-01-01T15:52:19Z",
+ "updated_at": "2027-01-01T16:07:17Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
