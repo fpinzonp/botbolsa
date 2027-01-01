@@ -1,20 +1,6 @@
 {
- "news_cursor": "2027-01-01T22:01:27Z",
+ "news_cursor": "2027-01-01T22:32:57Z",
  "seen_ids": [
-  151697453,
-  151697452,
-  151697451,
-  151697450,
-  151697449,
-  151697448,
-  151697447,
-  151697446,
-  151697445,
-  151697444,
-  151697443,
-  151697442,
-  151697441,
-  151697440,
   151697439,
   151697438,
   151697437,
@@ -2000,7 +1986,21 @@
   152934185,
   152948678,
   152948677,
-  152953569
+  152953569,
+  152958674,
+  152958673,
+  152958672,
+  152958671,
+  152958670,
+  152958669,
+  152958668,
+  152958496,
+  152958495,
+  152958494,
+  152958493,
+  152958492,
+  152958491,
+  152958490
  ],
  "opened_at": {
   "IRDM": "2026-12-16T14:37:17Z",
@@ -2013,7 +2013,72 @@
   "RTX": "2026-12-31T14:37:34Z",
   "ABT": "2026-12-31T14:37:34Z"
  },
- "pending": [],
+ "pending": [
+  {
+   "news_id": 152958493,
+   "symbol": "OPEN",
+   "action": "buy",
+   "confidence": 0.75,
+   "impact": "medium",
+   "rationale": "El lanzamiento de la plataforma AI \"Rails\" puede mejorar la eficiencia operativa de Opendoor y generar interés de inversionistas a corto plazo.",
+   "asset": {
+    "id": "49e57e97-4bc0-4612-ab0b-9fdff513ea61",
+    "class": "us_equity",
+    "exchange": "NASDAQ",
+    "symbol": "OPEN",
+    "name": "Opendoor Technologies Inc Common Stock",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2027-01-01T22:37:16Z",
+   "ref_price": 1.135
+  },
+  {
+   "news_id": 152958492,
+   "symbol": "IRD",
+   "action": "buy",
+   "confidence": 0.8,
+   "impact": "medium",
+   "rationale": "La iniciación de cobertura con rating Overweight de JP Morgan es un catalizador positivo que suele impulsar el precio en los próximos días.",
+   "asset": {
+    "id": "cf50479f-9982-446a-ad3f-61fa7f339971",
+    "class": "us_equity",
+    "exchange": "NASDAQ",
+    "symbol": "IRD",
+    "name": "Opus Genetics, Inc. Common Stock",
+    "status": "active",
+    "tradable": true,
+    "marginable": true,
+    "maintenance_margin_requirement": 30,
+    "margin_requirement_long": "30",
+    "margin_requirement_short": "30",
+    "shortable": true,
+    "easy_to_borrow": true,
+    "borrow_status": "easy_to_borrow",
+    "fractionable": true,
+    "attributes": [
+     "fractional_eh_enabled",
+     "has_options",
+     "overnight_tradable"
+    ]
+   },
+   "t": "2027-01-01T22:37:16Z",
+   "ref_price": 5.63
+  }
+ ],
  "inactive": {
   "IRDM": {
    "t": "2026-12-21T17:07:22Z",
