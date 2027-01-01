@@ -14523,42 +14523,13 @@
   {
    "t": "2027-01-01T09:52:29Z",
    "v": 101072.32
+  },
+  {
+   "t": "2027-01-01T10:07:15Z",
+   "v": 101072.32
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-30T23:01:56Z",
-   "news_id": 152392161,
-   "headline": "NCR Atleos to be Removed from S&P SmallCap 600",
-   "url": "https://press.spglobal.com/2026-12-30-Trinzic-and-Caris-Life-Sciences-Set-to-Join-S-P-SmallCap-600",
-   "source": "fiscal.ai",
-   "symbols": [
-    "NATL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T23:01:55Z",
-   "news_id": 152392724,
-   "headline": "Vail Resorts Listed on Data-Extortion Group's Leak Site",
-   "url": "https://stockanalysis.com/stocks/mtn/dividend/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MTN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T23:01:55Z",
-   "news_id": 152392160,
-   "headline": "Globus Medical, Inc. to Participate in the J.P. Morgan 2027 Healthcare Conference",
-   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428649/0/en/globus-medical-to-participate-in-the-j-p-morgan-2027-healthcare-conference.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GMED"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-30T23:01:55Z",
    "news_id": 152392159,
@@ -17861,6 +17832,39 @@
     "IBN"
    ],
    "signals": []
+  },
+  {
+   "t": "2027-01-01T10:01:51Z",
+   "news_id": 152868749,
+   "headline": "XPeng Inc. Announces December and Full Year 2026 Vehicle Delivery Results",
+   "url": "https://www.manilatimes.net/globenewswire",
+   "source": "fiscal.ai",
+   "symbols": [
+    "XPEV"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T10:01:42Z",
+   "news_id": 152868748,
+   "headline": "NIO Inc. Reports December, Fourth Quarter and Full Year 2026 Delivery Results",
+   "url": "https://www.globenewswire.com/news/consumer-products-services/automobiles-parts",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NIO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T10:01:37Z",
+   "news_id": 152868747,
+   "headline": "Li Auto Inc. Announces December and Full-Year 2026 Vehicle Delivery Results",
+   "url": "https://www.manilatimes.net/globenewswire",
+   "source": "fiscal.ai",
+   "symbols": [
+    "LI"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19476,16 +19480,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-30T08:07:21Z",
-   "fetched": 36,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 4,
-   "tokens": 0
-  },
   {
    "t": "2026-12-30T08:22:18Z",
    "fetched": 0,
@@ -21475,10 +21469,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2027-01-01T10:07:15Z",
+   "fetched": 3,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 1007
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2027-01-01T09:52:29Z",
+ "updated_at": "2027-01-01T10:07:15Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
