@@ -14595,64 +14595,13 @@
   {
    "t": "2027-01-01T14:22:19Z",
    "v": 101072.32
+  },
+  {
+   "t": "2027-01-01T14:37:17Z",
+   "v": 101072.32
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-31T08:31:31Z",
-   "news_id": 152449985,
-   "headline": "Emitec Migrates to SAP S/4HANA",
-   "url": "https://www.finanznachrichten.de/nachrichten-index/europe-50.htm",
-   "source": "fiscal.ai",
-   "symbols": [
-    "SAP"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T09:01:49Z",
-   "news_id": 152453718,
-   "headline": "Guardian Metal Resources PLC Announces Total Voting Rights",
-   "url": "https://www.newswire.com/newsroom/en/metals-and-mining/guardian-metal-resources-plc-announces-total-voting-rights-1567623",
-   "source": "fiscal.ai",
-   "symbols": [
-    "GMTL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T09:01:47Z",
-   "news_id": 152453714,
-   "headline": "Director Tor Olav Troim Purchases 4 Million Shares of Borr Drilling",
-   "url": "https://www.energystockchannel.com/video/202612/wednesday-12-30-insider-buying-report-borr-efc-borr-efc-20261230insiderBORRE/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BORR"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T09:32:00Z",
-   "news_id": 152458795,
-   "headline": "Zhihu Inc. Reports Share Repurchase Transaction",
-   "url": "https://www.moomoo.com/ja/news/post/1008843345/zhihu-w-02390-hk-repurchased-139413-class-a-ordinary-shares",
-   "source": "fiscal.ai",
-   "symbols": [
-    "ZH"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T09:31:29Z",
-   "news_id": 152458622,
-   "headline": "Youku Announces Worldwide Premiere of Sci-Fi Drama 'We Live in Nanjing'",
-   "url": "https://www.newswire.ca/news-releases/photos/photos-list/",
-   "source": "fiscal.ai",
-   "symbols": [
-    "BABA"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-31T09:31:19Z",
    "news_id": 152458620,
@@ -17906,6 +17855,61 @@
     "SVRA"
    ],
    "signals": []
+  },
+  {
+   "t": "2027-01-01T14:32:18Z",
+   "news_id": 152886665,
+   "headline": "Planet Fitness Launches New Year Promotional Offer",
+   "url": "https://www.morningstar.com/news/pr-newswire/20270101ne28005/new-year-new-goals-planet-fitness-helps-everyone-prioritize-fitness-in-2027",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PLNT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T14:32:12Z",
+   "news_id": 152886664,
+   "headline": "Alaska Airlines Serves as Presenting Sponsor for Space Needle New Year's Celebration",
+   "url": "https://www.prnewswire.com/news-releases/the-west-coast-welcomes-2027-new-years-at-the-needle-302977228.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "ALK"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T14:32:04Z",
+   "news_id": 152886663,
+   "headline": "ARK Invest Increases Stake in Circle Internet Group, Inc.",
+   "url": "https://www.moomoo.com/hans/news/post/1008997102/ark-invest-s-year-end-2026-portfolio-rebalancing-significant-increase",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CRCL"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T14:31:54Z",
+   "news_id": 152886530,
+   "headline": "CDK Global Completes Recapitalization Transaction with Brookfield",
+   "url": "https://businessnewsthisweek.com/business/cdk-substantially-completes-capital-restructuring/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "BBUC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T14:31:48Z",
+   "news_id": 152886529,
+   "headline": "ARK Invest Increases Holdings in Rocket Lab Corporation",
+   "url": "https://www.moomoo.com/hans/news/post/1008997102/ark-invest-s-year-end-2026-portfolio-rebalancing-significant-increase",
+   "source": "fiscal.ai",
+   "symbols": [
+    "RKLB"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19521,16 +19525,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-30T12:37:19Z",
-   "fetched": 38,
-   "news": 31,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 2,
-   "tokens": 4251
-  },
   {
    "t": "2026-12-30T12:52:25Z",
    "fetched": 0,
@@ -21520,10 +21514,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2027-01-01T14:37:17Z",
+   "fetched": 5,
+   "news": 5,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 1206
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2027-01-01T14:22:19Z",
+ "updated_at": "2027-01-01T14:37:17Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
