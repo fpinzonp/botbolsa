@@ -14675,20 +14675,13 @@
   {
    "t": "2027-01-01T19:22:39Z",
    "v": 101072.32
+  },
+  {
+   "t": "2027-01-01T19:37:17Z",
+   "v": 101072.32
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-31T11:32:18Z",
-   "news_id": 152479808,
-   "headline": "Bernstein Adjusts Price Target on Robinhood Markets to $125 From $160",
-   "url": "https://www.marketscreener.com/news/bernstein-adjusts-price-target-on-robinhood-markets-to-125-from-160-ce7959d9db88f025",
-   "source": "fiscal.ai",
-   "symbols": [
-    "HOOD"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-31T11:32:02Z",
    "news_id": 152479807,
@@ -17986,6 +17979,17 @@
     "JPM"
    ],
    "signals": []
+  },
+  {
+   "t": "2027-01-01T19:31:45Z",
+   "news_id": 152929444,
+   "headline": "Petrobras Reduces Jet Fuel Prices by 20.9%",
+   "url": "https://www.marketscreener.com/news/brazil-s-petrobras-cuts-jet-fuel-prices-by-20-9-to-start-2027-ce7959d9df8bf62c",
+   "source": "fiscal.ai",
+   "symbols": [
+    "PBR.A"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19601,16 +19605,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-30T17:37:24Z",
-   "fetched": 11,
-   "news": 2,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 1,
-   "tokens": 904
-  },
   {
    "t": "2026-12-30T17:52:25Z",
    "fetched": 0,
@@ -21600,10 +21594,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2027-01-01T19:37:17Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 811
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2027-01-01T19:22:39Z",
+ "updated_at": "2027-01-01T19:37:17Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
