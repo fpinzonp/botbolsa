@@ -14547,31 +14547,13 @@
   {
    "t": "2027-01-01T11:22:16Z",
    "v": 101072.32
+  },
+  {
+   "t": "2027-01-01T11:37:19Z",
+   "v": 101072.32
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-30T23:01:54Z",
-   "news_id": 152392158,
-   "headline": "Murphy USA Inc. Announces $15 Million Donation to Charitable Foundation",
-   "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MUSA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T23:01:53Z",
-   "news_id": 152392157,
-   "headline": "Pomerantz Law Firm Investigates Krystal Biotech, Inc. for Potential Securities Fraud",
-   "url": "https://stockhouse.com/news/press-releases/2026/12/30/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-o4",
-   "source": "fiscal.ai",
-   "symbols": [
-    "KRYS"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-30T23:01:52Z",
    "news_id": 152392156,
@@ -17885,6 +17867,28 @@
     "TM"
    ],
    "signals": []
+  },
+  {
+   "t": "2027-01-01T11:31:36Z",
+   "news_id": 152873223,
+   "headline": "ExxonMobil CEO Comments on Venezuela Investment Climate",
+   "url": "https://www.wallstreet-online.de/aktien/exxonmobil-holdings-corporation-aktie",
+   "source": "fiscal.ai",
+   "symbols": [
+    "XOM"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T11:31:29Z",
+   "news_id": 152873222,
+   "headline": "New E-commerce Consumer Protection Rules Take Effect in India",
+   "url": "https://htsyndication.com/hindustan-delhi/article/amazon-flipkart-%E0%A4%B8%E0%A5%87-%E0%A4%95%E0%A4%B0%E0%A4%A4%E0%A5%87-%E0%A4%B9%E0%A5%88%E0%A4%82-%E0%A4%B6%E0%A5%89%E0%A4%AA%E0%A4%BF%E0%A4%82%E0%A4%97--%E0%A4%A8%E0%A4%8F-%E0%A4%B8%E0%A4%BE%E0%A4%B2-%E0%A4%B8%E0%A5%87-%E0%A4%AC%E0%A4%A6%E0%A4%B2-%E0%A4%97%E0%A4%8F-%E0%A4%AF%E0%A5%87-5-%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE%2C-%E0%A4%85%E0%A4%AC-%E0%A4%A1%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%89%E0%A4%82%E0%A4%9F-%E0%A4%95%E0%A5%87-%E0%A4%A8%E0%A4%BE%E0%A4%AE-%E0%A4%AA%E0%A4%B0-%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82-%E0%A4%B9%E0%A5%8B%E0%A4%97%E0%A4%BE-%E0%A4%A7%E0%A5%8B%E0%A4%96%E0%A4%BE/107586979",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AMZN"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19500,16 +19504,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-30T09:37:21Z",
-   "fetched": 8,
-   "news": 6,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 1,
-   "tokens": 1265
-  },
   {
    "t": "2026-12-30T09:52:18Z",
    "fetched": 0,
@@ -21499,10 +21493,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2027-01-01T11:37:19Z",
+   "fetched": 2,
+   "news": 2,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 923
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2027-01-01T11:22:16Z",
+ "updated_at": "2027-01-01T11:37:19Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
