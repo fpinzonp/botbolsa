@@ -14491,42 +14491,13 @@
   {
    "t": "2027-01-01T07:52:18Z",
    "v": 101072.54
+  },
+  {
+   "t": "2027-01-01T08:07:17Z",
+   "v": 101072.54
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-30T23:02:00Z",
-   "news_id": 152392730,
-   "headline": "Moog Inc. to Participate at the CJS Securities 27th Annual New Ideas for the New Year Virtual Conference",
-   "url": "https://www.businesswire.com/news/home/20261230298682/en/Moog-Inc.-to-Participate-at-the-CJS-Securities-27th-Annual-New-Ideas-for-the-New-Year-Virtual-Conference",
-   "source": "fiscal.ai",
-   "symbols": [
-    "MOG.A"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T23:01:59Z",
-   "news_id": 152392729,
-   "headline": "H.B. Fuller to Report Fourth Quarter and Fiscal Year 2026 Results on January 13, 2027",
-   "url": "https://www.businesswire.com/newsroom/subject/earnings",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FUL"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T23:01:58Z",
-   "news_id": 152392728,
-   "headline": "Life360 CEO Lauren Antonoff to Participate in AARP AgeTech Summit Panel",
-   "url": "https://www.prnewswire.com/news-releases/martha-stewart-to-join-aarp-ceo-at-ces-to-explore-how-technology-can-help-people-live-well-as-they-age-302976457.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LIF"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-30T23:01:56Z",
    "news_id": 152392726,
@@ -17829,6 +17800,39 @@
     "AZ"
    ],
    "signals": []
+  },
+  {
+   "t": "2027-01-01T08:02:54Z",
+   "news_id": 152863888,
+   "headline": "AMTD Digital Inc. Announces 1-for-200 Reverse Stock Split",
+   "url": "https://www.moomoo.com/hans/news/post/1008984920/amtd-digital-to-carry-out-1-for-200-reverse-stock",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HKD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T08:02:54Z",
+   "news_id": 152863887,
+   "headline": "AMTD Digital Inc. Announces Unaudited Financial Results for the Six Months Ended June 30, 2026",
+   "url": "https://ayondo.com/en/market-news/newswire?isin=CA12570C1086",
+   "source": "fiscal.ai",
+   "symbols": [
+    "HKD"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T08:01:49Z",
+   "news_id": 152863852,
+   "headline": "Oculis Announces Topline Results from PREDICT-1 Trial of Licaminlimab in Dry Eye Disease",
+   "url": "https://www.globenewswire.com/news-release/2026/12/31/3428943/0/en/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "OCS"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19444,16 +19448,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-30T06:07:20Z",
-   "fetched": 1,
-   "news": 0,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 0
-  },
   {
    "t": "2026-12-30T06:22:24Z",
    "fetched": 0,
@@ -21443,10 +21437,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2027-01-01T08:07:17Z",
+   "fetched": 10,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 4,
+   "tokens": 1011
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2027-01-01T07:52:18Z",
+ "updated_at": "2027-01-01T08:07:17Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
