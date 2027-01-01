@@ -14363,42 +14363,13 @@
   {
    "t": "2026-12-31T23:52:33Z",
    "v": 100789.1
+  },
+  {
+   "t": "2027-01-01T00:07:17Z",
+   "v": 100833.28
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-30T23:02:12Z",
-   "news_id": 152392745,
-   "headline": "Caris Life Sciences to Join S&P SmallCap 600 Index",
-   "url": "https://www.marketscreener.com/news/caris-life-sciences-to-join-s-p-smallcap-600-index-ce7959d9d98af624",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CAI"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T23:02:12Z",
-   "news_id": 152392744,
-   "headline": "CCC Intelligent Solutions Stockholders Approve Acquisition by GTCR and Elliott",
-   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428654/0/en/ccc-intelligent-solutions-stockholders-approve-acquisition-by-gtcr-and-elliott.html",
-   "source": "fiscal.ai",
-   "symbols": [
-    "CCC"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-30T23:02:11Z",
-   "news_id": 152392743,
-   "headline": "Five9, Inc. Announces Inducement Award for New Employee",
-   "url": "https://www.businesswire.com/newsroom/industry/technology/telecommunications",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FIVN"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-30T23:02:09Z",
    "news_id": 152392742,
@@ -17701,6 +17672,39 @@
     "AWK"
    ],
    "signals": []
+  },
+  {
+   "t": "2027-01-01T00:02:08Z",
+   "news_id": 152856395,
+   "headline": "NexusTek Achieves Microsoft Secure AI Productivity Specialization",
+   "url": "https://www.globenewswire.com/news-release/2026/12/31/3428931/0/en/nexustek-earns-microsoft-secure-ai-productivity-advanced-specialization.html",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MSFT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T00:02:08Z",
+   "news_id": 152856394,
+   "headline": "Microsoft AI Chief Outlines 2027 Technology Predictions",
+   "url": "https://www.marketscreener.com/news/microsoft-s-suleyman-warns-of-potential-ai-loss-of-control-incident-in-2027-ce7959d9d881f623",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MSFT"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-01T00:01:48Z",
+   "news_id": 152856392,
+   "headline": "CVS Health Tests App-Based Access for Secured Retail Cabinets",
+   "url": "https://hoodline.com/2026/12/survey-finds-locked-cases-deter-shoppers-as-nyc-theft-reports-fall/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CVS"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19316,16 +19320,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-29T22:07:23Z",
-   "fetched": 4,
-   "news": 1,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 817
-  },
   {
    "t": "2026-12-29T22:22:21Z",
    "fetched": 0,
@@ -21315,10 +21309,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2027-01-01T00:07:17Z",
+   "fetched": 3,
+   "news": 3,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 988
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2026-12-31T23:52:33Z",
+ "updated_at": "2027-01-01T00:07:17Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
@@ -21332,10 +21336,10 @@
   "max_daily_loss_pct": 0.03
  },
  "account": {
-  "equity": 100789.1,
+  "equity": 100833.28,
   "cash": 55277.4,
   "last_equity": 96880.38142908651,
-  "buying_power": 324339.39
+  "buying_power": 324448.97
  },
  "pending": 0,
  "positions": [
@@ -21356,10 +21360,10 @@
    "crypto": false,
    "qty": 3.691796668,
    "avg_entry_price": 1378.827291,
-   "current_price": 1355.3893,
-   "market_value": 5003.821702,
-   "unrealized_pl": -86.528297,
-   "unrealized_plpc": -0.017,
+   "current_price": 1354.29,
+   "market_value": 4999.76331,
+   "unrealized_pl": -90.586689,
+   "unrealized_plpc": -0.0178,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21380,10 +21384,10 @@
    "crypto": false,
    "qty": 159.372260488,
    "avg_entry_price": 31.94,
-   "current_price": 31.5316,
-   "market_value": 5025.262369,
-   "unrealized_pl": -65.087631,
-   "unrealized_plpc": -0.01279,
+   "current_price": 31.56,
+   "market_value": 5029.788541,
+   "unrealized_pl": -60.561459,
+   "unrealized_plpc": -0.0119,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21404,10 +21408,10 @@
    "crypto": false,
    "qty": 20.253864541,
    "avg_entry_price": 251.0,
-   "current_price": 254.6354,
-   "market_value": 5157.350899,
-   "unrealized_pl": 73.630899,
-   "unrealized_plpc": 0.01448,
+   "current_price": 255.2167,
+   "market_value": 5169.12447,
+   "unrealized_pl": 85.40447,
+   "unrealized_plpc": 0.0168,
    "opened_at": "2026-12-29T19:07:21Z",
    "note": null
   },
@@ -21416,10 +21420,10 @@
    "crypto": false,
    "qty": 190.00933184,
    "avg_entry_price": 26.79,
-   "current_price": 26.35,
-   "market_value": 5006.745894,
-   "unrealized_pl": -83.604106,
-   "unrealized_plpc": -0.01642,
+   "current_price": 26.3692,
+   "market_value": 5010.394073,
+   "unrealized_pl": -79.955927,
+   "unrealized_plpc": -0.01571,
    "opened_at": "2026-12-30T14:37:25Z",
    "note": null
   },
@@ -21428,10 +21432,10 @@
    "crypto": false,
    "qty": 24.389131582,
    "avg_entry_price": 208.31,
-   "current_price": 206.5,
-   "market_value": 5036.355672,
-   "unrealized_pl": -44.144328,
-   "unrealized_plpc": -0.00869,
+   "current_price": 207.66,
+   "market_value": 5064.647064,
+   "unrealized_pl": -15.852936,
+   "unrealized_plpc": -0.00312,
    "opened_at": "2026-12-31T14:37:34Z",
    "note": null
   },
