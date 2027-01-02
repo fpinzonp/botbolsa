@@ -14747,20 +14747,13 @@
   {
    "t": "2027-01-01T23:52:15Z",
    "v": 101072.32
+  },
+  {
+   "t": "2027-01-02T00:07:16Z",
+   "v": 101072.32
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-31T12:32:34Z",
-   "news_id": 152491870,
-   "headline": "Citigroup Adjusts Price Target on PNC Financial Services to $242 From $270",
-   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-pnc-financial-services-to-242-from-270-ce7959d9db88f722",
-   "source": "fiscal.ai",
-   "symbols": [
-    "C"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-31T12:32:31Z",
    "news_id": 152491868,
@@ -18085,6 +18078,17 @@
     "SFM"
    ],
    "signals": []
+  },
+  {
+   "t": "2027-01-02T00:01:25Z",
+   "news_id": 152974760,
+   "headline": "Tesla Unveils Optimus Gen 3 Humanoid Robot Videos",
+   "url": "https://www.moomoo.com/news/post/1009003511/tesla-s-optimus-gen-3-is-finally-here-why-it",
+   "source": "fiscal.ai",
+   "symbols": [
+    "TSLA"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19700,16 +19704,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-30T22:07:41Z",
-   "fetched": 2,
-   "news": 1,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 807
-  },
   {
    "t": "2026-12-30T22:22:21Z",
    "fetched": 0,
@@ -21699,10 +21693,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2027-01-02T00:07:16Z",
+   "fetched": 1,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 801
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2027-01-01T23:52:15Z",
+ "updated_at": "2027-01-02T00:07:16Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
