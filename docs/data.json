@@ -14763,20 +14763,13 @@
   {
    "t": "2027-01-02T00:52:16Z",
    "v": 101072.32
+  },
+  {
+   "t": "2027-01-02T01:07:32Z",
+   "v": 101072.32
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-31T12:32:31Z",
-   "news_id": 152491868,
-   "headline": "Citigroup Adjusts Price Target on UMB Financial to $126 From $145, Keeps Neutral Rating",
-   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-umb-financial-to-126-from-145-keeps-neutral-rating-ce7959d9db8af42c",
-   "source": "fiscal.ai",
-   "symbols": [
-    "UMBF"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-31T12:32:27Z",
    "news_id": 152491867,
@@ -18101,6 +18094,17 @@
     "TSLA"
    ],
    "signals": []
+  },
+  {
+   "t": "2027-01-02T01:01:21Z",
+   "news_id": 152974822,
+   "headline": "ARK Invest Reduces Holdings in Amazon",
+   "url": "https://www.moomoo.com/news/post/1008997102/ark-invest-s-year-end-2026-portfolio-rebalancing-significant-increase",
+   "source": "fiscal.ai",
+   "symbols": [
+    "AMZN"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19716,16 +19720,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-30T23:07:22Z",
-   "fetched": 51,
-   "news": 40,
-   "signals": 0,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 1,
-   "tokens": 5127
-  },
   {
    "t": "2026-12-30T23:22:22Z",
    "fetched": 0,
@@ -21715,10 +21709,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2027-01-02T01:07:32Z",
+   "fetched": 14,
+   "news": 1,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 1,
+   "tokens": 800
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2027-01-02T00:52:16Z",
+ "updated_at": "2027-01-02T01:07:32Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
