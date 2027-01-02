@@ -14795,64 +14795,13 @@
   {
    "t": "2027-01-02T02:52:16Z",
    "v": 101072.32
+  },
+  {
+   "t": "2027-01-02T03:07:20Z",
+   "v": 101072.32
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-31T12:32:27Z",
-   "news_id": 152491867,
-   "headline": "Bernstein Adjusts Price Target on Coinbase Global",
-   "url": "https://www.marketscreener.com/news/bernstein-adjusts-price-target-on-coinbase-global-to-200-from-250-ce7959d9db88f027",
-   "source": "fiscal.ai",
-   "symbols": [
-    "COIN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T12:32:27Z",
-   "news_id": 152491866,
-   "headline": "Rosen Law Firm Announces Investigation into Coinbase Single-Stock Perpetual Future Contracts",
-   "url": "https://www.businesswire.com/newsroom",
-   "source": "fiscal.ai",
-   "symbols": [
-    "COIN"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T12:32:27Z",
-   "news_id": 152491865,
-   "headline": "JPMorgan Adjusts Price Target on Southwest Airlines to $59 From $58",
-   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-southwest-airlines-to-59-from-58-ce7959d9db89f423",
-   "source": "fiscal.ai",
-   "symbols": [
-    "LUV"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T12:32:23Z",
-   "news_id": 152491864,
-   "headline": "Citigroup Adjusts Price Target on First Citizens BancShares to $2,150",
-   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-first-citizens-bancshares-to-2-150-from-2-500-keeps-neutral-rat-ce7959d9db8af324",
-   "source": "fiscal.ai",
-   "symbols": [
-    "FCNCA"
-   ],
-   "signals": []
-  },
-  {
-   "t": "2026-12-31T12:32:22Z",
-   "news_id": 152491863,
-   "headline": "Ameren Missouri Proposes Three Fuel Cell Facilities",
-   "url": "https://www.marketscreener.com/news/ameren-subsidiary-plans-3-fuel-cell-facilities-in-missouri-ce7959d9d88ff126",
-   "source": "fiscal.ai",
-   "symbols": [
-    "AEE"
-   ],
-   "signals": []
-  },
   {
    "t": "2026-12-31T12:32:22Z",
    "news_id": 152491862,
@@ -18133,6 +18082,61 @@
     "AMZN"
    ],
    "signals": []
+  },
+  {
+   "t": "2027-01-02T03:01:58Z",
+   "news_id": 152976746,
+   "headline": "Ohio Attorney General Announces $160 Million Settlement with Norfolk Southern",
+   "url": "https://railfanning.org/2027/01/ohio-secures-160-million-agreement-with-norfolk-southern-over-2023-east-palestine-train-derailment/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "NSC"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-02T03:01:52Z",
+   "news_id": 152976745,
+   "headline": "US President Trump Imposes 15% Import Tariff on Refined Copper",
+   "url": "https://www.finanznachrichten.de/nachrichten-branche/rohstoffe.htm",
+   "source": "fiscal.ai",
+   "symbols": [
+    "FCX"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-02T03:01:48Z",
+   "news_id": 152976744,
+   "headline": "Cisco Systems' 2026 Acquisition Activity in Identity Security",
+   "url": "https://www.varindia.com/news/the-5-billion-race-to-secure-artificial-intelligence",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CSCO"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-02T03:01:46Z",
+   "news_id": 152976743,
+   "headline": "KNP Investments Limited Signs Agreement with Marriott International to Debut Marriott Executive Apartments in Kenya",
+   "url": "https://www.businessquest.co.ke/category/industries/",
+   "source": "fiscal.ai",
+   "symbols": [
+    "MAR"
+   ],
+   "signals": []
+  },
+  {
+   "t": "2027-01-02T03:01:36Z",
+   "news_id": 152976742,
+   "headline": "CVS Health and Aetna Support Hartford Housing and Food Security Initiatives",
+   "url": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/helping-hartford-families-put-food-on-the-table-this-holiday-season-1567967",
+   "source": "fiscal.ai",
+   "symbols": [
+    "CVS"
+   ],
+   "signals": []
   }
  ],
  "trades": [
@@ -19748,16 +19752,6 @@
   }
  ],
  "runs": [
-  {
-   "t": "2026-12-31T01:07:17Z",
-   "fetched": 26,
-   "news": 11,
-   "signals": 2,
-   "orders": 0,
-   "errors": [],
-   "mismatched": 0,
-   "tokens": 2055
-  },
   {
    "t": "2026-12-31T01:22:20Z",
    "fetched": 0,
@@ -21747,10 +21741,20 @@
    "errors": [],
    "mismatched": 0,
    "tokens": 0
+  },
+  {
+   "t": "2027-01-02T03:07:20Z",
+   "fetched": 5,
+   "news": 5,
+   "signals": 0,
+   "orders": 0,
+   "errors": [],
+   "mismatched": 0,
+   "tokens": 1194
   }
  ],
  "starting_equity": 99751.8,
- "updated_at": "2027-01-02T02:52:16Z",
+ "updated_at": "2027-01-02T03:07:20Z",
  "market_open": false,
  "dry_run": false,
  "model": "groq · openai/gpt-oss-120b",
